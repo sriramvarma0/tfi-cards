@@ -1,0 +1,21 @@
+{
+  "name": "@tfi-cards/game-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "deploy": "wrangler deploy --env production",
+    "deploy:dry-run": "wrangler deploy --dry-run --env production",
+    "types": "wrangler types"
+  },
+  "dependencies": {
+    "@tfi-cards/game-engine": "*",
+    "@tfi-cards/shared-types": "*"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250321.0",
+    "wrangler": "^4.4.0"
+  }
+}

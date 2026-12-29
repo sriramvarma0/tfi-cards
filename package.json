@@ -1,0 +1,32 @@
+{
+  "name": "tfi-cards",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TFI Cards - Telugu cinema personality-based multiplayer card game",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@tfi-cards/web",
+    "dev:server": "npm run dev --workspace=@tfi-cards/game-server",
+    "build": "npm run build --workspace=@tfi-cards/web",
+    "build:web": "npm run build --workspace=@tfi-cards/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "deploy:server": "npm run deploy --workspace=@tfi-cards/game-server",
+    "deploy:server:dry-run": "npm run deploy:dry-run --workspace=@tfi-cards/game-server"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}

@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 13
+      "movieCount": 14
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -36,6 +36,30 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Arya_(2004_film)",
           "reference": "Arya (2004 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "duvvada-jagannadham-2017",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham",
+          "reference": "Duvvada Jagannadham (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandom",
+          "reference": "Duvvada Jagannadham producer & music corroborated via search results"
         }
       ]
     },
@@ -305,11 +329,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 11,
-    "inWikidataNotCanonicalCount": 27,
+    "matchedAcrossSources": 12,
+    "inWikidataNotCanonicalCount": 26,
     "inCanonicalNotWikidataCount": 2,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 29
+    "uniqueConnectedCards": 30
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -484,16 +508,6 @@
       "releaseYear": 2016,
       "wikidataProperty": "P162",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q21647070",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "sri-venkateswara-creations",
-      "displayName": "Sri Venkateswara Creations",
-      "title": "Duvvada Jagannadham",
-      "releaseYear": 2017,
-      "wikidataProperty": "P162",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

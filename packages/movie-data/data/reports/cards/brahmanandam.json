@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 28
+      "movieCount": 42
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -38,6 +38,28 @@
         {
           "sourceName": "Filmibeat",
           "reference": "Adhurs listed in Nayanthara Telugu filmography"
+        }
+      ]
+    },
+    {
+      "movieId": "andarivaadu-2005",
+      "title": "Andarivaadu",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andarivaadu",
+          "reference": "Andarivaadu (2005) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Andarivaadu cast corroborated via search results"
         }
       ]
     },
@@ -100,6 +122,28 @@
       ]
     },
     {
+      "movieId": "baadshah-2013",
+      "title": "Baadshah",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baadshah_(2013_film)",
+          "reference": "Baadshah (2013 film) - Wikipedia"
+        },
+        {
+          "sourceName": "FilmAffinity / Fandango / NowRunning",
+          "reference": "Baadshah cast corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "babu-bangaram-2016",
       "title": "Babu Bangaram",
       "releaseYear": 2016,
@@ -118,6 +162,28 @@
         {
           "sourceName": "TV Guide / Filmibeat",
           "reference": "Babu Bangaram cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "badrinath-2011",
+      "title": "Badrinath",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)",
+          "reference": "Badrinath (2011 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / Ragalahari",
+          "reference": "Badrinath cast & producer corroborated via search results"
         }
       ]
     },
@@ -144,6 +210,72 @@
       ]
     },
     {
+      "movieId": "bro-2023",
+      "title": "Bro",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bro_(2023_film)",
+          "reference": "Bro (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Bro (2023) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "cameraman-gangatho-rambabu-2012",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu",
+          "reference": "Cameraman Gangatho Rambabu (2012) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Cameraman Gangatho Rambabu cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "chirutha-2007",
+      "title": "Chirutha",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chirutha",
+          "reference": "Chirutha (2007) - Wikipedia"
+        },
+        {
+          "sourceName": "FilmAffinity / NowRunning",
+          "reference": "Chirutha cast, director & producer corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "choodalani-vundi-1998",
       "title": "Choodalani Vundi",
       "releaseYear": 1998,
@@ -166,6 +298,28 @@
       ]
     },
     {
+      "movieId": "damarukam-2012",
+      "title": "Damarukam",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Damarukam",
+          "reference": "Damarukam (2012) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Indiancine.ma / Rotten Tomatoes",
+          "reference": "Damarukam cast & music corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "dookudu-2011",
       "title": "Dookudu",
       "releaseYear": 2011,
@@ -180,6 +334,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Dookudu",
           "reference": "Dookudu (2011) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "gangotri-2003",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gangotri_(film)",
+          "reference": "Gangotri (film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Gangotri (2003) cast & music corroborated via search results"
         }
       ]
     },
@@ -238,6 +414,24 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Jalsa",
           "reference": "Jalsa (2008) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jathi-ratnalu-2021",
+      "title": "Jathi Ratnalu",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jathi_Ratnalu",
+          "reference": "Jathi Ratnalu (2021) - Wikipedia"
         }
       ]
     },
@@ -406,6 +600,28 @@
       ]
     },
     {
+      "movieId": "loafer-2015",
+      "title": "Loafer",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Loafer_(2015_film)",
+          "reference": "Loafer (2015 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari / Rotten Tomatoes",
+          "reference": "Loafer cast & director corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "mirchi-2013",
       "title": "Mirchi",
       "releaseYear": 2013,
@@ -420,6 +636,24 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Mirchi_(2013_film)",
           "reference": "Mirchi (2013 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "om-namo-venkatesaya-2017",
+      "title": "Om Namo Venkatesaya",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya",
+          "reference": "Om Namo Venkatesaya (2017) - Wikipedia"
         }
       ]
     },
@@ -460,6 +694,23 @@
         {
           "sourceName": "Moviebuff",
           "reference": "Rajakumarudu producer C. Ashwini Dutt corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sardaar-gabbar-singh-2016",
+      "title": "Sardaar Gabbar Singh",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Chiloka",
+          "reference": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
         }
       ]
     },
@@ -548,6 +799,28 @@
       ]
     },
     {
+      "movieId": "super-2005",
+      "title": "Super",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)",
+          "reference": "Super (2005 Telugu film) - Wikipedia"
+        },
+        {
+          "sourceName": "ScrapeTable",
+          "reference": "Super (2005) cast corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "thammudu-1999",
       "title": "Thammudu",
       "releaseYear": 1999,
@@ -582,17 +855,45 @@
           "reference": "Vikramarkudu (2006) - Wikipedia"
         }
       ]
+    },
+    {
+      "movieId": "yamadonga-2007",
+      "title": "Yamadonga",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yamadonga",
+          "reference": "Yamadonga (2007) - Wikipedia"
+        },
+        {
+          "sourceName": "Apple TV / Fandango / Moviebuff",
+          "reference": "Yamadonga cast & director corroborated via search results"
+        }
+      ]
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 25,
-    "inWikidataNotCanonicalCount": 714,
-    "inCanonicalNotWikidataCount": 3,
+    "matchedAcrossSources": 38,
+    "inWikidataNotCanonicalCount": 701,
+    "inCanonicalNotWikidataCount": 4,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 36
+    "uniqueConnectedCards": 39
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
+    {
+      "movieId": "jathi-ratnalu-2021",
+      "title": "Jathi Ratnalu",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
     {
       "movieId": "julayi-2012",
       "title": "Julayi",
@@ -4626,16 +4927,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Gangotri",
-      "releaseYear": 2003,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Gudumba Shankar",
       "releaseYear": 2003,
       "wikidataProperty": "P161",
@@ -4996,16 +5287,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Athanokkade",
       "releaseYear": 2005,
       "wikidataProperty": "P161",
@@ -5230,16 +5511,6 @@
       "releaseYear": 2005,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7630833",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Super",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -5616,16 +5887,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Chirutha",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Dhee",
       "releaseYear": 2007,
       "wikidataProperty": "P161",
@@ -5750,16 +6011,6 @@
       "releaseYear": 2007,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q22001164",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Yamadonga",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -6456,16 +6707,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Bhavani IPS",
       "releaseYear": 2011,
       "wikidataProperty": "P161",
@@ -6746,16 +6987,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Cameraman Gangatho Rambabu",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Dammu",
       "releaseYear": 2012,
       "wikidataProperty": "P161",
@@ -6780,16 +7011,6 @@
       "releaseYear": 2012,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q5267971",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Dhamarukam",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -6950,16 +7171,6 @@
       "releaseYear": 2013,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q4677059",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Baadshah",
-      "releaseYear": 2013,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -7386,16 +7597,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Loafer",
-      "releaseYear": 2015,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21427700",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Pandaga Chesko",
       "releaseYear": 2015,
       "wikidataProperty": "P161",
@@ -7536,16 +7737,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Sardar Gabbar Singh",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Shourya",
       "releaseYear": 2016,
       "wikidataProperty": "P161",
@@ -7590,16 +7781,6 @@
       "releaseYear": 2017,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q39072196",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Om Namo Venkatesaya",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -7690,16 +7871,6 @@
       "releaseYear": 2020,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q85770972",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Bro",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

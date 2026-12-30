@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 10,
+        "discoveredCount": 11,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 10,
-    "verifiedMovies": 10,
+    "uniqueCandidates": 11,
+    "verifiedMovies": 11,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -61,6 +61,20 @@
       "mappedMovieId": "indra-2002",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Indra_(2002_film)"
+      ]
+    },
+    {
+      "candidateId": "andarivaadu-2005:chiranjeevi:acting_lead:chiranjeevi",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Govindarajulu / Siddharth",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
       ]
     },
     {

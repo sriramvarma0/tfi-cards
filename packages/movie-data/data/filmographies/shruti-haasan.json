@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 9,
+        "discoveredCount": 10,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 9,
-    "verifiedMovies": 9,
+    "uniqueCandidates": 10,
+    "verifiedMovies": 10,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -117,6 +117,20 @@
       "mappedMovieId": "vakeel-saab-2021",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Vakeel_Saab"
+      ]
+    },
+    {
+      "candidateId": "salaar-part-1-ceasefire-2023:shruti-haasan:acting_lead:shruti-haasan",
+      "title": "Salaar: Part 1 – Ceasefire",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aadhya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "salaar-part-1-ceasefire-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire"
       ]
     },
     {

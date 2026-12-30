@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 7
+      "movieCount": 11
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -74,6 +74,50 @@
       ]
     },
     {
+      "movieId": "bro-2023",
+      "title": "Bro",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bro_(2023_film)",
+          "reference": "Bro (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Bro (2023) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "cameraman-gangatho-rambabu-2012",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu",
+          "reference": "Cameraman Gangatho Rambabu (2012) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Cameraman Gangatho Rambabu cast corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "gabbar-singh-2012",
       "title": "Gabbar Singh",
       "releaseYear": 2012,
@@ -96,6 +140,28 @@
       ]
     },
     {
+      "movieId": "hari-hara-veera-mallu-2025",
+      "title": "Hari Hara Veera Mallu",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1",
+          "reference": "Hari Hara Veera Mallu: Part 1 (2025) - Wikipedia"
+        },
+        {
+          "sourceName": "Kinoafisha",
+          "reference": "Hari Hara Veera Mallu cast corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "jalsa-2008",
       "title": "Jalsa",
       "releaseYear": 2008,
@@ -110,6 +176,23 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Jalsa",
           "reference": "Jalsa (2008) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sardaar-gabbar-singh-2016",
+      "title": "Sardaar Gabbar Singh",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Chiloka",
+          "reference": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
         }
       ]
     },
@@ -155,11 +238,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 6,
-    "inWikidataNotCanonicalCount": 22,
+    "matchedAcrossSources": 10,
+    "inWikidataNotCanonicalCount": 18,
     "inCanonicalNotWikidataCount": 1,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 18
+    "uniqueConnectedCards": 25
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -314,16 +397,6 @@
     {
       "cardId": "pawan-kalyan",
       "displayName": "Pawan Kalyan",
-      "title": "Cameraman Gangatho Rambabu",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pawan-kalyan",
-      "displayName": "Pawan Kalyan",
       "title": "Prince of Peace",
       "releaseYear": 2012,
       "wikidataProperty": "P161",
@@ -344,16 +417,6 @@
     {
       "cardId": "pawan-kalyan",
       "displayName": "Pawan Kalyan",
-      "title": "Sardar Gabbar Singh",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pawan-kalyan",
-      "displayName": "Pawan Kalyan",
       "title": "Katamarayudu",
       "releaseYear": 2017,
       "wikidataProperty": "P161",
@@ -368,26 +431,6 @@
       "releaseYear": 2019,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q36801710",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pawan-kalyan",
-      "displayName": "Pawan Kalyan",
-      "title": "Bro",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pawan-kalyan",
-      "displayName": "Pawan Kalyan",
-      "title": "Hari Hara Veera Mallu",
-      "releaseYear": 2025,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105886670",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     }

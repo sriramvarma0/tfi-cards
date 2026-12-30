@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 11,
+        "discoveredCount": 13,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 11,
-    "verifiedMovies": 11,
+    "uniqueCandidates": 13,
+    "verifiedMovies": 13,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -106,6 +106,20 @@
       ]
     },
     {
+      "candidateId": "a-aa-2016:samantha-ruth-prabhu:acting_lead:samantha-ruth-prabhu",
+      "title": "A Aa",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anasuya Ramalingam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "a-aa-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/A_Aa"
+      ]
+    },
+    {
       "candidateId": "janatha-garage-2016:samantha-ruth-prabhu:acting_lead:samantha-ruth-prabhu",
       "title": "Janatha Garage",
       "alternateTitles": [],
@@ -173,6 +187,20 @@
       "mappedMovieId": "pushpa-the-rise-2021",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Pushpa:_The_Rise"
+      ]
+    },
+    {
+      "candidateId": "kushi-2023:samantha-ruth-prabhu:acting_lead:samantha-ruth-prabhu",
+      "title": "Kushi",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aaradhya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kushi-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
       ]
     }
   ],

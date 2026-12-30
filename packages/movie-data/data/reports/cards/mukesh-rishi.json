@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 6
+      "movieCount": 8
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -100,6 +100,46 @@
       ]
     },
     {
+      "movieId": "loafer-2015",
+      "title": "Loafer",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Loafer_(2015_film)",
+          "reference": "Loafer (2015 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari / Rotten Tomatoes",
+          "reference": "Loafer cast & director corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "racha-2012",
+      "title": "Racha",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Racha_(film)",
+          "reference": "Racha (film) - Wikipedia"
+        }
+      ]
+    },
+    {
       "movieId": "simhadri-2003",
       "title": "Simhadri",
       "releaseYear": 2003,
@@ -141,11 +181,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 5,
-    "inWikidataNotCanonicalCount": 22,
+    "matchedAcrossSources": 7,
+    "inWikidataNotCanonicalCount": 20,
     "inCanonicalNotWikidataCount": 1,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 22
+    "uniqueConnectedCards": 25
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -270,16 +310,6 @@
     {
       "cardId": "mukesh-rishi",
       "displayName": "Mukesh Rishi",
-      "title": "Rachcha",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765055",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mukesh-rishi",
-      "displayName": "Mukesh Rishi",
       "title": "Attarintiki Daredi",
       "releaseYear": 2013,
       "wikidataProperty": "P161",
@@ -304,16 +334,6 @@
       "releaseYear": 2014,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q18127523",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mukesh-rishi",
-      "displayName": "Mukesh Rishi",
-      "title": "Loafer",
-      "releaseYear": 2015,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21427700",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

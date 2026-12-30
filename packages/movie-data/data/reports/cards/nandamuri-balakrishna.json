@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 7
+      "movieCount": 8
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -74,6 +74,24 @@
         {
           "sourceName": "Fandango",
           "reference": "Jai Simha listed in Nayanthara Telugu filmography"
+        }
+      ]
+    },
+    {
+      "movieId": "paisa-vasool-2017",
+      "title": "Paisa Vasool",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paisa_Vasool_(2017_film)",
+          "reference": "Paisa Vasool (2017 film) - Wikipedia"
         }
       ]
     },
@@ -159,11 +177,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 7,
-    "inWikidataNotCanonicalCount": 89,
+    "matchedAcrossSources": 8,
+    "inWikidataNotCanonicalCount": 88,
     "inCanonicalNotWikidataCount": 0,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 9
+    "uniqueConnectedCards": 12
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [],
@@ -1025,16 +1043,6 @@
       "releaseYear": 2017,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q25210973",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "nandamuri-balakrishna",
-      "displayName": "Nandamuri Balakrishna",
-      "title": "Paisa Vasool",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30611853",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

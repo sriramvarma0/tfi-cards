@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 9
+      "movieCount": 11
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -19,6 +19,30 @@
     }
   ],
   "canonicalMovies": [
+    {
+      "movieId": "chirutha-2007",
+      "title": "Chirutha",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chirutha",
+          "reference": "Chirutha (2007) - Wikipedia"
+        },
+        {
+          "sourceName": "FilmAffinity / NowRunning",
+          "reference": "Chirutha cast, director & producer corroborated via search results"
+        }
+      ]
+    },
     {
       "movieId": "choodalani-vundi-1998",
       "title": "Choodalani Vundi",
@@ -61,6 +85,28 @@
         {
           "sourceName": "Galatta",
           "reference": "Devadas (2018) producer (C. Ashwini Dutt / Vyjayanthi Movies) & composer Mani Sharma"
+        }
+      ]
+    },
+    {
+      "movieId": "gangotri-2003",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "creditTypes": [
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gangotri_(film)",
+          "reference": "Gangotri (film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Gangotri (2003) cast & music corroborated via search results"
         }
       ]
     },
@@ -222,12 +268,24 @@
   "reconciliation": {
     "matchedAcrossSources": 6,
     "inWikidataNotCanonicalCount": 18,
-    "inCanonicalNotWikidataCount": 3,
+    "inCanonicalNotWikidataCount": 5,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 20
+    "uniqueConnectedCards": 25
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
+    {
+      "movieId": "chirutha-2007",
+      "title": "Chirutha",
+      "releaseYear": 2007,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "gangotri-2003",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
     {
       "movieId": "indra-2002",
       "title": "Indra",

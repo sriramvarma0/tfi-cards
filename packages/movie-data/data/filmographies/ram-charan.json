@@ -9,18 +9,32 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 9,
+        "discoveredCount": 11,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 9,
-    "verifiedMovies": 9,
+    "uniqueCandidates": 11,
+    "verifiedMovies": 11,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
+    {
+      "candidateId": "chirutha-2007:ram-charan:acting_lead:ram-charan",
+      "title": "Chirutha",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Charan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chirutha-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Chirutha"
+      ]
+    },
     {
       "candidateId": "magadheera-2009:ram-charan:acting_lead:ram-charan",
       "title": "Magadheera",
@@ -33,6 +47,20 @@
       "mappedMovieId": "magadheera-2009",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Magadheera"
+      ]
+    },
+    {
+      "candidateId": "racha-2012:ram-charan:acting_lead:ram-charan",
+      "title": "Racha",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "racha-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Racha_(film)"
       ]
     },
     {

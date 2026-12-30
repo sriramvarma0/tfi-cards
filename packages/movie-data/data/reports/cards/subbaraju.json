@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 7
+      "movieCount": 9
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -56,6 +56,28 @@
       ]
     },
     {
+      "movieId": "duvvada-jagannadham-2017",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham",
+          "reference": "Duvvada Jagannadham (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandom",
+          "reference": "Duvvada Jagannadham producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "geetha-govindam-2018",
       "title": "Geetha Govindam",
       "releaseYear": 2018,
@@ -70,6 +92,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Geetha_Govindam",
           "reference": "Geetha Govindam (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "hari-hara-veera-mallu-2025",
+      "title": "Hari Hara Veera Mallu",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1",
+          "reference": "Hari Hara Veera Mallu: Part 1 (2025) - Wikipedia"
+        },
+        {
+          "sourceName": "Kinoafisha",
+          "reference": "Hari Hara Veera Mallu cast corroborated via search results"
         }
       ]
     },
@@ -155,17 +199,23 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 4,
-    "inWikidataNotCanonicalCount": 17,
-    "inCanonicalNotWikidataCount": 3,
+    "matchedAcrossSources": 5,
+    "inWikidataNotCanonicalCount": 16,
+    "inCanonicalNotWikidataCount": 4,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 24
+    "uniqueConnectedCards": 26
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
     {
       "movieId": "baahubali-2-the-conclusion-2017",
       "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2017,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "duvvada-jagannadham-2017",
+      "title": "Duvvada Jagannadham",
       "releaseYear": 2017,
       "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
     },
@@ -340,16 +390,6 @@
       "releaseYear": 2023,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q113364967",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "subbaraju",
-      "displayName": "Subbaraju",
-      "title": "Hari Hara Veera Mallu",
-      "releaseYear": 2025,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105886670",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     }

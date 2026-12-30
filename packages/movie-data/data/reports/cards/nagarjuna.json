@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 11
+      "movieCount": 14
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -62,6 +62,28 @@
         {
           "sourceName": "Fandango",
           "reference": "Bangarraju cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "damarukam-2012",
+      "title": "Damarukam",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Damarukam",
+          "reference": "Damarukam (2012) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Indiancine.ma / Rotten Tomatoes",
+          "reference": "Damarukam cast & music corroborated via search results"
         }
       ]
     },
@@ -173,6 +195,24 @@
       ]
     },
     {
+      "movieId": "om-namo-venkatesaya-2017",
+      "title": "Om Namo Venkatesaya",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya",
+          "reference": "Om Namo Venkatesaya (2017) - Wikipedia"
+        }
+      ]
+    },
+    {
       "movieId": "oopiri-2016",
       "title": "Oopiri",
       "releaseYear": 2016,
@@ -257,14 +297,38 @@
           "reference": "Soggade Chinni Nayana cast corroborated via search results"
         }
       ]
+    },
+    {
+      "movieId": "super-2005",
+      "title": "Super",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "acting_lead",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)",
+          "reference": "Super (2005 Telugu film) - Wikipedia"
+        },
+        {
+          "sourceName": "ScrapeTable",
+          "reference": "Super (2005) cast corroborated via search results"
+        }
+      ]
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 7,
-    "inWikidataNotCanonicalCount": 68,
+    "matchedAcrossSources": 10,
+    "inWikidataNotCanonicalCount": 65,
     "inCanonicalNotWikidataCount": 4,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 18
+    "uniqueConnectedCards": 20
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -817,16 +881,6 @@
     {
       "cardId": "nagarjuna",
       "displayName": "Nagarjuna",
-      "title": "Super",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "nagarjuna",
-      "displayName": "Nagarjuna",
       "title": "Vikram",
       "releaseYear": 2005,
       "wikidataProperty": "P161",
@@ -917,16 +971,6 @@
     {
       "cardId": "nagarjuna",
       "displayName": "Nagarjuna",
-      "title": "Dhamarukam",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "nagarjuna",
-      "displayName": "Nagarjuna",
       "title": "Shirdi Sai",
       "releaseYear": 2012,
       "wikidataProperty": "P161",
@@ -951,16 +995,6 @@
       "releaseYear": 2013,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166240",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "nagarjuna",
-      "displayName": "Nagarjuna",
-      "title": "Om Namo Venkatesaya",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

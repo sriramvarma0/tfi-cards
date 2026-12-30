@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 36,
+        "discoveredCount": 42,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 36,
-    "verifiedMovies": 36,
+    "uniqueCandidates": 42,
+    "verifiedMovies": 42,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -78,6 +78,20 @@
       ]
     },
     {
+      "candidateId": "gangotri-2003:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Gangotri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Neelakantham Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gangotri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gangotri_(film)"
+      ]
+    },
+    {
       "candidateId": "mass-2004:prakash-raj:acting_supporting:prakash-raj",
       "title": "Mass",
       "alternateTitles": [],
@@ -89,6 +103,20 @@
       "mappedMovieId": "mass-2004",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Mass_(2004_film)"
+      ]
+    },
+    {
+      "candidateId": "andarivaadu-2005:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
       ]
     },
     {
@@ -131,6 +159,20 @@
       "mappedMovieId": "vikramarkudu-2006",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Vikramarkudu"
+      ]
+    },
+    {
+      "candidateId": "chirutha-2007:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Chirutha",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chirutha-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Chirutha"
       ]
     },
     {
@@ -204,6 +246,20 @@
       ]
     },
     {
+      "candidateId": "badrinath-2011:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Badrinath",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+      ]
+    },
+    {
       "candidateId": "dookudu-2011:prakash-raj:acting_supporting:prakash-raj",
       "title": "Dookudu",
       "alternateTitles": [],
@@ -257,6 +313,34 @@
       "mappedMovieId": "businessman-2012",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Businessman_(2012_film)"
+      ]
+    },
+    {
+      "candidateId": "cameraman-gangatho-rambabu-2012:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Cameraman Gangatho Rambabu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "cameraman-gangatho-rambabu-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+      ]
+    },
+    {
+      "candidateId": "damarukam-2012:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Damarukam",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "damarukam-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Damarukam"
       ]
     },
     {

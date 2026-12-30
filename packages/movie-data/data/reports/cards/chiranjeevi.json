@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 10
+      "movieCount": 11
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -38,6 +38,28 @@
         {
           "sourceName": "Ragalahari / Plex / Filmibeat",
           "reference": "Acharya cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "andarivaadu-2005",
+      "title": "Andarivaadu",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andarivaadu",
+          "reference": "Andarivaadu (2005) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Andarivaadu cast corroborated via search results"
         }
       ]
     },
@@ -221,8 +243,8 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 8,
-    "inWikidataNotCanonicalCount": 128,
+    "matchedAcrossSources": 9,
+    "inWikidataNotCanonicalCount": 127,
     "inCanonicalNotWikidataCount": 2,
     "fuzzyAlternateMatchesCount": 0,
     "uniqueConnectedCards": 27
@@ -1460,16 +1482,6 @@
       "releaseYear": 2004,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7488679",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "chiranjeevi",
-      "displayName": "Chiranjeevi",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

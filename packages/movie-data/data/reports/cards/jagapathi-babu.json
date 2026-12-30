@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 8
+      "movieCount": 11
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -52,6 +52,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Guntur_Kaaram",
           "reference": "Guntur Kaaram (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "ism-2016",
+      "title": "Ism",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ism_(film)",
+          "reference": "Ism (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "elCinema",
+          "reference": "Ism cast corroborated via search results"
         }
       ]
     },
@@ -100,6 +122,24 @@
       ]
     },
     {
+      "movieId": "om-namo-venkatesaya-2017",
+      "title": "Om Namo Venkatesaya",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya",
+          "reference": "Om Namo Venkatesaya (2017) - Wikipedia"
+        }
+      ]
+    },
+    {
       "movieId": "pushpa-2-the-rule-2024",
       "title": "Pushpa 2: The Rule",
       "releaseYear": 2024,
@@ -132,6 +172,24 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Rangasthalam",
           "reference": "Rangasthalam (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "salaar-part-1-ceasefire-2023",
+      "title": "Salaar: Part 1 – Ceasefire",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire",
+          "reference": "Salaar: Part 1 – Ceasefire (2023) - Wikipedia"
         }
       ]
     },
@@ -173,11 +231,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 7,
-    "inWikidataNotCanonicalCount": 112,
-    "inCanonicalNotWikidataCount": 1,
+    "matchedAcrossSources": 9,
+    "inWikidataNotCanonicalCount": 110,
+    "inCanonicalNotWikidataCount": 2,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 28
+    "uniqueConnectedCards": 33
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -185,6 +243,12 @@
       "movieId": "guntur-kaaram-2024",
       "title": "Guntur Kaaram",
       "releaseYear": 2024,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "om-namo-venkatesaya-2017",
+      "title": "Om Namo Venkatesaya",
+      "releaseYear": 2017,
       "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
     }
   ],
@@ -1132,16 +1196,6 @@
     {
       "cardId": "jagapathi-babu",
       "displayName": "Jagapathi Babu",
-      "title": "Ism",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25344358",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "jagapathi-babu",
-      "displayName": "Jagapathi Babu",
       "title": "Jaguar",
       "releaseYear": 2016,
       "wikidataProperty": "P161",
@@ -1246,16 +1300,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q97119189",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "jagapathi-babu",
-      "displayName": "Jagapathi Babu",
-      "title": "Salaar",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q106298596",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

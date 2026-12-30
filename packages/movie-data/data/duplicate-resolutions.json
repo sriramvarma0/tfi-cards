@@ -141,5 +141,111 @@
     "releaseYear": 1989,
     "reason": "Siva and Shiva refer to the same 1989 Telugu action film (శివ) starring Nagarjuna and directed by Ram Gopal Varma; consolidated under canonical movieId shiva-1989.",
     "sourceRef": "https://en.wikipedia.org/wiki/Shiva_(1989_film)"
+  },
+  {
+    "resolutionId": "merged-badrinath-spelling",
+    "decision": "merged",
+    "canonicalMovieId": "badrinath-2011",
+    "relatedMovieIds": [
+      "badrinath-2011"
+    ],
+    "alternateTitles": [
+      "Badrinath",
+      "Badrinadh"
+    ],
+    "releaseYear": 2011,
+    "reason": "Identical 2011 Allu Arjun / Geetha Arts / M. M. Keeravani film; Wikidata uses 'Badrinadh'.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+  },
+  {
+    "resolutionId": "merged-racha-spelling",
+    "decision": "merged",
+    "canonicalMovieId": "racha-2012",
+    "relatedMovieIds": [
+      "racha-2012"
+    ],
+    "alternateTitles": [
+      "Racha",
+      "Rachcha"
+    ],
+    "releaseYear": 2012,
+    "reason": "Identical 2012 Ram Charan / Tamannaah film; Wikidata uses 'Rachcha'.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Racha_(film)"
+  },
+  {
+    "resolutionId": "merged-damarukam-spelling",
+    "decision": "merged",
+    "canonicalMovieId": "damarukam-2012",
+    "relatedMovieIds": [
+      "damarukam-2012"
+    ],
+    "alternateTitles": [
+      "Damarukam",
+      "Dhamarukam"
+    ],
+    "releaseYear": 2012,
+    "reason": "Identical 2012 Nagarjuna / Anushka / DSP film; Wikidata uses 'Dhamarukam'.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Damarukam"
+  },
+  {
+    "resolutionId": "merged-sardaar-gabbar-singh-spelling",
+    "decision": "merged",
+    "canonicalMovieId": "sardaar-gabbar-singh-2016",
+    "relatedMovieIds": [
+      "sardaar-gabbar-singh-2016"
+    ],
+    "alternateTitles": [
+      "Sardaar Gabbar Singh",
+      "Sardar Gabbar Singh"
+    ],
+    "releaseYear": 2016,
+    "reason": "Identical 2016 Pawan Kalyan / Kajal / DSP film; Wikidata uses 'Sardar Gabbar Singh'.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Sardaar_Gabbar_Singh"
+  },
+  {
+    "resolutionId": "merged-a-aa-subtitle",
+    "decision": "merged",
+    "canonicalMovieId": "a-aa-2016",
+    "relatedMovieIds": [
+      "a-aa-2016"
+    ],
+    "alternateTitles": [
+      "A Aa",
+      "A Aa - Anasuya Ramalingam Vs Anand Vihari"
+    ],
+    "releaseYear": 2016,
+    "reason": "Identical 2016 Nithiin / Samantha film; Wikidata includes the tagline subtitle.",
+    "sourceRef": "https://en.wikipedia.org/wiki/A_Aa"
+  },
+  {
+    "resolutionId": "merged-duvvada-jagannadham-alias",
+    "decision": "merged",
+    "canonicalMovieId": "duvvada-jagannadham-2017",
+    "relatedMovieIds": [
+      "duvvada-jagannadham-2017"
+    ],
+    "alternateTitles": [
+      "Duvvada Jagannadham",
+      "DJ",
+      "DJ: Duvvada Jagannadham"
+    ],
+    "releaseYear": 2017,
+    "reason": "Identical 2017 Allu Arjun / Pooja Hegde / SVC film; marketed as both Duvvada Jagannadham and DJ.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+  },
+  {
+    "resolutionId": "merged-salaar-short-title",
+    "decision": "merged",
+    "canonicalMovieId": "salaar-part-1-ceasefire-2023",
+    "relatedMovieIds": [
+      "salaar-part-1-ceasefire-2023"
+    ],
+    "alternateTitles": [
+      "Salaar",
+      "Salaar: Part 1 – Ceasefire"
+    ],
+    "releaseYear": 2023,
+    "reason": "Identical 2023 Prabhas / Shruti Haasan / Jagapathi Babu film; Wikidata uses shortened title 'Salaar'.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire"
   }
 ]

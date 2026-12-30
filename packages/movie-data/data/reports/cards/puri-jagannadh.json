@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 6
+      "movieCount": 12
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -34,6 +34,50 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Businessman_(2012_film)",
           "reference": "Businessman (2012 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "cameraman-gangatho-rambabu-2012",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu",
+          "reference": "Cameraman Gangatho Rambabu (2012) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Cameraman Gangatho Rambabu cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "chirutha-2007",
+      "title": "Chirutha",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chirutha",
+          "reference": "Chirutha (2007) - Wikipedia"
+        },
+        {
+          "sourceName": "FilmAffinity / NowRunning",
+          "reference": "Chirutha cast, director & producer corroborated via search results"
         }
       ]
     },
@@ -102,6 +146,68 @@
       ]
     },
     {
+      "movieId": "ism-2016",
+      "title": "Ism",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ism_(film)",
+          "reference": "Ism (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "elCinema",
+          "reference": "Ism cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "loafer-2015",
+      "title": "Loafer",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Loafer_(2015_film)",
+          "reference": "Loafer (2015 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari / Rotten Tomatoes",
+          "reference": "Loafer cast & director corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "paisa-vasool-2017",
+      "title": "Paisa Vasool",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paisa_Vasool_(2017_film)",
+          "reference": "Paisa Vasool (2017 film) - Wikipedia"
+        }
+      ]
+    },
+    {
       "movieId": "pokiri-2006",
       "title": "Pokiri",
       "releaseYear": 2006,
@@ -116,6 +222,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Pokiri",
           "reference": "Pokiri (2006) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "super-2005",
+      "title": "Super",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)",
+          "reference": "Super (2005 Telugu film) - Wikipedia"
+        },
+        {
+          "sourceName": "ScrapeTable",
+          "reference": "Super (2005) cast corroborated via search results"
         }
       ]
     },
@@ -139,11 +267,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 5,
-    "inWikidataNotCanonicalCount": 26,
+    "matchedAcrossSources": 11,
+    "inWikidataNotCanonicalCount": 20,
     "inCanonicalNotWikidataCount": 1,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 10
+    "uniqueConnectedCards": 19
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -238,26 +366,6 @@
     {
       "cardId": "puri-jagannadh",
       "displayName": "Puri Jagannadh",
-      "title": "Super",
-      "releaseYear": 2005,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
-      "title": "Chirutha",
-      "releaseYear": 2007,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
       "title": "Desamuduru",
       "releaseYear": 2007,
       "wikidataProperty": "P57",
@@ -318,16 +426,6 @@
     {
       "cardId": "puri-jagannadh",
       "displayName": "Puri Jagannadh",
-      "title": "Cameraman Gangatho Rambabu",
-      "releaseYear": 2012,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
       "title": "Devudu Chesina Manushulu",
       "releaseYear": 2012,
       "wikidataProperty": "P57",
@@ -352,36 +450,6 @@
       "releaseYear": 2015,
       "wikidataProperty": "P57",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q19892266",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
-      "title": "Loafer",
-      "releaseYear": 2015,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21427700",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
-      "title": "Ism",
-      "releaseYear": 2016,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25344358",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
-      "title": "Paisa Vasool",
-      "releaseYear": 2017,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30611853",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

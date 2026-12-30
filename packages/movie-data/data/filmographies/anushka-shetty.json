@@ -9,18 +9,32 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 7,
+        "discoveredCount": 10,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 7,
-    "verifiedMovies": 7,
+    "uniqueCandidates": 10,
+    "verifiedMovies": 10,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
+    {
+      "candidateId": "super-2005:anushka-shetty:acting_lead:anushka-shetty",
+      "title": "Super",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sasha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "super-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+      ]
+    },
     {
       "candidateId": "vikramarkudu-2006:anushka-shetty:acting_lead:anushka-shetty",
       "title": "Vikramarkudu",
@@ -47,6 +61,20 @@
       "mappedMovieId": "khaleja-2010",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Khaleja"
+      ]
+    },
+    {
+      "candidateId": "damarukam-2012:anushka-shetty:acting_lead:anushka-shetty",
+      "title": "Damarukam",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Maheswari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "damarukam-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Damarukam"
       ]
     },
     {
@@ -103,6 +131,20 @@
       "mappedMovieId": "baahubali-2-the-conclusion-2017",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+      ]
+    },
+    {
+      "candidateId": "om-namo-venkatesaya-2017:anushka-shetty:acting_supporting:anushka-shetty",
+      "title": "Om Namo Venkatesaya",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Krishnamma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
       ]
     },
     {

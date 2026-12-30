@@ -1866,5 +1866,441 @@
         "reference": "Extra Ordinary Man (2023) - Wikipedia"
       }
     ]
+  },
+  {
+    "movieId": "gangotri-2003",
+    "title": "Gangotri",
+    "releaseYear": 2003,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gangotri_(film)",
+        "reference": "Gangotri (film) - Wikipedia"
+      },
+      {
+        "sourceName": "TV Guide",
+        "reference": "Gangotri (2003) cast & music corroborated via search results"
+      }
+    ],
+    "notes": "C. Ashwini Dutt credited as producer; Allu Aravind credited as presenter (held partially_verified)."
+  },
+  {
+    "movieId": "super-2005",
+    "title": "Super",
+    "releaseYear": 2005,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)",
+        "reference": "Super (2005 Telugu film) - Wikipedia"
+      },
+      {
+        "sourceName": "ScrapeTable",
+        "reference": "Super (2005) cast corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "andarivaadu-2005",
+    "title": "Andarivaadu",
+    "releaseYear": 2005,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Andarivaadu",
+        "reference": "Andarivaadu (2005) - Wikipedia"
+      },
+      {
+        "sourceName": "TV Guide",
+        "reference": "Andarivaadu cast corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "chirutha-2007",
+    "title": "Chirutha",
+    "releaseYear": 2007,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chirutha",
+        "reference": "Chirutha (2007) - Wikipedia"
+      },
+      {
+        "sourceName": "FilmAffinity / NowRunning",
+        "reference": "Chirutha cast, director & producer corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "yamadonga-2007",
+    "title": "Yamadonga",
+    "releaseYear": 2007,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yamadonga",
+        "reference": "Yamadonga (2007) - Wikipedia"
+      },
+      {
+        "sourceName": "Apple TV / Fandango / Moviebuff",
+        "reference": "Yamadonga cast & director corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "badrinath-2011",
+    "title": "Badrinath",
+    "alternateTitles": [
+      "Badrinadh"
+    ],
+    "releaseYear": 2011,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)",
+        "reference": "Badrinath (2011 film) - Wikipedia"
+      },
+      {
+        "sourceName": "Fandango / Ragalahari",
+        "reference": "Badrinath cast & producer corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "cameraman-gangatho-rambabu-2012",
+    "title": "Cameraman Gangatho Rambabu",
+    "releaseYear": 2012,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu",
+        "reference": "Cameraman Gangatho Rambabu (2012) - Wikipedia"
+      },
+      {
+        "sourceName": "Fandango",
+        "reference": "Cameraman Gangatho Rambabu cast corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "racha-2012",
+    "title": "Racha",
+    "alternateTitles": [
+      "Rachcha"
+    ],
+    "releaseYear": 2012,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Racha_(film)",
+        "reference": "Racha (film) - Wikipedia"
+      }
+    ]
+  },
+  {
+    "movieId": "damarukam-2012",
+    "title": "Damarukam",
+    "alternateTitles": [
+      "Dhamarukam"
+    ],
+    "releaseYear": 2012,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Damarukam",
+        "reference": "Damarukam (2012) - Wikipedia"
+      },
+      {
+        "sourceName": "TV Guide / Indiancine.ma / Rotten Tomatoes",
+        "reference": "Damarukam cast & music corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "baadshah-2013",
+    "title": "Baadshah",
+    "releaseYear": 2013,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baadshah_(2013_film)",
+        "reference": "Baadshah (2013 film) - Wikipedia"
+      },
+      {
+        "sourceName": "FilmAffinity / Fandango / NowRunning",
+        "reference": "Baadshah cast corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "loafer-2015",
+    "title": "Loafer",
+    "releaseYear": 2015,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Loafer_(2015_film)",
+        "reference": "Loafer (2015 film) - Wikipedia"
+      },
+      {
+        "sourceName": "Ragalahari / Rotten Tomatoes",
+        "reference": "Loafer cast & director corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "a-aa-2016",
+    "title": "A Aa",
+    "alternateTitles": [
+      "A Aa - Anasuya Ramalingam Vs Anand Vihari"
+    ],
+    "releaseYear": 2016,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/A_Aa",
+        "reference": "A Aa (2016) - Wikipedia"
+      },
+      {
+        "sourceName": "TV Guide",
+        "reference": "A Aa cast corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "ism-2016",
+    "title": "Ism",
+    "releaseYear": 2016,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ism_(film)",
+        "reference": "Ism (2016) - Wikipedia"
+      },
+      {
+        "sourceName": "elCinema",
+        "reference": "Ism cast corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "sardaar-gabbar-singh-2016",
+    "title": "Sardaar Gabbar Singh",
+    "alternateTitles": [
+      "Sardar Gabbar Singh"
+    ],
+    "releaseYear": 2016,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Chiloka",
+        "reference": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "om-namo-venkatesaya-2017",
+    "title": "Om Namo Venkatesaya",
+    "releaseYear": 2017,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya",
+        "reference": "Om Namo Venkatesaya (2017) - Wikipedia"
+      }
+    ]
+  },
+  {
+    "movieId": "duvvada-jagannadham-2017",
+    "title": "Duvvada Jagannadham",
+    "alternateTitles": [
+      "DJ",
+      "DJ: Duvvada Jagannadham"
+    ],
+    "releaseYear": 2017,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham",
+        "reference": "Duvvada Jagannadham (2017) - Wikipedia"
+      },
+      {
+        "sourceName": "Fandom",
+        "reference": "Duvvada Jagannadham producer & music corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "paisa-vasool-2017",
+    "title": "Paisa Vasool",
+    "releaseYear": 2017,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paisa_Vasool_(2017_film)",
+        "reference": "Paisa Vasool (2017 film) - Wikipedia"
+      }
+    ]
+  },
+  {
+    "movieId": "jathi-ratnalu-2021",
+    "title": "Jathi Ratnalu",
+    "releaseYear": 2021,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jathi_Ratnalu",
+        "reference": "Jathi Ratnalu (2021) - Wikipedia"
+      }
+    ],
+    "notes": "Produced by Nag Ashwin under Swapna Cinema; not auto-assigned to Vyjayanthi Movies banner."
+  },
+  {
+    "movieId": "radhe-shyam-2022",
+    "title": "Radhe Shyam",
+    "releaseYear": 2022,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Radhe_Shyam",
+        "reference": "Radhe Shyam (2022) - Wikipedia"
+      },
+      {
+        "sourceName": "TV Guide / Box Office India",
+        "reference": "Radhe Shyam cast & Telugu score corroborated via search results"
+      }
+    ],
+    "notes": "Telugu songs composed by Justin Prabhakaran; Telugu background score composed by S. Thaman."
+  },
+  {
+    "movieId": "bro-2023",
+    "title": "Bro",
+    "releaseYear": 2023,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bro_(2023_film)",
+        "reference": "Bro (2023 film) - Wikipedia"
+      },
+      {
+        "sourceName": "Fandango",
+        "reference": "Bro (2023) cast corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "salaar-part-1-ceasefire-2023",
+    "title": "Salaar: Part 1 – Ceasefire",
+    "alternateTitles": [
+      "Salaar"
+    ],
+    "releaseYear": 2023,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire",
+        "reference": "Salaar: Part 1 – Ceasefire (2023) - Wikipedia"
+      }
+    ]
+  },
+  {
+    "movieId": "kushi-2023",
+    "title": "Kushi",
+    "releaseYear": 2023,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushi_(2023_film)",
+        "reference": "Kushi (2023 film) - Wikipedia"
+      },
+      {
+        "sourceName": "District / Ragalahari",
+        "reference": "Kushi (2023) cast & Mythri producers corroborated via search results"
+      }
+    ]
+  },
+  {
+    "movieId": "thandel-2025",
+    "title": "Thandel",
+    "releaseYear": 2025,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thandel",
+        "reference": "Thandel (2025) - Wikipedia"
+      },
+      {
+        "sourceName": "Ragalahari / Filmiforest",
+        "reference": "Thandel cast & presenter credit corroborated via search results"
+      }
+    ],
+    "notes": "Produced by Bunny Vasu under Geetha Arts / presented by Allu Aravind; held partially_verified pending sister-banner/presenter policy review."
+  },
+  {
+    "movieId": "hari-hara-veera-mallu-2025",
+    "title": "Hari Hara Veera Mallu",
+    "alternateTitles": [
+      "Hari Hara Veera Mallu: Part 1 – Sword vs Spirit"
+    ],
+    "releaseYear": 2025,
+    "language": "Telugu",
+    "verificationStatus": "confirmed",
+    "sources": [
+      {
+        "sourceName": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1",
+        "reference": "Hari Hara Veera Mallu: Part 1 (2025) - Wikipedia"
+      },
+      {
+        "sourceName": "Kinoafisha",
+        "reference": "Hari Hara Veera Mallu cast corroborated via search results"
+      }
+    ]
   }
 ]

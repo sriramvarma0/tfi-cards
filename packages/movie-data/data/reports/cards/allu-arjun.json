@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 11
+      "movieCount": 14
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -74,6 +74,72 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Arya_(2004_film)",
           "reference": "Arya (2004 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "badrinath-2011",
+      "title": "Badrinath",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)",
+          "reference": "Badrinath (2011 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / Ragalahari",
+          "reference": "Badrinath cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "duvvada-jagannadham-2017",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham",
+          "reference": "Duvvada Jagannadham (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandom",
+          "reference": "Duvvada Jagannadham producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "gangotri-2003",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gangotri_(film)",
+          "reference": "Gangotri (film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Gangotri (2003) cast & music corroborated via search results"
         }
       ]
     },
@@ -227,11 +293,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 9,
-    "inWikidataNotCanonicalCount": 14,
+    "matchedAcrossSources": 12,
+    "inWikidataNotCanonicalCount": 11,
     "inCanonicalNotWikidataCount": 2,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 27
+    "uniqueConnectedCards": 30
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -258,16 +324,6 @@
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q124884276",
       "eligibilityStatus": "uncertain",
       "note": "Missing release year in Wikidata"
-    },
-    {
-      "cardId": "allu-arjun",
-      "displayName": "Allu Arjun",
-      "title": "Gangotri",
-      "releaseYear": 2003,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
     },
     {
       "cardId": "allu-arjun",
@@ -332,16 +388,6 @@
     {
       "cardId": "allu-arjun",
       "displayName": "Allu Arjun",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "allu-arjun",
-      "displayName": "Allu Arjun",
       "title": "Julai",
       "releaseYear": 2012,
       "wikidataProperty": "P161",
@@ -366,16 +412,6 @@
       "releaseYear": 2016,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095448",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "allu-arjun",
-      "displayName": "Allu Arjun",
-      "title": "Duvvada Jagannadham",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

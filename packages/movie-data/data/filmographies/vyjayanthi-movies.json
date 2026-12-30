@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 9,
+        "discoveredCount": 11,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 9,
-    "verifiedMovies": 9,
+    "uniqueCandidates": 11,
+    "verifiedMovies": 11,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -75,6 +75,48 @@
       "mappedMovieId": "indra-2002",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Indra_(2002_film)"
+      ]
+    },
+    {
+      "candidateId": "gangotri-2003:vyjayanthi-movies:producer_individual:c-ashwini-dutt",
+      "title": "Gangotri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gangotri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gangotri_(film)"
+      ]
+    },
+    {
+      "candidateId": "chirutha-2007:vyjayanthi-movies:producer_banner:vyjayanthi-movies",
+      "title": "Chirutha",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chirutha-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Chirutha"
+      ]
+    },
+    {
+      "candidateId": "chirutha-2007:vyjayanthi-movies:producer_individual:c-ashwini-dutt",
+      "title": "Chirutha",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chirutha-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Chirutha"
       ]
     },
     {

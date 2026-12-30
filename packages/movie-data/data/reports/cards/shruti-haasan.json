@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 9
+      "movieCount": 10
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -96,6 +96,24 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Race_Gurram",
           "reference": "Race Gurram (2014) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "salaar-part-1-ceasefire-2023",
+      "title": "Salaar: Part 1 – Ceasefire",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire",
+          "reference": "Salaar: Part 1 – Ceasefire (2023) - Wikipedia"
         }
       ]
     },
@@ -195,11 +213,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 7,
-    "inWikidataNotCanonicalCount": 6,
+    "matchedAcrossSources": 8,
+    "inWikidataNotCanonicalCount": 5,
     "inCanonicalNotWikidataCount": 2,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 26
+    "uniqueConnectedCards": 27
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -264,16 +282,6 @@
       "releaseYear": 2017,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q27590159",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "shruti-haasan",
-      "displayName": "Shruti Haasan",
-      "title": "Salaar",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q106298596",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     }

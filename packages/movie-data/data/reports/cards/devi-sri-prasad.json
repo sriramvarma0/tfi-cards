@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 33
+      "movieCount": 38
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -78,6 +78,28 @@
         {
           "sourceName": "Filmibeat",
           "reference": "Adhurs listed in Nayanthara Telugu filmography"
+        }
+      ]
+    },
+    {
+      "movieId": "andarivaadu-2005",
+      "title": "Andarivaadu",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andarivaadu",
+          "reference": "Andarivaadu (2005) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Andarivaadu cast corroborated via search results"
         }
       ]
     },
@@ -158,6 +180,50 @@
         {
           "sourceName": "Rotten Tomatoes / MovieMeter",
           "reference": "Bharat Ane Nenu cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "damarukam-2012",
+      "title": "Damarukam",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Damarukam",
+          "reference": "Damarukam (2012) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Indiancine.ma / Rotten Tomatoes",
+          "reference": "Damarukam cast & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "duvvada-jagannadham-2017",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham",
+          "reference": "Duvvada Jagannadham (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandom",
+          "reference": "Duvvada Jagannadham producer & music corroborated via search results"
         }
       ]
     },
@@ -560,6 +626,23 @@
       ]
     },
     {
+      "movieId": "sardaar-gabbar-singh-2016",
+      "title": "Sardaar Gabbar Singh",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Chiloka",
+          "reference": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "sarileru-neekevvaru-2020",
       "title": "Sarileru Neekevvaru",
       "releaseYear": 2020,
@@ -614,6 +697,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Srimanthudu",
           "reference": "Srimanthudu (2015) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "thandel-2025",
+      "title": "Thandel",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thandel",
+          "reference": "Thandel (2025) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari / Filmiforest",
+          "reference": "Thandel cast & presenter credit corroborated via search results"
         }
       ]
     },
@@ -677,8 +782,8 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 30,
-    "inWikidataNotCanonicalCount": 52,
+    "matchedAcrossSources": 35,
+    "inWikidataNotCanonicalCount": 47,
     "inCanonicalNotWikidataCount": 3,
     "fuzzyAlternateMatchesCount": 0,
     "uniqueConnectedCards": 42
@@ -812,16 +917,6 @@
       "releaseYear": 2004,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7920110",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "devi-sri-prasad",
-      "displayName": "Devi Sri Prasad",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -988,16 +1083,6 @@
     {
       "cardId": "devi-sri-prasad",
       "displayName": "Devi Sri Prasad",
-      "title": "Dhamarukam",
-      "releaseYear": 2012,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "devi-sri-prasad",
-      "displayName": "Devi Sri Prasad",
       "title": "Julai",
       "releaseYear": 2012,
       "wikidataProperty": "P86",
@@ -1072,26 +1157,6 @@
       "releaseYear": 2015,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q20647935",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "devi-sri-prasad",
-      "displayName": "Devi Sri Prasad",
-      "title": "Sardar Gabbar Singh",
-      "releaseYear": 2016,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "devi-sri-prasad",
-      "displayName": "Devi Sri Prasad",
-      "title": "Duvvada Jagannadham",
-      "releaseYear": 2017,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -1212,16 +1277,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q110625349",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "devi-sri-prasad",
-      "displayName": "Devi Sri Prasad",
-      "title": "Thandel",
-      "releaseYear": 2025,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131583972",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     }

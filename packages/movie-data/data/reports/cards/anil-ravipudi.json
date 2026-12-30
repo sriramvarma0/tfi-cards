@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 5
+      "movieCount": 6
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -74,6 +74,28 @@
       ]
     },
     {
+      "movieId": "raja-the-great-2017",
+      "title": "Raja the Great",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raja_the_Great",
+          "reference": "Raja the Great (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Raja the Great cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "sankranthiki-vasthunam-2025",
       "title": "Sankranthiki Vasthunam",
       "releaseYear": 2025,
@@ -113,12 +135,19 @@
   "reconciliation": {
     "matchedAcrossSources": 5,
     "inWikidataNotCanonicalCount": 3,
-    "inCanonicalNotWikidataCount": 0,
+    "inCanonicalNotWikidataCount": 1,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 16
+    "uniqueConnectedCards": 18
   },
   "fuzzyAlternateMatches": [],
-  "inCanonicalNotWikidata": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "raja-the-great-2017",
+      "title": "Raja the Great",
+      "releaseYear": 2017,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
   "inWikidataNotCanonical": [
     {
       "cardId": "anil-ravipudi",

@@ -6043,5 +6043,1159 @@
     "verificationStatus": "confirmed",
     "sourceRef": "https://en.wikipedia.org/wiki/Idiot_(2002_film)",
     "notes": "Official director credit corroborated via Wikipedia and Moviebuff; qualifies for the Puri Jagannadh director card."
+  },
+  {
+    "creditId": "raja-the-great-2017:anil-ravipudi:director:anil-ravipudi",
+    "movieId": "raja-the-great-2017",
+    "cardId": "anil-ravipudi",
+    "creditType": "director",
+    "creditedName": "Anil Ravipudi",
+    "roleOrContribution": "Director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Raja_the_Great"
+  },
+  {
+    "creditId": "julayi-2012:trivikram-srinivas:director:trivikram-srinivas",
+    "movieId": "julayi-2012",
+    "cardId": "trivikram-srinivas",
+    "creditType": "director",
+    "creditedName": "Trivikram Srinivas",
+    "roleOrContribution": "Director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Julayi"
+  },
+  {
+    "creditId": "attarintiki-daredi-2013:brahmaji:acting_supporting:brahmaji",
+    "movieId": "attarintiki-daredi-2013",
+    "cardId": "brahmaji",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmaji",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
+  },
+  {
+    "creditId": "bharat-ane-nenu-2018:brahmaji:acting_supporting:brahmaji",
+    "movieId": "bharat-ane-nenu-2018",
+    "cardId": "brahmaji",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmaji",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu"
+  },
+  {
+    "creditId": "maharshi-2019:brahmaji:acting_supporting:brahmaji",
+    "movieId": "maharshi-2019",
+    "cardId": "brahmaji",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmaji",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+  },
+  {
+    "creditId": "jersey-2019:brahmaji:acting_supporting:brahmaji",
+    "movieId": "jersey-2019",
+    "cardId": "brahmaji",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmaji",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
+  },
+  {
+    "creditId": "sarileru-neekevvaru-2020:brahmaji:acting_supporting:brahmaji",
+    "movieId": "sarileru-neekevvaru-2020",
+    "cardId": "brahmaji",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmaji",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru"
+  },
+  {
+    "creditId": "bhagavanth-kesari-2023:brahmaji:acting_supporting:brahmaji",
+    "movieId": "bhagavanth-kesari-2023",
+    "cardId": "brahmaji",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmaji",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Bhagavanth_Kesari"
+  },
+  {
+    "creditId": "gangotri-2003:allu-arjun:acting_lead:allu-arjun",
+    "movieId": "gangotri-2003",
+    "cardId": "allu-arjun",
+    "creditType": "acting_lead",
+    "creditedName": "Allu Arjun",
+    "roleOrContribution": "Simhadri",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Gangotri_(film)"
+  },
+  {
+    "creditId": "gangotri-2003:prakash-raj:acting_supporting:prakash-raj",
+    "movieId": "gangotri-2003",
+    "cardId": "prakash-raj",
+    "creditType": "acting_supporting",
+    "creditedName": "Prakash Raj",
+    "roleOrContribution": "Neelakantham Naidu",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Gangotri_(film)"
+  },
+  {
+    "creditId": "gangotri-2003:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "gangotri-2003",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Gangotri_(film)"
+  },
+  {
+    "creditId": "gangotri-2003:vyjayanthi-movies:producer_individual:c-ashwini-dutt",
+    "movieId": "gangotri-2003",
+    "cardId": "vyjayanthi-movies",
+    "creditType": "producer_individual",
+    "creditedName": "C. Ashwini Dutt",
+    "roleOrContribution": "Producer",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Gangotri_(film)"
+  },
+  {
+    "creditId": "gangotri-2003:geetha-arts:presenter:allu-aravind",
+    "movieId": "gangotri-2003",
+    "cardId": "geetha-arts",
+    "creditType": "presenter",
+    "creditedName": "Allu Aravind",
+    "roleOrContribution": "Presenter (United Producers)",
+    "verificationStatus": "partially_verified",
+    "sourceRef": "https://en.wikipedia.org/wiki/Gangotri_(film)",
+    "notes": "Presenter credit is explicitly non-qualifying for producer cards."
+  },
+  {
+    "creditId": "gangotri-2003:mm-keeravani:music_soundtrack:m-m-keeravani",
+    "movieId": "gangotri-2003",
+    "cardId": "mm-keeravani",
+    "creditType": "music_soundtrack",
+    "creditedName": "M. M. Keeravani",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Gangotri_(film)"
+  },
+  {
+    "creditId": "super-2005:nagarjuna:acting_lead:nagarjuna-akkineni",
+    "movieId": "super-2005",
+    "cardId": "nagarjuna",
+    "creditType": "acting_lead",
+    "creditedName": "Nagarjuna Akkineni",
+    "roleOrContribution": "Akhil",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+  },
+  {
+    "creditId": "super-2005:nagarjuna:producer_individual:nagarjuna-akkineni",
+    "movieId": "super-2005",
+    "cardId": "nagarjuna",
+    "creditType": "producer_individual",
+    "creditedName": "Nagarjuna Akkineni",
+    "roleOrContribution": "Producer (Annapurna Studios)",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)",
+    "notes": "Non-acting producer credit."
+  },
+  {
+    "creditId": "super-2005:anushka-shetty:acting_lead:anushka-shetty",
+    "movieId": "super-2005",
+    "cardId": "anushka-shetty",
+    "creditType": "acting_lead",
+    "creditedName": "Anushka Shetty",
+    "roleOrContribution": "Sasha",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+  },
+  {
+    "creditId": "super-2005:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "super-2005",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+  },
+  {
+    "creditId": "super-2005:ali:acting_supporting:ali",
+    "movieId": "super-2005",
+    "cardId": "ali",
+    "creditType": "acting_supporting",
+    "creditedName": "Ali",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+  },
+  {
+    "creditId": "super-2005:puri-jagannadh:director:puri-jagannadh",
+    "movieId": "super-2005",
+    "cardId": "puri-jagannadh",
+    "creditType": "director",
+    "creditedName": "Puri Jagannadh",
+    "roleOrContribution": "Director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+  },
+  {
+    "creditId": "andarivaadu-2005:chiranjeevi:acting_lead:chiranjeevi",
+    "movieId": "andarivaadu-2005",
+    "cardId": "chiranjeevi",
+    "creditType": "acting_lead",
+    "creditedName": "Chiranjeevi",
+    "roleOrContribution": "Govindarajulu / Siddharth",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Andarivaadu"
+  },
+  {
+    "creditId": "andarivaadu-2005:prakash-raj:acting_supporting:prakash-raj",
+    "movieId": "andarivaadu-2005",
+    "cardId": "prakash-raj",
+    "creditType": "acting_supporting",
+    "creditedName": "Prakash Raj",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Andarivaadu"
+  },
+  {
+    "creditId": "andarivaadu-2005:sunil:acting_supporting:sunil",
+    "movieId": "andarivaadu-2005",
+    "cardId": "sunil",
+    "creditType": "acting_supporting",
+    "creditedName": "Sunil",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Andarivaadu"
+  },
+  {
+    "creditId": "andarivaadu-2005:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "andarivaadu-2005",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Andarivaadu"
+  },
+  {
+    "creditId": "andarivaadu-2005:geetha-arts:producer_banner:geetha-arts",
+    "movieId": "andarivaadu-2005",
+    "cardId": "geetha-arts",
+    "creditType": "producer_banner",
+    "creditedName": "Geetha Arts",
+    "roleOrContribution": "Production house",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Andarivaadu"
+  },
+  {
+    "creditId": "andarivaadu-2005:geetha-arts:producer_individual:allu-aravind",
+    "movieId": "andarivaadu-2005",
+    "cardId": "geetha-arts",
+    "creditType": "producer_individual",
+    "creditedName": "Allu Aravind",
+    "roleOrContribution": "Producer",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Andarivaadu"
+  },
+  {
+    "creditId": "andarivaadu-2005:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+    "movieId": "andarivaadu-2005",
+    "cardId": "devi-sri-prasad",
+    "creditType": "music_soundtrack",
+    "creditedName": "Devi Sri Prasad",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Andarivaadu"
+  },
+  {
+    "creditId": "chirutha-2007:ram-charan:acting_lead:ram-charan",
+    "movieId": "chirutha-2007",
+    "cardId": "ram-charan",
+    "creditType": "acting_lead",
+    "creditedName": "Ram Charan",
+    "roleOrContribution": "Charan",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Chirutha"
+  },
+  {
+    "creditId": "chirutha-2007:prakash-raj:acting_supporting:prakash-raj",
+    "movieId": "chirutha-2007",
+    "cardId": "prakash-raj",
+    "creditType": "acting_supporting",
+    "creditedName": "Prakash Raj",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Chirutha"
+  },
+  {
+    "creditId": "chirutha-2007:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "chirutha-2007",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Chirutha"
+  },
+  {
+    "creditId": "chirutha-2007:puri-jagannadh:director:puri-jagannadh",
+    "movieId": "chirutha-2007",
+    "cardId": "puri-jagannadh",
+    "creditType": "director",
+    "creditedName": "Puri Jagannadh",
+    "roleOrContribution": "Director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Chirutha"
+  },
+  {
+    "creditId": "chirutha-2007:vyjayanthi-movies:producer_banner:vyjayanthi-movies",
+    "movieId": "chirutha-2007",
+    "cardId": "vyjayanthi-movies",
+    "creditType": "producer_banner",
+    "creditedName": "Vyjayanthi Movies",
+    "roleOrContribution": "Production house",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Chirutha"
+  },
+  {
+    "creditId": "chirutha-2007:vyjayanthi-movies:producer_individual:c-ashwini-dutt",
+    "movieId": "chirutha-2007",
+    "cardId": "vyjayanthi-movies",
+    "creditType": "producer_individual",
+    "creditedName": "C. Ashwini Dutt",
+    "roleOrContribution": "Producer",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Chirutha"
+  },
+  {
+    "creditId": "yamadonga-2007:jr-ntr:acting_lead:n-t-rama-rao-jr",
+    "movieId": "yamadonga-2007",
+    "cardId": "jr-ntr",
+    "creditType": "acting_lead",
+    "creditedName": "N. T. Rama Rao Jr.",
+    "roleOrContribution": "Raja",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Yamadonga"
+  },
+  {
+    "creditId": "yamadonga-2007:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "yamadonga-2007",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Yamadonga"
+  },
+  {
+    "creditId": "yamadonga-2007:ali:acting_supporting:ali",
+    "movieId": "yamadonga-2007",
+    "cardId": "ali",
+    "creditType": "acting_supporting",
+    "creditedName": "Ali",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Yamadonga"
+  },
+  {
+    "creditId": "yamadonga-2007:ss-rajamouli:director:s-s-rajamouli",
+    "movieId": "yamadonga-2007",
+    "cardId": "ss-rajamouli",
+    "creditType": "director",
+    "creditedName": "S. S. Rajamouli",
+    "roleOrContribution": "Director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Yamadonga"
+  },
+  {
+    "creditId": "yamadonga-2007:mm-keeravani:music_soundtrack:m-m-keeravani",
+    "movieId": "yamadonga-2007",
+    "cardId": "mm-keeravani",
+    "creditType": "music_soundtrack",
+    "creditedName": "M. M. Keeravani",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Yamadonga"
+  },
+  {
+    "creditId": "badrinath-2011:allu-arjun:acting_lead:allu-arjun",
+    "movieId": "badrinath-2011",
+    "cardId": "allu-arjun",
+    "creditType": "acting_lead",
+    "creditedName": "Allu Arjun",
+    "roleOrContribution": "Badri",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+  },
+  {
+    "creditId": "badrinath-2011:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+    "movieId": "badrinath-2011",
+    "cardId": "tamannaah-bhatia",
+    "creditType": "acting_lead",
+    "creditedName": "Tamannaah Bhatia",
+    "roleOrContribution": "Alakananda",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+  },
+  {
+    "creditId": "badrinath-2011:prakash-raj:acting_supporting:prakash-raj",
+    "movieId": "badrinath-2011",
+    "cardId": "prakash-raj",
+    "creditType": "acting_supporting",
+    "creditedName": "Prakash Raj",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+  },
+  {
+    "creditId": "badrinath-2011:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "badrinath-2011",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+  },
+  {
+    "creditId": "badrinath-2011:geetha-arts:producer_banner:geetha-arts",
+    "movieId": "badrinath-2011",
+    "cardId": "geetha-arts",
+    "creditType": "producer_banner",
+    "creditedName": "Geetha Arts",
+    "roleOrContribution": "Production house",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+  },
+  {
+    "creditId": "badrinath-2011:geetha-arts:producer_individual:allu-aravind",
+    "movieId": "badrinath-2011",
+    "cardId": "geetha-arts",
+    "creditType": "producer_individual",
+    "creditedName": "Allu Aravind",
+    "roleOrContribution": "Producer",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+  },
+  {
+    "creditId": "badrinath-2011:mm-keeravani:music_soundtrack:m-m-keeravani",
+    "movieId": "badrinath-2011",
+    "cardId": "mm-keeravani",
+    "creditType": "music_soundtrack",
+    "creditedName": "M. M. Keeravani",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+  },
+  {
+    "creditId": "cameraman-gangatho-rambabu-2012:pawan-kalyan:acting_lead:pawan-kalyan",
+    "movieId": "cameraman-gangatho-rambabu-2012",
+    "cardId": "pawan-kalyan",
+    "creditType": "acting_lead",
+    "creditedName": "Pawan Kalyan",
+    "roleOrContribution": "Rambabu",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+  },
+  {
+    "creditId": "cameraman-gangatho-rambabu-2012:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+    "movieId": "cameraman-gangatho-rambabu-2012",
+    "cardId": "tamannaah-bhatia",
+    "creditType": "acting_lead",
+    "creditedName": "Tamannaah Bhatia",
+    "roleOrContribution": "Ganga",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+  },
+  {
+    "creditId": "cameraman-gangatho-rambabu-2012:prakash-raj:acting_supporting:prakash-raj",
+    "movieId": "cameraman-gangatho-rambabu-2012",
+    "cardId": "prakash-raj",
+    "creditType": "acting_supporting",
+    "creditedName": "Prakash Raj",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+  },
+  {
+    "creditId": "cameraman-gangatho-rambabu-2012:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "cameraman-gangatho-rambabu-2012",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+  },
+  {
+    "creditId": "cameraman-gangatho-rambabu-2012:ali:acting_supporting:ali",
+    "movieId": "cameraman-gangatho-rambabu-2012",
+    "cardId": "ali",
+    "creditType": "acting_supporting",
+    "creditedName": "Ali",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+  },
+  {
+    "creditId": "cameraman-gangatho-rambabu-2012:puri-jagannadh:director:puri-jagannadh",
+    "movieId": "cameraman-gangatho-rambabu-2012",
+    "cardId": "puri-jagannadh",
+    "creditType": "director",
+    "creditedName": "Puri Jagannadh",
+    "roleOrContribution": "Director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+  },
+  {
+    "creditId": "racha-2012:ram-charan:acting_lead:ram-charan",
+    "movieId": "racha-2012",
+    "cardId": "ram-charan",
+    "creditType": "acting_lead",
+    "creditedName": "Ram Charan",
+    "roleOrContribution": "Raj",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Racha_(film)"
+  },
+  {
+    "creditId": "racha-2012:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+    "movieId": "racha-2012",
+    "cardId": "tamannaah-bhatia",
+    "creditType": "acting_lead",
+    "creditedName": "Tamannaah Bhatia",
+    "roleOrContribution": "Chaitra",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Racha_(film)"
+  },
+  {
+    "creditId": "racha-2012:mukesh-rishi:acting_supporting:mukesh-rishi",
+    "movieId": "racha-2012",
+    "cardId": "mukesh-rishi",
+    "creditType": "acting_supporting",
+    "creditedName": "Mukesh Rishi",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Racha_(film)"
+  },
+  {
+    "creditId": "damarukam-2012:nagarjuna:acting_lead:nagarjuna-akkineni",
+    "movieId": "damarukam-2012",
+    "cardId": "nagarjuna",
+    "creditType": "acting_lead",
+    "creditedName": "Nagarjuna Akkineni",
+    "roleOrContribution": "Mallikarjuna",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Damarukam"
+  },
+  {
+    "creditId": "damarukam-2012:anushka-shetty:acting_lead:anushka-shetty",
+    "movieId": "damarukam-2012",
+    "cardId": "anushka-shetty",
+    "creditType": "acting_lead",
+    "creditedName": "Anushka Shetty",
+    "roleOrContribution": "Maheswari",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Damarukam"
+  },
+  {
+    "creditId": "damarukam-2012:prakash-raj:acting_supporting:prakash-raj",
+    "movieId": "damarukam-2012",
+    "cardId": "prakash-raj",
+    "creditType": "acting_supporting",
+    "creditedName": "Prakash Raj",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Damarukam"
+  },
+  {
+    "creditId": "damarukam-2012:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "damarukam-2012",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Damarukam"
+  },
+  {
+    "creditId": "damarukam-2012:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+    "movieId": "damarukam-2012",
+    "cardId": "devi-sri-prasad",
+    "creditType": "music_soundtrack",
+    "creditedName": "Devi Sri Prasad",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Damarukam"
+  },
+  {
+    "creditId": "baadshah-2013:jr-ntr:acting_lead:n-t-rama-rao-jr",
+    "movieId": "baadshah-2013",
+    "cardId": "jr-ntr",
+    "creditType": "acting_lead",
+    "creditedName": "N. T. Rama Rao Jr.",
+    "roleOrContribution": "Rama Rao / Baadshah",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
+  },
+  {
+    "creditId": "baadshah-2013:kajal-aggarwal:acting_lead:kajal-aggarwal",
+    "movieId": "baadshah-2013",
+    "cardId": "kajal-aggarwal",
+    "creditType": "acting_lead",
+    "creditedName": "Kajal Aggarwal",
+    "roleOrContribution": "Janaki",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
+  },
+  {
+    "creditId": "baadshah-2013:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "baadshah-2013",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Padmanabha Simha",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
+  },
+  {
+    "creditId": "baadshah-2013:s-thaman:music_soundtrack:s-thaman",
+    "movieId": "baadshah-2013",
+    "cardId": "s-thaman",
+    "creditType": "music_soundtrack",
+    "creditedName": "S. Thaman",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
+  },
+  {
+    "creditId": "loafer-2015:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "loafer-2015",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Loafer_(2015_film)"
+  },
+  {
+    "creditId": "loafer-2015:mukesh-rishi:acting_supporting:mukesh-rishi",
+    "movieId": "loafer-2015",
+    "cardId": "mukesh-rishi",
+    "creditType": "acting_supporting",
+    "creditedName": "Mukesh Rishi",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Loafer_(2015_film)"
+  },
+  {
+    "creditId": "loafer-2015:puri-jagannadh:director:puri-jagannadh",
+    "movieId": "loafer-2015",
+    "cardId": "puri-jagannadh",
+    "creditType": "director",
+    "creditedName": "Puri Jagannadh",
+    "roleOrContribution": "Director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Loafer_(2015_film)"
+  },
+  {
+    "creditId": "a-aa-2016:samantha-ruth-prabhu:acting_lead:samantha-ruth-prabhu",
+    "movieId": "a-aa-2016",
+    "cardId": "samantha-ruth-prabhu",
+    "creditType": "acting_lead",
+    "creditedName": "Samantha Ruth Prabhu",
+    "roleOrContribution": "Anasuya Ramalingam",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/A_Aa"
+  },
+  {
+    "creditId": "a-aa-2016:rao-ramesh:acting_supporting:rao-ramesh",
+    "movieId": "a-aa-2016",
+    "cardId": "rao-ramesh",
+    "creditType": "acting_supporting",
+    "creditedName": "Rao Ramesh",
+    "roleOrContribution": "Pallam Venkanna",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/A_Aa"
+  },
+  {
+    "creditId": "ism-2016:jagapathi-babu:acting_supporting:jagapati-babu",
+    "movieId": "ism-2016",
+    "cardId": "jagapathi-babu",
+    "creditType": "acting_supporting",
+    "creditedName": "Jagapati Babu",
+    "roleOrContribution": "Javed Bhai",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Ism_(film)"
+  },
+  {
+    "creditId": "ism-2016:puri-jagannadh:director:puri-jagannadh",
+    "movieId": "ism-2016",
+    "cardId": "puri-jagannadh",
+    "creditType": "director",
+    "creditedName": "Puri Jagannadh",
+    "roleOrContribution": "Director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Ism_(film)"
+  },
+  {
+    "creditId": "sardaar-gabbar-singh-2016:pawan-kalyan:acting_lead:pawan-kalyan",
+    "movieId": "sardaar-gabbar-singh-2016",
+    "cardId": "pawan-kalyan",
+    "creditType": "acting_lead",
+    "creditedName": "Pawan Kalyan",
+    "roleOrContribution": "Sardaar Gabbar Singh",
+    "verificationStatus": "confirmed",
+    "sourceRef": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+  },
+  {
+    "creditId": "sardaar-gabbar-singh-2016:kajal-aggarwal:acting_lead:kajal-aggarwal",
+    "movieId": "sardaar-gabbar-singh-2016",
+    "cardId": "kajal-aggarwal",
+    "creditType": "acting_lead",
+    "creditedName": "Kajal Aggarwal",
+    "roleOrContribution": "Arshi",
+    "verificationStatus": "confirmed",
+    "sourceRef": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+  },
+  {
+    "creditId": "sardaar-gabbar-singh-2016:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "sardaar-gabbar-singh-2016",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+  },
+  {
+    "creditId": "sardaar-gabbar-singh-2016:ali:acting_supporting:ali",
+    "movieId": "sardaar-gabbar-singh-2016",
+    "cardId": "ali",
+    "creditType": "acting_supporting",
+    "creditedName": "Ali",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+  },
+  {
+    "creditId": "sardaar-gabbar-singh-2016:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+    "movieId": "sardaar-gabbar-singh-2016",
+    "cardId": "devi-sri-prasad",
+    "creditType": "music_soundtrack",
+    "creditedName": "Devi Sri Prasad",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+  },
+  {
+    "creditId": "om-namo-venkatesaya-2017:nagarjuna:acting_lead:nagarjuna-akkineni",
+    "movieId": "om-namo-venkatesaya-2017",
+    "cardId": "nagarjuna",
+    "creditType": "acting_lead",
+    "creditedName": "Nagarjuna Akkineni",
+    "roleOrContribution": "Hathiram Bhavaji",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+  },
+  {
+    "creditId": "om-namo-venkatesaya-2017:anushka-shetty:acting_supporting:anushka-shetty",
+    "movieId": "om-namo-venkatesaya-2017",
+    "cardId": "anushka-shetty",
+    "creditType": "acting_supporting",
+    "creditedName": "Anushka Shetty",
+    "roleOrContribution": "Krishnamma",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+  },
+  {
+    "creditId": "om-namo-venkatesaya-2017:jagapathi-babu:acting_supporting:jagapathi-babu",
+    "movieId": "om-namo-venkatesaya-2017",
+    "cardId": "jagapathi-babu",
+    "creditType": "acting_supporting",
+    "creditedName": "Jagapathi Babu",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+  },
+  {
+    "creditId": "om-namo-venkatesaya-2017:rao-ramesh:acting_supporting:rao-ramesh",
+    "movieId": "om-namo-venkatesaya-2017",
+    "cardId": "rao-ramesh",
+    "creditType": "acting_supporting",
+    "creditedName": "Rao Ramesh",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+  },
+  {
+    "creditId": "om-namo-venkatesaya-2017:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "om-namo-venkatesaya-2017",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+  },
+  {
+    "creditId": "om-namo-venkatesaya-2017:mm-keeravani:music_soundtrack:m-m-keeravani",
+    "movieId": "om-namo-venkatesaya-2017",
+    "cardId": "mm-keeravani",
+    "creditType": "music_soundtrack",
+    "creditedName": "M. M. Keeravani",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+  },
+  {
+    "creditId": "duvvada-jagannadham-2017:allu-arjun:acting_lead:allu-arjun",
+    "movieId": "duvvada-jagannadham-2017",
+    "cardId": "allu-arjun",
+    "creditType": "acting_lead",
+    "creditedName": "Allu Arjun",
+    "roleOrContribution": "Duvvada Jagannadham / DJ",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+  },
+  {
+    "creditId": "duvvada-jagannadham-2017:pooja-hegde:acting_lead:pooja-hegde",
+    "movieId": "duvvada-jagannadham-2017",
+    "cardId": "pooja-hegde",
+    "creditType": "acting_lead",
+    "creditedName": "Pooja Hegde",
+    "roleOrContribution": "Pooja",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+  },
+  {
+    "creditId": "duvvada-jagannadham-2017:rao-ramesh:acting_supporting:rao-ramesh",
+    "movieId": "duvvada-jagannadham-2017",
+    "cardId": "rao-ramesh",
+    "creditType": "acting_supporting",
+    "creditedName": "Rao Ramesh",
+    "roleOrContribution": "Royyala Naidu",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+  },
+  {
+    "creditId": "duvvada-jagannadham-2017:subbaraju:acting_supporting:subbaraju",
+    "movieId": "duvvada-jagannadham-2017",
+    "cardId": "subbaraju",
+    "creditType": "acting_supporting",
+    "creditedName": "Subbaraju",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+  },
+  {
+    "creditId": "duvvada-jagannadham-2017:sri-venkateswara-creations:producer_banner:sri-venkateswara-creations",
+    "movieId": "duvvada-jagannadham-2017",
+    "cardId": "sri-venkateswara-creations",
+    "creditType": "producer_banner",
+    "creditedName": "Sri Venkateswara Creations",
+    "roleOrContribution": "Production house",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+  },
+  {
+    "creditId": "duvvada-jagannadham-2017:sri-venkateswara-creations:producer_individual:dil-raju",
+    "movieId": "duvvada-jagannadham-2017",
+    "cardId": "sri-venkateswara-creations",
+    "creditType": "producer_individual",
+    "creditedName": "Dil Raju",
+    "roleOrContribution": "Producer",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+  },
+  {
+    "creditId": "duvvada-jagannadham-2017:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+    "movieId": "duvvada-jagannadham-2017",
+    "cardId": "devi-sri-prasad",
+    "creditType": "music_soundtrack",
+    "creditedName": "Devi Sri Prasad",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+  },
+  {
+    "creditId": "paisa-vasool-2017:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+    "movieId": "paisa-vasool-2017",
+    "cardId": "nandamuri-balakrishna",
+    "creditType": "acting_lead",
+    "creditedName": "Nandamuri Balakrishna",
+    "roleOrContribution": "Theda Singh",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Paisa_Vasool_(2017_film)"
+  },
+  {
+    "creditId": "paisa-vasool-2017:ali:acting_supporting:ali",
+    "movieId": "paisa-vasool-2017",
+    "cardId": "ali",
+    "creditType": "acting_supporting",
+    "creditedName": "Ali",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Paisa_Vasool_(2017_film)"
+  },
+  {
+    "creditId": "paisa-vasool-2017:puri-jagannadh:director:puri-jagannadh",
+    "movieId": "paisa-vasool-2017",
+    "cardId": "puri-jagannadh",
+    "creditType": "director",
+    "creditedName": "Puri Jagannadh",
+    "roleOrContribution": "Director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Paisa_Vasool_(2017_film)"
+  },
+  {
+    "creditId": "jathi-ratnalu-2021:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "jathi-ratnalu-2021",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Justice Balwanth Chowdhary",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Jathi_Ratnalu"
+  },
+  {
+    "creditId": "radhe-shyam-2022:prabhas:acting_lead:prabhas",
+    "movieId": "radhe-shyam-2022",
+    "cardId": "prabhas",
+    "creditType": "acting_lead",
+    "creditedName": "Prabhas",
+    "roleOrContribution": "Vikramaditya",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Radhe_Shyam"
+  },
+  {
+    "creditId": "radhe-shyam-2022:pooja-hegde:acting_lead:pooja-hegde",
+    "movieId": "radhe-shyam-2022",
+    "cardId": "pooja-hegde",
+    "creditType": "acting_lead",
+    "creditedName": "Pooja Hegde",
+    "roleOrContribution": "Prerana",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Radhe_Shyam"
+  },
+  {
+    "creditId": "radhe-shyam-2022:s-thaman:music_background_score:thaman-s",
+    "movieId": "radhe-shyam-2022",
+    "cardId": "s-thaman",
+    "creditType": "music_background_score",
+    "creditedName": "Thaman S",
+    "roleOrContribution": "Background score (Telugu version)",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Radhe_Shyam",
+    "notes": "Telugu songs were composed by Justin Prabhakaran; S. Thaman composed Telugu background score only."
+  },
+  {
+    "creditId": "bro-2023:pawan-kalyan:acting_lead:pawan-kalyan",
+    "movieId": "bro-2023",
+    "cardId": "pawan-kalyan",
+    "creditType": "acting_lead",
+    "creditedName": "Pawan Kalyan",
+    "roleOrContribution": "Titan",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Bro_(2023_film)"
+  },
+  {
+    "creditId": "bro-2023:brahmanandam:acting_supporting:brahmanandam",
+    "movieId": "bro-2023",
+    "cardId": "brahmanandam",
+    "creditType": "acting_supporting",
+    "creditedName": "Brahmanandam",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Bro_(2023_film)"
+  },
+  {
+    "creditId": "bro-2023:vennela-kishore:acting_supporting:vennela-kishore",
+    "movieId": "bro-2023",
+    "cardId": "vennela-kishore",
+    "creditType": "acting_supporting",
+    "creditedName": "Vennela Kishore",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Bro_(2023_film)"
+  },
+  {
+    "creditId": "bro-2023:s-thaman:music_soundtrack:thaman-s",
+    "movieId": "bro-2023",
+    "cardId": "s-thaman",
+    "creditType": "music_soundtrack",
+    "creditedName": "Thaman S",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Bro_(2023_film)"
+  },
+  {
+    "creditId": "salaar-part-1-ceasefire-2023:prabhas:acting_lead:prabhas",
+    "movieId": "salaar-part-1-ceasefire-2023",
+    "cardId": "prabhas",
+    "creditType": "acting_lead",
+    "creditedName": "Prabhas",
+    "roleOrContribution": "Deva / Salaar",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire"
+  },
+  {
+    "creditId": "salaar-part-1-ceasefire-2023:shruti-haasan:acting_lead:shruti-haasan",
+    "movieId": "salaar-part-1-ceasefire-2023",
+    "cardId": "shruti-haasan",
+    "creditType": "acting_lead",
+    "creditedName": "Shruti Haasan",
+    "roleOrContribution": "Aadhya",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire"
+  },
+  {
+    "creditId": "salaar-part-1-ceasefire-2023:jagapathi-babu:acting_supporting:jagapathi-babu",
+    "movieId": "salaar-part-1-ceasefire-2023",
+    "cardId": "jagapathi-babu",
+    "creditType": "acting_supporting",
+    "creditedName": "Jagapathi Babu",
+    "roleOrContribution": "Raja Mannar",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire"
+  },
+  {
+    "creditId": "kushi-2023:samantha-ruth-prabhu:acting_lead:samantha-ruth-prabhu",
+    "movieId": "kushi-2023",
+    "cardId": "samantha-ruth-prabhu",
+    "creditType": "acting_lead",
+    "creditedName": "Samantha Ruth Prabhu",
+    "roleOrContribution": "Aaradhya",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
+  },
+  {
+    "creditId": "kushi-2023:vennela-kishore:acting_supporting:vennela-kishore",
+    "movieId": "kushi-2023",
+    "cardId": "vennela-kishore",
+    "creditType": "acting_supporting",
+    "creditedName": "Vennela Kishore",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
+  },
+  {
+    "creditId": "kushi-2023:ali:acting_supporting:ali",
+    "movieId": "kushi-2023",
+    "cardId": "ali",
+    "creditType": "acting_supporting",
+    "creditedName": "Ali",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
+  },
+  {
+    "creditId": "kushi-2023:mythri-movie-makers:producer_banner:mythri-movie-makers",
+    "movieId": "kushi-2023",
+    "cardId": "mythri-movie-makers",
+    "creditType": "producer_banner",
+    "creditedName": "Mythri Movie Makers",
+    "roleOrContribution": "Production house",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
+  },
+  {
+    "creditId": "kushi-2023:mythri-movie-makers:producer_individual:naveen-yerneni",
+    "movieId": "kushi-2023",
+    "cardId": "mythri-movie-makers",
+    "creditType": "producer_individual",
+    "creditedName": "Naveen Yerneni",
+    "roleOrContribution": "Producer",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
+  },
+  {
+    "creditId": "kushi-2023:mythri-movie-makers:producer_individual:y-ravi-shankar",
+    "movieId": "kushi-2023",
+    "cardId": "mythri-movie-makers",
+    "creditType": "producer_individual",
+    "creditedName": "Y. Ravi Shankar",
+    "roleOrContribution": "Producer",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
+  },
+  {
+    "creditId": "thandel-2025:naga-chaitanya:acting_lead:naga-chaitanya",
+    "movieId": "thandel-2025",
+    "cardId": "naga-chaitanya",
+    "creditType": "acting_lead",
+    "creditedName": "Naga Chaitanya",
+    "roleOrContribution": "Raju",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Thandel"
+  },
+  {
+    "creditId": "thandel-2025:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+    "movieId": "thandel-2025",
+    "cardId": "devi-sri-prasad",
+    "creditType": "music_soundtrack",
+    "creditedName": "Devi Sri Prasad",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Thandel"
+  },
+  {
+    "creditId": "thandel-2025:geetha-arts:presenter:allu-aravind",
+    "movieId": "thandel-2025",
+    "cardId": "geetha-arts",
+    "creditType": "presenter",
+    "creditedName": "Allu Aravind",
+    "roleOrContribution": "Presenter (Geetha Arts / Bunny Vasu)",
+    "verificationStatus": "partially_verified",
+    "sourceRef": "https://en.wikipedia.org/wiki/Thandel",
+    "notes": "Presenter credit is explicitly non-qualifying for producer cards pending banner policy review."
+  },
+  {
+    "creditId": "hari-hara-veera-mallu-2025:pawan-kalyan:acting_lead:pawan-kalyan",
+    "movieId": "hari-hara-veera-mallu-2025",
+    "cardId": "pawan-kalyan",
+    "creditType": "acting_lead",
+    "creditedName": "Pawan Kalyan",
+    "roleOrContribution": "Veera Mallu",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1"
+  },
+  {
+    "creditId": "hari-hara-veera-mallu-2025:sunil:acting_supporting:sunil",
+    "movieId": "hari-hara-veera-mallu-2025",
+    "cardId": "sunil",
+    "creditType": "acting_supporting",
+    "creditedName": "Sunil",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1"
+  },
+  {
+    "creditId": "hari-hara-veera-mallu-2025:subbaraju:acting_supporting:subbaraju",
+    "movieId": "hari-hara-veera-mallu-2025",
+    "cardId": "subbaraju",
+    "creditType": "acting_supporting",
+    "creditedName": "Subbaraju",
+    "roleOrContribution": "Supporting role",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1"
+  },
+  {
+    "creditId": "hari-hara-veera-mallu-2025:mm-keeravani:music_soundtrack:m-m-keeravani",
+    "movieId": "hari-hara-veera-mallu-2025",
+    "cardId": "mm-keeravani",
+    "creditType": "music_soundtrack",
+    "creditedName": "M. M. Keeravani",
+    "roleOrContribution": "Music director",
+    "verificationStatus": "confirmed",
+    "sourceRef": "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1"
   }
 ]

@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 9
+      "movieCount": 11
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -38,6 +38,28 @@
         {
           "sourceName": "Ragalahari / Plex / Filmibeat",
           "reference": "Acharya cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "chirutha-2007",
+      "title": "Chirutha",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chirutha",
+          "reference": "Chirutha (2007) - Wikipedia"
+        },
+        {
+          "sourceName": "FilmAffinity / NowRunning",
+          "reference": "Chirutha cast, director & producer corroborated via search results"
         }
       ]
     },
@@ -120,6 +142,24 @@
       ]
     },
     {
+      "movieId": "racha-2012",
+      "title": "Racha",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Racha_(film)",
+          "reference": "Racha (film) - Wikipedia"
+        }
+      ]
+    },
+    {
       "movieId": "rangasthalam-2018",
       "title": "Rangasthalam",
       "releaseYear": 2018,
@@ -193,11 +233,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 6,
-    "inWikidataNotCanonicalCount": 9,
+    "matchedAcrossSources": 8,
+    "inWikidataNotCanonicalCount": 7,
     "inCanonicalNotWikidataCount": 3,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 22
+    "uniqueConnectedCards": 26
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -224,30 +264,10 @@
     {
       "cardId": "ram-charan",
       "displayName": "Ram Charan",
-      "title": "Chirutha",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ram-charan",
-      "displayName": "Ram Charan",
       "title": "Orange",
       "releaseYear": 2010,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q1134648",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ram-charan",
-      "displayName": "Ram Charan",
-      "title": "Rachcha",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765055",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

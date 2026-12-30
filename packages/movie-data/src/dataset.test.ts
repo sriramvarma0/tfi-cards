@@ -292,5 +292,28 @@ describe("Classic 52 canonical dataset", () => {
     expect(shivaMatches).toHaveLength(1);
     expect(shivaMatches[0]?.movieId).toBe("shiva-1989");
     expect(shivaMatches[0]?.alternateTitles).toContain("Siva");
+
+    // M5 credit-policy regressions:
+    // Radhe Shyam (2022) — S. Thaman is Telugu background_score only (songs by Justin Prabhakaran).
+    const radheShyamThaman = CREDITS.find(
+      (c) => c.movieId === "radhe-shyam-2022" && c.cardId === "s-thaman"
+    );
+    expect(radheShyamThaman?.creditType).toBe("music_background_score");
+
+    // Presenter credits on Gangotri (2003) and Thandel (2025) must NOT enter confirmed producer graph.
+    expect(getCardsForMovie(RELATIONSHIP_INDEX, "gangotri-2003")).not.toContain(
+      "geetha-arts"
+    );
+    expect(getCardsForMovie(RELATIONSHIP_INDEX, "thandel-2025")).not.toContain(
+      "geetha-arts"
+    );
+
+    // Corroborated director credits added on existing catalog films.
+    expect(
+      getSharedMovies(RELATIONSHIP_INDEX, "ravi-teja", "anil-ravipudi")
+    ).toContain("raja-the-great-2017");
+    expect(
+      getSharedMovies(RELATIONSHIP_INDEX, "allu-arjun", "trivikram-srinivas")
+    ).toContain("julayi-2012");
   });
 });

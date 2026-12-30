@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 9
+      "movieCount": 11
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -56,6 +56,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Aravinda_Sametha_Veera_Raghava",
           "reference": "Aravinda Sametha Veera Raghava - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "baadshah-2013",
+      "title": "Baadshah",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baadshah_(2013_film)",
+          "reference": "Baadshah (2013 film) - Wikipedia"
+        },
+        {
+          "sourceName": "FilmAffinity / Fandango / NowRunning",
+          "reference": "Baadshah cast corroborated via search results"
         }
       ]
     },
@@ -196,11 +218,33 @@
           "reference": "Temper (film) - Wikipedia"
         }
       ]
+    },
+    {
+      "movieId": "yamadonga-2007",
+      "title": "Yamadonga",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yamadonga",
+          "reference": "Yamadonga (2007) - Wikipedia"
+        },
+        {
+          "sourceName": "Apple TV / Fandango / Moviebuff",
+          "reference": "Yamadonga cast & director corroborated via search results"
+        }
+      ]
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 9,
-    "inWikidataNotCanonicalCount": 26,
+    "matchedAcrossSources": 11,
+    "inWikidataNotCanonicalCount": 24,
     "inCanonicalNotWikidataCount": 0,
     "fuzzyAlternateMatchesCount": 0,
     "uniqueConnectedCards": 26
@@ -371,16 +415,6 @@
     {
       "cardId": "jr-ntr",
       "displayName": "Jr. NTR",
-      "title": "Yamadonga",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "jr-ntr",
-      "displayName": "Jr. NTR",
       "title": "Adhurs",
       "releaseYear": 2009,
       "wikidataProperty": "P161",
@@ -425,16 +459,6 @@
       "releaseYear": 2012,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q5212696",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "jr-ntr",
-      "displayName": "Jr. NTR",
-      "title": "Baadshah",
-      "releaseYear": 2013,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "researchCutoff": "2026-12-30",
-  "totalPending": 2353,
+  "totalPending": 2256,
   "note": "Discovered from Wikidata SPARQL; pending corroboration from independent sources before promotion to canonical movies.json/credits.json.",
   "items": [
     {
@@ -1227,16 +1227,6 @@
     {
       "cardId": "chiranjeevi",
       "displayName": "Chiranjeevi",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "chiranjeevi",
-      "displayName": "Chiranjeevi",
       "title": "Jai Chiranjeeva",
       "releaseYear": 2005,
       "wikidataProperty": "P161",
@@ -1807,16 +1797,6 @@
     {
       "cardId": "nagarjuna",
       "displayName": "Nagarjuna",
-      "title": "Super",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "nagarjuna",
-      "displayName": "Nagarjuna",
       "title": "Vikram",
       "releaseYear": 2005,
       "wikidataProperty": "P161",
@@ -1907,16 +1887,6 @@
     {
       "cardId": "nagarjuna",
       "displayName": "Nagarjuna",
-      "title": "Dhamarukam",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "nagarjuna",
-      "displayName": "Nagarjuna",
       "title": "Shirdi Sai",
       "releaseYear": 2012,
       "wikidataProperty": "P161",
@@ -1941,16 +1911,6 @@
       "releaseYear": 2013,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166240",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "nagarjuna",
-      "displayName": "Nagarjuna",
-      "title": "Om Namo Venkatesaya",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -2107,16 +2067,6 @@
     {
       "cardId": "pawan-kalyan",
       "displayName": "Pawan Kalyan",
-      "title": "Cameraman Gangatho Rambabu",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pawan-kalyan",
-      "displayName": "Pawan Kalyan",
       "title": "Prince of Peace",
       "releaseYear": 2012,
       "wikidataProperty": "P161",
@@ -2137,16 +2087,6 @@
     {
       "cardId": "pawan-kalyan",
       "displayName": "Pawan Kalyan",
-      "title": "Sardar Gabbar Singh",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pawan-kalyan",
-      "displayName": "Pawan Kalyan",
       "title": "Katamarayudu",
       "releaseYear": 2017,
       "wikidataProperty": "P161",
@@ -2161,26 +2101,6 @@
       "releaseYear": 2019,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q36801710",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pawan-kalyan",
-      "displayName": "Pawan Kalyan",
-      "title": "Bro",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pawan-kalyan",
-      "displayName": "Pawan Kalyan",
-      "title": "Hari Hara Veera Mallu",
-      "releaseYear": 2025,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105886670",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -2557,30 +2477,10 @@
     {
       "cardId": "prabhas",
       "displayName": "Prabhas",
-      "title": "Radhe Shyam",
-      "releaseYear": 2022,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q97119189",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prabhas",
-      "displayName": "Prabhas",
       "title": "Adipurush",
       "releaseYear": 2023,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q105605280",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prabhas",
-      "displayName": "Prabhas",
-      "title": "Salaar",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q106298596",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -2613,16 +2513,6 @@
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q124884276",
       "eligibilityStatus": "uncertain",
       "note": "Missing release year in Wikidata"
-    },
-    {
-      "cardId": "allu-arjun",
-      "displayName": "Allu Arjun",
-      "title": "Gangotri",
-      "releaseYear": 2003,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
     },
     {
       "cardId": "allu-arjun",
@@ -2687,16 +2577,6 @@
     {
       "cardId": "allu-arjun",
       "displayName": "Allu Arjun",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "allu-arjun",
-      "displayName": "Allu Arjun",
       "title": "Julai",
       "releaseYear": 2012,
       "wikidataProperty": "P161",
@@ -2721,16 +2601,6 @@
       "releaseYear": 2016,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095448",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "allu-arjun",
-      "displayName": "Allu Arjun",
-      "title": "Duvvada Jagannadham",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -2907,16 +2777,6 @@
     {
       "cardId": "jr-ntr",
       "displayName": "Jr. NTR",
-      "title": "Yamadonga",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "jr-ntr",
-      "displayName": "Jr. NTR",
       "title": "Adhurs",
       "releaseYear": 2009,
       "wikidataProperty": "P161",
@@ -2967,16 +2827,6 @@
     {
       "cardId": "jr-ntr",
       "displayName": "Jr. NTR",
-      "title": "Baadshah",
-      "releaseYear": 2013,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "jr-ntr",
-      "displayName": "Jr. NTR",
       "title": "Ramayya Vasthavayya",
       "releaseYear": 2013,
       "wikidataProperty": "P161",
@@ -3007,30 +2857,10 @@
     {
       "cardId": "ram-charan",
       "displayName": "Ram Charan",
-      "title": "Chirutha",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ram-charan",
-      "displayName": "Ram Charan",
       "title": "Orange",
       "releaseYear": 2010,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q1134648",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ram-charan",
-      "displayName": "Ram Charan",
-      "title": "Rachcha",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765055",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -3951,16 +3781,6 @@
       "releaseYear": 2017,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q25210973",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "nandamuri-balakrishna",
-      "displayName": "Nandamuri Balakrishna",
-      "title": "Paisa Vasool",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30611853",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -5505,16 +5325,6 @@
       "note": "Needs corroboration from official credits or second independent source"
     },
     {
-      "cardId": "naga-chaitanya",
-      "displayName": "Naga Chaitanya",
-      "title": "Thandel",
-      "releaseYear": 2025,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131583972",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
       "cardId": "samantha-ruth-prabhu",
       "displayName": "Samantha Ruth Prabhu",
       "title": "Ye Maaya Chesave",
@@ -5577,16 +5387,6 @@
     {
       "cardId": "samantha-ruth-prabhu",
       "displayName": "Samantha Ruth Prabhu",
-      "title": "A Aa - Anasuya Ramalingam Vs Anand Vihari",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001650",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "samantha-ruth-prabhu",
-      "displayName": "Samantha Ruth Prabhu",
       "title": "Brahmotsavam",
       "releaseYear": 2016,
       "wikidataProperty": "P161",
@@ -5631,16 +5431,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q110351136",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "samantha-ruth-prabhu",
-      "displayName": "Samantha Ruth Prabhu",
-      "title": "Kushi",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -5767,16 +5557,6 @@
     {
       "cardId": "anushka-shetty",
       "displayName": "Anushka Shetty",
-      "title": "Super",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "anushka-shetty",
-      "displayName": "Anushka Shetty",
       "title": "Don",
       "releaseYear": 2007,
       "wikidataProperty": "P161",
@@ -5897,16 +5677,6 @@
     {
       "cardId": "anushka-shetty",
       "displayName": "Anushka Shetty",
-      "title": "Dhamarukam",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "anushka-shetty",
-      "displayName": "Anushka Shetty",
       "title": "Rudhramadevi",
       "releaseYear": 2015,
       "wikidataProperty": "P161",
@@ -5931,16 +5701,6 @@
       "releaseYear": 2017,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "anushka-shetty",
-      "displayName": "Anushka Shetty",
-      "title": "Om Namo Venkatesaya",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -6067,16 +5827,6 @@
     {
       "cardId": "kajal-aggarwal",
       "displayName": "Kajal Aggarwal",
-      "title": "Baadshah",
-      "releaseYear": 2013,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "kajal-aggarwal",
-      "displayName": "Kajal Aggarwal",
       "title": "Naayak",
       "releaseYear": 2013,
       "wikidataProperty": "P161",
@@ -6101,16 +5851,6 @@
       "releaseYear": 2016,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q20058717",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "kajal-aggarwal",
-      "displayName": "Kajal Aggarwal",
-      "title": "Sardar Gabbar Singh",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -6197,16 +5937,6 @@
     {
       "cardId": "tamannaah-bhatia",
       "displayName": "Tamannaah Bhatia",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "tamannaah-bhatia",
-      "displayName": "Tamannaah Bhatia",
       "title": "Oosaravelli",
       "releaseYear": 2011,
       "wikidataProperty": "P161",
@@ -6217,30 +5947,10 @@
     {
       "cardId": "tamannaah-bhatia",
       "displayName": "Tamannaah Bhatia",
-      "title": "Cameraman Gangatho Rambabu",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "tamannaah-bhatia",
-      "displayName": "Tamannaah Bhatia",
       "title": "Endukante... Premanta!",
       "releaseYear": 2012,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q12992021",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "tamannaah-bhatia",
-      "displayName": "Tamannaah Bhatia",
-      "title": "Rachcha",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765055",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -6347,16 +6057,6 @@
     {
       "cardId": "pooja-hegde",
       "displayName": "Pooja Hegde",
-      "title": "Duvvada Jagannadham",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pooja-hegde",
-      "displayName": "Pooja Hegde",
       "title": "Saakshyam",
       "releaseYear": 2018,
       "wikidataProperty": "P161",
@@ -6371,16 +6071,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q105145336",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pooja-hegde",
-      "displayName": "Pooja Hegde",
-      "title": "Radhe Shyam",
-      "releaseYear": 2022,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q97119189",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -6461,16 +6151,6 @@
       "releaseYear": 2017,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q27590159",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "shruti-haasan",
-      "displayName": "Shruti Haasan",
-      "title": "Salaar",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q106298596",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -6671,26 +6351,6 @@
       "releaseYear": 2013,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7246521",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "rao-ramesh",
-      "displayName": "Rao Ramesh",
-      "title": "A Aa - Anasuya Ramalingam Vs Anand Vihari",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001650",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "rao-ramesh",
-      "displayName": "Rao Ramesh",
-      "title": "Om Namo Venkatesaya",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -7127,26 +6787,6 @@
     {
       "cardId": "vennela-kishore",
       "displayName": "Vennela Kishore",
-      "title": "Bro",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "vennela-kishore",
-      "displayName": "Vennela Kishore",
-      "title": "Kushi",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "vennela-kishore",
-      "displayName": "Vennela Kishore",
       "title": "Hanu Man",
       "releaseYear": 2024,
       "wikidataProperty": "P161",
@@ -7327,16 +6967,6 @@
     {
       "cardId": "brahmaji",
       "displayName": "Brahmaji",
-      "title": "Attarintiki Daredi",
-      "releaseYear": 2013,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15286542",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
       "title": "Dikkulu Choodaku Ramayya",
       "releaseYear": 2014,
       "wikidataProperty": "P161",
@@ -7377,16 +7007,6 @@
     {
       "cardId": "brahmaji",
       "displayName": "Brahmaji",
-      "title": "Bharat Ane Nenu",
-      "releaseYear": 2018,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q38805191",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
       "title": "F2 – Fun and Frustration",
       "releaseYear": 2019,
       "wikidataProperty": "P161",
@@ -7397,40 +7017,10 @@
     {
       "cardId": "brahmaji",
       "displayName": "Brahmaji",
-      "title": "Jersey",
-      "releaseYear": 2019,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738016",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
-      "title": "Maharshi",
-      "releaseYear": 2019,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56278247",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
       "title": "Jathi Ratnalu",
       "releaseYear": 2020,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q85770972",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
-      "title": "Sarileru Neekevvaru",
-      "releaseYear": 2020,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65052126",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -7461,16 +7051,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q110625349",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
-      "title": "Bhagavanth Kesari",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119625131",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -7731,16 +7311,6 @@
       "releaseYear": 2004,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7916121",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "sunil",
-      "displayName": "Sunil",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -8061,16 +7631,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q113455828",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "sunil",
-      "displayName": "Sunil",
-      "title": "Hari Hara Veera Mallu",
-      "releaseYear": 2025,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105886670",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -12097,16 +11657,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Gangotri",
-      "releaseYear": 2003,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Gudumba Shankar",
       "releaseYear": 2003,
       "wikidataProperty": "P161",
@@ -12467,16 +12017,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Athanokkade",
       "releaseYear": 2005,
       "wikidataProperty": "P161",
@@ -12701,16 +12241,6 @@
       "releaseYear": 2005,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7630833",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Super",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -13087,16 +12617,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Chirutha",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Dhee",
       "releaseYear": 2007,
       "wikidataProperty": "P161",
@@ -13221,16 +12741,6 @@
       "releaseYear": 2007,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q22001164",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Yamadonga",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -13927,16 +13437,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Bhavani IPS",
       "releaseYear": 2011,
       "wikidataProperty": "P161",
@@ -14217,16 +13717,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Cameraman Gangatho Rambabu",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Dammu",
       "releaseYear": 2012,
       "wikidataProperty": "P161",
@@ -14251,16 +13741,6 @@
       "releaseYear": 2012,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q5267971",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Dhamarukam",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -14421,16 +13901,6 @@
       "releaseYear": 2013,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q4677059",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Baadshah",
-      "releaseYear": 2013,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -14857,16 +14327,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Loafer",
-      "releaseYear": 2015,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21427700",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Pandaga Chesko",
       "releaseYear": 2015,
       "wikidataProperty": "P161",
@@ -15007,16 +14467,6 @@
     {
       "cardId": "brahmanandam",
       "displayName": "Brahmanandam",
-      "title": "Sardar Gabbar Singh",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
       "title": "Shourya",
       "releaseYear": 2016,
       "wikidataProperty": "P161",
@@ -15061,16 +14511,6 @@
       "releaseYear": 2017,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q39072196",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Om Namo Venkatesaya",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -15161,16 +14601,6 @@
       "releaseYear": 2020,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q85770972",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmanandam",
-      "displayName": "Brahmanandam",
-      "title": "Bro",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -15381,16 +14811,6 @@
       "releaseYear": 2023,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q113364967",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "subbaraju",
-      "displayName": "Subbaraju",
-      "title": "Hari Hara Veera Mallu",
-      "releaseYear": 2025,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105886670",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -15867,16 +15287,6 @@
     {
       "cardId": "ali",
       "displayName": "Ali",
-      "title": "Super",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ali",
-      "displayName": "Ali",
       "title": "Bhagyalakshmi Bumper Draw",
       "releaseYear": 2006,
       "wikidataProperty": "P161",
@@ -16021,16 +15431,6 @@
       "releaseYear": 2007,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7445875",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ali",
-      "displayName": "Ali",
-      "title": "Yamadonga",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -16357,16 +15757,6 @@
     {
       "cardId": "ali",
       "displayName": "Ali",
-      "title": "Paisa Vasool",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30611853",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ali",
-      "displayName": "Ali",
       "title": "Liger",
       "releaseYear": 2022,
       "wikidataProperty": "P161",
@@ -16381,16 +15771,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q120970333",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ali",
-      "displayName": "Ali",
-      "title": "Kushi",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -18807,16 +18187,6 @@
     {
       "cardId": "jagapathi-babu",
       "displayName": "Jagapathi Babu",
-      "title": "Ism",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25344358",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "jagapathi-babu",
-      "displayName": "Jagapathi Babu",
       "title": "Jaguar",
       "releaseYear": 2016,
       "wikidataProperty": "P161",
@@ -18921,16 +18291,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q97119189",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "jagapathi-babu",
-      "displayName": "Jagapathi Babu",
-      "title": "Salaar",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q106298596",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -19147,16 +18507,6 @@
     {
       "cardId": "mukesh-rishi",
       "displayName": "Mukesh Rishi",
-      "title": "Rachcha",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765055",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mukesh-rishi",
-      "displayName": "Mukesh Rishi",
       "title": "Attarintiki Daredi",
       "releaseYear": 2013,
       "wikidataProperty": "P161",
@@ -19181,16 +18531,6 @@
       "releaseYear": 2014,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q18127523",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mukesh-rishi",
-      "displayName": "Mukesh Rishi",
-      "title": "Loafer",
-      "releaseYear": 2015,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21427700",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -19447,16 +18787,6 @@
     {
       "cardId": "prakash-raj",
       "displayName": "Prakash Raj",
-      "title": "Gangotri",
-      "releaseYear": 2003,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
       "title": "Okkadu",
       "releaseYear": 2003,
       "wikidataProperty": "P161",
@@ -19541,16 +18871,6 @@
       "releaseYear": 2004,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q8046724",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -19697,16 +19017,6 @@
     {
       "cardId": "prakash-raj",
       "displayName": "Prakash Raj",
-      "title": "Chirutha",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
       "title": "Munna",
       "releaseYear": 2007,
       "wikidataProperty": "P161",
@@ -19787,16 +19097,6 @@
     {
       "cardId": "prakash-raj",
       "displayName": "Prakash Raj",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
       "title": "Solo",
       "releaseYear": 2011,
       "wikidataProperty": "P161",
@@ -19811,26 +19111,6 @@
       "releaseYear": 2011,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7916990",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
-      "title": "Cameraman Gangatho Rambabu",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
-      "title": "Dhamarukam",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -20021,16 +19301,6 @@
       "releaseYear": 2006,
       "wikidataProperty": "P57",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ss-rajamouli",
-      "displayName": "S. S. Rajamouli",
-      "title": "Yamadonga",
-      "releaseYear": 2007,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -20247,26 +19517,6 @@
     {
       "cardId": "puri-jagannadh",
       "displayName": "Puri Jagannadh",
-      "title": "Super",
-      "releaseYear": 2005,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
-      "title": "Chirutha",
-      "releaseYear": 2007,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
       "title": "Desamuduru",
       "releaseYear": 2007,
       "wikidataProperty": "P57",
@@ -20327,16 +19577,6 @@
     {
       "cardId": "puri-jagannadh",
       "displayName": "Puri Jagannadh",
-      "title": "Cameraman Gangatho Rambabu",
-      "releaseYear": 2012,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
       "title": "Devudu Chesina Manushulu",
       "releaseYear": 2012,
       "wikidataProperty": "P57",
@@ -20361,36 +19601,6 @@
       "releaseYear": 2015,
       "wikidataProperty": "P57",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q19892266",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
-      "title": "Loafer",
-      "releaseYear": 2015,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21427700",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
-      "title": "Ism",
-      "releaseYear": 2016,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25344358",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "puri-jagannadh",
-      "displayName": "Puri Jagannadh",
-      "title": "Paisa Vasool",
-      "releaseYear": 2017,
-      "wikidataProperty": "P57",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30611853",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -20627,16 +19837,6 @@
     {
       "cardId": "sri-venkateswara-creations",
       "displayName": "Sri Venkateswara Creations",
-      "title": "Duvvada Jagannadham",
-      "releaseYear": 2017,
-      "wikidataProperty": "P162",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "sri-venkateswara-creations",
-      "displayName": "Sri Venkateswara Creations",
       "title": "Fidaa",
       "releaseYear": 2017,
       "wikidataProperty": "P162",
@@ -20857,16 +20057,6 @@
     {
       "cardId": "geetha-arts",
       "displayName": "Geetha Arts",
-      "title": "Gangotri",
-      "releaseYear": 2003,
-      "wikidataProperty": "P162",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "geetha-arts",
-      "displayName": "Geetha Arts",
       "title": "Johnny",
       "releaseYear": 2003,
       "wikidataProperty": "P162",
@@ -20887,30 +20077,10 @@
     {
       "cardId": "geetha-arts",
       "displayName": "Geetha Arts",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P162",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "geetha-arts",
-      "displayName": "Geetha Arts",
       "title": "Happy",
       "releaseYear": 2006,
       "wikidataProperty": "P272",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q13522749",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "geetha-arts",
-      "displayName": "Geetha Arts",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P162",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -20975,16 +20145,6 @@
       "note": "Needs corroboration from official credits or second independent source"
     },
     {
-      "cardId": "geetha-arts",
-      "displayName": "Geetha Arts",
-      "title": "Thandel",
-      "releaseYear": 2025,
-      "wikidataProperty": "P162",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131583972",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
       "cardId": "mythri-movie-makers",
       "displayName": "Mythri Movie Makers",
       "title": "Savyasachi",
@@ -21001,16 +20161,6 @@
       "releaseYear": 2019,
       "wikidataProperty": "P162",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q63981881",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mythri-movie-makers",
-      "displayName": "Mythri Movie Makers",
-      "title": "Kushi",
-      "releaseYear": 2023,
-      "wikidataProperty": "P272",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -21837,16 +20987,6 @@
     {
       "cardId": "mm-keeravani",
       "displayName": "M. M. Keeravani",
-      "title": "Gangotri",
-      "releaseYear": 2003,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mm-keeravani",
-      "displayName": "M. M. Keeravani",
       "title": "Maa Alludu Very Good",
       "releaseYear": 2003,
       "wikidataProperty": "P86",
@@ -22027,16 +21167,6 @@
     {
       "cardId": "mm-keeravani",
       "displayName": "M. M. Keeravani",
-      "title": "Yamadonga",
-      "releaseYear": 2007,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mm-keeravani",
-      "displayName": "M. M. Keeravani",
       "title": "Gunde Jhallumandi",
       "releaseYear": 2008,
       "wikidataProperty": "P86",
@@ -22111,16 +21241,6 @@
       "releaseYear": 2010,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q5489917",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mm-keeravani",
-      "displayName": "M. M. Keeravani",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -22227,16 +21347,6 @@
     {
       "cardId": "mm-keeravani",
       "displayName": "M. M. Keeravani",
-      "title": "Om Namo Venkatesaya",
-      "releaseYear": 2017,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mm-keeravani",
-      "displayName": "M. M. Keeravani",
       "title": "Baahubali 2: The Conclusion",
       "releaseYear": 2018,
       "wikidataProperty": "P86",
@@ -22271,16 +21381,6 @@
       "releaseYear": 2019,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q60737550",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mm-keeravani",
-      "displayName": "M. M. Keeravani",
-      "title": "Hari Hara Veera Mallu",
-      "releaseYear": 2025,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105886670",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -22391,16 +21491,6 @@
       "releaseYear": 2004,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7920110",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "devi-sri-prasad",
-      "displayName": "Devi Sri Prasad",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -22567,16 +21657,6 @@
     {
       "cardId": "devi-sri-prasad",
       "displayName": "Devi Sri Prasad",
-      "title": "Dhamarukam",
-      "releaseYear": 2012,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "devi-sri-prasad",
-      "displayName": "Devi Sri Prasad",
       "title": "Julai",
       "releaseYear": 2012,
       "wikidataProperty": "P86",
@@ -22651,26 +21731,6 @@
       "releaseYear": 2015,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q20647935",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "devi-sri-prasad",
-      "displayName": "Devi Sri Prasad",
-      "title": "Sardar Gabbar Singh",
-      "releaseYear": 2016,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "devi-sri-prasad",
-      "displayName": "Devi Sri Prasad",
-      "title": "Duvvada Jagannadham",
-      "releaseYear": 2017,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -22791,16 +21851,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q110625349",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "devi-sri-prasad",
-      "displayName": "Devi Sri Prasad",
-      "title": "Thandel",
-      "releaseYear": 2025,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131583972",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -22941,16 +21991,6 @@
       "releaseYear": 2012,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q17072583",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "s-thaman",
-      "displayName": "S. Thaman",
-      "title": "Baadshah",
-      "releaseYear": 2013,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -23341,16 +22381,6 @@
       "releaseYear": 2019,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738449",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "s-thaman",
-      "displayName": "S. Thaman",
-      "title": "Bro",
-      "releaseYear": 2023,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

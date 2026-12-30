@@ -82,5 +82,17 @@
     "newValue": "idiot-2002 has separate confirmed director + producer_individual credits; shiva-1989 carries alternateTitles [\"Siva\", \"శివ\"] + merged duplicate resolution",
     "reason": "Final M4 checkpoint corrections prior to freeze commit.",
     "sourceRef": "https://en.wikipedia.org/wiki/Idiot_(2002_film); https://en.wikipedia.org/wiki/Shiva_(1989_film)"
+  },
+  {
+    "auditId": "audit-0008-m5-priority-batch-1",
+    "timestamp": "2026-12-30T17:48:00+05:30",
+    "actor": "m5-batch-1",
+    "targetType": "movie",
+    "targetId": "batch-24-m5-priority-films-plus-8-credits",
+    "field": "dataset",
+    "previousValue": "117 movies, 603 credits",
+    "newValue": "141 movies (+24), 718 credits (+115)",
+    "reason": "First M5 prioritized verification batch focusing on low-coverage cards (Puri Jagannadh, Brahmaji, Anil Ravipudi, Prabhas, Pooja Hegde, Balakrishna) and high-overlap multi-card 2015–2026, 2010–2014, and 2000–2009 films. Held Mana Shankara Vara Prasad Garu (2026) and Mirai (2025) pending.",
+    "sourceRef": "packages/movie-data/data/movies.json"
   }
 ]

@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 9
+      "movieCount": 10
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -64,6 +64,32 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Janatha_Garage",
           "reference": "Janatha Garage (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "kushi-2023",
+      "title": "Kushi",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kushi_(2023_film)",
+          "reference": "Kushi (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "District / Ragalahari",
+          "reference": "Kushi (2023) cast & Mythri producers corroborated via search results"
         }
       ]
     },
@@ -227,11 +253,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 6,
-    "inWikidataNotCanonicalCount": 5,
+    "matchedAcrossSources": 7,
+    "inWikidataNotCanonicalCount": 4,
     "inCanonicalNotWikidataCount": 3,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 29
+    "uniqueConnectedCards": 30
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -272,16 +298,6 @@
       "releaseYear": 2019,
       "wikidataProperty": "P162",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q63981881",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mythri-movie-makers",
-      "displayName": "Mythri Movie Makers",
-      "title": "Kushi",
-      "releaseYear": 2023,
-      "wikidataProperty": "P272",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

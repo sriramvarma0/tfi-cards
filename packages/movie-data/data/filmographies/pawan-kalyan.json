@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 7,
+        "discoveredCount": 11,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 7,
-    "verifiedMovies": 7,
+    "uniqueCandidates": 11,
+    "verifiedMovies": 11,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -50,6 +50,20 @@
       ]
     },
     {
+      "candidateId": "cameraman-gangatho-rambabu-2012:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Cameraman Gangatho Rambabu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rambabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "cameraman-gangatho-rambabu-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+      ]
+    },
+    {
       "candidateId": "gabbar-singh-2012:pawan-kalyan:acting_lead:pawan-kalyan",
       "title": "Gabbar Singh",
       "alternateTitles": [],
@@ -75,6 +89,20 @@
       "mappedMovieId": "attarintiki-daredi-2013",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
+      ]
+    },
+    {
+      "candidateId": "sardaar-gabbar-singh-2016:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Sardaar Gabbar Singh",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sardaar Gabbar Singh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sardaar-gabbar-singh-2016",
+      "sourceRefs": [
+        "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
       ]
     },
     {
@@ -117,6 +145,34 @@
       "mappedMovieId": "bheemla-nayak-2022",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Bheemla_Nayak"
+      ]
+    },
+    {
+      "candidateId": "bro-2023:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Bro",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Titan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bro-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bro_(2023_film)"
+      ]
+    },
+    {
+      "candidateId": "hari-hara-veera-mallu-2025:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Hari Hara Veera Mallu",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veera Mallu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hari-hara-veera-mallu-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1"
       ]
     }
   ],

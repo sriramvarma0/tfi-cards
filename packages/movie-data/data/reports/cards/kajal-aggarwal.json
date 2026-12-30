@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 9
+      "movieCount": 11
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -38,6 +38,28 @@
         {
           "sourceName": "Fandango",
           "reference": "Arya 2 cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "baadshah-2013",
+      "title": "Baadshah",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baadshah_(2013_film)",
+          "reference": "Baadshah (2013 film) - Wikipedia"
+        },
+        {
+          "sourceName": "FilmAffinity / Fandango / NowRunning",
+          "reference": "Baadshah cast corroborated via search results"
         }
       ]
     },
@@ -158,6 +180,23 @@
       ]
     },
     {
+      "movieId": "sardaar-gabbar-singh-2016",
+      "title": "Sardaar Gabbar Singh",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Chiloka",
+          "reference": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "temper-2015",
       "title": "Temper",
       "releaseYear": 2015,
@@ -195,11 +234,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 9,
-    "inWikidataNotCanonicalCount": 16,
+    "matchedAcrossSources": 11,
+    "inWikidataNotCanonicalCount": 14,
     "inCanonicalNotWikidataCount": 0,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 23
+    "uniqueConnectedCards": 25
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [],
@@ -297,16 +336,6 @@
     {
       "cardId": "kajal-aggarwal",
       "displayName": "Kajal Aggarwal",
-      "title": "Baadshah",
-      "releaseYear": 2013,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "kajal-aggarwal",
-      "displayName": "Kajal Aggarwal",
       "title": "Naayak",
       "releaseYear": 2013,
       "wikidataProperty": "P161",
@@ -331,16 +360,6 @@
       "releaseYear": 2016,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q20058717",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "kajal-aggarwal",
-      "displayName": "Kajal Aggarwal",
-      "title": "Sardar Gabbar Singh",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

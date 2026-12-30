@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 9
+      "movieCount": 12
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -74,6 +74,28 @@
       ]
     },
     {
+      "movieId": "badrinath-2011",
+      "title": "Badrinath",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)",
+          "reference": "Badrinath (2011 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / Ragalahari",
+          "reference": "Badrinath cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "bholaa-shankar-2023",
       "title": "Bholaa Shankar",
       "releaseYear": 2023,
@@ -92,6 +114,28 @@
         {
           "sourceName": "TV Guide / Fandango / Ragalahari",
           "reference": "Bholaa Shankar cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "cameraman-gangatho-rambabu-2012",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu",
+          "reference": "Cameraman Gangatho Rambabu (2012) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Cameraman Gangatho Rambabu cast corroborated via search results"
         }
       ]
     },
@@ -150,6 +194,24 @@
       ]
     },
     {
+      "movieId": "racha-2012",
+      "title": "Racha",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Racha_(film)",
+          "reference": "Racha (film) - Wikipedia"
+        }
+      ]
+    },
+    {
       "movieId": "sarileru-neekevvaru-2020",
       "title": "Sarileru Neekevvaru",
       "releaseYear": 2020,
@@ -187,11 +249,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 8,
-    "inWikidataNotCanonicalCount": 20,
+    "matchedAcrossSources": 11,
+    "inWikidataNotCanonicalCount": 17,
     "inCanonicalNotWikidataCount": 1,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 28
+    "uniqueConnectedCards": 34
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -266,16 +328,6 @@
     {
       "cardId": "tamannaah-bhatia",
       "displayName": "Tamannaah Bhatia",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "tamannaah-bhatia",
-      "displayName": "Tamannaah Bhatia",
       "title": "Oosaravelli",
       "releaseYear": 2011,
       "wikidataProperty": "P161",
@@ -286,30 +338,10 @@
     {
       "cardId": "tamannaah-bhatia",
       "displayName": "Tamannaah Bhatia",
-      "title": "Cameraman Gangatho Rambabu",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "tamannaah-bhatia",
-      "displayName": "Tamannaah Bhatia",
       "title": "Endukante... Premanta!",
       "releaseYear": 2012,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q12992021",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "tamannaah-bhatia",
-      "displayName": "Tamannaah Bhatia",
-      "title": "Rachcha",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765055",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

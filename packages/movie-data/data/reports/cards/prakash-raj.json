@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 36
+      "movieCount": 42
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -19,6 +19,28 @@
     }
   ],
   "canonicalMovies": [
+    {
+      "movieId": "andarivaadu-2005",
+      "title": "Andarivaadu",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andarivaadu",
+          "reference": "Andarivaadu (2005) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Andarivaadu cast corroborated via search results"
+        }
+      ]
+    },
     {
       "movieId": "athadu-2005",
       "title": "Athadu",
@@ -34,6 +56,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Athadu",
           "reference": "Athadu (2005) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "badrinath-2011",
+      "title": "Badrinath",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)",
+          "reference": "Badrinath (2011 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / Ragalahari",
+          "reference": "Badrinath cast & producer corroborated via search results"
         }
       ]
     },
@@ -78,6 +122,50 @@
       ]
     },
     {
+      "movieId": "cameraman-gangatho-rambabu-2012",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu",
+          "reference": "Cameraman Gangatho Rambabu (2012) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Cameraman Gangatho Rambabu cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "chirutha-2007",
+      "title": "Chirutha",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chirutha",
+          "reference": "Chirutha (2007) - Wikipedia"
+        },
+        {
+          "sourceName": "FilmAffinity / NowRunning",
+          "reference": "Chirutha cast, director & producer corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "choodalani-vundi-1998",
       "title": "Choodalani Vundi",
       "releaseYear": 1998,
@@ -96,6 +184,28 @@
         {
           "sourceName": "TV Guide / Rotten Tomatoes",
           "reference": "Choodalani Vundi cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "damarukam-2012",
+      "title": "Damarukam",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Damarukam",
+          "reference": "Damarukam (2012) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Indiancine.ma / Rotten Tomatoes",
+          "reference": "Damarukam cast & music corroborated via search results"
         }
       ]
     },
@@ -150,6 +260,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/F2:_Fun_and_Frustration",
           "reference": "F2: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "gangotri-2003",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gangotri_(film)",
+          "reference": "Gangotri (film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Gangotri (2003) cast & music corroborated via search results"
         }
       ]
     },
@@ -741,11 +873,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 30,
-    "inWikidataNotCanonicalCount": 69,
+    "matchedAcrossSources": 36,
+    "inWikidataNotCanonicalCount": 63,
     "inCanonicalNotWikidataCount": 6,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 45
+    "uniqueConnectedCards": 46
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -980,16 +1112,6 @@
     {
       "cardId": "prakash-raj",
       "displayName": "Prakash Raj",
-      "title": "Gangotri",
-      "releaseYear": 2003,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
       "title": "Okkadu",
       "releaseYear": 2003,
       "wikidataProperty": "P161",
@@ -1074,16 +1196,6 @@
       "releaseYear": 2004,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q8046724",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -1230,16 +1342,6 @@
     {
       "cardId": "prakash-raj",
       "displayName": "Prakash Raj",
-      "title": "Chirutha",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
       "title": "Munna",
       "releaseYear": 2007,
       "wikidataProperty": "P161",
@@ -1320,16 +1422,6 @@
     {
       "cardId": "prakash-raj",
       "displayName": "Prakash Raj",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
       "title": "Solo",
       "releaseYear": 2011,
       "wikidataProperty": "P161",
@@ -1344,26 +1436,6 @@
       "releaseYear": 2011,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7916990",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
-      "title": "Cameraman Gangatho Rambabu",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prakash-raj",
-      "displayName": "Prakash Raj",
-      "title": "Dhamarukam",
-      "releaseYear": 2012,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

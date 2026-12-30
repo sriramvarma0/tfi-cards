@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 19
+      "movieCount": 21
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -122,6 +122,28 @@
       ]
     },
     {
+      "movieId": "bro-2023",
+      "title": "Bro",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bro_(2023_film)",
+          "reference": "Bro (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Bro (2023) cast corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "devadas-2018",
       "title": "Devadas",
       "releaseYear": 2018,
@@ -215,6 +237,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Guntur_Kaaram",
           "reference": "Guntur Kaaram (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "kushi-2023",
+      "title": "Kushi",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kushi_(2023_film)",
+          "reference": "Kushi (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "District / Ragalahari",
+          "reference": "Kushi (2023) cast & Mythri producers corroborated via search results"
         }
       ]
     },
@@ -402,11 +446,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 12,
-    "inWikidataNotCanonicalCount": 41,
+    "matchedAcrossSources": 14,
+    "inWikidataNotCanonicalCount": 39,
     "inCanonicalNotWikidataCount": 7,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 39
+    "uniqueConnectedCards": 40
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -761,26 +805,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q120422449",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "vennela-kishore",
-      "displayName": "Vennela Kishore",
-      "title": "Bro",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "vennela-kishore",
-      "displayName": "Vennela Kishore",
-      "title": "Kushi",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

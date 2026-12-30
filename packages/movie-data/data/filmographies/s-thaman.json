@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 21,
+        "discoveredCount": 24,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 21,
-    "verifiedMovies": 21,
+    "uniqueCandidates": 24,
+    "verifiedMovies": 24,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -75,6 +75,20 @@
       "mappedMovieId": "businessman-2012",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Businessman_(2012_film)"
+      ]
+    },
+    {
+      "candidateId": "baadshah-2013:s-thaman:music_soundtrack:s-thaman",
+      "title": "Baadshah",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baadshah-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
       ]
     },
     {
@@ -218,6 +232,21 @@
       ]
     },
     {
+      "candidateId": "radhe-shyam-2022:s-thaman:music_background_score:thaman-s",
+      "title": "Radhe Shyam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_background_score",
+      "roleOrContribution": "Background score (Telugu version)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "radhe-shyam-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Radhe_Shyam"
+      ],
+      "notes": "Telugu songs were composed by Justin Prabhakaran; S. Thaman composed Telugu background score only."
+    },
+    {
       "candidateId": "sarkaru-vaari-paata-2022:s-thaman:music_soundtrack:s-thaman",
       "title": "Sarkaru Vaari Paata",
       "alternateTitles": [],
@@ -243,6 +272,20 @@
       "mappedMovieId": "bhagavanth-kesari-2023",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Bhagavanth_Kesari"
+      ]
+    },
+    {
+      "candidateId": "bro-2023:s-thaman:music_soundtrack:thaman-s",
+      "title": "Bro",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bro-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bro_(2023_film)"
       ]
     },
     {

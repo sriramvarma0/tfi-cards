@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 11,
+        "discoveredCount": 16,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 11,
-    "verifiedMovies": 11,
+    "uniqueCandidates": 16,
+    "verifiedMovies": 16,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -47,6 +47,20 @@
       "mappedMovieId": "annamayya-1997",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Annamayya_(film)"
+      ]
+    },
+    {
+      "candidateId": "gangotri-2003:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Gangotri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gangotri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gangotri_(film)"
       ]
     },
     {
@@ -92,6 +106,20 @@
       ]
     },
     {
+      "candidateId": "yamadonga-2007:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Yamadonga",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yamadonga-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Yamadonga"
+      ]
+    },
+    {
       "candidateId": "magadheera-2009:mm-keeravani:music_soundtrack:m-m-keeravani",
       "title": "Magadheera",
       "alternateTitles": [],
@@ -103,6 +131,20 @@
       "mappedMovieId": "magadheera-2009",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Magadheera"
+      ]
+    },
+    {
+      "candidateId": "badrinath-2011:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Badrinath",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
       ]
     },
     {
@@ -148,6 +190,20 @@
       ]
     },
     {
+      "candidateId": "om-namo-venkatesaya-2017:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Om Namo Venkatesaya",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+      ]
+    },
+    {
       "candidateId": "pelli-sandad-2021:mm-keeravani:music_soundtrack:m-m-keeravani",
       "title": "Pelli SandaD",
       "alternateTitles": [],
@@ -173,6 +229,20 @@
       "mappedMovieId": "rrr-2022",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/RRR"
+      ]
+    },
+    {
+      "candidateId": "hari-hara-veera-mallu-2025:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Hari Hara Veera Mallu",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hari-hara-veera-mallu-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1"
       ]
     }
   ],

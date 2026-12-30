@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 9,
+        "discoveredCount": 11,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 9,
-    "verifiedMovies": 9,
+    "uniqueCandidates": 11,
+    "verifiedMovies": 11,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -33,6 +33,20 @@
       "mappedMovieId": "simhadri-2003",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Simhadri_(2003_film)"
+      ]
+    },
+    {
+      "candidateId": "yamadonga-2007:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "Yamadonga",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yamadonga-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Yamadonga"
       ]
     },
     {
@@ -61,6 +75,20 @@
       "mappedMovieId": "adhurs-2010",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Adhurs"
+      ]
+    },
+    {
+      "candidateId": "baadshah-2013:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "Baadshah",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rama Rao / Baadshah",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baadshah-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
       ]
     },
     {

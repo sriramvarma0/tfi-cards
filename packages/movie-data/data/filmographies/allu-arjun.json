@@ -9,18 +9,32 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 11,
+        "discoveredCount": 14,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 11,
-    "verifiedMovies": 11,
+    "uniqueCandidates": 14,
+    "verifiedMovies": 14,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
+    {
+      "candidateId": "gangotri-2003:allu-arjun:acting_lead:allu-arjun",
+      "title": "Gangotri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Simhadri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gangotri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gangotri_(film)"
+      ]
+    },
     {
       "candidateId": "arya-2004:allu-arjun:acting_lead:allu-arjun",
       "title": "Arya",
@@ -47,6 +61,20 @@
       "mappedMovieId": "arya-2-2009",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Arya_2"
+      ]
+    },
+    {
+      "candidateId": "badrinath-2011:allu-arjun:acting_lead:allu-arjun",
+      "title": "Badrinath",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Badri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
       ]
     },
     {
@@ -131,6 +159,20 @@
       "mappedMovieId": "sarrainodu-2016",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Sarrainodu"
+      ]
+    },
+    {
+      "candidateId": "duvvada-jagannadham-2017:allu-arjun:acting_lead:allu-arjun",
+      "title": "Duvvada Jagannadham",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Duvvada Jagannadham / DJ",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "duvvada-jagannadham-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
       ]
     },
     {

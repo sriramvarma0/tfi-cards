@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 7
+      "movieCount": 8
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -144,12 +144,30 @@
           "reference": "Jalsa (2008) - Wikipedia"
         }
       ]
+    },
+    {
+      "movieId": "julayi-2012",
+      "title": "Julayi",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Julayi",
+          "reference": "Julayi (2012) - Wikipedia"
+        }
+      ]
     }
   ],
   "reconciliation": {
     "matchedAcrossSources": 6,
     "inWikidataNotCanonicalCount": 7,
-    "inCanonicalNotWikidataCount": 1,
+    "inCanonicalNotWikidataCount": 2,
     "fuzzyAlternateMatchesCount": 0,
     "uniqueConnectedCards": 23
   },
@@ -159,6 +177,12 @@
       "movieId": "guntur-kaaram-2024",
       "title": "Guntur Kaaram",
       "releaseYear": 2024,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "julayi-2012",
+      "title": "Julayi",
+      "releaseYear": 2012,
       "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
     }
   ],

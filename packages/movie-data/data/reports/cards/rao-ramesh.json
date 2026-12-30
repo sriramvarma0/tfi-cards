@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 17
+      "movieCount": 20
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -19,6 +19,28 @@
     }
   ],
   "canonicalMovies": [
+    {
+      "movieId": "a-aa-2016",
+      "title": "A Aa",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/A_Aa",
+          "reference": "A Aa (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "A Aa cast corroborated via search results"
+        }
+      ]
+    },
     {
       "movieId": "aravinda-sametha-veera-raghava-2018",
       "title": "Aravinda Sametha Veera Raghava",
@@ -113,6 +135,28 @@
       ]
     },
     {
+      "movieId": "duvvada-jagannadham-2017",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham",
+          "reference": "Duvvada Jagannadham (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandom",
+          "reference": "Duvvada Jagannadham producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "extra-ordinary-man-2023",
       "title": "Extra Ordinary Man",
       "releaseYear": 2023,
@@ -203,6 +247,24 @@
         {
           "sourceName": "TV Guide / Prime Video",
           "reference": "Nenu Local cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "om-namo-venkatesaya-2017",
+      "title": "Om Namo Venkatesaya",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya",
+          "reference": "Om Namo Venkatesaya (2017) - Wikipedia"
         }
       ]
     },
@@ -346,11 +408,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 6,
-    "inWikidataNotCanonicalCount": 30,
-    "inCanonicalNotWikidataCount": 11,
+    "matchedAcrossSources": 8,
+    "inWikidataNotCanonicalCount": 28,
+    "inCanonicalNotWikidataCount": 12,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 36
+    "uniqueConnectedCards": 38
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -376,6 +438,12 @@
       "movieId": "dhamaka-2022",
       "title": "Dhamaka",
       "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "duvvada-jagannadham-2017",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
       "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
     },
     {
@@ -579,26 +647,6 @@
       "releaseYear": 2013,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7246521",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "rao-ramesh",
-      "displayName": "Rao Ramesh",
-      "title": "A Aa - Anasuya Ramalingam Vs Anand Vihari",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001650",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "rao-ramesh",
-      "displayName": "Rao Ramesh",
-      "title": "Om Namo Venkatesaya",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

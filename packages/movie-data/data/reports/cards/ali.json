@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 13
+      "movieCount": 19
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -34,6 +34,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Attarintiki_Daredi",
           "reference": "Attarintiki Daredi (2013) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "cameraman-gangatho-rambabu-2012",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu",
+          "reference": "Cameraman Gangatho Rambabu (2012) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Cameraman Gangatho Rambabu cast corroborated via search results"
         }
       ]
     },
@@ -206,6 +228,28 @@
       ]
     },
     {
+      "movieId": "kushi-2023",
+      "title": "Kushi",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kushi_(2023_film)",
+          "reference": "Kushi (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "District / Ragalahari",
+          "reference": "Kushi (2023) cast & Mythri producers corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "oopiri-2016",
       "title": "Oopiri",
       "releaseYear": 2016,
@@ -220,6 +264,41 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Oopiri",
           "reference": "Oopiri (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "paisa-vasool-2017",
+      "title": "Paisa Vasool",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paisa_Vasool_(2017_film)",
+          "reference": "Paisa Vasool (2017 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sardaar-gabbar-singh-2016",
+      "title": "Sardaar Gabbar Singh",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Chiloka",
+          "reference": "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
         }
       ]
     },
@@ -242,6 +321,28 @@
         {
           "sourceName": "TV Guide",
           "reference": "S/O Satyamurthy cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "super-2005",
+      "title": "Super",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)",
+          "reference": "Super (2005 Telugu film) - Wikipedia"
+        },
+        {
+          "sourceName": "ScrapeTable",
+          "reference": "Super (2005) cast corroborated via search results"
         }
       ]
     },
@@ -280,17 +381,45 @@
           "reference": "Thammudu (1999) - Wikipedia"
         }
       ]
+    },
+    {
+      "movieId": "yamadonga-2007",
+      "title": "Yamadonga",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yamadonga",
+          "reference": "Yamadonga (2007) - Wikipedia"
+        },
+        {
+          "sourceName": "Apple TV / Fandango / Moviebuff",
+          "reference": "Yamadonga cast & director corroborated via search results"
+        }
+      ]
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 8,
-    "inWikidataNotCanonicalCount": 102,
-    "inCanonicalNotWikidataCount": 5,
+    "matchedAcrossSources": 12,
+    "inWikidataNotCanonicalCount": 98,
+    "inCanonicalNotWikidataCount": 7,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 29
+    "uniqueConnectedCards": 34
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
+    {
+      "movieId": "cameraman-gangatho-rambabu-2012",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
     {
       "movieId": "iddarammayilatho-2013",
       "title": "Iddarammayilatho",
@@ -306,6 +435,12 @@
     {
       "movieId": "oopiri-2016",
       "title": "Oopiri",
+      "releaseYear": 2016,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "sardaar-gabbar-singh-2016",
+      "title": "Sardaar Gabbar Singh",
       "releaseYear": 2016,
       "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
     },
@@ -796,16 +931,6 @@
     {
       "cardId": "ali",
       "displayName": "Ali",
-      "title": "Super",
-      "releaseYear": 2005,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ali",
-      "displayName": "Ali",
       "title": "Bhagyalakshmi Bumper Draw",
       "releaseYear": 2006,
       "wikidataProperty": "P161",
@@ -950,16 +1075,6 @@
       "releaseYear": 2007,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q7445875",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ali",
-      "displayName": "Ali",
-      "title": "Yamadonga",
-      "releaseYear": 2007,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -1286,16 +1401,6 @@
     {
       "cardId": "ali",
       "displayName": "Ali",
-      "title": "Paisa Vasool",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30611853",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ali",
-      "displayName": "Ali",
       "title": "Liger",
       "releaseYear": 2022,
       "wikidataProperty": "P161",
@@ -1310,16 +1415,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q120970333",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "ali",
-      "displayName": "Ali",
-      "title": "Kushi",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 13,
+        "discoveredCount": 15,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 13,
-    "verifiedMovies": 13,
+    "uniqueCandidates": 15,
+    "verifiedMovies": 15,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -33,6 +33,20 @@
       "mappedMovieId": "arya-2004",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Arya_(2004_film)"
+      ]
+    },
+    {
+      "candidateId": "andarivaadu-2005:sunil:acting_supporting:sunil",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
       ]
     },
     {
@@ -201,6 +215,20 @@
       "mappedMovieId": "game-changer-2025",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Game_Changer_(film)"
+      ]
+    },
+    {
+      "candidateId": "hari-hara-veera-mallu-2025:sunil:acting_supporting:sunil",
+      "title": "Hari Hara Veera Mallu",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hari-hara-veera-mallu-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1"
       ]
     }
   ],

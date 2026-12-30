@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 6
+      "movieCount": 8
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -130,14 +130,54 @@
           "reference": "Mr. Perfect cast & SVC producer corroborated via search results"
         }
       ]
+    },
+    {
+      "movieId": "radhe-shyam-2022",
+      "title": "Radhe Shyam",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Radhe_Shyam",
+          "reference": "Radhe Shyam (2022) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Box Office India",
+          "reference": "Radhe Shyam cast & Telugu score corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "salaar-part-1-ceasefire-2023",
+      "title": "Salaar: Part 1 – Ceasefire",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire",
+          "reference": "Salaar: Part 1 – Ceasefire (2023) - Wikipedia"
+        }
+      ]
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 5,
-    "inWikidataNotCanonicalCount": 23,
+    "matchedAcrossSources": 7,
+    "inWikidataNotCanonicalCount": 21,
     "inCanonicalNotWikidataCount": 1,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 15
+    "uniqueConnectedCards": 19
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -332,30 +372,10 @@
     {
       "cardId": "prabhas",
       "displayName": "Prabhas",
-      "title": "Radhe Shyam",
-      "releaseYear": 2022,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q97119189",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prabhas",
-      "displayName": "Prabhas",
       "title": "Adipurush",
       "releaseYear": 2023,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q105605280",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "prabhas",
-      "displayName": "Prabhas",
-      "title": "Salaar",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q106298596",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 6,
+        "discoveredCount": 8,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 6,
-    "verifiedMovies": 6,
+    "uniqueCandidates": 8,
+    "verifiedMovies": 8,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -89,6 +89,34 @@
       "mappedMovieId": "baahubali-2-the-conclusion-2017",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+      ]
+    },
+    {
+      "candidateId": "radhe-shyam-2022:prabhas:acting_lead:prabhas",
+      "title": "Radhe Shyam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vikramaditya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "radhe-shyam-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Radhe_Shyam"
+      ]
+    },
+    {
+      "candidateId": "salaar-part-1-ceasefire-2023:prabhas:acting_lead:prabhas",
+      "title": "Salaar: Part 1 – Ceasefire",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Deva / Salaar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "salaar-part-1-ceasefire-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire"
       ]
     },
     {

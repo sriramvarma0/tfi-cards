@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 11,
+        "discoveredCount": 14,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 11,
-    "verifiedMovies": 11,
+    "uniqueCandidates": 14,
+    "verifiedMovies": 14,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -93,6 +93,35 @@
       "notes": "Non-acting producer credit."
     },
     {
+      "candidateId": "super-2005:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Super",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Akhil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "super-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+      ]
+    },
+    {
+      "candidateId": "super-2005:nagarjuna:producer_individual:nagarjuna-akkineni",
+      "title": "Super",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer (Annapurna Studios)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "super-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+      ],
+      "notes": "Non-acting producer credit."
+    },
+    {
       "candidateId": "king-2008:nagarjuna:acting_lead:nagarjuna-akkineni",
       "title": "King",
       "alternateTitles": [],
@@ -104,6 +133,20 @@
       "mappedMovieId": "king-2008",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/King_(2008_film)"
+      ]
+    },
+    {
+      "candidateId": "damarukam-2012:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Damarukam",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mallikarjuna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "damarukam-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Damarukam"
       ]
     },
     {
@@ -176,6 +219,20 @@
         "https://en.wikipedia.org/wiki/Soggade_Chinni_Nayana"
       ],
       "notes": "Non-acting producer credit."
+    },
+    {
+      "candidateId": "om-namo-venkatesaya-2017:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Om Namo Venkatesaya",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Hathiram Bhavaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+      ]
     },
     {
       "candidateId": "devadas-2018:nagarjuna:acting_lead:nagarjuna-akkineni",

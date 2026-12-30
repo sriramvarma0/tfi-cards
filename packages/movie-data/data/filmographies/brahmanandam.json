@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 28,
+        "discoveredCount": 42,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 28,
-    "verifiedMovies": 28,
+    "uniqueCandidates": 42,
+    "verifiedMovies": 42,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -92,6 +92,20 @@
       ]
     },
     {
+      "candidateId": "gangotri-2003:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Gangotri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gangotri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gangotri_(film)"
+      ]
+    },
+    {
       "candidateId": "simhadri-2003:brahmanandam:acting_supporting:brahmanandam",
       "title": "Simhadri",
       "alternateTitles": [],
@@ -103,6 +117,20 @@
       "mappedMovieId": "simhadri-2003",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Simhadri_(2003_film)"
+      ]
+    },
+    {
+      "candidateId": "andarivaadu-2005:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
       ]
     },
     {
@@ -120,6 +148,20 @@
       ]
     },
     {
+      "candidateId": "super-2005:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Super",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "super-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+      ]
+    },
+    {
       "candidateId": "vikramarkudu-2006:brahmanandam:acting_supporting:brahmanandam",
       "title": "Vikramarkudu",
       "alternateTitles": [],
@@ -131,6 +173,34 @@
       "mappedMovieId": "vikramarkudu-2006",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Vikramarkudu"
+      ]
+    },
+    {
+      "candidateId": "chirutha-2007:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Chirutha",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chirutha-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Chirutha"
+      ]
+    },
+    {
+      "candidateId": "yamadonga-2007:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Yamadonga",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yamadonga-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Yamadonga"
       ]
     },
     {
@@ -232,6 +302,20 @@
       ]
     },
     {
+      "candidateId": "badrinath-2011:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Badrinath",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+      ]
+    },
+    {
       "candidateId": "dookudu-2011:brahmanandam:acting_supporting:brahmanandam",
       "title": "Dookudu",
       "alternateTitles": [],
@@ -243,6 +327,34 @@
       "mappedMovieId": "dookudu-2011",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Dookudu"
+      ]
+    },
+    {
+      "candidateId": "cameraman-gangatho-rambabu-2012:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Cameraman Gangatho Rambabu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "cameraman-gangatho-rambabu-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+      ]
+    },
+    {
+      "candidateId": "damarukam-2012:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Damarukam",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "damarukam-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Damarukam"
       ]
     },
     {
@@ -288,6 +400,20 @@
       ]
     },
     {
+      "candidateId": "baadshah-2013:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Baadshah",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Padmanabha Simha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baadshah-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
+      ]
+    },
+    {
       "candidateId": "iddarammayilatho-2013:brahmanandam:acting_supporting:brahmanandam",
       "title": "Iddarammayilatho",
       "alternateTitles": [],
@@ -330,6 +456,20 @@
       ]
     },
     {
+      "candidateId": "loafer-2015:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Loafer",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "loafer-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Loafer_(2015_film)"
+      ]
+    },
+    {
       "candidateId": "so-satyamurthy-2015:brahmanandam:acting_supporting:brahmanandam",
       "title": "S/O Satyamurthy",
       "alternateTitles": [],
@@ -355,6 +495,20 @@
       "mappedMovieId": "babu-bangaram-2016",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Babu_Bangaram"
+      ]
+    },
+    {
+      "candidateId": "sardaar-gabbar-singh-2016:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Sardaar Gabbar Singh",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sardaar-gabbar-singh-2016",
+      "sourceRefs": [
+        "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
       ]
     },
     {
@@ -397,6 +551,48 @@
       "mappedMovieId": "khaidi-no-150-2017",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Khaidi_No._150"
+      ]
+    },
+    {
+      "candidateId": "om-namo-venkatesaya-2017:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Om Namo Venkatesaya",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+      ]
+    },
+    {
+      "candidateId": "jathi-ratnalu-2021:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Jathi Ratnalu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Justice Balwanth Chowdhary",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jathi-ratnalu-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jathi_Ratnalu"
+      ]
+    },
+    {
+      "candidateId": "bro-2023:brahmanandam:acting_supporting:brahmanandam",
+      "title": "Bro",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bro-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bro_(2023_film)"
       ]
     },
     {

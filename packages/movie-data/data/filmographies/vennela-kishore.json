@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 19,
+        "discoveredCount": 21,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 19,
-    "verifiedMovies": 19,
+    "uniqueCandidates": 21,
+    "verifiedMovies": 21,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -257,6 +257,34 @@
       "mappedMovieId": "bholaa-shankar-2023",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Bholaa_Shankar"
+      ]
+    },
+    {
+      "candidateId": "bro-2023:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Bro",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bro-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bro_(2023_film)"
+      ]
+    },
+    {
+      "candidateId": "kushi-2023:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Kushi",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kushi-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
       ]
     },
     {

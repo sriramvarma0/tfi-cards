@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 21
+      "movieCount": 24
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -56,6 +56,28 @@
       ]
     },
     {
+      "movieId": "baadshah-2013",
+      "title": "Baadshah",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baadshah_(2013_film)",
+          "reference": "Baadshah (2013 film) - Wikipedia"
+        },
+        {
+          "sourceName": "FilmAffinity / Fandango / NowRunning",
+          "reference": "Baadshah cast corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "bhagavanth-kesari-2023",
       "title": "Bhagavanth Kesari",
       "releaseYear": 2023,
@@ -88,6 +110,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Bheemla_Nayak",
           "reference": "Bheemla Nayak (2022) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bro-2023",
+      "title": "Bro",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bro_(2023_film)",
+          "reference": "Bro (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Bro (2023) cast corroborated via search results"
         }
       ]
     },
@@ -298,6 +342,28 @@
       ]
     },
     {
+      "movieId": "radhe-shyam-2022",
+      "title": "Radhe Shyam",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "music_background_score"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Radhe_Shyam",
+          "reference": "Radhe Shyam (2022) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Box Office India",
+          "reference": "Radhe Shyam cast & Telugu score corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "sarkaru-vaari-paata-2022",
       "title": "Sarkaru Vaari Paata",
       "releaseYear": 2022,
@@ -419,11 +485,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 11,
-    "inWikidataNotCanonicalCount": 58,
-    "inCanonicalNotWikidataCount": 10,
+    "matchedAcrossSources": 13,
+    "inWikidataNotCanonicalCount": 56,
+    "inCanonicalNotWikidataCount": 11,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 37
+    "uniqueConnectedCards": 38
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -467,6 +533,12 @@
       "movieId": "majili-2019",
       "title": "Majili",
       "releaseYear": 2019,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "radhe-shyam-2022",
+      "title": "Radhe Shyam",
+      "releaseYear": 2022,
       "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
     },
     {
@@ -626,16 +698,6 @@
       "releaseYear": 2012,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q17072583",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "s-thaman",
-      "displayName": "S. Thaman",
-      "title": "Baadshah",
-      "releaseYear": 2013,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -1026,16 +1088,6 @@
       "releaseYear": 2019,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738449",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "s-thaman",
-      "displayName": "S. Thaman",
-      "title": "Bro",
-      "releaseYear": 2023,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

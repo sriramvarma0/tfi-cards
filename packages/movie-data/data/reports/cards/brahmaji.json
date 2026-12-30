@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 5
+      "movieCount": 11
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -34,6 +34,64 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo",
           "reference": "Ala Vaikunthapurramuloo (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "attarintiki-daredi-2013",
+      "title": "Attarintiki Daredi",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Attarintiki_Daredi",
+          "reference": "Attarintiki Daredi (2013) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bhagavanth-kesari-2023",
+      "title": "Bhagavanth Kesari",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bhagavanth_Kesari",
+          "reference": "Bhagavanth Kesari (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bharat-ane-nenu-2018",
+      "title": "Bharat Ane Nenu",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu",
+          "reference": "Bharat Ane Nenu (2018) - Wikipedia"
+        },
+        {
+          "sourceName": "Rotten Tomatoes / MovieMeter",
+          "reference": "Bharat Ane Nenu cast corroborated via search results"
         }
       ]
     },
@@ -96,6 +154,64 @@
       ]
     },
     {
+      "movieId": "jersey-2019",
+      "title": "Jersey",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "reference": "Jersey (2019 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "maharshi-2019",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maharshi_(2019_film)",
+          "reference": "Maharshi (2019 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / FilmAffinity",
+          "reference": "Maharshi cast & dual banner producers corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sarileru-neekevvaru-2020",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru",
+          "reference": "Sarileru Neekevvaru (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
       "movieId": "sye-raa-narasimha-reddy-2019",
       "title": "Sye Raa Narasimha Reddy",
       "releaseYear": 2019,
@@ -115,11 +231,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 4,
-    "inWikidataNotCanonicalCount": 27,
+    "matchedAcrossSources": 10,
+    "inWikidataNotCanonicalCount": 21,
     "inCanonicalNotWikidataCount": 1,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 21
+    "uniqueConnectedCards": 35
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -234,16 +350,6 @@
     {
       "cardId": "brahmaji",
       "displayName": "Brahmaji",
-      "title": "Attarintiki Daredi",
-      "releaseYear": 2013,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15286542",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
       "title": "Dikkulu Choodaku Ramayya",
       "releaseYear": 2014,
       "wikidataProperty": "P161",
@@ -284,16 +390,6 @@
     {
       "cardId": "brahmaji",
       "displayName": "Brahmaji",
-      "title": "Bharat Ane Nenu",
-      "releaseYear": 2018,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q38805191",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
       "title": "F2 – Fun and Frustration",
       "releaseYear": 2019,
       "wikidataProperty": "P161",
@@ -304,40 +400,10 @@
     {
       "cardId": "brahmaji",
       "displayName": "Brahmaji",
-      "title": "Jersey",
-      "releaseYear": 2019,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738016",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
-      "title": "Maharshi",
-      "releaseYear": 2019,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56278247",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
       "title": "Jathi Ratnalu",
       "releaseYear": 2020,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q85770972",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
-      "title": "Sarileru Neekevvaru",
-      "releaseYear": 2020,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65052126",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -368,16 +434,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q110625349",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "brahmaji",
-      "displayName": "Brahmaji",
-      "title": "Bhagavanth Kesari",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119625131",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },

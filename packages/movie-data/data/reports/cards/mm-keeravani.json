@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 11
+      "movieCount": 16
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -78,6 +78,28 @@
       ]
     },
     {
+      "movieId": "badrinath-2011",
+      "title": "Badrinath",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)",
+          "reference": "Badrinath (2011 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / Ragalahari",
+          "reference": "Badrinath cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "chatrapathi-2005",
       "title": "Chatrapathi",
       "releaseYear": 2005,
@@ -114,6 +136,28 @@
       ]
     },
     {
+      "movieId": "gangotri-2003",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gangotri_(film)",
+          "reference": "Gangotri (film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Gangotri (2003) cast & music corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "gharana-mogudu-1992",
       "title": "Gharana Mogudu",
       "releaseYear": 1992,
@@ -136,6 +180,28 @@
       ]
     },
     {
+      "movieId": "hari-hara-veera-mallu-2025",
+      "title": "Hari Hara Veera Mallu",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1",
+          "reference": "Hari Hara Veera Mallu: Part 1 (2025) - Wikipedia"
+        },
+        {
+          "sourceName": "Kinoafisha",
+          "reference": "Hari Hara Veera Mallu cast corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "magadheera-2009",
       "title": "Magadheera",
       "releaseYear": 2009,
@@ -150,6 +216,24 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Magadheera",
           "reference": "Magadheera (2009) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "om-namo-venkatesaya-2017",
+      "title": "Om Namo Venkatesaya",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya",
+          "reference": "Om Namo Venkatesaya (2017) - Wikipedia"
         }
       ]
     },
@@ -232,14 +316,36 @@
           "reference": "Vikramarkudu (2006) - Wikipedia"
         }
       ]
+    },
+    {
+      "movieId": "yamadonga-2007",
+      "title": "Yamadonga",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yamadonga",
+          "reference": "Yamadonga (2007) - Wikipedia"
+        },
+        {
+          "sourceName": "Apple TV / Fandango / Moviebuff",
+          "reference": "Yamadonga cast & director corroborated via search results"
+        }
+      ]
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 9,
-    "inWikidataNotCanonicalCount": 107,
+    "matchedAcrossSources": 14,
+    "inWikidataNotCanonicalCount": 102,
     "inCanonicalNotWikidataCount": 2,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 22
+    "uniqueConnectedCards": 28
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -880,16 +986,6 @@
     {
       "cardId": "mm-keeravani",
       "displayName": "M. M. Keeravani",
-      "title": "Gangotri",
-      "releaseYear": 2003,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mm-keeravani",
-      "displayName": "M. M. Keeravani",
       "title": "Maa Alludu Very Good",
       "releaseYear": 2003,
       "wikidataProperty": "P86",
@@ -1070,16 +1166,6 @@
     {
       "cardId": "mm-keeravani",
       "displayName": "M. M. Keeravani",
-      "title": "Yamadonga",
-      "releaseYear": 2007,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mm-keeravani",
-      "displayName": "M. M. Keeravani",
       "title": "Gunde Jhallumandi",
       "releaseYear": 2008,
       "wikidataProperty": "P86",
@@ -1154,16 +1240,6 @@
       "releaseYear": 2010,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q5489917",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mm-keeravani",
-      "displayName": "M. M. Keeravani",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -1270,16 +1346,6 @@
     {
       "cardId": "mm-keeravani",
       "displayName": "M. M. Keeravani",
-      "title": "Om Namo Venkatesaya",
-      "releaseYear": 2017,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mm-keeravani",
-      "displayName": "M. M. Keeravani",
       "title": "Baahubali 2: The Conclusion",
       "releaseYear": 2018,
       "wikidataProperty": "P86",
@@ -1314,16 +1380,6 @@
       "releaseYear": 2019,
       "wikidataProperty": "P86",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q60737550",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "mm-keeravani",
-      "displayName": "M. M. Keeravani",
-      "title": "Hari Hara Veera Mallu",
-      "releaseYear": 2025,
-      "wikidataProperty": "P86",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105886670",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     }

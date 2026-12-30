@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 11
+      "movieCount": 13
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -19,6 +19,28 @@
     }
   ],
   "canonicalMovies": [
+    {
+      "movieId": "a-aa-2016",
+      "title": "A Aa",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/A_Aa",
+          "reference": "A Aa (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "A Aa cast corroborated via search results"
+        }
+      ]
+    },
     {
       "movieId": "attarintiki-daredi-2013",
       "title": "Attarintiki Daredi",
@@ -88,6 +110,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Janatha_Garage",
           "reference": "Janatha Garage (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "kushi-2023",
+      "title": "Kushi",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kushi_(2023_film)",
+          "reference": "Kushi (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "District / Ragalahari",
+          "reference": "Kushi (2023) cast & Mythri producers corroborated via search results"
         }
       ]
     },
@@ -227,8 +271,8 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 9,
-    "inWikidataNotCanonicalCount": 13,
+    "matchedAcrossSources": 11,
+    "inWikidataNotCanonicalCount": 11,
     "inCanonicalNotWikidataCount": 2,
     "fuzzyAlternateMatchesCount": 0,
     "uniqueConnectedCards": 33
@@ -312,16 +356,6 @@
     {
       "cardId": "samantha-ruth-prabhu",
       "displayName": "Samantha Ruth Prabhu",
-      "title": "A Aa - Anasuya Ramalingam Vs Anand Vihari",
-      "releaseYear": 2016,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001650",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "samantha-ruth-prabhu",
-      "displayName": "Samantha Ruth Prabhu",
       "title": "Brahmotsavam",
       "releaseYear": 2016,
       "wikidataProperty": "P161",
@@ -366,16 +400,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q110351136",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "samantha-ruth-prabhu",
-      "displayName": "Samantha Ruth Prabhu",
-      "title": "Kushi",
-      "releaseYear": 2023,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     }

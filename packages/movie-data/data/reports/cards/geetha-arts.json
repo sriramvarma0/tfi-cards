@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 8
+      "movieCount": 12
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -60,6 +60,54 @@
       ]
     },
     {
+      "movieId": "andarivaadu-2005",
+      "title": "Andarivaadu",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andarivaadu",
+          "reference": "Andarivaadu (2005) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Andarivaadu cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "badrinath-2011",
+      "title": "Badrinath",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Badrinath_(2011_film)",
+          "reference": "Badrinath (2011 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / Ragalahari",
+          "reference": "Badrinath cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "bhale-bhale-magadivoy-2015",
       "title": "Bhale Bhale Magadivoy",
       "releaseYear": 2015,
@@ -74,6 +122,28 @@
           "sourceName": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/Bhale_Bhale_Magadivoy",
           "reference": "Bhale Bhale Magadivoy (2015) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "gangotri-2003",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "creditTypes": [
+        "presenter"
+      ],
+      "verificationStatuses": [
+        "partially_verified"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gangotri_(film)",
+          "reference": "Gangotri (film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Gangotri (2003) cast & music corroborated via search results"
         }
       ]
     },
@@ -174,11 +244,33 @@
           "reference": "Sarrainodu (2016) - Wikipedia"
         }
       ]
+    },
+    {
+      "movieId": "thandel-2025",
+      "title": "Thandel",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "presenter"
+      ],
+      "verificationStatuses": [
+        "partially_verified"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thandel",
+          "reference": "Thandel (2025) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari / Filmiforest",
+          "reference": "Thandel cast & presenter credit corroborated via search results"
+        }
+      ]
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 3,
-    "inWikidataNotCanonicalCount": 25,
+    "matchedAcrossSources": 7,
+    "inWikidataNotCanonicalCount": 21,
     "inCanonicalNotWikidataCount": 5,
     "fuzzyAlternateMatchesCount": 0,
     "uniqueConnectedCards": 23
@@ -340,16 +432,6 @@
     {
       "cardId": "geetha-arts",
       "displayName": "Geetha Arts",
-      "title": "Gangotri",
-      "releaseYear": 2003,
-      "wikidataProperty": "P162",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "geetha-arts",
-      "displayName": "Geetha Arts",
       "title": "Johnny",
       "releaseYear": 2003,
       "wikidataProperty": "P162",
@@ -370,30 +452,10 @@
     {
       "cardId": "geetha-arts",
       "displayName": "Geetha Arts",
-      "title": "Andarivaadu",
-      "releaseYear": 2005,
-      "wikidataProperty": "P162",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "geetha-arts",
-      "displayName": "Geetha Arts",
       "title": "Happy",
       "releaseYear": 2006,
       "wikidataProperty": "P272",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q13522749",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "geetha-arts",
-      "displayName": "Geetha Arts",
-      "title": "Badrinadh",
-      "releaseYear": 2011,
-      "wikidataProperty": "P162",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     },
@@ -454,16 +516,6 @@
       "releaseYear": 2025,
       "wikidataProperty": "P162",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q134389880",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "geetha-arts",
-      "displayName": "Geetha Arts",
-      "title": "Thandel",
-      "releaseYear": 2025,
-      "wikidataProperty": "P162",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131583972",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     }

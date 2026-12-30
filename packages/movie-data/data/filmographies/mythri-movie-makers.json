@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 9,
+        "discoveredCount": 10,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 9,
-    "verifiedMovies": 9,
+    "uniqueCandidates": 10,
+    "verifiedMovies": 10,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -271,6 +271,48 @@
       "mappedMovieId": "sarkaru-vaari-paata-2022",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+      ]
+    },
+    {
+      "candidateId": "kushi-2023:mythri-movie-makers:producer_banner:mythri-movie-makers",
+      "title": "Kushi",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kushi-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
+      ]
+    },
+    {
+      "candidateId": "kushi-2023:mythri-movie-makers:producer_individual:naveen-yerneni",
+      "title": "Kushi",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kushi-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
+      ]
+    },
+    {
+      "candidateId": "kushi-2023:mythri-movie-makers:producer_individual:y-ravi-shankar",
+      "title": "Kushi",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kushi-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
       ]
     },
     {

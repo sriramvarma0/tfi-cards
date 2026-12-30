@@ -9,18 +9,61 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 8,
+        "discoveredCount": 12,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 8,
-    "verifiedMovies": 5,
-    "pendingVerification": 3,
+    "uniqueCandidates": 12,
+    "verifiedMovies": 7,
+    "pendingVerification": 5,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
+    {
+      "candidateId": "gangotri-2003:geetha-arts:presenter:allu-aravind",
+      "title": "Gangotri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "presenter",
+      "roleOrContribution": "Presenter (United Producers)",
+      "verificationStatus": "partially_verified",
+      "mappedMovieId": "gangotri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gangotri_(film)"
+      ],
+      "notes": "Presenter credit is explicitly non-qualifying for producer cards."
+    },
+    {
+      "candidateId": "andarivaadu-2005:geetha-arts:producer_banner:geetha-arts",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
+      ]
+    },
+    {
+      "candidateId": "andarivaadu-2005:geetha-arts:producer_individual:allu-aravind",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
+      ]
+    },
     {
       "candidateId": "jalsa-2008:geetha-arts:producer_banner:geetha-arts",
       "title": "Jalsa",
@@ -89,6 +132,34 @@
       "mappedMovieId": "100-percent-love-2011",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "badrinath-2011:geetha-arts:producer_banner:geetha-arts",
+      "title": "Badrinath",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "badrinath-2011:geetha-arts:producer_individual:allu-aravind",
+      "title": "Badrinath",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
       ]
     },
     {
@@ -191,6 +262,21 @@
         "https://en.wikipedia.org/wiki/Most_Eligible_Bachelor"
       ],
       "notes": "Kept partially_verified pending GA2 Pictures / Geetha Arts banner policy decision."
+    },
+    {
+      "candidateId": "thandel-2025:geetha-arts:presenter:allu-aravind",
+      "title": "Thandel",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "presenter",
+      "roleOrContribution": "Presenter (Geetha Arts / Bunny Vasu)",
+      "verificationStatus": "partially_verified",
+      "mappedMovieId": "thandel-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Thandel"
+      ],
+      "notes": "Presenter credit is explicitly non-qualifying for producer cards pending banner policy review."
     }
   ],
   "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."

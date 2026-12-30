@@ -5,13 +5,13 @@
     "totalCards": 52,
     "cardsWithWikidataSnapshot": 51,
     "cardsNotYetFullyReconciled": 52,
-    "canonicalUniqueMovies": 117,
+    "canonicalUniqueMovies": 141,
     "totalWikidataRawCandidates": 2810,
-    "totalMatchedAcrossSources": 413,
-    "totalOnlyInWikidata": 2353,
-    "totalOnlyInCanonical": 131,
+    "totalMatchedAcrossSources": 510,
+    "totalOnlyInWikidata": 2256,
+    "totalOnlyInCanonical": 142,
     "totalFuzzyAlternateCandidates": 0,
-    "totalEligiblePending": 2155,
+    "totalEligiblePending": 2058,
     "totalUncertainEligibility": 198
   },
   "cards": [
@@ -21,10 +21,10 @@
       "category": "hero",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q313243",
-      "canonicalMovieCount": 10,
+      "canonicalMovieCount": 11,
       "wikidataUniqueCandidates": 136,
-      "matchedAcrossSources": 8,
-      "onlyInWikidata": 128,
+      "matchedAcrossSources": 9,
+      "onlyInWikidata": 127,
       "onlyInCanonical": 2,
       "fuzzyAlternateMatches": 0,
       "uniqueConnectedCards": 27
@@ -35,13 +35,13 @@
       "category": "hero",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q3345031",
-      "canonicalMovieCount": 11,
+      "canonicalMovieCount": 14,
       "wikidataUniqueCandidates": 75,
-      "matchedAcrossSources": 7,
-      "onlyInWikidata": 68,
+      "matchedAcrossSources": 10,
+      "onlyInWikidata": 65,
       "onlyInCanonical": 4,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 18
+      "uniqueConnectedCards": 20
     },
     {
       "cardId": "pawan-kalyan",
@@ -49,13 +49,13 @@
       "category": "hero",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q6067643",
-      "canonicalMovieCount": 7,
+      "canonicalMovieCount": 11,
       "wikidataUniqueCandidates": 28,
-      "matchedAcrossSources": 6,
-      "onlyInWikidata": 22,
+      "matchedAcrossSources": 10,
+      "onlyInWikidata": 18,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 18
+      "uniqueConnectedCards": 25
     },
     {
       "cardId": "mahesh-babu",
@@ -69,7 +69,7 @@
       "onlyInWikidata": 19,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 31
+      "uniqueConnectedCards": 32
     },
     {
       "cardId": "prabhas",
@@ -77,13 +77,13 @@
       "category": "hero",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q3136554",
-      "canonicalMovieCount": 6,
+      "canonicalMovieCount": 8,
       "wikidataUniqueCandidates": 28,
-      "matchedAcrossSources": 5,
-      "onlyInWikidata": 23,
+      "matchedAcrossSources": 7,
+      "onlyInWikidata": 21,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 15
+      "uniqueConnectedCards": 19
     },
     {
       "cardId": "allu-arjun",
@@ -91,13 +91,13 @@
       "category": "hero",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q642827",
-      "canonicalMovieCount": 11,
+      "canonicalMovieCount": 14,
       "wikidataUniqueCandidates": 23,
-      "matchedAcrossSources": 9,
-      "onlyInWikidata": 14,
+      "matchedAcrossSources": 12,
+      "onlyInWikidata": 11,
       "onlyInCanonical": 2,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 27
+      "uniqueConnectedCards": 30
     },
     {
       "cardId": "jr-ntr",
@@ -105,10 +105,10 @@
       "category": "hero",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q3498996",
-      "canonicalMovieCount": 9,
+      "canonicalMovieCount": 11,
       "wikidataUniqueCandidates": 35,
-      "matchedAcrossSources": 9,
-      "onlyInWikidata": 26,
+      "matchedAcrossSources": 11,
+      "onlyInWikidata": 24,
       "onlyInCanonical": 0,
       "fuzzyAlternateMatches": 0,
       "uniqueConnectedCards": 26
@@ -119,13 +119,13 @@
       "category": "hero",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q3765047",
-      "canonicalMovieCount": 9,
+      "canonicalMovieCount": 11,
       "wikidataUniqueCandidates": 15,
-      "matchedAcrossSources": 6,
-      "onlyInWikidata": 9,
+      "matchedAcrossSources": 8,
+      "onlyInWikidata": 7,
       "onlyInCanonical": 3,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 22
+      "uniqueConnectedCards": 26
     },
     {
       "cardId": "nandamuri-balakrishna",
@@ -133,13 +133,13 @@
       "category": "hero",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q6963169",
-      "canonicalMovieCount": 7,
+      "canonicalMovieCount": 8,
       "wikidataUniqueCandidates": 96,
-      "matchedAcrossSources": 7,
-      "onlyInWikidata": 89,
+      "matchedAcrossSources": 8,
+      "onlyInWikidata": 88,
       "onlyInCanonical": 0,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 9
+      "uniqueConnectedCards": 12
     },
     {
       "cardId": "venkatesh",
@@ -167,7 +167,7 @@
       "onlyInWikidata": 47,
       "onlyInCanonical": 3,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 19
+      "uniqueConnectedCards": 20
     },
     {
       "cardId": "nani",
@@ -181,7 +181,7 @@
       "onlyInWikidata": 16,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 16
+      "uniqueConnectedCards": 17
     },
     {
       "cardId": "rana-daggubati",
@@ -203,10 +203,10 @@
       "category": "hero",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q6958274",
-      "canonicalMovieCount": 7,
+      "canonicalMovieCount": 8,
       "wikidataUniqueCandidates": 19,
-      "matchedAcrossSources": 5,
-      "onlyInWikidata": 14,
+      "matchedAcrossSources": 6,
+      "onlyInWikidata": 13,
       "onlyInCanonical": 2,
       "fuzzyAlternateMatches": 0,
       "uniqueConnectedCards": 17
@@ -217,10 +217,10 @@
       "category": "heroine",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q3520314",
-      "canonicalMovieCount": 11,
+      "canonicalMovieCount": 13,
       "wikidataUniqueCandidates": 22,
-      "matchedAcrossSources": 9,
-      "onlyInWikidata": 13,
+      "matchedAcrossSources": 11,
+      "onlyInWikidata": 11,
       "onlyInCanonical": 2,
       "fuzzyAlternateMatches": 0,
       "uniqueConnectedCards": 33
@@ -259,13 +259,13 @@
       "category": "heroine",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q330970",
-      "canonicalMovieCount": 7,
+      "canonicalMovieCount": 10,
       "wikidataUniqueCandidates": 28,
-      "matchedAcrossSources": 6,
-      "onlyInWikidata": 22,
+      "matchedAcrossSources": 9,
+      "onlyInWikidata": 19,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 20
+      "uniqueConnectedCards": 22
     },
     {
       "cardId": "kajal-aggarwal",
@@ -273,13 +273,13 @@
       "category": "heroine",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q224962",
-      "canonicalMovieCount": 9,
+      "canonicalMovieCount": 11,
       "wikidataUniqueCandidates": 25,
-      "matchedAcrossSources": 9,
-      "onlyInWikidata": 16,
+      "matchedAcrossSources": 11,
+      "onlyInWikidata": 14,
       "onlyInCanonical": 0,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 23
+      "uniqueConnectedCards": 25
     },
     {
       "cardId": "tamannaah-bhatia",
@@ -287,13 +287,13 @@
       "category": "heroine",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q151798",
-      "canonicalMovieCount": 9,
+      "canonicalMovieCount": 12,
       "wikidataUniqueCandidates": 28,
-      "matchedAcrossSources": 8,
-      "onlyInWikidata": 20,
+      "matchedAcrossSources": 11,
+      "onlyInWikidata": 17,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 28
+      "uniqueConnectedCards": 34
     },
     {
       "cardId": "pooja-hegde",
@@ -301,13 +301,13 @@
       "category": "heroine",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q7228519",
-      "canonicalMovieCount": 6,
+      "canonicalMovieCount": 8,
       "wikidataUniqueCandidates": 10,
-      "matchedAcrossSources": 5,
-      "onlyInWikidata": 5,
+      "matchedAcrossSources": 7,
+      "onlyInWikidata": 3,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 24
+      "uniqueConnectedCards": 26
     },
     {
       "cardId": "sreeleela",
@@ -321,7 +321,7 @@
       "onlyInWikidata": 3,
       "onlyInCanonical": 4,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 19
+      "uniqueConnectedCards": 20
     },
     {
       "cardId": "shruti-haasan",
@@ -329,13 +329,13 @@
       "category": "heroine",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q331155",
-      "canonicalMovieCount": 9,
+      "canonicalMovieCount": 10,
       "wikidataUniqueCandidates": 13,
-      "matchedAcrossSources": 7,
-      "onlyInWikidata": 6,
+      "matchedAcrossSources": 8,
+      "onlyInWikidata": 5,
       "onlyInCanonical": 2,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 26
+      "uniqueConnectedCards": 27
     },
     {
       "cardId": "keerthy-suresh",
@@ -357,13 +357,13 @@
       "category": "character_comedian",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q7293689",
-      "canonicalMovieCount": 17,
+      "canonicalMovieCount": 20,
       "wikidataUniqueCandidates": 36,
-      "matchedAcrossSources": 6,
-      "onlyInWikidata": 30,
-      "onlyInCanonical": 11,
+      "matchedAcrossSources": 8,
+      "onlyInWikidata": 28,
+      "onlyInCanonical": 12,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 36
+      "uniqueConnectedCards": 38
     },
     {
       "cardId": "vennela-kishore",
@@ -371,13 +371,13 @@
       "category": "character_comedian",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q7920143",
-      "canonicalMovieCount": 19,
+      "canonicalMovieCount": 21,
       "wikidataUniqueCandidates": 53,
-      "matchedAcrossSources": 12,
-      "onlyInWikidata": 41,
+      "matchedAcrossSources": 14,
+      "onlyInWikidata": 39,
       "onlyInCanonical": 7,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 39
+      "uniqueConnectedCards": 40
     },
     {
       "cardId": "brahmaji",
@@ -385,13 +385,13 @@
       "category": "character_comedian",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q13551326",
-      "canonicalMovieCount": 5,
+      "canonicalMovieCount": 11,
       "wikidataUniqueCandidates": 31,
-      "matchedAcrossSources": 4,
-      "onlyInWikidata": 27,
+      "matchedAcrossSources": 10,
+      "onlyInWikidata": 21,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 21
+      "uniqueConnectedCards": 35
     },
     {
       "cardId": "sunil",
@@ -399,13 +399,13 @@
       "category": "character_comedian",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q3536811",
-      "canonicalMovieCount": 13,
+      "canonicalMovieCount": 15,
       "wikidataUniqueCandidates": 66,
-      "matchedAcrossSources": 7,
-      "onlyInWikidata": 59,
+      "matchedAcrossSources": 9,
+      "onlyInWikidata": 57,
       "onlyInCanonical": 6,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 34
+      "uniqueConnectedCards": 35
     },
     {
       "cardId": "brahmanandam",
@@ -413,13 +413,13 @@
       "category": "character_comedian",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q3765029",
-      "canonicalMovieCount": 28,
+      "canonicalMovieCount": 42,
       "wikidataUniqueCandidates": 739,
-      "matchedAcrossSources": 25,
-      "onlyInWikidata": 714,
-      "onlyInCanonical": 3,
+      "matchedAcrossSources": 38,
+      "onlyInWikidata": 701,
+      "onlyInCanonical": 4,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 36
+      "uniqueConnectedCards": 39
     },
     {
       "cardId": "subbaraju",
@@ -427,13 +427,13 @@
       "category": "character_comedian",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q16314846",
-      "canonicalMovieCount": 7,
+      "canonicalMovieCount": 9,
       "wikidataUniqueCandidates": 21,
-      "matchedAcrossSources": 4,
-      "onlyInWikidata": 17,
-      "onlyInCanonical": 3,
+      "matchedAcrossSources": 5,
+      "onlyInWikidata": 16,
+      "onlyInCanonical": 4,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 24
+      "uniqueConnectedCards": 26
     },
     {
       "cardId": "ali",
@@ -441,13 +441,13 @@
       "category": "character_comedian",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q4724516",
-      "canonicalMovieCount": 13,
+      "canonicalMovieCount": 19,
       "wikidataUniqueCandidates": 110,
-      "matchedAcrossSources": 8,
-      "onlyInWikidata": 102,
-      "onlyInCanonical": 5,
+      "matchedAcrossSources": 12,
+      "onlyInWikidata": 98,
+      "onlyInCanonical": 7,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 29
+      "uniqueConnectedCards": 34
     },
     {
       "cardId": "rajendra-prasad",
@@ -469,13 +469,13 @@
       "category": "villain",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q6122194",
-      "canonicalMovieCount": 8,
+      "canonicalMovieCount": 11,
       "wikidataUniqueCandidates": 119,
-      "matchedAcrossSources": 7,
-      "onlyInWikidata": 112,
-      "onlyInCanonical": 1,
+      "matchedAcrossSources": 9,
+      "onlyInWikidata": 110,
+      "onlyInCanonical": 2,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 28
+      "uniqueConnectedCards": 33
     },
     {
       "cardId": "samuthirakani",
@@ -497,13 +497,13 @@
       "category": "villain",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q6933443",
-      "canonicalMovieCount": 6,
+      "canonicalMovieCount": 8,
       "wikidataUniqueCandidates": 27,
-      "matchedAcrossSources": 5,
-      "onlyInWikidata": 22,
+      "matchedAcrossSources": 7,
+      "onlyInWikidata": 20,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 22
+      "uniqueConnectedCards": 25
     },
     {
       "cardId": "prakash-raj",
@@ -511,13 +511,13 @@
       "category": "villain",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q1322453",
-      "canonicalMovieCount": 36,
+      "canonicalMovieCount": 42,
       "wikidataUniqueCandidates": 99,
-      "matchedAcrossSources": 30,
-      "onlyInWikidata": 69,
+      "matchedAcrossSources": 36,
+      "onlyInWikidata": 63,
       "onlyInCanonical": 6,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 45
+      "uniqueConnectedCards": 46
     },
     {
       "cardId": "ss-rajamouli",
@@ -525,13 +525,13 @@
       "category": "director",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q3521531",
-      "canonicalMovieCount": 7,
+      "canonicalMovieCount": 8,
       "wikidataUniqueCandidates": 20,
-      "matchedAcrossSources": 6,
-      "onlyInWikidata": 14,
+      "matchedAcrossSources": 7,
+      "onlyInWikidata": 13,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 17
+      "uniqueConnectedCards": 18
     },
     {
       "cardId": "sukumar",
@@ -553,11 +553,11 @@
       "category": "director",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q7844679",
-      "canonicalMovieCount": 7,
+      "canonicalMovieCount": 8,
       "wikidataUniqueCandidates": 13,
       "matchedAcrossSources": 6,
       "onlyInWikidata": 7,
-      "onlyInCanonical": 1,
+      "onlyInCanonical": 2,
       "fuzzyAlternateMatches": 0,
       "uniqueConnectedCards": 23
     },
@@ -567,13 +567,13 @@
       "category": "director",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q7261235",
-      "canonicalMovieCount": 6,
+      "canonicalMovieCount": 12,
       "wikidataUniqueCandidates": 31,
-      "matchedAcrossSources": 5,
-      "onlyInWikidata": 26,
+      "matchedAcrossSources": 11,
+      "onlyInWikidata": 20,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 10
+      "uniqueConnectedCards": 19
     },
     {
       "cardId": "koratala-siva",
@@ -595,13 +595,13 @@
       "category": "director",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q22276830",
-      "canonicalMovieCount": 5,
+      "canonicalMovieCount": 6,
       "wikidataUniqueCandidates": 8,
       "matchedAcrossSources": 5,
       "onlyInWikidata": 3,
-      "onlyInCanonical": 0,
+      "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 16
+      "uniqueConnectedCards": 18
     },
     {
       "cardId": "sri-venkateswara-creations",
@@ -609,13 +609,13 @@
       "category": "producer",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q7586324",
-      "canonicalMovieCount": 13,
+      "canonicalMovieCount": 14,
       "wikidataUniqueCandidates": 38,
-      "matchedAcrossSources": 11,
-      "onlyInWikidata": 27,
+      "matchedAcrossSources": 12,
+      "onlyInWikidata": 26,
       "onlyInCanonical": 2,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 29
+      "uniqueConnectedCards": 30
     },
     {
       "cardId": "sithara-entertainments",
@@ -637,10 +637,10 @@
       "category": "producer",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q5529977",
-      "canonicalMovieCount": 8,
+      "canonicalMovieCount": 12,
       "wikidataUniqueCandidates": 28,
-      "matchedAcrossSources": 3,
-      "onlyInWikidata": 25,
+      "matchedAcrossSources": 7,
+      "onlyInWikidata": 21,
       "onlyInCanonical": 5,
       "fuzzyAlternateMatches": 0,
       "uniqueConnectedCards": 23
@@ -651,13 +651,13 @@
       "category": "producer",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q21190867",
-      "canonicalMovieCount": 9,
+      "canonicalMovieCount": 10,
       "wikidataUniqueCandidates": 11,
-      "matchedAcrossSources": 6,
-      "onlyInWikidata": 5,
+      "matchedAcrossSources": 7,
+      "onlyInWikidata": 4,
       "onlyInCanonical": 3,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 29
+      "uniqueConnectedCards": 30
     },
     {
       "cardId": "vyjayanthi-movies",
@@ -665,13 +665,13 @@
       "category": "producer",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q7943939",
-      "canonicalMovieCount": 9,
+      "canonicalMovieCount": 11,
       "wikidataUniqueCandidates": 24,
       "matchedAcrossSources": 6,
       "onlyInWikidata": 18,
-      "onlyInCanonical": 3,
+      "onlyInCanonical": 5,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 20
+      "uniqueConnectedCards": 25
     },
     {
       "cardId": "mm-keeravani",
@@ -679,13 +679,13 @@
       "category": "music_director",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q3765059",
-      "canonicalMovieCount": 11,
+      "canonicalMovieCount": 16,
       "wikidataUniqueCandidates": 116,
-      "matchedAcrossSources": 9,
-      "onlyInWikidata": 107,
+      "matchedAcrossSources": 14,
+      "onlyInWikidata": 102,
       "onlyInCanonical": 2,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 22
+      "uniqueConnectedCards": 28
     },
     {
       "cardId": "devi-sri-prasad",
@@ -693,10 +693,10 @@
       "category": "music_director",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q3523638",
-      "canonicalMovieCount": 33,
+      "canonicalMovieCount": 38,
       "wikidataUniqueCandidates": 82,
-      "matchedAcrossSources": 30,
-      "onlyInWikidata": 52,
+      "matchedAcrossSources": 35,
+      "onlyInWikidata": 47,
       "onlyInCanonical": 3,
       "fuzzyAlternateMatches": 0,
       "uniqueConnectedCards": 42
@@ -707,13 +707,13 @@
       "category": "music_director",
       "filmographyStatus": "partially_verified",
       "wikidataQid": "Q7387939",
-      "canonicalMovieCount": 21,
+      "canonicalMovieCount": 24,
       "wikidataUniqueCandidates": 69,
-      "matchedAcrossSources": 11,
-      "onlyInWikidata": 58,
-      "onlyInCanonical": 10,
+      "matchedAcrossSources": 13,
+      "onlyInWikidata": 56,
+      "onlyInCanonical": 11,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 37
+      "uniqueConnectedCards": 38
     },
     {
       "cardId": "anirudh-ravichander",
@@ -727,7 +727,7 @@
       "onlyInWikidata": 4,
       "onlyInCanonical": 1,
       "fuzzyAlternateMatches": 0,
-      "uniqueConnectedCards": 10
+      "uniqueConnectedCards": 11
     },
     {
       "cardId": "gopi-sundar",

@@ -8,7 +8,7 @@
   "sources": [
     {
       "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
-      "movieCount": 6
+      "movieCount": 8
     },
     {
       "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
@@ -78,6 +78,28 @@
       ]
     },
     {
+      "movieId": "duvvada-jagannadham-2017",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Duvvada_Jagannadham",
+          "reference": "Duvvada Jagannadham (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandom",
+          "reference": "Duvvada Jagannadham producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "maharshi-2019",
       "title": "Maharshi",
       "releaseYear": 2019,
@@ -122,6 +144,28 @@
       ]
     },
     {
+      "movieId": "radhe-shyam-2022",
+      "title": "Radhe Shyam",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Radhe_Shyam",
+          "reference": "Radhe Shyam (2022) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Box Office India",
+          "reference": "Radhe Shyam cast & Telugu score corroborated via search results"
+        }
+      ]
+    },
+    {
       "movieId": "rangasthalam-2018",
       "title": "Rangasthalam",
       "releaseYear": 2018,
@@ -141,11 +185,11 @@
     }
   ],
   "reconciliation": {
-    "matchedAcrossSources": 5,
-    "inWikidataNotCanonicalCount": 5,
+    "matchedAcrossSources": 7,
+    "inWikidataNotCanonicalCount": 3,
     "inCanonicalNotWikidataCount": 1,
     "fuzzyAlternateMatchesCount": 0,
-    "uniqueConnectedCards": 24
+    "uniqueConnectedCards": 26
   },
   "fuzzyAlternateMatches": [],
   "inCanonicalNotWikidata": [
@@ -170,16 +214,6 @@
     {
       "cardId": "pooja-hegde",
       "displayName": "Pooja Hegde",
-      "title": "Duvvada Jagannadham",
-      "releaseYear": 2017,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pooja-hegde",
-      "displayName": "Pooja Hegde",
       "title": "Saakshyam",
       "releaseYear": 2018,
       "wikidataProperty": "P161",
@@ -194,16 +228,6 @@
       "releaseYear": 2022,
       "wikidataProperty": "P161",
       "wikidataFilmUri": "http://www.wikidata.org/entity/Q105145336",
-      "eligibilityStatus": "pending_corroboration",
-      "note": "Needs corroboration from official credits or second independent source"
-    },
-    {
-      "cardId": "pooja-hegde",
-      "displayName": "Pooja Hegde",
-      "title": "Radhe Shyam",
-      "releaseYear": 2022,
-      "wikidataProperty": "P161",
-      "wikidataFilmUri": "http://www.wikidata.org/entity/Q97119189",
       "eligibilityStatus": "pending_corroboration",
       "note": "Needs corroboration from official credits or second independent source"
     }

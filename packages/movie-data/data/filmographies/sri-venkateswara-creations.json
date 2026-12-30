@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 13,
+        "discoveredCount": 14,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 13,
-    "verifiedMovies": 13,
+    "uniqueCandidates": 14,
+    "verifiedMovies": 14,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -131,6 +131,34 @@
       "mappedMovieId": "yevadu-2014",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Yevadu"
+      ]
+    },
+    {
+      "candidateId": "duvvada-jagannadham-2017:sri-venkateswara-creations:producer_banner:sri-venkateswara-creations",
+      "title": "Duvvada Jagannadham",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "duvvada-jagannadham-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+      ]
+    },
+    {
+      "candidateId": "duvvada-jagannadham-2017:sri-venkateswara-creations:producer_individual:dil-raju",
+      "title": "Duvvada Jagannadham",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "duvvada-jagannadham-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
       ]
     },
     {

@@ -9,13 +9,13 @@
     "sources": [
       {
         "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 8,
+        "discoveredCount": 11,
         "auditedOn": "2026-12-30",
         "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
       }
     ],
-    "uniqueCandidates": 8,
-    "verifiedMovies": 8,
+    "uniqueCandidates": 11,
+    "verifiedMovies": 11,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -36,6 +36,20 @@
       ]
     },
     {
+      "candidateId": "ism-2016:jagapathi-babu:acting_supporting:jagapati-babu",
+      "title": "Ism",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Javed Bhai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ism-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ism_(film)"
+      ]
+    },
+    {
       "candidateId": "nannaku-prematho-2016:jagapathi-babu:acting_supporting:jagapathi-babu",
       "title": "Nannaku Prematho",
       "alternateTitles": [],
@@ -47,6 +61,20 @@
       "mappedMovieId": "nannaku-prematho-2016",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Nannaku_Prematho"
+      ]
+    },
+    {
+      "candidateId": "om-namo-venkatesaya-2017:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Om Namo Venkatesaya",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
       ]
     },
     {
@@ -103,6 +131,20 @@
       "mappedMovieId": "sye-raa-narasimha-reddy-2019",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "salaar-part-1-ceasefire-2023:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Salaar: Part 1 – Ceasefire",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Raja Mannar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "salaar-part-1-ceasefire-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire"
       ]
     },
     {

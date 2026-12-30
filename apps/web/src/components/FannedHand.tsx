@@ -27,7 +27,7 @@ export function OpponentCardFan({ count }: OpponentCardFanProps) {
 
   return (
     <div
-      className="relative mx-auto flex h-[62px] items-end justify-center"
+      className="relative mx-auto flex h-[74px] items-end justify-center sm:h-[82px]"
       style={{ width: `${containerWidth}px` }}
       aria-label={`${count} cards`}
     >
@@ -36,12 +36,12 @@ export function OpponentCardFan({ count }: OpponentCardFanProps) {
         const normalized = mid === 0 ? 0 : offset / mid;
         const angle = normalized * maxAngle;
         const translateX = offset * spreadX;
-        const translateY = Math.abs(normalized) * Math.abs(normalized) * 6;
+        const translateY = Math.abs(normalized) * Math.abs(normalized) * 4;
 
         return (
           <div
             key={i}
-            className="absolute bottom-0 origin-bottom"
+            className="absolute bottom-4 origin-bottom sm:bottom-5"
             style={{
               transform: `translateX(${translateX}px) translateY(${translateY}px) rotate(${angle}deg)`,
               zIndex: i + 1,
@@ -95,28 +95,28 @@ export function PlayerCardFan({
     : null;
 
   return (
-    <div className="flex flex-col items-center">
-      {/* Floating quick action pill when a card is lifted */}
-      <div className="mb-2 flex h-9 items-center justify-center">
+    <div className="relative flex flex-col items-center">
+      {/* Curved fan arena — tight top spacing, sits flush against viewport bottom */}
+      <div
+        className="relative flex w-full justify-center overflow-x-clip overflow-y-visible pt-2 pb-1 sm:pt-5 sm:pb-3"
+        data-testid="player-hand"
+      >
+        {/* Floating action pill appears cleanly above the fan only when a card is lifted */}
         {isMyTurn && peekedCard && (
           <button
             type="button"
             onClick={() => onPlayCardSelect(peekedCard.cardId)}
-            className="animate-fade-in rounded-full bg-[#6E0D19] px-5 py-1.5 text-xs font-extrabold tracking-widest text-[#FFF7D6] uppercase shadow-[0_6px_18px_rgba(74,7,15,0.28)] transition hover:bg-[#8B111E] active:scale-95"
+            className="absolute top-0 left-1/2 z-50 -translate-x-1/2 rounded-full bg-[#6E0D19] px-5 py-1.5 text-xs font-extrabold tracking-widest whitespace-nowrap text-[#FFF7D6] uppercase shadow-[0_6px_18px_rgba(74,7,15,0.28)] transition hover:bg-[#8B111E] active:scale-95"
             data-testid="confirm-selected-card"
           >
             Play {peekedCard.displayName} →
           </button>
         )}
-      </div>
 
-      {/* Curved fan arena — overflows safely for very large hands */}
-      <div
-        className="relative flex w-full justify-center overflow-x-clip overflow-y-visible pt-14 pb-2"
-        data-testid="player-hand"
-      >
         <div
-          className="relative flex h-[176px] items-end justify-center sm:h-[222px]"
+          className={`relative flex h-[170px] items-end justify-center sm:h-[218px] ${
+            isMyTurn && peekedCard ? "mt-7 sm:mt-8" : "mt-0.5 sm:mt-1"
+          }`}
           style={{ width: "100%" }}
         >
           {cards.map((card, i) => {

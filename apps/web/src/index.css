@@ -1,12 +1,23 @@
 @import "tailwindcss";
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
+html,
 body {
-  min-height: 100vh;
+  min-height: 100%;
   margin: 0;
+  background-color: #f6e6a8;
+  background-image: radial-gradient(
+    circle at 50% 28%,
+    #fffdf4 0%,
+    #fff7d4 54%,
+    #f5e2a0 100%
+  );
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
   font-family:
     Inter,
     ui-sans-serif,
@@ -27,5 +38,20 @@ body {
   .player-fan-slot {
     transform: translateX(var(--fan-x-md, 0px)) translateY(var(--fan-y, 0px))
       rotate(var(--fan-rot, 0deg)) scale(var(--fan-scale, 1));
+  }
+}
+
+/* Gently scale down the active table slightly on shorter viewports so no scroll is ever needed */
+@media (max-height: 700px) {
+  .game-table-fit {
+    transform-origin: top center;
+    transform: scale(0.92);
+  }
+}
+
+@media (max-height: 610px) {
+  .game-table-fit {
+    transform-origin: top center;
+    transform: scale(0.84);
   }
 }

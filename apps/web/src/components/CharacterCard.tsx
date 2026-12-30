@@ -22,7 +22,7 @@ const CATEGORY_ACCENTS: Readonly<Record<CardCategory, string>> = {
   music_director: "#E6D7F8",
 };
 
-export type CharacterCardSize = "sm" | "md" | "lg";
+export type CharacterCardSize = "xs" | "sm" | "md" | "table" | "lg";
 
 interface SizeConfig {
   card: string;
@@ -39,6 +39,19 @@ interface SizeConfig {
 }
 
 const SIZE_MAP: Readonly<Record<CharacterCardSize, SizeConfig>> = {
+  xs: {
+    card: "h-[112px] w-[76px] p-[4px] rounded-[9px]",
+    frame: "rounded-[7px] p-[6px]",
+    hBulbs: 5,
+    vBulbs: 6,
+    bulb: "h-[3.5px] w-[3.5px]",
+    nameplate: "text-[9px]",
+    nameWrap: "h-[22px] pt-[2px]",
+    badge: "text-[5.5px] px-1 py-[1px]",
+    insetH: "inset-x-[4px]",
+    insetV: "inset-y-[7px]",
+    initials: "text-sm",
+  },
   sm: {
     card: "h-[164px] w-[112px] p-[6px] rounded-[12px]",
     frame: "rounded-[9px] p-[8px]",
@@ -64,6 +77,19 @@ const SIZE_MAP: Readonly<Record<CharacterCardSize, SizeConfig>> = {
     insetH: "inset-x-[7px]",
     insetV: "inset-y-[12px]",
     initials: "text-2xl",
+  },
+  table: {
+    card: "h-[186px] w-[126px] p-[7px] rounded-[13px] sm:h-[238px] sm:w-[162px] sm:p-[9px] sm:rounded-[15px] lg:h-[268px] lg:w-[184px] lg:p-[10px] lg:rounded-[16px]",
+    frame: "rounded-[10px] p-[9px] sm:rounded-[11px] sm:p-[12px] lg:rounded-[12px] lg:p-[14px]",
+    hBulbs: 7,
+    vBulbs: 8,
+    bulb: "h-[6px] w-[6px] sm:h-[8px] sm:w-[8px] lg:h-[9px] lg:w-[9px]",
+    nameplate: "text-[12px] sm:text-[14px] lg:text-[16px]",
+    nameWrap: "h-[30px] pt-0.5 sm:h-[38px] sm:pt-1 lg:h-[44px]",
+    badge: "text-[7px] px-1.5 py-[1px] sm:text-[8px] sm:px-2 sm:py-[2px] lg:text-[9px] lg:px-2.5",
+    insetH: "inset-x-[6px] sm:inset-x-[7px] lg:inset-x-[8px]",
+    insetV: "inset-y-[11px] sm:inset-y-[13px] lg:inset-y-[15px]",
+    initials: "text-xl sm:text-2xl lg:text-3xl",
   },
   lg: {
     card: "h-[268px] w-[184px] p-[10px] rounded-[16px]",

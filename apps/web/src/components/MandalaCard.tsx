@@ -307,12 +307,12 @@ function RedMandalaFlower() {
 export function MandalaCardBack({
   size = "lg",
 }: {
-  size?: "xs" | "sm" | "pile" | "md" | "lg";
+  size?: "xs" | "sm" | "pile" | "table" | "md" | "lg";
 }) {
   const sizeStyles =
     size === "xs"
       ? {
-          card: "h-[54px] w-[38px] rounded-[5px]",
+          card: "h-[54px] w-[38px] rounded-[5px] shadow-[-2px_0_4px_rgba(74,7,15,0.12),0_4px_8px_rgba(74,7,15,0.20),0_1px_2px_rgba(74,7,15,0.18)]",
           flower: "h-[34px] w-[34px]",
           medallion: "h-[16px] w-[16px]",
           tfi: "text-[7px]",
@@ -320,7 +320,7 @@ export function MandalaCardBack({
         }
       : size === "sm"
       ? {
-          card: "h-[74px] w-[52px] rounded-[7px]",
+          card: "h-[74px] w-[52px] rounded-[7px] shadow-[-2px_1px_6px_rgba(74,7,15,0.12),0_6px_14px_rgba(74,7,15,0.22),0_2px_4px_rgba(74,7,15,0.16)]",
           flower: "h-[46px] w-[46px]",
           medallion: "h-[20px] w-[20px]",
           tfi: "text-[9px]",
@@ -328,22 +328,30 @@ export function MandalaCardBack({
         }
       : size === "pile"
         ? {
-            card: "h-[164px] w-[112px] rounded-[12px]",
+            card: "h-[164px] w-[112px] rounded-[12px] shadow-[0_12px_24px_rgba(74,7,15,0.20),0_4px_8px_rgba(74,7,15,0.14)]",
             flower: "h-[116px] w-[116px]",
             medallion: "h-[52px] w-[52px]",
             tfi: "text-[20px]",
             cards: "text-[15px]",
           }
+      : size === "table"
+        ? {
+            card: "h-[186px] w-[126px] rounded-[13px] shadow-[0_12px_26px_rgba(74,7,15,0.20),0_4px_8px_rgba(74,7,15,0.14)] sm:h-[238px] sm:w-[162px] sm:rounded-[15px] lg:h-[268px] lg:w-[184px] lg:rounded-[16px]",
+            flower: "h-[128px] w-[128px] sm:h-[166px] sm:w-[166px] lg:h-[188px] lg:w-[188px]",
+            medallion: "h-[56px] w-[56px] sm:h-[74px] sm:w-[74px] lg:h-[84px] lg:w-[84px]",
+            tfi: "text-[22px] sm:text-[28px] lg:text-[32px]",
+            cards: "text-[16px] sm:text-[21px] lg:text-[24px]",
+          }
       : size === "md"
         ? {
-            card: "h-[208px] w-[142px] rounded-[13px]",
+            card: "h-[208px] w-[142px] rounded-[13px] shadow-[0_14px_28px_rgba(74,7,15,0.20),0_4px_8px_rgba(74,7,15,0.14)]",
             flower: "h-[146px] w-[146px]",
             medallion: "h-[64px] w-[64px]",
             tfi: "text-[24px]",
             cards: "text-[18px]",
           }
         : {
-            card: "h-[312px] w-[212px] rounded-[15px] sm:h-[360px] sm:w-[246px]",
+            card: "h-[312px] w-[212px] rounded-[15px] sm:h-[360px] sm:w-[246px] shadow-[0_22px_44px_rgba(74,7,15,0.24),0_6px_14px_rgba(74,7,15,0.14),0_1px_0_rgba(255,253,244,0.85)_inset]",
             flower: "h-[222px] w-[222px] sm:h-[258px] sm:w-[258px]",
             medallion: "h-[96px] w-[96px] sm:h-[112px] sm:w-[112px]",
             tfi: "text-[36px] sm:text-[42px]",
@@ -352,7 +360,7 @@ export function MandalaCardBack({
 
   return (
     <div
-      className={`relative flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#FFFBEF] via-[#F9E89E] to-[#F0D472] shadow-[0_22px_52px_rgba(74,7,15,0.28),0_2px_0_rgba(255,253,244,0.85)_inset] ring-1 ring-[#7A0E1B]/12 ${sizeStyles.card}`}
+      className={`relative flex items-center justify-center overflow-hidden bg-gradient-to-br from-[#FFFBEF] via-[#F9E89E] to-[#F0D472] ring-1 ring-[#7A0E1B]/12 ${sizeStyles.card}`}
     >
       {/* Subtle diagonal satin paper sheen */}
       <div

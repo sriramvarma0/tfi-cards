@@ -10,7 +10,6 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { CharacterCard } from "../components/CharacterCard";
 import { OpponentCardFan, PlayerCardFan } from "../components/FannedHand";
 import { MandalaCardBack } from "../components/MandalaCard";
-import { MobileInstallButton } from "../components/MobileInstallButton";
 import { MoviePickerModal } from "../components/MoviePickerModal";
 import { useRoomStore } from "../store/useRoomStore";
 
@@ -77,6 +76,7 @@ export function RoomPage() {
   const [copied, setCopied] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [chainOpen, setChainOpen] = useState(false);
+  const [handView, setHandView] = useState<"fan" | "grid">("fan");
   const [peekedCardId, setPeekedCardId] = useState<string | null>(null);
   const [modalCardId, setModalCardId] = useState<string | null>(null);
 
@@ -197,55 +197,51 @@ export function RoomPage() {
     );
   }
 
+  const isPlaying = Boolean(game && game.phase === "playing");
+
   return (
     <div
-      className="flex min-h-screen flex-col overflow-x-clip text-[#4A070F]"
-      style={{
-        background:
-          "radial-gradient(circle at 50% 28%, #FFFDF4 0%, #FFF7D4 54%, #F5E2A0 100%)",
-      }}
+      className={`flex flex-col overflow-x-clip text-[#4A070F] ${isPlaying ? "h-dvh overflow-hidden" : "min-h-dvh"
+        }`}
     >
-      {/* Compact Sticky Top Header (matches mobile screenshots: wordmark left, menu button right) */}
+      {/* Ultra-slim Sticky Top Header with bold TFI Cards wordmark */}
       <header className="sticky top-0 z-40 border-b border-[#6E0D19]/12 bg-[#FFFBEF]/92 backdrop-blur-sm">
-        <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-2.5 sm:px-6">
+        <div className="mx-auto flex max-w-5xl items-center justify-between px-3 py-1 sm:px-6 sm:py-1.5">
           <Link
             to="/"
-            className="text-2xl font-black italic tracking-tight text-[#6E0D19] uppercase"
+            className="text-2xl leading-none font-black italic tracking-tight text-[#6E0D19] uppercase sm:text-3xl"
             style={{ fontFamily: "'Barlow Condensed', Impact, sans-serif" }}
           >
             TFI Cards
           </Link>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-2">
             <span
-              className="hidden items-center gap-1.5 rounded-full bg-[#6E0D19]/8 px-2.5 py-1 text-[11px] font-bold text-[#5C0A14] sm:inline-flex"
+              className="hidden items-center gap-1.5 rounded-full bg-[#6E0D19]/8 px-2.5 py-0.5 text-[11px] font-bold text-[#5C0A14] sm:inline-flex"
               data-testid="room-connection-status"
             >
               <span
-                className={`h-2 w-2 rounded-full ${
-                  connectionStatus === "connected"
-                    ? "bg-emerald-600"
-                    : connectionStatus === "connecting"
-                      ? "bg-amber-500"
-                      : "bg-rose-600"
-                }`}
+                className={`h-2 w-2 rounded-full ${connectionStatus === "connected"
+                  ? "bg-emerald-600"
+                  : connectionStatus === "connecting"
+                    ? "bg-amber-500"
+                    : "bg-rose-600"
+                  }`}
               />
               <span className="capitalize">{connectionStatus}</span>
               {lastRttMs !== null ? ` · ${lastRttMs}ms` : ""}
             </span>
 
-            <MobileInstallButton />
-
             <button
               type="button"
               onClick={() => setMenuOpen((open) => !open)}
               aria-label="Toggle room menu"
-              className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#6E0D19]/30 bg-[#FFFDF4] text-[#6E0D19] shadow-xs transition hover:bg-[#6E0D19]/8"
+              className="flex h-7 w-7 items-center justify-center rounded-md border border-[#6E0D19]/30 bg-[#FFFDF4] text-[#6E0D19] shadow-xs transition hover:bg-[#6E0D19]/8 sm:h-8 sm:w-8"
               data-testid="room-menu-button"
             >
               <svg
                 viewBox="0 0 24 24"
-                className="h-5 w-5"
+                className="h-4 w-4"
                 fill="none"
                 stroke="currentColor"
                 strokeWidth="2.4"
@@ -315,33 +311,38 @@ export function RoomPage() {
         </AnimatePresence>
       </header>
 
-      <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col px-3.5 pt-2.5 pb-4 sm:px-6 sm:pt-4">
-        {/* Room Code & Round Strip (matches Screenshots 2 & 3 exactly) */}
-        <div className="mb-2.5 flex items-baseline justify-between gap-2 px-0.5">
+      <main
+        className={`mx-auto flex w-full max-w-5xl flex-1 flex-col px-3 pt-1 sm:px-6 sm:pt-3 ${isPlaying
+          ? "min-h-0 overflow-hidden pb-[max(0.5rem,env(safe-area-inset-bottom))]"
+          : "pb-6 sm:pb-8"
+          }`}
+      >
+        {/* Compact Room Code & Round Strip */}
+        <div className="mb-1 flex items-center justify-between gap-2 px-0.5 sm:mb-2.5 sm:items-baseline">
           <button
             type="button"
             onClick={() => void handleCopyCode()}
-            className="flex items-baseline gap-2 text-left"
+            className="flex items-baseline gap-1.5 text-left sm:gap-2"
             title="Tap to copy room code"
           >
-            <span className="text-[11px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase">
+            <span className="text-[9px] font-bold tracking-[0.18em] text-[#7A0E1B] uppercase sm:text-[11px]">
               Room
             </span>
             <span
-              className="text-2xl font-black tracking-wider text-[#6E0D19] sm:text-3xl"
+              className="text-sm font-black tracking-wider text-[#6E0D19] sm:text-3xl"
               style={{ fontFamily: "'Anton', Impact, sans-serif" }}
               data-testid="room-code"
             >
               {validCode}
             </span>
             {copied && (
-              <span className="text-[10px] font-bold text-emerald-700 uppercase">
+              <span className="text-[9px] font-bold text-emerald-700 uppercase sm:text-[10px]">
                 Copied
               </span>
             )}
           </button>
 
-          <span className="text-[11px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase">
+          <span className="text-[9px] font-bold tracking-[0.18em] text-[#7A0E1B] uppercase sm:text-[11px]">
             {game ? `Round ${game.roundNumber}` : "Lobby"}
           </span>
         </div>
@@ -558,12 +559,12 @@ export function RoomPage() {
           </div>
         )}
 
-        {/* STATE 2: ACTIVE GAME TABLE — Matches the 3 mobile screenshots closely */}
+        {/* STATE 2: ACTIVE GAME TABLE — Locked to viewport height (no vertical scroll) */}
         {game && game.phase === "playing" && (
-          <div className="flex flex-1 flex-col justify-between gap-3">
+          <div className="game-table-fit flex min-h-0 flex-1 flex-col justify-between gap-1 sm:gap-2">
             {/* Opponents Row with Fanned Mini Card-Back Stacks */}
             <section
-              className="grid gap-3 pt-1"
+              className="relative z-0 mb-1 grid gap-1.5 sm:mb-2 sm:gap-3 sm:pt-1"
               style={{
                 gridTemplateColumns: `repeat(${Math.max(1, Math.min(opponents.length, 3))}, minmax(0, 1fr))`,
               }}
@@ -573,21 +574,20 @@ export function RoomPage() {
                 const isTheirTurn = game.turnPlayerId === opp.id;
                 return (
                   <div key={opp.id} className="flex flex-col items-center text-center">
-                    <div className="mb-1.5 flex flex-wrap items-baseline justify-center gap-x-1.5 leading-tight">
+                    <div className="mb-0.5 flex flex-wrap items-baseline justify-center gap-x-1 leading-tight sm:mb-1.5 sm:gap-x-1.5">
                       <span
-                        className={`text-sm font-extrabold sm:text-base ${
-                          isTheirTurn ? "text-[#9E1422]" : "text-[#4A070F]"
-                        }`}
+                        className={`text-[11px] font-extrabold sm:text-base ${isTheirTurn ? "text-[#9E1422]" : "text-[#4A070F]"
+                          }`}
                       >
                         {opp.nickname}
                         {isTheirTurn && (
-                          <span className="ml-1 text-[11px] font-bold text-[#9E1422]">
-                            · their turn
+                          <span className="ml-1 text-[10px] font-bold text-[#9E1422] sm:text-[11px]">
+                            · turn
                           </span>
                         )}
                       </span>
-                      <span className="text-[11px] font-semibold text-[#7A0E1B]/80">
-                        {count} {count === 1 ? "card" : "cards"}
+                      <span className="text-[10px] font-semibold text-[#7A0E1B]/80 sm:text-[11px]">
+                        {count}
                       </span>
                     </div>
                     <OpponentCardFan count={count} />
@@ -596,8 +596,43 @@ export function RoomPage() {
               })}
             </section>
 
-            {/* Center Rounded Table Arena (Pile + Face Up, OR 3-card spotlight after opponent play) */}
-            <section className="rounded-2xl border border-[#6E0D19]/18 bg-[#FFFDF4]/52 px-3 py-5 shadow-[inset_0_1px_12px_rgba(74,7,15,0.04)] sm:px-6 sm:py-6">
+            {/* Center Rounded Table Arena (turn banner at top + Pile & Face Up / 3-card spotlight) */}
+            <section className="relative z-10 rounded-2xl border border-[#6E0D19]/18 bg-[#FFFDF4]/82 px-3 py-2.5 shadow-[inset_0_1px_12px_rgba(74,7,15,0.04)] sm:px-6 sm:py-5">
+              {/* Centered Turn Prompt / Movie Callout inside top of table */}
+              <div className="mb-2.5 px-1 text-center sm:mb-4" data-testid="turn-banner">
+                {isMyTurn ? (
+                  <p className="mx-auto max-w-md text-xs leading-snug font-medium text-[#5C0A14] sm:text-sm">
+                    <strong className="font-extrabold text-[#6E0D19]">Your turn.</strong> Pick a
+                    card that shares a film with{" "}
+                    <strong className="font-extrabold text-[#4A070F]">
+                      {activeCard?.displayName}
+                    </strong>
+                    , or draw from the pile.
+                  </p>
+                ) : showThreeCardSpotlight && lastPlayMove && lastFromCard && lastToCard ? (
+                  <div className="space-y-0.5">
+                    <p className="text-[11px] font-medium text-[#5C0A14] sm:text-xs">
+                      <strong className="text-[#4A070F]">{lastPlayMove.playerNickname}</strong>{" "}
+                      linked{" "}
+                      <strong className="text-[#6E0D19]">{lastToCard.displayName}</strong> and{" "}
+                      <strong className="text-[#6E0D19]">{lastFromCard.displayName}</strong> in
+                    </p>
+                    <p
+                      className="text-lg font-black tracking-wide text-[#6E0D19] uppercase sm:text-2xl"
+                      style={{ fontFamily: "'Anton', Impact, sans-serif" }}
+                    >
+                      &ldquo;{lastPlayMove.movieTitle}&rdquo;{" "}
+                      <span className="font-sans text-[11px] font-bold tracking-normal text-[#7A0E1B]">
+                        ({lastPlayMove.movieYear})
+                      </span>
+                    </p>
+                  </div>
+                ) : (
+                  <p className="text-xs font-semibold text-[#7A0E1B] sm:text-sm">
+                    {currentTurnPlayer?.nickname ?? "Opponent"}&apos;s turn...
+                  </p>
+                )}
+              </div>
               {showThreeCardSpotlight && lastFromCard && lastToCard && lastPlayMove ? (
                 <div className="flex items-start justify-center gap-3 sm:gap-7">
                   {/* Compact Pile */}
@@ -640,59 +675,49 @@ export function RoomPage() {
                   </motion.div>
                 </div>
               ) : (
-                <div className="flex items-start justify-center gap-5 sm:gap-12">
-                  {/* Draw Pile + "NO MATCH? DRAW A CARD" button right beneath */}
-                  <div className="flex flex-col items-center gap-2.5">
+                <div className="flex items-start justify-center gap-5 sm:gap-10 lg:gap-12">
+                  {/* Draw Pile — exact same responsive size as Face Up card */}
+                  <div className="flex flex-col items-center gap-1.5 sm:gap-2">
                     <button
                       type="button"
                       onClick={drawCard}
                       disabled={!isMyTurn}
-                      className="group relative transition-transform active:scale-95 disabled:cursor-not-allowed disabled:opacity-80"
+                      className={`group relative rounded-[13px] transition-transform active:scale-95 disabled:cursor-not-allowed disabled:opacity-85 sm:rounded-[15px] lg:rounded-[16px] ${
+                        isMyTurn ? "ring-2 ring-[#8B111E]/70" : ""
+                      }`}
                       data-testid="draw-pile-button"
                       title={isMyTurn ? "Tap to draw 1 card" : "Wait for your turn"}
                     >
-                      <div className="pointer-events-none absolute inset-0 translate-x-1 translate-y-1 rounded-[12px] bg-[#E8CC68] ring-1 ring-[#6E0D19]/15" />
-                      <div className="relative sm:hidden">
-                        <MandalaCardBack size="pile" />
+                      <div className="pointer-events-none absolute inset-0 translate-x-1 translate-y-1 rounded-[13px] bg-[#E8CC68] ring-1 ring-[#6E0D19]/15 sm:rounded-[15px] lg:rounded-[16px]" />
+                      <div className="relative">
+                        <MandalaCardBack size="table" />
                       </div>
-                      <div className="relative hidden sm:block">
-                        <MandalaCardBack size="md" />
-                      </div>
+
+                      {isMyTurn && (
+                        <div className="pointer-events-none absolute inset-x-2 bottom-[6px] z-20 rounded border border-[#6E0D19]/65 bg-transparent px-1 py-[2px] text-center text-[7px] leading-[1.1] font-extrabold tracking-[0.06em] text-[#6E0D19] uppercase sm:inset-x-3 sm:bottom-[8px] sm:py-[3px] sm:text-[8.5px] lg:bottom-[9px]">
+                          No match?
+                          <br />
+                          Draw a card
+                        </div>
+                      )}
                     </button>
 
-                    <span className="text-[11px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase">
+                    <span className="text-[10px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase sm:text-[11px]">
                       Pile · {game.drawPileCount}
                     </span>
-
-                    {isMyTurn && (
-                      <button
-                        type="button"
-                        onClick={drawCard}
-                        className="rounded-md border-[1.5px] border-[#6E0D19]/65 bg-[#FFFDF4]/80 px-3 py-2 text-center text-[10px] leading-tight font-extrabold tracking-[0.14em] text-[#6E0D19] uppercase transition hover:bg-[#6E0D19] hover:text-[#FFF7D6] active:scale-95"
-                      >
-                        No match?
-                        <br />
-                        Draw a card
-                      </button>
-                    )}
                   </div>
 
-                  {/* Active Face-Up Card */}
+                  {/* Active Face-Up Card — exact same responsive size as Draw Pile */}
                   {activeCard && (
                     <motion.div
                       key={activeCard.cardId}
                       initial={{ scale: 0.9, rotate: -4, opacity: 0.7 }}
                       animate={{ scale: 1, rotate: 0, opacity: 1 }}
                       transition={{ type: "spring", stiffness: 280, damping: 22 }}
-                      className="flex flex-col items-center gap-2.5"
+                      className="flex flex-col items-center gap-1.5 sm:gap-2"
                     >
-                      <div className="sm:hidden">
-                        <CharacterCard card={activeCard} size="sm" testId="active-card" />
-                      </div>
-                      <div className="hidden sm:block">
-                        <CharacterCard card={activeCard} size="lg" />
-                      </div>
-                      <span className="text-[11px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase">
+                      <CharacterCard card={activeCard} size="table" testId="active-card" />
+                      <span className="text-[10px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase sm:text-[11px]">
                         Face Up
                       </span>
                     </motion.div>
@@ -701,109 +726,152 @@ export function RoomPage() {
               )}
             </section>
 
-            {/* Centered Turn Prompt / Movie Callout (matches Screenshots 1, 2 & 3!) */}
-            <div className="px-2 text-center" data-testid="turn-banner">
-              {isMyTurn ? (
-                <p className="mx-auto max-w-md text-sm leading-snug font-medium text-[#5C0A14] sm:text-base">
-                  <strong className="font-extrabold text-[#6E0D19]">Your turn.</strong> Pick a card
-                  that shares a film with{" "}
-                  <strong className="font-extrabold text-[#4A070F]">
-                    {activeCard?.displayName}
-                  </strong>
-                  , or draw from the pile.
-                </p>
-              ) : showThreeCardSpotlight && lastPlayMove && lastFromCard && lastToCard ? (
-                <div className="space-y-1">
-                  <p className="text-xs font-medium text-[#5C0A14] sm:text-sm">
-                    <strong className="text-[#4A070F]">{lastPlayMove.playerNickname}</strong>{" "}
-                    linked{" "}
-                    <strong className="text-[#6E0D19]">{lastToCard.displayName}</strong> and{" "}
-                    <strong className="text-[#6E0D19]">{lastFromCard.displayName}</strong> in
-                  </p>
-                  <p
-                    className="text-2xl font-black tracking-wide text-[#6E0D19] uppercase sm:text-3xl"
-                    style={{ fontFamily: "'Anton', Impact, sans-serif" }}
+            {/* Player Hand (Fan OR Inline Grid) with Nameplate + View Toggle in one slim row above */}
+            <section className="relative -mx-3 shrink-0 sm:mx-0">
+              <div className="relative mb-0.5 flex items-center justify-center px-16 sm:px-20">
+                <div className="flex min-w-0 items-baseline justify-center gap-1.5 text-center">
+                  <span
+                    className={`truncate text-xs font-extrabold tracking-wide uppercase sm:text-sm ${isMyTurn ? "text-[#9E1422]" : "text-[#4A070F]"
+                      }`}
                   >
-                    &ldquo;{lastPlayMove.movieTitle}&rdquo;
-                  </p>
-                  <p className="text-[11px] font-bold text-[#7A0E1B]">
-                    {lastPlayMove.movieYear} · Verified match
-                  </p>
+                    {me?.nickname ?? storedNickname} (you)
+                    {isMyTurn && (
+                      <span className="ml-1.5 text-[11px] font-bold lowercase text-[#9E1422] sm:text-xs">
+                        · your turn
+                      </span>
+                    )}
+                  </span>
+                  <span className="shrink-0 text-[11px] font-semibold text-[#7A0E1B]/80 sm:text-xs">
+                    {handCards.length} {handCards.length === 1 ? "card" : "cards"}
+                  </span>
                 </div>
-              ) : (
-                <p className="text-sm font-semibold text-[#7A0E1B]">
-                  {currentTurnPlayer?.nickname ?? "Opponent"}&apos;s turn...
-                </p>
-              )}
-            </div>
 
-            {/* Your Nameplate + Curved Hand Fan */}
-            <section className="-mx-3.5 mt-auto sm:mx-0">
-              <div className="flex items-baseline justify-center gap-2 text-center">
-                <span
-                  className={`text-sm font-extrabold tracking-wide uppercase sm:text-base ${
-                    isMyTurn ? "text-[#9E1422]" : "text-[#4A070F]"
-                  }`}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPeekedCardId(null);
+                    setHandView((v) => (v === "fan" ? "grid" : "fan"));
+                  }}
+                  className="absolute right-4 inline-flex shrink-0 items-center gap-1 rounded-md border border-[#6E0D19]/30 bg-[#FFFDF4]/90 px-2 py-0.5 text-[10px] font-extrabold tracking-wider text-[#6E0D19] uppercase shadow-xs transition hover:bg-[#6E0D19] hover:text-[#FFF7D6] active:scale-95 sm:right-2"
+                  aria-label={handView === "fan" ? "Switch to grid view" : "Switch to fan view"}
+                  title={handView === "fan" ? "Grid view" : "Fan view"}
+                  data-testid="toggle-hand-view"
                 >
-                  {me?.nickname ?? storedNickname} (you)
-                  {isMyTurn && (
-                    <span className="ml-1.5 text-xs font-bold lowercase text-[#9E1422]">
-                      · your turn
-                    </span>
+                  {handView === "fan" ? (
+                    <>
+                      <svg
+                        viewBox="0 0 16 16"
+                        className="h-3 w-3"
+                        fill="currentColor"
+                        aria-hidden="true"
+                      >
+                        <rect x="1.5" y="1.5" width="5.5" height="5.5" rx="1" />
+                        <rect x="9" y="1.5" width="5.5" height="5.5" rx="1" />
+                        <rect x="1.5" y="9" width="5.5" height="5.5" rx="1" />
+                        <rect x="9" y="9" width="5.5" height="5.5" rx="1" />
+                      </svg>
+                      <span>Grid</span>
+                    </>
+                  ) : (
+                    <>
+                      <svg
+                        viewBox="0 0 16 16"
+                        className="h-3 w-3"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.6"
+                        aria-hidden="true"
+                      >
+                        <rect x="5" y="2" width="6" height="10" rx="1" />
+                        <path d="M2 5l2.5-1M14 5l-2.5-1" strokeLinecap="round" />
+                      </svg>
+                      <span>Fan</span>
+                    </>
                   )}
-                </span>
-                <span className="text-xs font-semibold text-[#7A0E1B]/80">
-                  {handCards.length} {handCards.length === 1 ? "card" : "cards"}
-                </span>
+                </button>
               </div>
 
-              <PlayerCardFan
-                cards={handCards}
-                isMyTurn={isMyTurn}
-                peekedCardId={peekedCardId}
-                onPeekCard={(cardId) => setPeekedCardId(cardId)}
-                onPlayCardSelect={(cardId) => {
-                  clearMoveFeedback();
-                  setModalCardId(cardId);
-                }}
-              />
+              {handView === "fan" ? (
+                <PlayerCardFan
+                  cards={handCards}
+                  isMyTurn={isMyTurn}
+                  peekedCardId={peekedCardId}
+                  onPeekCard={(cardId) => setPeekedCardId(cardId)}
+                  onPlayCardSelect={(cardId) => {
+                    clearMoveFeedback();
+                    setModalCardId(cardId);
+                  }}
+                />
+              ) : (
+                <div
+                  className="mx-3 h-[178px] overflow-y-auto rounded-xl border border-[#6E0D19]/15 bg-[#FFFDF4]/55 p-2 shadow-inner sm:mx-0 sm:h-[224px] sm:p-3"
+                  data-testid="hand-grid-view"
+                >
+                  <div className="grid grid-cols-4 place-items-center gap-2 sm:grid-cols-6 sm:gap-2.5 lg:grid-cols-7">
+                    {handCards.map((card) => (
+                      <CharacterCard
+                        key={card.cardId}
+                        card={card}
+                        size="xs"
+                        interactive={isMyTurn}
+                        disabled={!isMyTurn}
+                        onClick={() => {
+                          if (!isMyTurn) return;
+                          clearMoveFeedback();
+                          setModalCardId(card.cardId);
+                        }}
+                        testId={`hand-card-${card.cardId}`}
+                      />
+                    ))}
+                  </div>
+                </div>
+              )}
             </section>
 
-            {/* Optional Cinema Chain drawer toggled from menu */}
+            {/* Optional Cinema Chain bottom-sheet overlay (never stretches page height) */}
             <AnimatePresence>
               {chainOpen && (
-                <motion.section
-                  initial={{ opacity: 0, y: 12 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: 12 }}
-                  className="rounded-2xl border border-[#6E0D19]/18 bg-[#FFFDF4]/90 p-4 shadow-md"
+                <motion.div
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  className="fixed inset-0 z-50 flex items-end justify-center bg-[#2E050A]/45 p-3 backdrop-blur-xs"
+                  onClick={() => setChainOpen(false)}
                 >
-                  <div className="flex items-center justify-between">
-                    <h3 className="text-xs font-extrabold tracking-widest text-[#7A0E1B] uppercase">
-                      Cinema Chain ({game.totalMoves} moves)
-                    </h3>
-                    <button
-                      type="button"
-                      onClick={() => setChainOpen(false)}
-                      className="text-xs font-bold text-[#6E0D19] underline"
-                    >
-                      Hide
-                    </button>
-                  </div>
-                  <ul className="mt-2.5 max-h-48 space-y-1.5 overflow-y-auto text-xs font-medium text-[#5C0A14]">
-                    {game.recentMoves.map((move) => (
-                      <li
-                        key={move.moveNumber}
-                        className="flex items-center gap-2 rounded-lg bg-[#FFF8DC]/75 px-3 py-1.5"
+                  <motion.section
+                    initial={{ opacity: 0, y: 24 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 24 }}
+                    className="w-full max-w-lg rounded-2xl border-2 border-[#6E0D19]/25 bg-[#FFFDF4] p-4 shadow-2xl"
+                    onClick={(event) => event.stopPropagation()}
+                  >
+                    <div className="flex items-center justify-between">
+                      <h3 className="text-xs font-extrabold tracking-widest text-[#7A0E1B] uppercase">
+                        Cinema Chain ({game.totalMoves} moves)
+                      </h3>
+                      <button
+                        type="button"
+                        onClick={() => setChainOpen(false)}
+                        className="text-xs font-bold text-[#6E0D19] underline"
                       >
-                        <span className="font-mono text-[10px] font-bold text-[#9E1422]">
-                          #{move.moveNumber}
-                        </span>
-                        <MoveDescription move={move} />
-                      </li>
-                    ))}
-                  </ul>
-                </motion.section>
+                        Close
+                      </button>
+                    </div>
+                    <ul className="mt-2.5 max-h-56 space-y-1.5 overflow-y-auto text-xs font-medium text-[#5C0A14]">
+                      {game.recentMoves.map((move) => (
+                        <li
+                          key={move.moveNumber}
+                          className="flex items-center gap-2 rounded-lg bg-[#FFF8DC]/75 px-3 py-1.5"
+                        >
+                          <span className="font-mono text-[10px] font-bold text-[#9E1422]">
+                            #{move.moveNumber}
+                          </span>
+                          <MoveDescription move={move} />
+                        </li>
+                      ))}
+                    </ul>
+                  </motion.section>
+                </motion.div>
               )}
             </AnimatePresence>
           </div>

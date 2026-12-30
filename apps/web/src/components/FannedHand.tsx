@@ -1,4 +1,5 @@
 import type { Card } from "@tfi-cards/shared-types";
+import { useEffect, useRef } from "react";
 import { CharacterCard } from "./CharacterCard";
 import { MandalaCardBack } from "./MandalaCard";
 
@@ -59,14 +60,16 @@ interface PlayerCardFanProps {
   cards: readonly Card[];
   isMyTurn: boolean;
   peekedCardId: string | null;
-  onPeekCard: (cardId: string) => void;
+  onPeekCard: (cardId: string | null) => void;
   onPlayCardSelect: (cardId: string) => void;
 }
 
 /**
  * Curved overlapping card fan for the player's own hand.
- * Tap once on mobile to lift and inspect a card cleanly above the fan;
- * tap again (or tap the floating "Play" pill) to name the connecting movie.
+ * - Tap once to lift and peek a card above the fan.
+ * - Tap the same lifted card again to play it (opens movie picker).
+ * - Tap a different card to switch selection.
+ * - Tap anywhere outside the fan to put the lifted card back down.
  */
 export function PlayerCardFan({
   cards,
@@ -75,6 +78,20 @@ export function PlayerCardFan({
   onPeekCard,
   onPlayCardSelect,
 }: PlayerCardFanProps) {
+  const fanRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!peekedCardId) return;
+    const handleOutsidePointerDown = (event: PointerEvent) => {
+      const target = event.target as Element | null;
+      if (!target?.closest("[data-fan-card]")) {
+        onPeekCard(null);
+      }
+    };
+    document.addEventListener("pointerdown", handleOutsidePointerDown);
+    return () => document.removeEventListener("pointerdown", handleOutsidePointerDown);
+  }, [peekedCardId, onPeekCard]);
+
   const count = cards.length;
   if (count === 0) {
     return (
@@ -90,33 +107,16 @@ export function PlayerCardFan({
   const mobileSpread = count <= 3 ? 58 : count <= 6 ? 40 : count <= 9 ? 29 : 23;
   const desktopSpread = count <= 4 ? 86 : count <= 7 ? 62 : 48;
 
-  const peekedCard = peekedCardId
-    ? cards.find((c) => c.cardId === peekedCardId) ?? null
-    : null;
-
   return (
     <div className="relative flex flex-col items-center">
-      {/* Curved fan arena — tight top spacing, sits flush against viewport bottom */}
+      {/* Curved fan arena — no floating button obstructing nameplate; steady zero-shift height */}
       <div
-        className="relative flex w-full justify-center overflow-x-clip overflow-y-visible pt-2 pb-1 sm:pt-5 sm:pb-3"
+        className="relative flex w-full justify-center overflow-x-clip overflow-y-visible pt-4 pb-1 sm:pt-6 sm:pb-3"
         data-testid="player-hand"
       >
-        {/* Floating action pill appears cleanly above the fan only when a card is lifted */}
-        {isMyTurn && peekedCard && (
-          <button
-            type="button"
-            onClick={() => onPlayCardSelect(peekedCard.cardId)}
-            className="absolute top-0 left-1/2 z-50 -translate-x-1/2 rounded-full bg-[#6E0D19] px-5 py-1.5 text-xs font-extrabold tracking-widest whitespace-nowrap text-[#FFF7D6] uppercase shadow-[0_6px_18px_rgba(74,7,15,0.28)] transition hover:bg-[#8B111E] active:scale-95"
-            data-testid="confirm-selected-card"
-          >
-            Play {peekedCard.displayName} →
-          </button>
-        )}
-
         <div
-          className={`relative flex h-[170px] items-end justify-center sm:h-[218px] ${
-            isMyTurn && peekedCard ? "mt-7 sm:mt-8" : "mt-0.5 sm:mt-1"
-          }`}
+          ref={fanRef}
+          className="relative flex h-[170px] items-end justify-center sm:h-[218px]"
           style={{ width: "100%" }}
         >
           {cards.map((card, i) => {
@@ -131,6 +131,7 @@ export function PlayerCardFan({
             return (
               <div
                 key={card.cardId}
+                data-fan-card="true"
                 className="player-fan-slot absolute bottom-0 origin-bottom transition-transform duration-200 ease-out"
                 style={{
                   // Responsive horizontal spread via CSS custom properties

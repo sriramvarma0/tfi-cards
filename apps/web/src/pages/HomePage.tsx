@@ -3,7 +3,7 @@ import { CLASSIC_52_CARDS, MOVIES } from "@tfi-cards/movie-data";
 import { EchoPongSchema, NicknameSchema, type HealthResponse } from "@tfi-cards/shared-types";
 import { motion } from "framer-motion";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { buildWebSocketUrl, createRoom, fetchHealth, fetchRoomInfo, getGameServerUrl } from "../lib/api";
 import { useRoomStore } from "../store/useRoomStore";
 
@@ -148,9 +148,17 @@ export function HomePage() {
         className="rounded-2xl border border-amber-500/20 bg-stone-900/80 p-6 sm:p-8"
       >
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <span className="rounded-full border border-amber-400/30 bg-amber-500/10 px-3 py-1 text-xs font-medium tracking-wide text-amber-300 uppercase">
-            Foundation Milestone
-          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="rounded-full border border-amber-400/30 bg-amber-500/10 px-3 py-1 text-xs font-medium tracking-wide text-amber-300 uppercase">
+              Foundation Milestone
+            </span>
+            <Link
+              to="/"
+              className="rounded-lg border border-stone-700 bg-stone-950/60 px-3 py-1 text-xs font-medium text-stone-200 transition hover:bg-stone-800"
+            >
+              Back to Game
+            </Link>
+          </div>
           <span className="text-xs text-stone-400">
             Classic {CLASSIC_52_CARDS.length} deck · {MOVIES.length} verified movies
           </span>

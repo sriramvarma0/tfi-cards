@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
+    "dev": "wrangler dev --local",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "deploy": "wrangler deploy --env production",
     "deploy:dry-run": "wrangler deploy --dry-run --env production",

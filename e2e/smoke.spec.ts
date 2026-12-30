@@ -1,11 +1,19 @@
 import { expect, test } from "@playwright/test";
 
-test("home screen renders TFI Cards branding, health check, WS test, and room POC", async ({
+test("game homepage navigates to /dev dashboard and verifies health, WS, and room POC", async ({
   page,
 }) => {
   await page.goto("/");
 
   await expect(page.getByRole("heading", { name: "TFI Cards" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Dev Dashboard" })).toBeVisible();
+
+  // Navigate to the verification dashboard at /dev and verify direct refresh works.
+  await page.getByRole("link", { name: "Dev Dashboard" }).click();
+  await expect(page).toHaveURL(/\/dev$/);
+  await page.reload();
+  await expect(page).toHaveURL(/\/dev$/);
+
   await expect(page.getByTestId("health-status")).toContainText("Online", {
     timeout: 10_000,
   });
@@ -16,7 +24,14 @@ test("home screen renders TFI Cards branding, health check, WS test, and room PO
     timeout: 10_000,
   });
 
-  // Verify Durable Object room creation & WebSocket join flow.
+  // Verify Back to Game link returns to / and reload works.
+  await page.getByRole("link", { name: "Back to Game" }).click();
+  await expect(page).toHaveURL(/\/$/);
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "TFI Cards" })).toBeVisible();
+
+  // Verify Durable Object room creation & WebSocket join flow from /dev.
+  await page.getByRole("link", { name: "Dev Dashboard" }).click();
   await page.getByLabel("Temporary Nickname").fill("PrabhasFan");
   await page.getByRole("button", { name: "Create New Room" }).click();
 
@@ -31,7 +46,7 @@ test("home screen renders TFI Cards branding, health check, WS test, and room PO
   await page.getByRole("button", { name: "Ping Room" }).click();
   await expect(page.getByText(/Server pong/)).toBeVisible({ timeout: 5_000 });
 
-  // Leave room returns cleanly to home screen.
+  // Leave room returns cleanly to game homepage.
   await page.getByRole("button", { name: "Leave" }).click();
   await expect(page).toHaveURL(/\/$/);
 });

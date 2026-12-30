@@ -13,6 +13,7 @@
     "npm": ">=10.0.0"
   },
   "scripts": {
+    "dev": "node scripts/dev.mjs",
     "dev:web": "npm run dev --workspace=@tfi-cards/web",
     "dev:server": "npm run dev --workspace=@tfi-cards/game-server",
     "build": "npm run build --workspace=@tfi-cards/web",

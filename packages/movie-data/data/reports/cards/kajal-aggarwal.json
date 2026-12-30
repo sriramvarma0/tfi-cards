@@ -1,0 +1,369 @@
+{
+  "cardId": "kajal-aggarwal",
+  "displayName": "Kajal Aggarwal",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q224962",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 9
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q224962",
+      "fetchedAt": "2026-12-30T11:51:31.062Z",
+      "rawCandidateCount": 25,
+      "deduplicatedCandidateCount": 25
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "arya-2-2009",
+      "title": "Arya 2",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arya_2",
+          "reference": "Arya 2 (2009) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Arya 2 cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "bhagavanth-kesari-2023",
+      "title": "Bhagavanth Kesari",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bhagavanth_Kesari",
+          "reference": "Bhagavanth Kesari (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "businessman-2012",
+      "title": "Businessman",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Businessman_(2012_film)",
+          "reference": "Businessman (2012 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "khaidi-no-150-2017",
+      "title": "Khaidi No. 150",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Khaidi_No._150",
+          "reference": "Khaidi No. 150 (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / FridayGrid / Ragalahari",
+          "reference": "Khaidi No. 150 cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "magadheera-2009",
+      "title": "Magadheera",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Magadheera",
+          "reference": "Magadheera (2009) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "mr-perfect-2011",
+      "title": "Mr. Perfect",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mr._Perfect_(film)",
+          "reference": "Mr. Perfect (film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Mr. Perfect cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "nene-raju-nene-mantri-2017",
+      "title": "Nene Raju Nene Mantri",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nene_Raju_Nene_Mantri",
+          "reference": "Nene Raju Nene Mantri (2017) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "temper-2015",
+      "title": "Temper",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Temper_(film)",
+          "reference": "Temper (film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "yevadu-2014",
+      "title": "Yevadu",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "acting_cameo"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yevadu",
+          "reference": "Yevadu (2014) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 9,
+    "inWikidataNotCanonicalCount": 16,
+    "inCanonicalNotWikidataCount": 0,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 23
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Sita",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q63091683",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Chandamama",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5070927",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Lakshmi Kalyanam",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16316742",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Aatadista",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4662757",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Pourudu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7235731",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Ganesh",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5520836",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Darling",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5223903",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Om Shanti",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15691395",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Sarocharu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7424425",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Baadshah",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Naayak",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q2808683",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Govindudu Andarivadele",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16248680",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Brahmotsavam",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20058717",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Sardar Gabbar Singh",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Awe",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48673880",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "title": "Kavacham",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60737847",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

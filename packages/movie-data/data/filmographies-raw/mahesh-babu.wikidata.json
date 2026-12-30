@@ -1,0 +1,269 @@
+{
+  "cardId": "mahesh-babu",
+  "displayName": "Mahesh Babu",
+  "wikidataQid": "Q2087610",
+  "queriedQids": [
+    "Q2087610"
+  ],
+  "fetchedAt": "2026-12-30T11:51:05.349Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 32,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q22315110",
+      "title": "Q22315110",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q109701344",
+      "title": "Guntur Kaaram",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q133231406",
+      "title": "Varanasi",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q38805070",
+      "title": "Gudachari 117",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7285474",
+      "title": "Rajakumarudu",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7913060",
+      "title": "Vamsi",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q11016436",
+      "title": "Yuvaraju",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764560",
+      "title": "Murari",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4934706",
+      "title": "Bobby",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7678429",
+      "title": "Takkari Donga",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7034519",
+      "title": "Nijam",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3524809",
+      "title": "Okkadu",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764531",
+      "title": "Arjun",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6956598",
+      "title": "Naani",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3568217",
+      "title": "Athadu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3630260",
+      "title": "Pokiri",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764725",
+      "title": "Sainikudu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4813649",
+      "title": "Athidhi",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1010104",
+      "title": "Khaleja",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3766013",
+      "title": "Dookudu",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5001753",
+      "title": "Businessman",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12080483",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7635909",
+      "title": "1: Nenokkadine",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16057846",
+      "title": "Aagadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18395078",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20058717",
+      "title": "Brahmotsavam",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26720700",
+      "title": "Spyder",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q38805191",
+      "title": "Bharat Ane Nenu",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56278247",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65052126",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96371440",
+      "title": "Acharya",
+      "releaseYear": 2022,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96419311",
+      "title": "Sarkaru Vaari Paata",
+      "releaseYear": 2022,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q2087610",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

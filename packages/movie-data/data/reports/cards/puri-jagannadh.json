@@ -1,0 +1,420 @@
+{
+  "cardId": "puri-jagannadh",
+  "displayName": "Puri Jagannadh",
+  "category": "director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7261235",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 6
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q7261235",
+      "fetchedAt": "2026-12-30T11:52:12.405Z",
+      "rawCandidateCount": 31,
+      "deduplicatedCandidateCount": 31
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "businessman-2012",
+      "title": "Businessman",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Businessman_(2012_film)",
+          "reference": "Businessman (2012 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "godfather-2022",
+      "title": "Godfather",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_cameo"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Godfather_(2022_film)",
+          "reference": "Godfather (2022 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "iddarammayilatho-2013",
+      "title": "Iddarammayilatho",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Iddarammayilatho",
+          "reference": "Iddarammayilatho (2013) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "idiot-2002",
+      "title": "Idiot",
+      "releaseYear": 2002,
+      "creditTypes": [
+        "producer_individual",
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Idiot_(2002_film)",
+          "reference": "Idiot (2002 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Apple TV / RMDb",
+          "reference": "Idiot (2002) cast corroborated via search results"
+        },
+        {
+          "sourceName": "Moviebuff",
+          "reference": "Idiot (2002) — Puri Jagannadh credited as director, writer & producer (Vaishno Academy)"
+        }
+      ]
+    },
+    {
+      "movieId": "pokiri-2006",
+      "title": "Pokiri",
+      "releaseYear": 2006,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pokiri",
+          "reference": "Pokiri (2006) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "temper-2015",
+      "title": "Temper",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Temper_(film)",
+          "reference": "Temper (film) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 5,
+    "inWikidataNotCanonicalCount": 26,
+    "inCanonicalNotWikidataCount": 1,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 10
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "godfather-2022",
+      "title": "Godfather",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Q22315110",
+      "releaseYear": null,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q22315110",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing English/Telugu title label in Wikidata"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Bachi",
+      "releaseYear": 2000,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16246896",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Badri",
+      "releaseYear": 2000,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841123",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Itlu Sravani Subramanyam",
+      "releaseYear": 2001,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6094784",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Amma Nanna O Tamila Ammayi",
+      "releaseYear": 2003,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4747092",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Shivamani",
+      "releaseYear": 2003,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7499323",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "143 (and I miss you)",
+      "releaseYear": 2004,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q14948446",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Andhrawala",
+      "releaseYear": 2004,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4754413",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Super",
+      "releaseYear": 2005,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Chirutha",
+      "releaseYear": 2007,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Desamuduru",
+      "releaseYear": 2007,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764544",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Bujjigadu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4986749",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Neninthe",
+      "releaseYear": 2008,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15705908",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Ek Niranjan",
+      "releaseYear": 2009,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5350225",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Golimaar",
+      "releaseYear": 2010,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1007629",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Nenu Naa Rakshasi",
+      "releaseYear": 2011,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6991673",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Devudu Chesina Manushulu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5267971",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Heart Attack",
+      "releaseYear": 2014,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15694687",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Jyothi Lakshmi",
+      "releaseYear": 2015,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19892266",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Loafer",
+      "releaseYear": 2015,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21427700",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Ism",
+      "releaseYear": 2016,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25344358",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Paisa Vasool",
+      "releaseYear": 2017,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30611853",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Mehbooba",
+      "releaseYear": 2018,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q61989953",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "ISmart Shankar",
+      "releaseYear": 2019,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q64768638",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "title": "Liger",
+      "releaseYear": 2022,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q104904706",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

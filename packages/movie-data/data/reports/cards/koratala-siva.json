@@ -1,0 +1,161 @@
+{
+  "cardId": "koratala-siva",
+  "displayName": "Koratala Siva",
+  "category": "director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q16222470",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 6
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q16222470",
+      "fetchedAt": "2026-12-30T11:52:13.819Z",
+      "rawCandidateCount": 7,
+      "deduplicatedCandidateCount": 7
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "acharya-2022",
+      "title": "Acharya",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Acharya_(2022_film)",
+          "reference": "Acharya (2022 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari / Plex / Filmibeat",
+          "reference": "Acharya cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "bharat-ane-nenu-2018",
+      "title": "Bharat Ane Nenu",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu",
+          "reference": "Bharat Ane Nenu (2018) - Wikipedia"
+        },
+        {
+          "sourceName": "Rotten Tomatoes / MovieMeter",
+          "reference": "Bharat Ane Nenu cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "devara-part-1-2024",
+      "title": "Devara: Part 1",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Devara:_Part_1",
+          "reference": "Devara: Part 1 (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "janatha-garage-2016",
+      "title": "Janatha Garage",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Janatha_Garage",
+          "reference": "Janatha Garage (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "mirchi-2013",
+      "title": "Mirchi",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mirchi_(2013_film)",
+          "reference": "Mirchi (2013 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "srimanthudu-2015",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Srimanthudu",
+          "reference": "Srimanthudu (2015) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 6,
+    "inWikidataNotCanonicalCount": 1,
+    "inCanonicalNotWikidataCount": 0,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 20
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "koratala-siva",
+      "displayName": "Koratala Siva",
+      "title": "Devara: Part 2",
+      "releaseYear": null,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q133880410",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

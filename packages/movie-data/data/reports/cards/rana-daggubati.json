@@ -1,0 +1,292 @@
+{
+  "cardId": "rana-daggubati",
+  "displayName": "Rana Daggubati",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3418709",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 7
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q3418709",
+      "fetchedAt": "2026-12-30T11:51:20.089Z",
+      "rawCandidateCount": 16,
+      "deduplicatedCandidateCount": 16
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "baahubali-2-the-conclusion-2017",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion",
+          "reference": "Baahubali 2: The Conclusion - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "baahubali-the-beginning-2015",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning",
+          "reference": "Baahubali: The Beginning - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bheemla-nayak-2022",
+      "title": "Bheemla Nayak",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bheemla_Nayak",
+          "reference": "Bheemla Nayak (2022) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "ghazi-2017",
+      "title": "Ghazi",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ghazi_(film)",
+          "reference": "Ghazi / The Ghazi Attack (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / elCinema",
+          "reference": "Ghazi cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "krishnam-vande-jagadgurum-2012",
+      "title": "Krishnam Vande Jagadgurum",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Krishnam_Vande_Jagadgurum",
+          "reference": "Krishnam Vande Jagadgurum (2012) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "leader-2010",
+      "title": "Leader",
+      "releaseYear": 2010,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Leader_(2010_film)",
+          "reference": "Leader (2010 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari / TV Guide",
+          "reference": "Leader (2010) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "nene-raju-nene-mantri-2017",
+      "title": "Nene Raju Nene Mantri",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nene_Raju_Nene_Mantri",
+          "reference": "Nene Raju Nene Mantri (2017) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 5,
+    "inWikidataNotCanonicalCount": 11,
+    "inCanonicalNotWikidataCount": 2,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 14
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "bheemla-nayak-2022",
+      "title": "Bheemla Nayak",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "ghazi-2017",
+      "title": "Ghazi",
+      "releaseYear": 2017,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "Solo Brathuke So Better",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96405976",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "Nenu Naa Rakshasi",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6991673",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "Naa Ishtam",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6956491",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001674",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "Kaadan",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56452532",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "N.T.R: Kathanayukudu",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55641180",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "Love Story",
+      "releaseYear": 2021,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85216610",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "Virata Parvam",
+      "releaseYear": 2022,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q104199212",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "title": "Mirai (2025 film)",
+      "releaseYear": 2025,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q132794955",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

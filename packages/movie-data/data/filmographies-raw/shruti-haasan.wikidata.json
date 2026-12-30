@@ -1,0 +1,117 @@
+{
+  "cardId": "shruti-haasan",
+  "displayName": "Shruti Haasan",
+  "wikidataQid": "Q331155",
+  "queriedQids": [
+    "Q331155"
+  ],
+  "fetchedAt": "2026-12-30T11:51:37.906Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 13,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85774973",
+      "title": "Krack",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7080500",
+      "title": "Oh My Friend",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3473876",
+      "title": "Once Upon a Warrior",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5515292",
+      "title": "Gabbar Singh",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4279468",
+      "title": "Balupu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7278904",
+      "title": "Race Gurram",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q8053079",
+      "title": "Yevadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18395078",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27590159",
+      "title": "Katamarayudu",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96413414",
+      "title": "Vakeel Saab",
+      "releaseYear": 2021,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q106298596",
+      "title": "Salaar",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q111169473",
+      "title": "Veera Simha Reddy",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q113364967",
+      "title": "Waltair Veerayya",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q331155",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

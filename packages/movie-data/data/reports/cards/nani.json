@@ -1,0 +1,361 @@
+{
+  "cardId": "nani",
+  "displayName": "Nani",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6963590",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 8
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q6963590",
+      "fetchedAt": "2026-12-30T11:51:18.612Z",
+      "rawCandidateCount": 23,
+      "deduplicatedCandidateCount": 23
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "bhale-bhale-magadivoy-2015",
+      "title": "Bhale Bhale Magadivoy",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bhale_Bhale_Magadivoy",
+          "reference": "Bhale Bhale Magadivoy (2015) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "dasara-2023",
+      "title": "Dasara",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dasara_(2023_film)",
+          "reference": "Dasara (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "FridayGrid / Fandango",
+          "reference": "Dasara cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "devadas-2018",
+      "title": "Devadas",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Fandango",
+          "reference": "Devadas (2018) cast corroborated via search results"
+        },
+        {
+          "sourceName": "Galatta",
+          "reference": "Devadas (2018) producer (C. Ashwini Dutt / Vyjayanthi Movies) & composer Mani Sharma"
+        }
+      ]
+    },
+    {
+      "movieId": "eega-2012",
+      "title": "Eega",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "reference": "Eega (2012) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "gang-leader-2019",
+      "title": "Gang Leader",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gang_Leader_(2019_film)",
+          "reference": "Gang Leader (2019 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Gang Leader cast, Mythri producers & Anirudh corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "jersey-2019",
+      "title": "Jersey",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "reference": "Jersey (2019 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "nenu-local-2017",
+      "title": "Nenu Local",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nenu_Local",
+          "reference": "Nenu Local (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Prime Video",
+          "reference": "Nenu Local cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "ninnu-kori-2017",
+      "title": "Ninnu Kori",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ninnu_Kori",
+          "reference": "Ninnu Kori (2017) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 7,
+    "inWikidataNotCanonicalCount": 16,
+    "inCanonicalNotWikidataCount": 1,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 16
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "gang-leader-2019",
+      "title": "Gang Leader",
+      "releaseYear": 2019,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Ashta Chamma",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4805922",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Ride",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7332474",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Snehituda...",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16254350",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Bheemili Kabaddi Jattu",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4901645",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Ala Modalaindi",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12990754",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Pilla Zamindar",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7194108",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "My heart's gone somewhere",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q260038",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Paisa",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q14623735",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Janda Pai Kapiraju",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6150908",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Yevade Subramanyam",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19776564",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Gentleman",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25218469",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Krishna Gaadi Veera Prema Gaadha",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q22251981",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Majnu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27958476",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "MCA",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39071910",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Shyam Singha Roy",
+      "releaseYear": 2021,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105081950",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "title": "Hi Nanna",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q123169099",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

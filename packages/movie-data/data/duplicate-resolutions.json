@@ -1,0 +1,145 @@
+[
+  {
+    "resolutionId": "distinct-baahubali-duology",
+    "decision": "distinct_same_title",
+    "canonicalMovieId": null,
+    "relatedMovieIds": [
+      "baahubali-the-beginning-2015",
+      "baahubali-2-the-conclusion-2017"
+    ],
+    "alternateTitles": [
+      "Baahubali 1",
+      "Baahubali: The Beginning",
+      "Baahubali 2",
+      "Baahubali: The Conclusion"
+    ],
+    "releaseYear": null,
+    "reason": "Two separate theatrical releases in 2015 and 2017; must remain distinct canonical movie IDs.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+  },
+  {
+    "resolutionId": "distinct-pushpa-duology",
+    "decision": "distinct_same_title",
+    "canonicalMovieId": null,
+    "relatedMovieIds": [
+      "pushpa-the-rise-2021",
+      "pushpa-2-the-rule-2024"
+    ],
+    "alternateTitles": [
+      "Pushpa",
+      "Pushpa Part 1",
+      "Pushpa 2"
+    ],
+    "releaseYear": null,
+    "reason": "Two separate theatrical releases in 2021 and 2024; must remain distinct canonical movie IDs.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+  },
+  {
+    "resolutionId": "distinct-f2-f3",
+    "decision": "distinct_same_title",
+    "canonicalMovieId": null,
+    "relatedMovieIds": [
+      "f2-fun-and-frustration-2019",
+      "f3-fun-and-frustration-2022"
+    ],
+    "alternateTitles": [
+      "F2",
+      "F3"
+    ],
+    "releaseYear": null,
+    "reason": "Standalone sequel released in 2022; keep separate from 2019 film.",
+    "sourceRef": "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration"
+  },
+  {
+    "resolutionId": "review-ga2-geetha-arts-policy",
+    "decision": "needs_review",
+    "canonicalMovieId": null,
+    "relatedMovieIds": [
+      "bhale-bhale-magadivoy-2015",
+      "geetha-govindam-2018"
+    ],
+    "alternateTitles": [
+      "GA2 Pictures",
+      "Geetha Arts"
+    ],
+    "releaseYear": null,
+    "reason": "GA2 Pictures is a sister banner headed by Bunny Vasu (presented by Allu Aravind). Pending final game-rule decision on whether sister-banner/presenter credits count for the Geetha Arts card.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Geetha_Govindam"
+  },
+  {
+    "resolutionId": "review-guntur-kaaram-sithara-policy",
+    "decision": "needs_review",
+    "canonicalMovieId": null,
+    "relatedMovieIds": [
+      "guntur-kaaram-2024"
+    ],
+    "alternateTitles": [
+      "Haarika & Hassine Creations",
+      "Sithara Entertainments"
+    ],
+    "releaseYear": 2024,
+    "reason": "Main banner is Haarika & Hassine Creations (S. Radha Krishna); Suryadevara Naga Vamsi is credited as co/executive producer. Kept partially_verified pending official title-card confirmation.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+  },
+  {
+    "resolutionId": "distinct-thammudu-1999-2025",
+    "decision": "distinct_same_title",
+    "canonicalMovieId": null,
+    "relatedMovieIds": [
+      "thammudu-1999"
+    ],
+    "alternateTitles": [
+      "Thammudu (1999)",
+      "Thammudu (2025)"
+    ],
+    "releaseYear": null,
+    "reason": "1999 Pawan Kalyan sports drama must never be merged with the 2025 Nithiin film of the same title.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Thammudu"
+  },
+  {
+    "resolutionId": "merged-ala-vaikunthapurramuloo-spelling",
+    "decision": "merged",
+    "canonicalMovieId": "ala-vaikunthapurramuloo-2020",
+    "relatedMovieIds": [
+      "ala-vaikunthapurramuloo-2020"
+    ],
+    "alternateTitles": [
+      "Ala Vaikunthapurramloo",
+      "Ala Vaikunthapurramuloo"
+    ],
+    "releaseYear": 2020,
+    "reason": "Verified identical 2020 Allu Arjun / Trivikram Srinivas / S. Thaman film; Wikidata omits the second 'u' in the transliteration.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+  },
+  {
+    "resolutionId": "merged-f3-short-title",
+    "decision": "merged",
+    "canonicalMovieId": "f3-fun-and-frustration-2022",
+    "relatedMovieIds": [
+      "f3-fun-and-frustration-2022"
+    ],
+    "alternateTitles": [
+      "F3",
+      "F3: Fun and Frustration"
+    ],
+    "releaseYear": 2022,
+    "reason": "Verified identical 2022 Venkatesh / Anil Ravipudi / SVC film; Wikidata uses shortened title 'F3'.",
+    "sourceRef": "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration"
+  },
+  {
+    "resolutionId": "merged-shiva-siva-1989",
+    "decision": "merged",
+    "canonicalMovieId": "shiva-1989",
+    "relatedMovieIds": [
+      "shiva-1989"
+    ],
+    "alternateTitles": [
+      "Siva",
+      "Shiva",
+      "శివ"
+    ],
+    "releaseYear": 1989,
+    "reason": "Siva and Shiva refer to the same 1989 Telugu action film (శివ) starring Nagarjuna and directed by Ram Gopal Varma; consolidated under canonical movieId shiva-1989.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Shiva_(1989_film)"
+  }
+]

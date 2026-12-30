@@ -1,0 +1,237 @@
+{
+  "cardId": "tamannaah-bhatia",
+  "displayName": "Tamannaah Bhatia",
+  "wikidataQid": "Q151798",
+  "queriedQids": [
+    "Q151798"
+  ],
+  "fetchedAt": "2026-12-30T11:51:32.803Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 28,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q43302309",
+      "title": "That is Mahalakshmi",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7585776",
+      "title": "Sree",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5652625",
+      "title": "Happy Days",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6352549",
+      "title": "Kalidasu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4751319",
+      "title": "Ananda Thandavam",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6428911",
+      "title": "Konchem Ishtam Konchem Kashtam",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4545957",
+      "title": "100% Love",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
+      "title": "Badrinadh",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764194",
+      "title": "Oosaravelli",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12992021",
+      "title": "Endukante... Premanta!",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765055",
+      "title": "Rachcha",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7302019",
+      "title": "Rebel",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7708955",
+      "title": "Thadaka",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16057846",
+      "title": "Aagadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19899083",
+      "title": "Oopiri",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001674",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001674",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48671498",
+      "title": "Naa Nuvve",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30642757",
+      "title": "Next Enti",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55611328",
+      "title": "F2 – Fun and Frustration",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q36801710",
+      "title": "Sye Raa Narasimha Reddy",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65052126",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105145336",
+      "title": "F3",
+      "releaseYear": 2022,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q125137056",
+      "title": "Odela 2",
+      "releaseYear": 2025,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q151798",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

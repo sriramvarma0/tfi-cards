@@ -1,0 +1,550 @@
+{
+  "cardId": "sri-venkateswara-creations",
+  "displayName": "Sri Venkateswara Creations",
+  "wikidataQid": "Q7586324",
+  "queriedQids": [
+    "Q7586324",
+    "Q5276640"
+  ],
+  "fetchedAt": "2026-12-30T11:52:30.165Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 67,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q2914009",
+      "title": "Dil",
+      "releaseYear": 2003,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q2914009",
+      "title": "Dil",
+      "releaseYear": 2003,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4802580",
+      "title": "Arya",
+      "releaseYear": 2004,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4802580",
+      "title": "Arya",
+      "releaseYear": 2004,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900534",
+      "title": "Bhadra",
+      "releaseYear": 2005,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900534",
+      "title": "Bhadra",
+      "releaseYear": 2005,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3536183",
+      "title": "Bommarillu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3536183",
+      "title": "Bommarillu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6936779",
+      "title": "Munna",
+      "releaseYear": 2007,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6936779",
+      "title": "Munna",
+      "releaseYear": 2007,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6433960",
+      "title": "Kotha Bangaru Lokam",
+      "releaseYear": 2008,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6433960",
+      "title": "Kotha Bangaru Lokam",
+      "releaseYear": 2008,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765021",
+      "title": "Parugu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765021",
+      "title": "Parugu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12998142",
+      "title": "Josh",
+      "releaseYear": 2009,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12998142",
+      "title": "Josh",
+      "releaseYear": 2009,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4968198",
+      "title": "Brindavanam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4968198",
+      "title": "Brindavanam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6772264",
+      "title": "Maro Charitra",
+      "releaseYear": 2010,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6772264",
+      "title": "Maro Charitra",
+      "releaseYear": 2010,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7288649",
+      "title": "Rama Rama Krishna Krishna",
+      "releaseYear": 2010,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7288649",
+      "title": "Rama Rama Krishna Krishna",
+      "releaseYear": 2010,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6929084",
+      "title": "Mr. Perfect",
+      "releaseYear": 2011,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6929084",
+      "title": "Mr. Perfect",
+      "releaseYear": 2011,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7080500",
+      "title": "Oh My Friend",
+      "releaseYear": 2011,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7080500",
+      "title": "Oh My Friend",
+      "releaseYear": 2011,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7852948",
+      "title": "Tuneega Tuneega",
+      "releaseYear": 2012,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7852948",
+      "title": "Tuneega Tuneega",
+      "releaseYear": 2012,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5657915",
+      "title": "Ramayya Vasthavayya",
+      "releaseYear": 2013,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5657915",
+      "title": "Ramayya Vasthavayya",
+      "releaseYear": 2013,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12080483",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12080483",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q8053079",
+      "title": "Yevadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q8053079",
+      "title": "Yevadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095392",
+      "title": "Kerintha",
+      "releaseYear": 2015,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095417",
+      "title": "Subramanyam For Sale",
+      "releaseYear": 2015,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095417",
+      "title": "Subramanyam For Sale",
+      "releaseYear": 2015,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21647070",
+      "title": "Supreme",
+      "releaseYear": 2016,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26963071",
+      "title": "Fidaa",
+      "releaseYear": 2017,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26963071",
+      "title": "Fidaa",
+      "releaseYear": 2017,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39071910",
+      "title": "MCA",
+      "releaseYear": 2017,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27890311",
+      "title": "Nenu Local",
+      "releaseYear": 2017,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28035431",
+      "title": "Shatamanam Bhavati",
+      "releaseYear": 2017,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28035431",
+      "title": "Shatamanam Bhavati",
+      "releaseYear": 2017,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q58411508",
+      "title": "Hello Guru Prema Kosame",
+      "releaseYear": 2018,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56277113",
+      "title": "Srinivasa Kalyanam",
+      "releaseYear": 2018,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56277113",
+      "title": "Srinivasa Kalyanam",
+      "releaseYear": 2018,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55611328",
+      "title": "F2 – Fun and Frustration",
+      "releaseYear": 2019,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55611328",
+      "title": "F2 – Fun and Frustration",
+      "releaseYear": 2019,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56278247",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56278247",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q81405504",
+      "title": "Jaanu",
+      "releaseYear": 2020,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65052126",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q115805016",
+      "title": "Shaadi Mubarak",
+      "releaseYear": 2021,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q115805016",
+      "title": "Shaadi Mubarak",
+      "releaseYear": 2021,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96413414",
+      "title": "Vakeel Saab",
+      "releaseYear": 2021,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96413414",
+      "title": "Vakeel Saab",
+      "releaseYear": 2021,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105145336",
+      "title": "F3",
+      "releaseYear": 2022,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105145336",
+      "title": "F3",
+      "releaseYear": 2022,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q108800325",
+      "title": "Rowdy Boys",
+      "releaseYear": 2022,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q116965297",
+      "title": "Balagam",
+      "releaseYear": 2023,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131548050",
+      "title": "Sankranthiki Vasthunam",
+      "releaseYear": 2025,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131548050",
+      "title": "Sankranthiki Vasthunam",
+      "releaseYear": 2025,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135285259",
+      "title": "Thammudu",
+      "releaseYear": 2025,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7586324",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135285259",
+      "title": "Thammudu",
+      "releaseYear": 2025,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q5276640",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

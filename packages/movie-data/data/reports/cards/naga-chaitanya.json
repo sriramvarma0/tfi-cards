@@ -1,0 +1,322 @@
+{
+  "cardId": "naga-chaitanya",
+  "displayName": "Naga Chaitanya",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6958274",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 7
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q6958274",
+      "fetchedAt": "2026-12-30T11:51:21.733Z",
+      "rawCandidateCount": 19,
+      "deduplicatedCandidateCount": 19
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "100-percent-love-2011",
+      "title": "100% Love",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)",
+          "reference": "100% Love (2011) - Sukumar filmography - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bangarraju-2022",
+      "title": "Bangarraju",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bangarraju",
+          "reference": "Bangarraju (2022) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Bangarraju cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "mahanati-2018",
+      "title": "Mahanati",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mahanati",
+          "reference": "Mahanati (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "majili-2019",
+      "title": "Majili",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Majili",
+          "reference": "Majili (2019) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "manam-2014",
+      "title": "Manam",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manam_(film)",
+          "reference": "Manam (film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "premam-2016",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Premam_(2016_film)",
+          "reference": "Premam (2016 Telugu film) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff / RMDb",
+          "reference": "Premam cameos, producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "venky-mama-2019",
+      "title": "Venky Mama",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Venky_Mama",
+          "reference": "Venky Mama (2019) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 5,
+    "inWikidataNotCanonicalCount": 14,
+    "inCanonicalNotWikidataCount": 2,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 17
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "bangarraju-2022",
+      "title": "Bangarraju",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "manam-2014",
+      "title": "Manam",
+      "releaseYear": 2014,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Josh",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12998142",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Ye Maaya Chesave",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q8050748",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Bejawada",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4881540",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Dhada",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268671",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Thadaka",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7708955",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Autonagar Surya",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4826756",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Oka Laila Kosam",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16252558",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Dohchay",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18395080",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Sahasame Swasaga Sagipo",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20900153",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Rarandoi Veduka Chudham",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q29831847",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Yuddham Sharanam",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39047297",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Savyasachi",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39074090",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Love Story",
+      "releaseYear": 2021,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85216610",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "title": "Thandel",
+      "releaseYear": 2025,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131583972",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

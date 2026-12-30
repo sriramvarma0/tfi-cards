@@ -1,0 +1,53 @@
+cardId,displayName,category,filmographyStatus,totalDistinctMoviesDiscovered,totalVerifiedMovies,pendingVerificationMovies,rejectedEntries,totalConnectionsToOtherCards,distinctConnectingMovies,uniqueConnectedCards,weightedConnectionScore,movies_2015_2026,movies_2010_2014,movies_2000_2009,movies_pre2000,connections_2015_2026,connections_2010_2014,connections_2000_2009,connections_pre2000
+chiranjeevi,Chiranjeevi,hero,partially_verified,10,10,0,0,41,10,27,22,6,0,2,2,28,0,8,5
+nagarjuna,Nagarjuna,hero,partially_verified,11,11,0,0,25,9,18,22,5,1,2,3,18,2,4,1
+pawan-kalyan,Pawan Kalyan,hero,partially_verified,7,7,0,0,31,7,18,15,3,2,1,1,12,9,8,2
+mahesh-babu,Mahesh Babu,hero,partially_verified,14,14,0,0,69,14,31,31,6,5,2,1,41,20,5,3
+prabhas,Prabhas,hero,partially_verified,6,6,0,0,26,6,15,14,3,2,1,0,15,9,2,0
+allu-arjun,Allu Arjun,hero,partially_verified,11,11,0,0,61,11,27,25,5,4,2,0,35,16,10,0
+jr-ntr,Jr. NTR,hero,partially_verified,9,9,0,0,36,9,26,22,6,1,2,0,26,3,7,0
+ram-charan,Ram Charan,hero,partially_verified,9,7,0,0,33,7,22,18,5,1,1,0,23,5,5,0
+nandamuri-balakrishna,Nandamuri Balakrishna,hero,partially_verified,7,7,0,0,13,6,9,17,4,2,0,1,11,2,0,0
+venkatesh,Venkatesh,hero,partially_verified,10,10,0,0,39,10,20,23,6,1,2,1,29,5,4,1
+ravi-teja,Ravi Teja,hero,partially_verified,8,8,0,0,30,8,19,17,4,1,3,0,15,3,12,0
+nani,Nani,hero,partially_verified,8,8,0,0,22,8,16,23,7,1,0,0,19,3,0,0
+rana-daggubati,Rana Daggubati,hero,partially_verified,7,7,0,0,20,6,14,19,5,2,0,0,17,3,0,0
+naga-chaitanya,Naga Chaitanya,hero,partially_verified,7,7,0,0,26,7,17,19,5,2,0,0,20,6,0,0
+samantha-ruth-prabhu,Samantha Ruth Prabhu,heroine,partially_verified,11,11,0,0,57,11,33,28,6,5,0,0,37,20,0,0
+rashmika-mandanna,Rashmika Mandanna,heroine,partially_verified,7,7,0,0,38,7,23,21,7,0,0,0,38,0,0,0
+nayanthara,Nayanthara,heroine,partially_verified,10,10,0,0,27,10,17,22,4,4,2,0,16,7,4,0
+anushka-shetty,Anushka Shetty,heroine,partially_verified,7,7,0,0,34,7,20,17,4,2,1,0,19,10,5,0
+kajal-aggarwal,Kajal Aggarwal,heroine,partially_verified,9,9,0,0,37,9,23,20,4,3,2,0,14,13,10,0
+tamannaah-bhatia,Tamannaah Bhatia,heroine,partially_verified,9,9,0,0,50,9,28,26,8,1,0,0,46,4,0,0
+pooja-hegde,Pooja Hegde,heroine,partially_verified,6,6,0,0,34,6,24,18,6,0,0,0,34,0,0,0
+sreeleela,Sreeleela,heroine,partially_verified,7,7,0,0,28,7,19,21,7,0,0,0,28,0,0,0
+shruti-haasan,Shruti Haasan,heroine,partially_verified,9,9,0,0,41,9,26,24,6,3,0,0,30,11,0,0
+keerthy-suresh,Keerthy Suresh,heroine,partially_verified,8,8,0,0,28,8,22,24,8,0,0,0,28,0,0,0
+rao-ramesh,Rao Ramesh,character_comedian,partially_verified,17,17,0,0,91,17,36,48,14,3,0,0,76,15,0,0
+vennela-kishore,Vennela Kishore,character_comedian,partially_verified,19,19,0,0,100,19,39,57,19,0,0,0,100,0,0,0
+brahmaji,Brahmaji,character_comedian,partially_verified,5,5,0,0,27,5,21,15,5,0,0,0,27,0,0,0
+sunil,Sunil,character_comedian,partially_verified,13,13,0,0,77,13,34,31,8,2,3,0,54,8,15,0
+brahmanandam,Brahmanandam,character_comedian,partially_verified,28,28,0,0,108,28,36,49,6,9,8,5,27,36,34,11
+subbaraju,Subbaraju,character_comedian,partially_verified,7,7,0,0,31,7,24,17,4,2,1,0,20,6,5,0
+ali,Ali,character_comedian,partially_verified,13,13,0,0,63,13,29,27,5,4,3,1,28,18,15,2
+rajendra-prasad,Rajendra Prasad,character_comedian,partially_verified,13,13,0,0,79,13,36,38,12,1,0,0,75,4,0,0
+jagapathi-babu,Jagapathi Babu,villain,partially_verified,8,8,0,0,53,8,28,24,8,0,0,0,53,0,0,0
+samuthirakani,Samuthirakani,villain,partially_verified,8,8,0,0,38,8,27,24,8,0,0,0,38,0,0,0
+mukesh-rishi,Mukesh Rishi,villain,partially_verified,6,6,0,0,31,6,22,8,1,0,5,0,8,0,23,0
+prakash-raj,Prakash Raj,villain,partially_verified,36,36,0,0,159,36,45,78,18,6,10,2,92,25,36,6
+ss-rajamouli,S. S. Rajamouli,director,partially_verified,7,7,0,0,30,7,17,14,3,1,3,0,15,3,12,0
+sukumar,Sukumar,director,partially_verified,9,9,0,0,44,9,23,19,4,2,3,0,26,6,12,0
+trivikram-srinivas,Trivikram Srinivas,director,partially_verified,7,7,0,0,43,7,23,16,4,1,2,0,26,6,11,0
+puri-jagannadh,Puri Jagannadh,director,partially_verified,6,5,0,0,17,5,10,9,1,2,2,0,4,8,5,0
+koratala-siva,Koratala Siva,director,partially_verified,6,6,0,0,27,6,20,17,5,1,0,0,22,5,0,0
+anil-ravipudi,Anil Ravipudi,director,partially_verified,5,5,0,0,29,5,16,15,5,0,0,0,29,0,0,0
+sri-venkateswara-creations,Sri Venkateswara Creations,producer,partially_verified,13,13,0,0,66,13,29,34,9,3,1,0,47,14,5,0
+sithara-entertainments,Sithara Entertainments,producer,partially_verified,9,8,1,0,21,6,18,24,8,0,0,0,21,0,0,0
+geetha-arts,Geetha Arts,producer,partially_verified,8,5,3,0,29,5,23,10,2,1,2,0,12,4,13,0
+mythri-movie-makers,Mythri Movie Makers,producer,partially_verified,9,9,0,0,54,9,29,27,9,0,0,0,54,0,0,0
+vyjayanthi-movies,Vyjayanthi Movies,producer,partially_verified,9,9,0,0,37,9,20,19,5,0,2,2,24,0,7,6
+mm-keeravani,M. M. Keeravani,music_director,partially_verified,11,11,0,0,40,11,22,20,4,1,4,2,19,3,15,3
+devi-sri-prasad,Devi Sri Prasad,music_director,partially_verified,33,33,0,0,163,33,42,75,16,10,7,0,97,40,26,0
+s-thaman,S. Thaman,music_director,partially_verified,21,21,0,0,90,21,37,57,16,4,1,0,72,14,4,0
+anirudh-ravichander,Anirudh Ravichander,music_director,partially_verified,4,4,0,0,11,4,10,12,4,0,0,0,11,0,0,0
+gopi-sundar,Gopi Sundar,music_director,partially_verified,7,7,0,0,22,7,16,21,7,0,0,0,22,0,0,0

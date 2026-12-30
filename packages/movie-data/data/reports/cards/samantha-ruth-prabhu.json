@@ -1,0 +1,384 @@
+{
+  "cardId": "samantha-ruth-prabhu",
+  "displayName": "Samantha Ruth Prabhu",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3520314",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 11
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q3520314",
+      "fetchedAt": "2026-12-30T11:51:23.368Z",
+      "rawCandidateCount": 22,
+      "deduplicatedCandidateCount": 22
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "attarintiki-daredi-2013",
+      "title": "Attarintiki Daredi",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Attarintiki_Daredi",
+          "reference": "Attarintiki Daredi (2013) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "dookudu-2011",
+      "title": "Dookudu",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dookudu",
+          "reference": "Dookudu (2011) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "eega-2012",
+      "title": "Eega",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "reference": "Eega (2012) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "janatha-garage-2016",
+      "title": "Janatha Garage",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Janatha_Garage",
+          "reference": "Janatha Garage (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "mahanati-2018",
+      "title": "Mahanati",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mahanati",
+          "reference": "Mahanati (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "majili-2019",
+      "title": "Majili",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Majili",
+          "reference": "Majili (2019) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "manam-2014",
+      "title": "Manam",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manam_(film)",
+          "reference": "Manam (film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-the-rise-2021",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_special_appearance"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+          "reference": "Pushpa: The Rise (2021) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "rangasthalam-2018",
+      "title": "Rangasthalam",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rangasthalam",
+          "reference": "Rangasthalam (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "seethamma-vakitlo-sirimalle-chettu-2013",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Seethamma_Vakitlo_Sirimalle_Chettu",
+          "reference": "SVSC (2013) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "SVSC cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "so-satyamurthy-2015",
+      "title": "S/O Satyamurthy",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/S/O_Satyamurthy",
+          "reference": "S/O Satyamurthy (2015) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "S/O Satyamurthy cast corroborated via search results"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 9,
+    "inWikidataNotCanonicalCount": 13,
+    "inCanonicalNotWikidataCount": 2,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 33
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "manam-2014",
+      "title": "Manam",
+      "releaseYear": 2014,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "pushpa-the-rise-2021",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "Ye Maaya Chesave",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q8050748",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "My heart's gone somewhere",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q260038",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "Jabardasth",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17058423",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "Ramayya Vasthavayya",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5657915",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "Alludu Seenu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16974667",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "Autonagar Surya",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4826756",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "A Aa - Anasuya Ramalingam Vs Anand Vihari",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001650",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "Brahmotsavam",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20058717",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "U Turn",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56275026",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "O Baby! Yentha Sakkagunnave",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738056",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "Jaanu",
+      "releaseYear": 2020,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q81405504",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "Yashoda",
+      "releaseYear": 2022,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q110351136",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "title": "Kushi",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

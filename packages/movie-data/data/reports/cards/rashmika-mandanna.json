@@ -1,0 +1,198 @@
+{
+  "cardId": "rashmika-mandanna",
+  "displayName": "Rashmika Mandanna",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q28088964",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 7
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q28088964",
+      "fetchedAt": "2026-12-30T11:51:26.028Z",
+      "rawCandidateCount": 10,
+      "deduplicatedCandidateCount": 10
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "bheeshma-2020",
+      "title": "Bheeshma",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bheeshma_(film)",
+          "reference": "Bheeshma (2020) - Wikipedia"
+        },
+        {
+          "sourceName": "Metacritic / TV Guide",
+          "reference": "Bheeshma cast & Sithara producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "devadas-2018",
+      "title": "Devadas",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Fandango",
+          "reference": "Devadas (2018) cast corroborated via search results"
+        },
+        {
+          "sourceName": "Galatta",
+          "reference": "Devadas (2018) producer (C. Ashwini Dutt / Vyjayanthi Movies) & composer Mani Sharma"
+        }
+      ]
+    },
+    {
+      "movieId": "geetha-govindam-2018",
+      "title": "Geetha Govindam",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Geetha_Govindam",
+          "reference": "Geetha Govindam (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-2-the-rule-2024",
+      "title": "Pushpa 2: The Rule",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule",
+          "reference": "Pushpa 2: The Rule (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-the-rise-2021",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+          "reference": "Pushpa: The Rise (2021) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarileru-neekevvaru-2020",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru",
+          "reference": "Sarileru Neekevvaru (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sita-ramam-2022",
+      "title": "Sita Ramam",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sita_Ramam",
+          "reference": "Sita Ramam (2022) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 7,
+    "inWikidataNotCanonicalCount": 3,
+    "inCanonicalNotWikidataCount": 0,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 23
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "rashmika-mandanna",
+      "displayName": "Rashmika Mandanna",
+      "title": "Chalo",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q47543252",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rashmika-mandanna",
+      "displayName": "Rashmika Mandanna",
+      "title": "Aadavaallu Meeku Johaarlu",
+      "releaseYear": 2022,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q110588569",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "rashmika-mandanna",
+      "displayName": "Rashmika Mandanna",
+      "title": "The Girlfriend",
+      "releaseYear": 2025,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q136765333",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

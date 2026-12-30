@@ -1,0 +1,394 @@
+{
+  "cardId": "allu-arjun",
+  "displayName": "Allu Arjun",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q642827",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 11
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q642827",
+      "fetchedAt": "2026-12-30T11:51:08.829Z",
+      "rawCandidateCount": 23,
+      "deduplicatedCandidateCount": 23
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "ala-vaikunthapurramuloo-2020",
+      "title": "Ala Vaikunthapurramuloo",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo",
+          "reference": "Ala Vaikunthapurramuloo (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "arya-2-2009",
+      "title": "Arya 2",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arya_2",
+          "reference": "Arya 2 (2009) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Arya 2 cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "arya-2004",
+      "title": "Arya",
+      "releaseYear": 2004,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arya_(2004_film)",
+          "reference": "Arya (2004 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "iddarammayilatho-2013",
+      "title": "Iddarammayilatho",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Iddarammayilatho",
+          "reference": "Iddarammayilatho (2013) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "julayi-2012",
+      "title": "Julayi",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Julayi",
+          "reference": "Julayi (2012) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-2-the-rule-2024",
+      "title": "Pushpa 2: The Rule",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule",
+          "reference": "Pushpa 2: The Rule (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-the-rise-2021",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+          "reference": "Pushpa: The Rise (2021) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "race-gurram-2014",
+      "title": "Race Gurram",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Race_Gurram",
+          "reference": "Race Gurram (2014) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarrainodu-2016",
+      "title": "Sarrainodu",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarrainodu",
+          "reference": "Sarrainodu (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "so-satyamurthy-2015",
+      "title": "S/O Satyamurthy",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/S/O_Satyamurthy",
+          "reference": "S/O Satyamurthy (2015) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "S/O Satyamurthy cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "yevadu-2014",
+      "title": "Yevadu",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "acting_cameo"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yevadu",
+          "reference": "Yevadu (2014) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 9,
+    "inWikidataNotCanonicalCount": 14,
+    "inCanonicalNotWikidataCount": 2,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 27
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "julayi-2012",
+      "title": "Julayi",
+      "releaseYear": 2012,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "sarrainodu-2016",
+      "title": "Sarrainodu",
+      "releaseYear": 2016,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "AA22",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q124884276",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Bunny",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4997836",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Happy",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13522749",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Desamuduru",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764544",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Parugu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765021",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Varudu",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q59495",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Vedam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5489917",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Badrinadh",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Julai",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6305601",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "I Am That Change",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18125831",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Sarainodu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095448",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "title": "Naa Peru Surya",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30645209",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

@@ -1,0 +1,197 @@
+{
+  "cardId": "geetha-arts",
+  "displayName": "Geetha Arts",
+  "category": "producer",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q5529977",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 8,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 8,
+    "verifiedMovies": 5,
+    "pendingVerification": 3,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "jalsa-2008:geetha-arts:producer_banner:geetha-arts",
+      "title": "Jalsa",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jalsa-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jalsa"
+      ]
+    },
+    {
+      "candidateId": "jalsa-2008:geetha-arts:producer_individual:allu-aravind",
+      "title": "Jalsa",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jalsa-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jalsa"
+      ]
+    },
+    {
+      "candidateId": "magadheera-2009:geetha-arts:producer_individual:allu-aravind",
+      "title": "Magadheera",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "magadheera-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Magadheera"
+      ]
+    },
+    {
+      "candidateId": "100-percent-love-2011:geetha-arts:producer_banner:geetha-arts",
+      "title": "100% Love",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "100-percent-love-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "100-percent-love-2011:geetha-arts:producer_individual:allu-aravind",
+      "title": "100% Love",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "100-percent-love-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "bhale-bhale-magadivoy-2015:geetha-arts:producer_banner:ga2-pictures",
+      "title": "Bhale Bhale Magadivoy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Sister banner co-production (Bunny Vasu)",
+      "verificationStatus": "partially_verified",
+      "mappedMovieId": "bhale-bhale-magadivoy-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bhale_Bhale_Magadivoy"
+      ],
+      "notes": "GA2 Pictures is associated with Geetha Arts; not auto-promoted to a confirmed main Geetha Arts banner credit."
+    },
+    {
+      "candidateId": "sarrainodu-2016:geetha-arts:producer_banner:geetha-arts",
+      "title": "Sarrainodu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarrainodu-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarrainodu"
+      ]
+    },
+    {
+      "candidateId": "sarrainodu-2016:geetha-arts:producer_individual:allu-aravind",
+      "title": "Sarrainodu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarrainodu-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarrainodu"
+      ]
+    },
+    {
+      "candidateId": "geetha-govindam-2018:geetha-arts:producer_individual:allu-aravind",
+      "title": "Geetha Govindam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Presenter (GA2 Pictures)",
+      "verificationStatus": "partially_verified",
+      "mappedMovieId": "geetha-govindam-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Geetha_Govindam"
+      ],
+      "notes": "Produced by Bunny Vasu under GA2 Pictures and presented by Allu Aravind; kept partially verified pending presenter vs producer policy."
+    },
+    {
+      "candidateId": "ala-vaikunthapurramuloo-2020:geetha-arts:producer_banner:geetha-arts",
+      "title": "Ala Vaikunthapurramuloo",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Co-production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-vaikunthapurramuloo-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+      ]
+    },
+    {
+      "candidateId": "ala-vaikunthapurramuloo-2020:geetha-arts:producer_individual:allu-aravind",
+      "title": "Ala Vaikunthapurramuloo",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-vaikunthapurramuloo-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+      ]
+    },
+    {
+      "candidateId": "most-eligible-bachelor-2021:geetha-arts:producer_banner:ga2-pictures",
+      "title": "Most Eligible Bachelor",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Sister banner production (Bunny Vas, Vasu Varma)",
+      "verificationStatus": "partially_verified",
+      "mappedMovieId": "most-eligible-bachelor-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Most_Eligible_Bachelor"
+      ],
+      "notes": "Kept partially_verified pending GA2 Pictures / Geetha Arts banner policy decision."
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

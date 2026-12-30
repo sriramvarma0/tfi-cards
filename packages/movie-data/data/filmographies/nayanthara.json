@@ -1,0 +1,166 @@
+{
+  "cardId": "nayanthara",
+  "displayName": "Nayanthara",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q2748319",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 10,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 10,
+    "verifiedMovies": 10,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "lakshmi-2006:nayanthara:acting_lead:nayanthara",
+      "title": "Lakshmi",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nandini",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshmi-2006",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Lakshmi_(2006_film)"
+      ]
+    },
+    {
+      "candidateId": "tulasi-2007:nayanthara:acting_lead:nayanthara",
+      "title": "Tulasi",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vasundhara",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tulasi-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Tulasi_(2007_film)"
+      ]
+    },
+    {
+      "candidateId": "adhurs-2010:nayanthara:acting_lead:nayanthara",
+      "title": "Adhurs",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandrakala",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adhurs-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Adhurs"
+      ]
+    },
+    {
+      "candidateId": "simha-2010:nayanthara:acting_lead:nayanthara",
+      "title": "Simha",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gayatri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simha-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Simha_(2010_film)"
+      ]
+    },
+    {
+      "candidateId": "sri-rama-rajyam-2011:nayanthara:acting_lead:nayanthara",
+      "title": "Sri Rama Rajyam",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Goddess Sita",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-rama-rajyam-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sri_Rama_Rajyam"
+      ]
+    },
+    {
+      "candidateId": "krishnam-vande-jagadgurum-2012:nayanthara:acting_lead:nayanthara",
+      "title": "Krishnam Vande Jagadgurum",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Devika",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishnam-vande-jagadgurum-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Krishnam_Vande_Jagadgurum"
+      ]
+    },
+    {
+      "candidateId": "babu-bangaram-2016:nayanthara:acting_lead:nayanthara",
+      "title": "Babu Bangaram",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sailaja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "babu-bangaram-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Babu_Bangaram"
+      ]
+    },
+    {
+      "candidateId": "jai-simha-2018:nayanthara:acting_lead:nayanthara",
+      "title": "Jai Simha",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gauri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jai-simha-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jai_Simha"
+      ]
+    },
+    {
+      "candidateId": "sye-raa-narasimha-reddy-2019:nayanthara:acting_lead:nayanthara",
+      "title": "Sye Raa Narasimha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Siddhamma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sye-raa-narasimha-reddy-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "godfather-2022:nayanthara:acting_lead:nayanthara",
+      "title": "Godfather",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sathyapriya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "godfather-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Godfather_(2022_film)"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

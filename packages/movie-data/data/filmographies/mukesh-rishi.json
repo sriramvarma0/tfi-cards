@@ -1,0 +1,110 @@
+{
+  "cardId": "mukesh-rishi",
+  "displayName": "Mukesh Rishi",
+  "category": "villain",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6933443",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 6,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 6,
+    "verifiedMovies": 6,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "indra-2002:mukesh-rishi:acting_supporting:mukesh-rishi",
+      "title": "Indra",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Veera Shankar Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "indra-2002",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Indra_(2002_film)"
+      ]
+    },
+    {
+      "candidateId": "simhadri-2003:mukesh-rishi:acting_supporting:mukesh-rishi",
+      "title": "Simhadri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simhadri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Simhadri_(2003_film)"
+      ]
+    },
+    {
+      "candidateId": "jalsa-2008:mukesh-rishi:acting_supporting:mukesh-rishi",
+      "title": "Jalsa",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Ammaji / Basha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jalsa-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jalsa"
+      ]
+    },
+    {
+      "candidateId": "kantri-2008:mukesh-rishi:acting_supporting:mukesh-rishi",
+      "title": "Kantri",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kantri-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kantri"
+      ]
+    },
+    {
+      "candidateId": "arya-2-2009:mukesh-rishi:acting_supporting:mukesh-rishi",
+      "title": "Arya 2",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arya-2-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Arya_2"
+      ]
+    },
+    {
+      "candidateId": "srimanthudu-2015:mukesh-rishi:acting_supporting:mukesh-rishi",
+      "title": "Srimanthudu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimanthudu-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Srimanthudu"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

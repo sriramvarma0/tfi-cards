@@ -1,0 +1,96 @@
+{
+  "cardId": "brahmaji",
+  "displayName": "Brahmaji",
+  "category": "character_comedian",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q13551326",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 5,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 5,
+    "verifiedMovies": 5,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "janatha-garage-2016:brahmaji:acting_supporting:brahmaji",
+      "title": "Janatha Garage",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janatha-garage-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Janatha_Garage"
+      ]
+    },
+    {
+      "candidateId": "sye-raa-narasimha-reddy-2019:brahmaji:acting_supporting:brahmaji",
+      "title": "Sye Raa Narasimha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sye-raa-narasimha-reddy-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "ala-vaikunthapurramuloo-2020:brahmaji:acting_supporting:brahmaji",
+      "title": "Ala Vaikunthapurramuloo",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Sudharsanam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-vaikunthapurramuloo-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+      ]
+    },
+    {
+      "candidateId": "bheeshma-2020:brahmaji:acting_supporting:brahmaji",
+      "title": "Bheeshma",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheeshma-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheeshma_(film)"
+      ]
+    },
+    {
+      "candidateId": "godfather-2022:brahmaji:acting_supporting:brahmaji",
+      "title": "Godfather",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Narasimha Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "godfather-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Godfather_(2022_film)"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

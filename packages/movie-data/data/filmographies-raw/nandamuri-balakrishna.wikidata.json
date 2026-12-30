@@ -1,0 +1,781 @@
+{
+  "cardId": "nandamuri-balakrishna",
+  "displayName": "Nandamuri Balakrishna",
+  "wikidataQid": "Q6963169",
+  "queriedQids": [
+    "Q6963169"
+  ],
+  "fetchedAt": "2026-12-30T11:51:13.749Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 96,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16058109",
+      "title": "Aditya 999",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581292",
+      "title": "Ram Raheem",
+      "releaseYear": 1974,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19599838",
+      "title": "Tatamma Kala",
+      "releaseYear": 1974,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4767763",
+      "title": "Annadammula Anubandham",
+      "releaseYear": 1975,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5207375",
+      "title": "Daana Veera Soora Karna",
+      "releaseYear": 1977,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571459",
+      "title": "Disco King",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15701617",
+      "title": "Janani Janmabhoomi",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19572410",
+      "title": "Kathanayakudu",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6748753",
+      "title": "Mangammagari Manavadu",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19573563",
+      "title": "Palnati Puli",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581754",
+      "title": "Sahasame Jeevitham",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570724",
+      "title": "Aatmabalam",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16341855",
+      "title": "Babayi-Abbayi",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571046",
+      "title": "Bhale Thammudu",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19572415",
+      "title": "Kattula Kondaiah",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13001552",
+      "title": "Pattabhishekam",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570815",
+      "title": "Anasuyamma Gari Alludu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570862",
+      "title": "Apoorva Sahodarulu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571416",
+      "title": "Deshoddharakudu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19572366",
+      "title": "Kaliyuga Krishnudu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19573102",
+      "title": "Muddula Krishnaiah",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21869677",
+      "title": "Nippulanti Manishi",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19599620",
+      "title": "Sita Rama Kalyanam",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570787",
+      "title": "Allari Krishnaiah",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13004827",
+      "title": "Bhanumati Gari Mogudu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571050",
+      "title": "Bhargava Ramudu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19573146",
+      "title": "Muvva Gopaludu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19580996",
+      "title": "President Gari Abbai",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16344614",
+      "title": "Ramu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581744",
+      "title": "Sahasa Samrat",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571049",
+      "title": "Bharatamlo Bala Chandrudu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13000113",
+      "title": "Donga Ramudu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19572219",
+      "title": "Inspector Pratap",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581281",
+      "title": "Raktabhishekam",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13008098",
+      "title": "Ramudu Bheemudu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19600072",
+      "title": "Tiragabadda Telugubidda",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570903",
+      "title": "Ashoka Chakravarthy",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570960",
+      "title": "Bala Gopaludu",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571043",
+      "title": "Bhale Donga",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19573104",
+      "title": "Muddula Mavayya",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6681742",
+      "title": "Lorry Driver",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19573105",
+      "title": "Muddula Menalludu",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6965919",
+      "title": "Nari Nari Naduma Murari",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19580843",
+      "title": "Prananiki Pranam",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4683055",
+      "title": "Aditya 369",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19599819",
+      "title": "Talli Tandrulu",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15689310",
+      "title": "Aswamedham",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571442",
+      "title": "Dharma Kshetram",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581642",
+      "title": "Rowdy Inspector",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13001146",
+      "title": "Nippu Ravva",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900802",
+      "title": "Bhairava Dweepam",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4934672",
+      "title": "Bobbili Simham",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28164187",
+      "title": "Top Hero",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19572756",
+      "title": "Maato Pettukoku",
+      "releaseYear": 1995,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18358257",
+      "title": "Shri Krishnarjuna Vijayam",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19600208",
+      "title": "Vamsanikokkadu",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18922817",
+      "title": "Devudu",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18922844",
+      "title": "Muddula Mogudu",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13002759",
+      "title": "Peddannayya",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7155903",
+      "title": "Pavitra Prema",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581371",
+      "title": "Rana",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6437379",
+      "title": "Krishna Babu",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16253846",
+      "title": "Samarasimha Reddy",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7636583",
+      "title": "Sultan",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5584325",
+      "title": "Goppinti Alludu",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7913062",
+      "title": "Vamsoddarakudu",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900912",
+      "title": "Bhalevadivi Basu",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6965414",
+      "title": "Narasimha Naidu",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5091483",
+      "title": "Chennakeshava Reddy",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7445876",
+      "title": "Seema Simham",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7128481",
+      "title": "Palnati Brahmanayudu",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6479888",
+      "title": "Lakshmi Narasimha",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7929321",
+      "title": "Vijayendra Varma",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4731161",
+      "title": "Allari Pidugu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7918140",
+      "title": "Veerabhadra",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6733189",
+      "title": "Maharadhi",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7082063",
+      "title": "Okka Magaadu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7130776",
+      "title": "Panduranga",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6882946",
+      "title": "Mitrudu",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1010058",
+      "title": "Simha",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7135105",
+      "title": "Parama Veera Chakra",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1133230",
+      "title": "Sri Rama Rajyam",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4682538",
+      "title": "Adhinayakudu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7586411",
+      "title": "Srimannarayana",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7903521",
+      "title": "Uu Kodathara? Ulikki Padathara?",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15987830",
+      "title": "Legend",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18702328",
+      "title": "Lion",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20538696",
+      "title": "Dictator",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25210973",
+      "title": "Gautamiputra Satakarni",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30611853",
+      "title": "Paisa Vasool",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q43302524",
+      "title": "Jai Simha",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55641180",
+      "title": "N.T.R: Kathanayukudu",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119625131",
+      "title": "Bhagavanth Kesari",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q111169473",
+      "title": "Veera Simha Reddy",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q136514093",
+      "title": "Akhanda 2",
+      "releaseYear": 2025,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131278912",
+      "title": "Daaku Maharaaj",
+      "releaseYear": 2025,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q6963169",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

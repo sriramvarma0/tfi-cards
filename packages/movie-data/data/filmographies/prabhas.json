@@ -1,0 +1,110 @@
+{
+  "cardId": "prabhas",
+  "displayName": "Prabhas",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3136554",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 6,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 6,
+    "verifiedMovies": 6,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "chatrapathi-2005:prabhas:acting_lead:prabhas",
+      "title": "Chatrapathi",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sivaji / Chatrapathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chatrapathi-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Chatrapathi_(2005_film)"
+      ]
+    },
+    {
+      "candidateId": "mr-perfect-2011:prabhas:acting_lead:prabhas",
+      "title": "Mr. Perfect",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vicky",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-perfect-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mr._Perfect_(film)"
+      ]
+    },
+    {
+      "candidateId": "mirchi-2013:prabhas:acting_lead:prabhas",
+      "title": "Mirchi",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirchi-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mirchi_(2013_film)"
+      ]
+    },
+    {
+      "candidateId": "baahubali-the-beginning-2015:prabhas:acting_lead:prabhas",
+      "title": "Baahubali: The Beginning",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Amarendra Baahubali / Shivudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-the-beginning-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning"
+      ]
+    },
+    {
+      "candidateId": "baahubali-2-the-conclusion-2017:prabhas:acting_lead:prabhas",
+      "title": "Baahubali 2: The Conclusion",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Amarendra Baahubali / Mahendra Baahubali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-2-the-conclusion-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+      ]
+    },
+    {
+      "candidateId": "kalki-2898-ad-2024:prabhas:acting_lead:prabhas",
+      "title": "Kalki 2898 AD",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhairava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalki-2898-ad-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kalki_2898_AD"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

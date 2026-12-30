@@ -1,0 +1,152 @@
+{
+  "cardId": "tamannaah-bhatia",
+  "displayName": "Tamannaah Bhatia",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q151798",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 9,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 9,
+    "verifiedMovies": 9,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "100-percent-love-2011:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+      "title": "100% Love",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mahalakshmi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "100-percent-love-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "baahubali-the-beginning-2015:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+      "title": "Baahubali: The Beginning",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Avanthika",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-the-beginning-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning"
+      ]
+    },
+    {
+      "candidateId": "oopiri-2016:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+      "title": "Oopiri",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Keerthi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oopiri-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Oopiri"
+      ]
+    },
+    {
+      "candidateId": "baahubali-2-the-conclusion-2017:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+      "title": "Baahubali 2: The Conclusion",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Avanthika",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-2-the-conclusion-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+      ]
+    },
+    {
+      "candidateId": "f2-fun-and-frustration-2019:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+      "title": "F2: Fun and Frustration",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Harika",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "f2-fun-and-frustration-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/F2:_Fun_and_Frustration"
+      ]
+    },
+    {
+      "candidateId": "sye-raa-narasimha-reddy-2019:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+      "title": "Sye Raa Narasimha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lakshmi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sye-raa-narasimha-reddy-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "sarileru-neekevvaru-2020:tamannaah-bhatia:acting_special_appearance:tamannaah-bhatia",
+      "title": "Sarileru Neekevvaru",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Special appearance",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarileru-neekevvaru-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru"
+      ]
+    },
+    {
+      "candidateId": "f3-fun-and-frustration-2022:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+      "title": "F3: Fun and Frustration",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Harika",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "f3-fun-and-frustration-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration"
+      ]
+    },
+    {
+      "candidateId": "bholaa-shankar-2023:tamannaah-bhatia:acting_lead:tamannaah-bhatia",
+      "title": "Bholaa Shankar",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Adv. Lasya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bholaa-shankar-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bholaa_Shankar"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

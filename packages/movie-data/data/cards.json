@@ -1,0 +1,386 @@
+[
+  {
+    "cardId": "chiranjeevi",
+    "displayName": "Chiranjeevi",
+    "category": "hero",
+    "aliases": ["Megastar", "Konidela Siva Sankara Vara Prasad", "K. Chiranjeevi", "Chiru"],
+    "metadata": {}
+  },
+  {
+    "cardId": "nagarjuna",
+    "displayName": "Nagarjuna",
+    "category": "hero",
+    "aliases": ["Akkineni Nagarjuna", "Nagarjuna Akkineni", "King Nagarjuna"],
+    "metadata": {}
+  },
+  {
+    "cardId": "pawan-kalyan",
+    "displayName": "Pawan Kalyan",
+    "category": "hero",
+    "aliases": ["Konidela Kalyan Babu", "Power Star"],
+    "metadata": {}
+  },
+  {
+    "cardId": "mahesh-babu",
+    "displayName": "Mahesh Babu",
+    "category": "hero",
+    "aliases": ["Ghattamaneni Mahesh Babu", "Prince Mahesh", "Superstar Mahesh Babu"],
+    "metadata": {}
+  },
+  {
+    "cardId": "prabhas",
+    "displayName": "Prabhas",
+    "category": "hero",
+    "aliases": ["Uppalapati Venkata Suryanarayana Prabhas Raju", "Rebel Star"],
+    "metadata": {}
+  },
+  {
+    "cardId": "allu-arjun",
+    "displayName": "Allu Arjun",
+    "category": "hero",
+    "aliases": ["Bunny", "Icon Star"],
+    "metadata": {}
+  },
+  {
+    "cardId": "jr-ntr",
+    "displayName": "Jr. NTR",
+    "category": "hero",
+    "aliases": ["N. T. Rama Rao Jr.", "N.T. Rama Rao Jr.", "NTR Jr.", "Tarak", "Young Tiger"],
+    "metadata": {}
+  },
+  {
+    "cardId": "ram-charan",
+    "displayName": "Ram Charan",
+    "category": "hero",
+    "aliases": ["Ram Charan Teja", "Konidela Ram Charan", "Mega Power Star"],
+    "metadata": {}
+  },
+  {
+    "cardId": "nandamuri-balakrishna",
+    "displayName": "Nandamuri Balakrishna",
+    "category": "hero",
+    "aliases": ["Balakrishna", "NBK", "Balayya"],
+    "metadata": {}
+  },
+  {
+    "cardId": "venkatesh",
+    "displayName": "Venkatesh",
+    "category": "hero",
+    "aliases": ["Daggubati Venkatesh", "Venkatesh Daggubati", "Victory Venkatesh"],
+    "metadata": {}
+  },
+  {
+    "cardId": "ravi-teja",
+    "displayName": "Ravi Teja",
+    "category": "hero",
+    "aliases": ["Mass Maharaja", "Bhupatiraju Ravi Shankar Raju"],
+    "metadata": {}
+  },
+  {
+    "cardId": "nani",
+    "displayName": "Nani",
+    "category": "hero",
+    "aliases": ["Naveen Babu Ghanta", "Natural Star Nani"],
+    "metadata": {}
+  },
+  {
+    "cardId": "rana-daggubati",
+    "displayName": "Rana Daggubati",
+    "category": "hero",
+    "aliases": ["Ramanaidu Daggubati", "Rana"],
+    "metadata": {}
+  },
+  {
+    "cardId": "naga-chaitanya",
+    "displayName": "Naga Chaitanya",
+    "category": "hero",
+    "aliases": ["Akkineni Naga Chaitanya", "Naga Chaitanya Akkineni", "Chay"],
+    "metadata": {}
+  },
+  {
+    "cardId": "samantha-ruth-prabhu",
+    "displayName": "Samantha Ruth Prabhu",
+    "category": "heroine",
+    "aliases": ["Samantha", "Samantha Akkineni"],
+    "metadata": {}
+  },
+  {
+    "cardId": "rashmika-mandanna",
+    "displayName": "Rashmika Mandanna",
+    "category": "heroine",
+    "aliases": ["Rashmika"],
+    "metadata": {}
+  },
+  {
+    "cardId": "nayanthara",
+    "displayName": "Nayanthara",
+    "category": "heroine",
+    "aliases": ["Nayanatara", "Diana Mariam Kurian"],
+    "metadata": {}
+  },
+  {
+    "cardId": "anushka-shetty",
+    "displayName": "Anushka Shetty",
+    "category": "heroine",
+    "aliases": ["Anushka", "Sweety Shetty"],
+    "metadata": {}
+  },
+  {
+    "cardId": "kajal-aggarwal",
+    "displayName": "Kajal Aggarwal",
+    "category": "heroine",
+    "aliases": ["Kajal Agarwal", "Kajal"],
+    "metadata": {}
+  },
+  {
+    "cardId": "tamannaah-bhatia",
+    "displayName": "Tamannaah Bhatia",
+    "category": "heroine",
+    "aliases": ["Tamannaah", "Tamanna"],
+    "metadata": {}
+  },
+  {
+    "cardId": "pooja-hegde",
+    "displayName": "Pooja Hegde",
+    "category": "heroine",
+    "aliases": [],
+    "metadata": {}
+  },
+  {
+    "cardId": "sreeleela",
+    "displayName": "Sreeleela",
+    "category": "heroine",
+    "aliases": ["Sree Leela"],
+    "metadata": {}
+  },
+  {
+    "cardId": "shruti-haasan",
+    "displayName": "Shruti Haasan",
+    "category": "heroine",
+    "aliases": ["Shruti Hassan", "Shruthi Haasan"],
+    "metadata": {}
+  },
+  {
+    "cardId": "keerthy-suresh",
+    "displayName": "Keerthy Suresh",
+    "category": "heroine",
+    "aliases": ["Keerthi Suresh"],
+    "metadata": {}
+  },
+  {
+    "cardId": "rao-ramesh",
+    "displayName": "Rao Ramesh",
+    "category": "character_comedian",
+    "aliases": [],
+    "metadata": {}
+  },
+  {
+    "cardId": "vennela-kishore",
+    "displayName": "Vennela Kishore",
+    "category": "character_comedian",
+    "aliases": ["Kishore"],
+    "metadata": {}
+  },
+  {
+    "cardId": "brahmaji",
+    "displayName": "Brahmaji",
+    "category": "character_comedian",
+    "aliases": [],
+    "metadata": {}
+  },
+  {
+    "cardId": "sunil",
+    "displayName": "Sunil",
+    "category": "character_comedian",
+    "aliases": ["Sunil Varma"],
+    "metadata": {}
+  },
+  {
+    "cardId": "brahmanandam",
+    "displayName": "Brahmanandam",
+    "category": "character_comedian",
+    "aliases": ["Kanneganti Brahmanandam", "Brahmi"],
+    "metadata": {}
+  },
+  {
+    "cardId": "subbaraju",
+    "displayName": "Subbaraju",
+    "category": "character_comedian",
+    "aliases": ["Subba Raju", "Penmatsa Subbaraju"],
+    "metadata": {}
+  },
+  {
+    "cardId": "ali",
+    "displayName": "Ali",
+    "category": "character_comedian",
+    "aliases": ["Mohammad Ali"],
+    "metadata": {}
+  },
+  {
+    "cardId": "rajendra-prasad",
+    "displayName": "Rajendra Prasad",
+    "category": "character_comedian",
+    "aliases": ["Gadde Rajendra Prasad"],
+    "metadata": {}
+  },
+  {
+    "cardId": "jagapathi-babu",
+    "displayName": "Jagapathi Babu",
+    "category": "villain",
+    "aliases": ["Jagapati Babu", "Jaggu Bhai"],
+    "metadata": {}
+  },
+  {
+    "cardId": "samuthirakani",
+    "displayName": "Samuthirakani",
+    "category": "villain",
+    "aliases": ["P. Samuthirakani", "Samudrakani"],
+    "metadata": {}
+  },
+  {
+    "cardId": "mukesh-rishi",
+    "displayName": "Mukesh Rishi",
+    "category": "villain",
+    "aliases": [],
+    "metadata": {}
+  },
+  {
+    "cardId": "prakash-raj",
+    "displayName": "Prakash Raj",
+    "category": "villain",
+    "aliases": ["Prakash Rai"],
+    "metadata": {}
+  },
+  {
+    "cardId": "ss-rajamouli",
+    "displayName": "S. S. Rajamouli",
+    "category": "director",
+    "aliases": ["S.S. Rajamouli", "SS Rajamouli", "Koduri Srisaila Sri Rajamouli"],
+    "metadata": {}
+  },
+  {
+    "cardId": "sukumar",
+    "displayName": "Sukumar",
+    "category": "director",
+    "aliases": ["Bandreddi Sukumar"],
+    "metadata": {}
+  },
+  {
+    "cardId": "trivikram-srinivas",
+    "displayName": "Trivikram Srinivas",
+    "category": "director",
+    "aliases": ["Trivikram", "Akella Naga Srinivasa Sharma"],
+    "metadata": {}
+  },
+  {
+    "cardId": "puri-jagannadh",
+    "displayName": "Puri Jagannadh",
+    "category": "director",
+    "aliases": ["Puri Jagannath", "Puri"],
+    "metadata": {}
+  },
+  {
+    "cardId": "koratala-siva",
+    "displayName": "Koratala Siva",
+    "category": "director",
+    "aliases": ["Koratala Shiva", "Siva Koratala"],
+    "metadata": {}
+  },
+  {
+    "cardId": "anil-ravipudi",
+    "displayName": "Anil Ravipudi",
+    "category": "director",
+    "aliases": [],
+    "metadata": {}
+  },
+  {
+    "cardId": "sri-venkateswara-creations",
+    "displayName": "Sri Venkateswara Creations",
+    "category": "producer",
+    "aliases": ["SVC", "Dil Raju", "Dil Raju Productions"],
+    "metadata": {
+      "productionHouse": "Sri Venkateswara Creations",
+      "representedProducers": ["Dil Raju"],
+      "notes": "Map only verified Sri Venkateswara Creations or Dil Raju producer credits."
+    }
+  },
+  {
+    "cardId": "sithara-entertainments",
+    "displayName": "Sithara Entertainments",
+    "category": "producer",
+    "aliases": ["Suryadevara Naga Vamsi", "S. Naga Vamsi", "Naga Vamsi"],
+    "metadata": {
+      "productionHouse": "Sithara Entertainments",
+      "representedProducers": ["Suryadevara Naga Vamsi"],
+      "notes": "Map only verified Sithara Entertainments or Suryadevara Naga Vamsi producer credits."
+    }
+  },
+  {
+    "cardId": "geetha-arts",
+    "displayName": "Geetha Arts",
+    "category": "producer",
+    "aliases": ["Allu Aravind", "Geetha Arts Pictures"],
+    "metadata": {
+      "productionHouse": "Geetha Arts",
+      "representedProducers": ["Allu Aravind"],
+      "notes": "Map only verified Geetha Arts or Allu Aravind producer credits."
+    }
+  },
+  {
+    "cardId": "mythri-movie-makers",
+    "displayName": "Mythri Movie Makers",
+    "category": "producer",
+    "aliases": ["Naveen Yerneni", "Y. Naveen", "Y. Ravi Shankar", "Ravi Shankar Yalamanchili", "Yalamanchili Ravi Shankar", "Mythri"],
+    "metadata": {
+      "productionHouse": "Mythri Movie Makers",
+      "representedProducers": ["Naveen Yerneni", "Y. Ravi Shankar"],
+      "notes": "Single playable card covering Mythri Movie Makers, Naveen Yerneni, and Y. Ravi Shankar."
+    }
+  },
+  {
+    "cardId": "vyjayanthi-movies",
+    "displayName": "Vyjayanthi Movies",
+    "category": "producer",
+    "aliases": ["C. Ashwini Dutt", "C. Aswini Dutt", "Ashwini Dutt", "Aswani Dutt", "Swapna Dutt"],
+    "metadata": {
+      "productionHouse": "Vyjayanthi Movies",
+      "representedProducers": ["C. Ashwini Dutt", "Swapna Dutt"],
+      "notes": "Single playable card covering Vyjayanthi Movies, C. Ashwini Dutt, and Swapna Dutt."
+    }
+  },
+  {
+    "cardId": "mm-keeravani",
+    "displayName": "M. M. Keeravani",
+    "category": "music_director",
+    "aliases": ["M.M. Keeravani", "MM Keeravani", "M. M. Kreem", "MM Kreem", "Maragathamani"],
+    "metadata": {}
+  },
+  {
+    "cardId": "devi-sri-prasad",
+    "displayName": "Devi Sri Prasad",
+    "category": "music_director",
+    "aliases": ["DSP"],
+    "metadata": {}
+  },
+  {
+    "cardId": "s-thaman",
+    "displayName": "S. Thaman",
+    "category": "music_director",
+    "aliases": ["Thaman S", "Thaman", "S. S. Thaman", "SS Thaman", "Ghantasala Sai Srinivas"],
+    "metadata": {}
+  },
+  {
+    "cardId": "anirudh-ravichander",
+    "displayName": "Anirudh Ravichander",
+    "category": "music_director",
+    "aliases": ["Anirudh"],
+    "metadata": {}
+  },
+  {
+    "cardId": "gopi-sundar",
+    "displayName": "Gopi Sundar",
+    "category": "music_director",
+    "aliases": ["Gopi Sunder"],
+    "metadata": {}
+  }
+]

@@ -1,0 +1,514 @@
+{
+  "cardId": "mahesh-babu",
+  "displayName": "Mahesh Babu",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q2087610",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 14
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q2087610",
+      "fetchedAt": "2026-12-30T11:51:05.349Z",
+      "rawCandidateCount": 32,
+      "deduplicatedCandidateCount": 32
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "1-nenokkadine-2014",
+      "title": "1: Nenokkadine",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1:_Nenokkadine",
+          "reference": "1: Nenokkadine (2014) - Sukumar filmography - Wikipedia"
+        },
+        {
+          "sourceName": "BookMyShow",
+          "reference": "1: Nenokkadine composer DSP corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "athadu-2005",
+      "title": "Athadu",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Athadu",
+          "reference": "Athadu (2005) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bharat-ane-nenu-2018",
+      "title": "Bharat Ane Nenu",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu",
+          "reference": "Bharat Ane Nenu (2018) - Wikipedia"
+        },
+        {
+          "sourceName": "Rotten Tomatoes / MovieMeter",
+          "reference": "Bharat Ane Nenu cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "businessman-2012",
+      "title": "Businessman",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Businessman_(2012_film)",
+          "reference": "Businessman (2012 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "dookudu-2011",
+      "title": "Dookudu",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dookudu",
+          "reference": "Dookudu (2011) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guntur_Kaaram",
+          "reference": "Guntur Kaaram (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "khaleja-2010",
+      "title": "Khaleja",
+      "releaseYear": 2010,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Khaleja",
+          "reference": "Khaleja (2010) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Khaleja cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "maharshi-2019",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maharshi_(2019_film)",
+          "reference": "Maharshi (2019 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / FilmAffinity",
+          "reference": "Maharshi cast & dual banner producers corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "pokiri-2006",
+      "title": "Pokiri",
+      "releaseYear": 2006,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pokiri",
+          "reference": "Pokiri (2006) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "rajakumarudu-1999",
+      "title": "Rajakumarudu",
+      "releaseYear": 1999,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rajakumarudu",
+          "reference": "Rajakumarudu (1999) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff",
+          "reference": "Rajakumarudu producer C. Ashwini Dutt corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sarileru-neekevvaru-2020",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru",
+          "reference": "Sarileru Neekevvaru (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarkaru-vaari-paata-2022",
+      "title": "Sarkaru Vaari Paata",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata",
+          "reference": "Sarkaru Vaari Paata (2022) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Sarkaru Vaari Paata cast, Mythri & Thaman corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "seethamma-vakitlo-sirimalle-chettu-2013",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Seethamma_Vakitlo_Sirimalle_Chettu",
+          "reference": "SVSC (2013) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "SVSC cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "srimanthudu-2015",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_lead",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Srimanthudu",
+          "reference": "Srimanthudu (2015) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 13,
+    "inWikidataNotCanonicalCount": 19,
+    "inCanonicalNotWikidataCount": 1,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 31
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram",
+      "releaseYear": 2024,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Q22315110",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q22315110",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing English/Telugu title label in Wikidata"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Guntur Kaaram",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q109701344",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Varanasi",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q133231406",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Gudachari 117",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q38805070",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Vamsi",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7913060",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Yuvaraju",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q11016436",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Murari",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764560",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Bobby",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4934706",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Takkari Donga",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7678429",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Nijam",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7034519",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Okkadu",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3524809",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Arjun",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764531",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Naani",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6956598",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Sainikudu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764725",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Athidhi",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4813649",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Aagadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16057846",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Brahmotsavam",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20058717",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Spyder",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26720700",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "title": "Acharya",
+      "releaseYear": 2022,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96371440",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

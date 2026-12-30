@@ -1,0 +1,138 @@
+{
+  "cardId": "jagapathi-babu",
+  "displayName": "Jagapathi Babu",
+  "category": "villain",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6122194",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 8,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 8,
+    "verifiedMovies": 8,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "srimanthudu-2015:jagapathi-babu:acting_supporting:jagapati-babu",
+      "title": "Srimanthudu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Ravikanth",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimanthudu-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Srimanthudu"
+      ]
+    },
+    {
+      "candidateId": "nannaku-prematho-2016:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Nannaku Prematho",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Krishnamurthy Kautilya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nannaku-prematho-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nannaku_Prematho"
+      ]
+    },
+    {
+      "candidateId": "aravinda-sametha-veera-raghava-2018:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Aravinda Sametha Veera Raghava",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Basi Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aravinda-sametha-veera-raghava-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Aravinda_Sametha_Veera_Raghava"
+      ]
+    },
+    {
+      "candidateId": "rangasthalam-2018:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Rangasthalam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Phanindra Bhupathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rangasthalam-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Rangasthalam"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Vivek Mittal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "sye-raa-narasimha-reddy-2019:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Sye Raa Narasimha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Veera Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sye-raa-narasimha-reddy-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "guntur-kaaram-2024:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Guntur Kaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Marx",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "guntur-kaaram-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+      ]
+    },
+    {
+      "candidateId": "pushpa-2-the-rule-2024:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Pushpa 2: The Rule",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-2-the-rule-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

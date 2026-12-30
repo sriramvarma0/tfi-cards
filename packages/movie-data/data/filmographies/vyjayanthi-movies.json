@@ -1,0 +1,278 @@
+{
+  "cardId": "vyjayanthi-movies",
+  "displayName": "Vyjayanthi Movies",
+  "category": "producer",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7943939",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 9,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 9,
+    "verifiedMovies": 9,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "choodalani-vundi-1998:vyjayanthi-movies:producer_individual:c-ashwini-dutt",
+      "title": "Choodalani Vundi",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "choodalani-vundi-1998",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Choodalani_Vundi"
+      ]
+    },
+    {
+      "candidateId": "rajakumarudu-1999:vyjayanthi-movies:producer_individual:c-ashwini-dutt",
+      "title": "Rajakumarudu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajakumarudu-1999",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Rajakumarudu"
+      ]
+    },
+    {
+      "candidateId": "indra-2002:vyjayanthi-movies:producer_banner:vyjayanthi-movies",
+      "title": "Indra",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "indra-2002",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Indra_(2002_film)"
+      ]
+    },
+    {
+      "candidateId": "indra-2002:vyjayanthi-movies:producer_individual:c-ashwini-dutt",
+      "title": "Indra",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "indra-2002",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Indra_(2002_film)"
+      ]
+    },
+    {
+      "candidateId": "kantri-2008:vyjayanthi-movies:producer_banner:vyjayanthi-movies",
+      "title": "Kantri",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kantri-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kantri"
+      ]
+    },
+    {
+      "candidateId": "kantri-2008:vyjayanthi-movies:producer_individual:c-ashwini-dutt",
+      "title": "Kantri",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kantri-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kantri"
+      ]
+    },
+    {
+      "candidateId": "devadas-2018:vyjayanthi-movies:producer_banner:vyjayanthi-movies",
+      "title": "Devadas",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devadas-2018",
+      "sourceRefs": [
+        "Devadas (2018) cast corroborated via search results"
+      ]
+    },
+    {
+      "candidateId": "devadas-2018:vyjayanthi-movies:producer_individual:c-ashwini-dutt",
+      "title": "Devadas",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devadas-2018",
+      "sourceRefs": [
+        "Devadas (2018) cast corroborated via search results"
+      ]
+    },
+    {
+      "candidateId": "mahanati-2018:vyjayanthi-movies:producer_banner:vyjayanthi-movies",
+      "title": "Mahanati",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mahanati-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mahanati"
+      ]
+    },
+    {
+      "candidateId": "mahanati-2018:vyjayanthi-movies:producer_individual:c-ashwini-dutt",
+      "title": "Mahanati",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mahanati-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mahanati"
+      ]
+    },
+    {
+      "candidateId": "mahanati-2018:vyjayanthi-movies:producer_individual:swapna-dutt",
+      "title": "Mahanati",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mahanati-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mahanati"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:vyjayanthi-movies:producer_banner:vyjayanthi-movies",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Co-production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:vyjayanthi-movies:producer_individual:c-aswini-dutt",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "sita-ramam-2022:vyjayanthi-movies:producer_banner:vyjayanthi-movies",
+      "title": "Sita Ramam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sita-ramam-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sita_Ramam"
+      ]
+    },
+    {
+      "candidateId": "sita-ramam-2022:vyjayanthi-movies:producer_individual:c-aswini-dutt",
+      "title": "Sita Ramam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sita-ramam-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sita_Ramam"
+      ]
+    },
+    {
+      "candidateId": "kalki-2898-ad-2024:vyjayanthi-movies:producer_banner:vyjayanthi-movies",
+      "title": "Kalki 2898 AD",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalki-2898-ad-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kalki_2898_AD"
+      ]
+    },
+    {
+      "candidateId": "kalki-2898-ad-2024:vyjayanthi-movies:producer_individual:c-aswini-dutt",
+      "title": "Kalki 2898 AD",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalki-2898-ad-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kalki_2898_AD"
+      ]
+    },
+    {
+      "candidateId": "kalki-2898-ad-2024:vyjayanthi-movies:producer_individual:swapna-dutt",
+      "title": "Kalki 2898 AD",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Co-producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalki-2898-ad-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kalki_2898_AD"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

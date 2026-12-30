@@ -1,0 +1,1482 @@
+{
+  "cardId": "prakash-raj",
+  "displayName": "Prakash Raj",
+  "category": "villain",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q1322453",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 36
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q1322453",
+      "fetchedAt": "2026-12-30T11:52:06.267Z",
+      "rawCandidateCount": 99,
+      "deduplicatedCandidateCount": 99
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "athadu-2005",
+      "title": "Athadu",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Athadu",
+          "reference": "Athadu (2005) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bharat-ane-nenu-2018",
+      "title": "Bharat Ane Nenu",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu",
+          "reference": "Bharat Ane Nenu (2018) - Wikipedia"
+        },
+        {
+          "sourceName": "Rotten Tomatoes / MovieMeter",
+          "reference": "Bharat Ane Nenu cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "businessman-2012",
+      "title": "Businessman",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Businessman_(2012_film)",
+          "reference": "Businessman (2012 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "choodalani-vundi-1998",
+      "title": "Choodalani Vundi",
+      "releaseYear": 1998,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Choodalani_Vundi",
+          "reference": "Choodalani Vundi (1998) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Rotten Tomatoes",
+          "reference": "Choodalani Vundi cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "devara-part-1-2024",
+      "title": "Devara: Part 1",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Devara:_Part_1",
+          "reference": "Devara: Part 1 (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "dookudu-2011",
+      "title": "Dookudu",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dookudu",
+          "reference": "Dookudu (2011) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "f2-fun-and-frustration-2019",
+      "title": "F2: Fun and Frustration",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F2:_Fun_and_Frustration",
+          "reference": "F2: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guntur_Kaaram",
+          "reference": "Guntur Kaaram (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "idiot-2002",
+      "title": "Idiot",
+      "releaseYear": 2002,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Idiot_(2002_film)",
+          "reference": "Idiot (2002 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Apple TV / RMDb",
+          "reference": "Idiot (2002) cast corroborated via search results"
+        },
+        {
+          "sourceName": "Moviebuff",
+          "reference": "Idiot (2002) — Puri Jagannadh credited as director, writer & producer (Vaishno Academy)"
+        }
+      ]
+    },
+    {
+      "movieId": "indra-2002",
+      "title": "Indra",
+      "releaseYear": 2002,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Indra_(2002_film)",
+          "reference": "Indra (2002 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jagadam-2007",
+      "title": "Jagadam",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jagadam",
+          "reference": "Jagadam (2007) - Sukumar filmography - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jai-simha-2018",
+      "title": "Jai Simha",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jai_Simha",
+          "reference": "Jai Simha (2018) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Jai Simha listed in Nayanthara Telugu filmography"
+        }
+      ]
+    },
+    {
+      "movieId": "jalsa-2008",
+      "title": "Jalsa",
+      "releaseYear": 2008,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jalsa",
+          "reference": "Jalsa (2008) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "kantri-2008",
+      "title": "Kantri",
+      "releaseYear": 2008,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kantri",
+          "reference": "Kantri (2008) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / TV Guide",
+          "reference": "Kantri cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "khaleja-2010",
+      "title": "Khaleja",
+      "releaseYear": 2010,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Khaleja",
+          "reference": "Khaleja (2010) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Khaleja cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "kick-2009",
+      "title": "Kick",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kick_(2009_film)",
+          "reference": "Kick (2009 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Prime Video",
+          "reference": "Kick (2009) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "mahanati-2018",
+      "title": "Mahanati",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mahanati",
+          "reference": "Mahanati (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "maharshi-2019",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maharshi_(2019_film)",
+          "reference": "Maharshi (2019 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / FilmAffinity",
+          "reference": "Maharshi cast & dual banner producers corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "mass-2004",
+      "title": "Mass",
+      "releaseYear": 2004,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mass_(2004_film)",
+          "reference": "Mass (2004 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Plex",
+          "reference": "Mass (2004) cast & credits corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "mirapakay-2011",
+      "title": "Mirapakay",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mirapakay",
+          "reference": "Mirapakay (2011) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Mirapakay cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "mr-perfect-2011",
+      "title": "Mr. Perfect",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mr._Perfect_(film)",
+          "reference": "Mr. Perfect (film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Mr. Perfect cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "oopiri-2016",
+      "title": "Oopiri",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Oopiri",
+          "reference": "Oopiri (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pelli-sandad-2021",
+      "title": "Pelli SandaD",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pelli_SandaD",
+          "reference": "Pelli SandaD (2021) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff",
+          "reference": "Pelli SandaD cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "pokiri-2006",
+      "title": "Pokiri",
+      "releaseYear": 2006,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pokiri",
+          "reference": "Pokiri (2006) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "raja-the-great-2017",
+      "title": "Raja the Great",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raja_the_Great",
+          "reference": "Raja the Great (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Raja the Great cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "rajakumarudu-1999",
+      "title": "Rajakumarudu",
+      "releaseYear": 1999,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rajakumarudu",
+          "reference": "Rajakumarudu (1999) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff",
+          "reference": "Rajakumarudu producer C. Ashwini Dutt corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "rangasthalam-2018",
+      "title": "Rangasthalam",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rangasthalam",
+          "reference": "Rangasthalam (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarileru-neekevvaru-2020",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru",
+          "reference": "Sarileru Neekevvaru (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "seethamma-vakitlo-sirimalle-chettu-2013",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Seethamma_Vakitlo_Sirimalle_Chettu",
+          "reference": "SVSC (2013) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "SVSC cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sita-ramam-2022",
+      "title": "Sita Ramam",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sita_Ramam",
+          "reference": "Sita Ramam (2022) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "so-satyamurthy-2015",
+      "title": "S/O Satyamurthy",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/S/O_Satyamurthy",
+          "reference": "S/O Satyamurthy (2015) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "S/O Satyamurthy cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "temper-2015",
+      "title": "Temper",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Temper_(film)",
+          "reference": "Temper (film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "vakeel-saab-2021",
+      "title": "Vakeel Saab",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vakeel_Saab",
+          "reference": "Vakeel Saab (2021) - Wikipedia"
+        },
+        {
+          "sourceName": "Wikidata / MovieMeter",
+          "reference": "Vakeel Saab cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "venky-mama-2019",
+      "title": "Venky Mama",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Venky_Mama",
+          "reference": "Venky Mama (2019) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "vikramarkudu-2006",
+      "title": "Vikramarkudu",
+      "releaseYear": 2006,
+      "creditTypes": [
+        "acting_cameo"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vikramarkudu",
+          "reference": "Vikramarkudu (2006) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "waltair-veerayya-2023",
+      "title": "Waltair Veerayya",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Waltair_Veerayya",
+          "reference": "Waltair Veerayya (2023) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 30,
+    "inWikidataNotCanonicalCount": 69,
+    "inCanonicalNotWikidataCount": 6,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 45
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram",
+      "releaseYear": 2024,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "jalsa-2008",
+      "title": "Jalsa",
+      "releaseYear": 2008,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "kick-2009",
+      "title": "Kick",
+      "releaseYear": 2009,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "mirapakay-2011",
+      "title": "Mirapakay",
+      "releaseYear": 2011,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "pelli-sandad-2021",
+      "title": "Pelli SandaD",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "raja-the-great-2017",
+      "title": "Raja the Great",
+      "releaseYear": 2017,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Guntur Kaaram",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q109701344",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Varanasi",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q133231406",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Hitler",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5872013",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Anthapuram",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4771463",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Suswagatham",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7649825",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Premaku Velayara",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16341387",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Samudram",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16317348",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Sneham Kosam",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7547572",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Azad",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4832019",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Badri",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841123",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Chiru Navvuto",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5102017",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Bhalevadivi Basu",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900912",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Mrugaraju",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16251876",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Murari",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764560",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Nuvvu Naaku Nachav",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7070655",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "అందాల ఓ చిలకా",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q126126735",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Nuvve Nuvve",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7070650",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Premaku Swagatham",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7240208",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Amma Nanna O Tamila Ammayi",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4747092",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Okkadu",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3524809",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Shivamani",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7499323",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Tagore",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7675308",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Arjun",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764531",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Athade Oka Sainyam",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4813181",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Lakshmi Narasimha",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6479888",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Naa Autograph",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16251990",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Varsham",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7916121",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Yagnam",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q8046724",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Andarivaadu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Bhadra",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900534",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Bhageeratha",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900638",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Bunny",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4997836",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Chakram",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5068406",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Nuvvostanante Nenoddantana",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3536188",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Political Rowdy",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7210231",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Sankranthi",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7418748",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Subash Chandra Bose",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7630833",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Bommarillu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3536183",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Khatarnak",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6400894",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Sainikudu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764725",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Stalin",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7597248",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Veerabhadra",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7918140",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Aadivaram Adavallaku Selavu",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4661140",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Chirutha",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Munna",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6936779",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Kotha Bangaru Lokam",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6433960",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Parugu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765021",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Anjaneyulu",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4765779",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Josh",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12998142",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Katha",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6376065",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Konchem Ishtam Konchem Kashtam",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6428911",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Golimaar",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1007629",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Badrinadh",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Solo",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7558420",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Vastadu Naa Raju",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7916990",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Dhamarukam",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Gouravam",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5588391",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Alludu Seenu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16974667",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Govindudu Andarivadele",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16248680",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Heart Attack",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15694687",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Race Gurram",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7278904",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Idolle Ramayana",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26963051",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Speedunnodu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q22075002",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Shatamanam Bhavati",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28035431",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Goodachari",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55612808",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Major",
+      "releaseYear": 2021,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q104608137",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "title": "Rangamarthanda",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q117487888",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

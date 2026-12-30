@@ -1,0 +1,127 @@
+{
+  "cardId": "puri-jagannadh",
+  "displayName": "Puri Jagannadh",
+  "category": "director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7261235",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 6,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 6,
+    "verifiedMovies": 6,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "idiot-2002:puri-jagannadh:director:puri-jagannadh",
+      "title": "Idiot",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "idiot-2002",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Idiot_(2002_film)"
+      ],
+      "notes": "Official director credit corroborated via Wikipedia and Moviebuff; qualifies for the Puri Jagannadh director card."
+    },
+    {
+      "candidateId": "idiot-2002:puri-jagannadh:producer_individual:puri-jagannadh",
+      "title": "Idiot",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer (Vaishno Academy)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "idiot-2002",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Idiot_(2002_film)"
+      ],
+      "notes": "Retained separately as producer_individual evidence; does not substitute for the director credit."
+    },
+    {
+      "candidateId": "pokiri-2006:puri-jagannadh:director:puri-jagannadh",
+      "title": "Pokiri",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pokiri-2006",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pokiri"
+      ]
+    },
+    {
+      "candidateId": "businessman-2012:puri-jagannadh:director:puri-jagannadh",
+      "title": "Businessman",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "businessman-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Businessman_(2012_film)"
+      ]
+    },
+    {
+      "candidateId": "iddarammayilatho-2013:puri-jagannadh:director:puri-jagannadh",
+      "title": "Iddarammayilatho",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "iddarammayilatho-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Iddarammayilatho"
+      ]
+    },
+    {
+      "candidateId": "temper-2015:puri-jagannadh:director:puri-jagannadh",
+      "title": "Temper",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "temper-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Temper_(film)"
+      ]
+    },
+    {
+      "candidateId": "godfather-2022:puri-jagannadh:acting_cameo:puri-jagannadh",
+      "title": "Godfather",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Acting cameo",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "godfather-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Godfather_(2022_film)"
+      ],
+      "notes": "Preserved as acting_cameo; does NOT qualify as a director credit for the director card."
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

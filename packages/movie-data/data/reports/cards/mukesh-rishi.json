@@ -1,0 +1,382 @@
+{
+  "cardId": "mukesh-rishi",
+  "displayName": "Mukesh Rishi",
+  "category": "villain",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6933443",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 6
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q6933443",
+      "fetchedAt": "2026-12-30T11:52:04.324Z",
+      "rawCandidateCount": 27,
+      "deduplicatedCandidateCount": 27
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "arya-2-2009",
+      "title": "Arya 2",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arya_2",
+          "reference": "Arya 2 (2009) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Arya 2 cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "indra-2002",
+      "title": "Indra",
+      "releaseYear": 2002,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Indra_(2002_film)",
+          "reference": "Indra (2002 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jalsa-2008",
+      "title": "Jalsa",
+      "releaseYear": 2008,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jalsa",
+          "reference": "Jalsa (2008) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "kantri-2008",
+      "title": "Kantri",
+      "releaseYear": 2008,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kantri",
+          "reference": "Kantri (2008) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / TV Guide",
+          "reference": "Kantri cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "simhadri-2003",
+      "title": "Simhadri",
+      "releaseYear": 2003,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simhadri_(2003_film)",
+          "reference": "Simhadri (2003 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Simhadri (2003) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "srimanthudu-2015",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Srimanthudu",
+          "reference": "Srimanthudu (2015) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 5,
+    "inWikidataNotCanonicalCount": 22,
+    "inCanonicalNotWikidataCount": 1,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 22
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "jalsa-2008",
+      "title": "Jalsa",
+      "releaseYear": 2008,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Guntur Kaaram",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q109701344",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Narasimha Naidu",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6965414",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Okkadu",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3524809",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Simhadri",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Bunny",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4997836",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Simhadri",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Bangaram",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3633077",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Simhadri",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Drona",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5308311",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Darling",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5223903",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Rajanna",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7285741",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Rachcha",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765055",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Attarintiki Daredi",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15286542",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Baadshah",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Loukyam",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18127523",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Loafer",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21427700",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Sher",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18378313",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Kavacham",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60737847",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56278247",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Sye Raa Narasimha Reddy",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q36801710",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Vinaya Vidheya Rama",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q58461436",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "title": "Vakeel Saab",
+      "releaseYear": 2021,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96413414",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

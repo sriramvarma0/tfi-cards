@@ -1,0 +1,197 @@
+{
+  "cardId": "allu-arjun",
+  "displayName": "Allu Arjun",
+  "wikidataQid": "Q642827",
+  "queriedQids": [
+    "Q642827"
+  ],
+  "fetchedAt": "2026-12-30T11:51:08.829Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 23,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q124884276",
+      "title": "AA22",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4802580",
+      "title": "Arya",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4997836",
+      "title": "Bunny",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13522749",
+      "title": "Happy",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764544",
+      "title": "Desamuduru",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765021",
+      "title": "Parugu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4802586",
+      "title": "Arya 2",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q59495",
+      "title": "Varudu",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5489917",
+      "title": "Vedam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
+      "title": "Badrinadh",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6305601",
+      "title": "Julai",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4242495",
+      "title": "Iddarammayilatho",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18125831",
+      "title": "I Am That Change",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7278904",
+      "title": "Race Gurram",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q8053079",
+      "title": "Yevadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16254994",
+      "title": "S/O Satyamurthy",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095448",
+      "title": "Sarainodu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30645209",
+      "title": "Naa Peru Surya",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65057760",
+      "title": "Ala Vaikunthapurramloo",
+      "releaseYear": 2020,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q86751411",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112083510",
+      "title": "Pushpa 2: The Rule",
+      "releaseYear": 2024,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q642827",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

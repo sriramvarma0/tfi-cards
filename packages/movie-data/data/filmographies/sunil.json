@@ -1,0 +1,208 @@
+{
+  "cardId": "sunil",
+  "displayName": "Sunil",
+  "category": "character_comedian",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3536811",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 13,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 13,
+    "verifiedMovies": 13,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "arya-2004:sunil:acting_supporting:sunil",
+      "title": "Arya",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arya-2004",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Arya_(2004_film)"
+      ]
+    },
+    {
+      "candidateId": "lakshmi-2006:sunil:acting_supporting:sunil",
+      "title": "Lakshmi",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshmi-2006",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Lakshmi_(2006_film)"
+      ]
+    },
+    {
+      "candidateId": "jalsa-2008:sunil:acting_supporting:sunil",
+      "title": "Jalsa",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Gopal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jalsa-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jalsa"
+      ]
+    },
+    {
+      "candidateId": "khaleja-2010:sunil:acting_supporting:sunil",
+      "title": "Khaleja",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaleja-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Khaleja"
+      ]
+    },
+    {
+      "candidateId": "mirapakay-2011:sunil:acting_supporting:sunil",
+      "title": "Mirapakay",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirapakay-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mirapakay"
+      ]
+    },
+    {
+      "candidateId": "aravinda-sametha-veera-raghava-2018:sunil:acting_supporting:sunil",
+      "title": "Aravinda Sametha Veera Raghava",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Neelambari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aravinda-sametha-veera-raghava-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Aravinda_Sametha_Veera_Raghava"
+      ]
+    },
+    {
+      "candidateId": "ala-vaikunthapurramuloo-2020:sunil:acting_supporting:sunil",
+      "title": "Ala Vaikunthapurramuloo",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Sitaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-vaikunthapurramuloo-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+      ]
+    },
+    {
+      "candidateId": "pushpa-the-rise-2021:sunil:acting_supporting:sunil",
+      "title": "Pushpa: The Rise",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Mangalam Srinu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-the-rise-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa:_The_Rise"
+      ]
+    },
+    {
+      "candidateId": "f3-fun-and-frustration-2022:sunil:acting_supporting:sunil",
+      "title": "F3: Fun and Frustration",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Katthi Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "f3-fun-and-frustration-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration"
+      ]
+    },
+    {
+      "candidateId": "godfather-2022:sunil:acting_supporting:sunil",
+      "title": "Godfather",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "godfather-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Godfather_(2022_film)"
+      ]
+    },
+    {
+      "candidateId": "guntur-kaaram-2024:sunil:acting_supporting:sunil",
+      "title": "Guntur Kaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Lenin",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "guntur-kaaram-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+      ]
+    },
+    {
+      "candidateId": "pushpa-2-the-rule-2024:sunil:acting_supporting:sunil",
+      "title": "Pushpa 2: The Rule",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-2-the-rule-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+      ]
+    },
+    {
+      "candidateId": "game-changer-2025:sunil:acting_supporting:sunil",
+      "title": "Game Changer",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "game-changer-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Game_Changer_(film)"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

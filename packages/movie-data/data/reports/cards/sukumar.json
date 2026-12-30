@@ -1,0 +1,219 @@
+{
+  "cardId": "sukumar",
+  "displayName": "Sukumar",
+  "category": "director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7635908",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 9
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q7635908",
+      "fetchedAt": "2026-12-30T11:52:09.240Z",
+      "rawCandidateCount": 10,
+      "deduplicatedCandidateCount": 10
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "1-nenokkadine-2014",
+      "title": "1: Nenokkadine",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1:_Nenokkadine",
+          "reference": "1: Nenokkadine (2014) - Sukumar filmography - Wikipedia"
+        },
+        {
+          "sourceName": "BookMyShow",
+          "reference": "1: Nenokkadine composer DSP corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "100-percent-love-2011",
+      "title": "100% Love",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)",
+          "reference": "100% Love (2011) - Sukumar filmography - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "arya-2-2009",
+      "title": "Arya 2",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arya_2",
+          "reference": "Arya 2 (2009) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Arya 2 cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "arya-2004",
+      "title": "Arya",
+      "releaseYear": 2004,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arya_(2004_film)",
+          "reference": "Arya (2004 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jagadam-2007",
+      "title": "Jagadam",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jagadam",
+          "reference": "Jagadam (2007) - Sukumar filmography - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "nannaku-prematho-2016",
+      "title": "Nannaku Prematho",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nannaku_Prematho",
+          "reference": "Nannaku Prematho (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Nannaku Prematho cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-2-the-rule-2024",
+      "title": "Pushpa 2: The Rule",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule",
+          "reference": "Pushpa 2: The Rule (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-the-rise-2021",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+          "reference": "Pushpa: The Rise (2021) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "rangasthalam-2018",
+      "title": "Rangasthalam",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rangasthalam",
+          "reference": "Rangasthalam (2018) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 9,
+    "inWikidataNotCanonicalCount": 1,
+    "inCanonicalNotWikidataCount": 0,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 23
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "sukumar",
+      "displayName": "Sukumar",
+      "title": "I Am That Change",
+      "releaseYear": 2014,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18125831",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

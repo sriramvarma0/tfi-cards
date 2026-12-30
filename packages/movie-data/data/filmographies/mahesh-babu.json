@@ -1,0 +1,237 @@
+{
+  "cardId": "mahesh-babu",
+  "displayName": "Mahesh Babu",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q2087610",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 14,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 14,
+    "verifiedMovies": 14,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "rajakumarudu-1999:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Rajakumarudu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rajakumarudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajakumarudu-1999",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Rajakumarudu"
+      ]
+    },
+    {
+      "candidateId": "athadu-2005:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Athadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nandu / Pardhu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Athadu"
+      ]
+    },
+    {
+      "candidateId": "pokiri-2006:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Pokiri",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pandu / Shiva",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pokiri-2006",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pokiri"
+      ]
+    },
+    {
+      "candidateId": "khaleja-2010:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Khaleja",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Seetharama Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaleja-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Khaleja"
+      ]
+    },
+    {
+      "candidateId": "dookudu-2011:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Dookudu",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "ACP G. Ajay Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dookudu-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Dookudu"
+      ]
+    },
+    {
+      "candidateId": "businessman-2012:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Businessman",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Surya / Vijay Surya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "businessman-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Businessman_(2012_film)"
+      ]
+    },
+    {
+      "candidateId": "seethamma-vakitlo-sirimalle-chettu-2013:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chinnodu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seethamma-vakitlo-sirimalle-chettu-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Seethamma_Vakitlo_Sirimalle_Chettu"
+      ]
+    },
+    {
+      "candidateId": "1-nenokkadine-2014:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "1: Nenokkadine",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gautham",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "1-nenokkadine-2014",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/1:_Nenokkadine"
+      ]
+    },
+    {
+      "candidateId": "srimanthudu-2015:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Srimanthudu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Harsha Vardhan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimanthudu-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Srimanthudu"
+      ]
+    },
+    {
+      "candidateId": "srimanthudu-2015:mahesh-babu:producer_individual:mahesh-babu",
+      "title": "Srimanthudu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Co-producer (G. Mahesh Babu Entertainment)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimanthudu-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Srimanthudu"
+      ],
+      "notes": "Preserved as non-acting producer credit; acting credit independently qualifies the hero card."
+    },
+    {
+      "candidateId": "bharat-ane-nenu-2018:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Bharat Ane Nenu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bharat Ram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bharat-ane-nenu-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rishi Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "sarileru-neekevvaru-2020:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Sarileru Neekevvaru",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Major Ajay Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarileru-neekevvaru-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru"
+      ]
+    },
+    {
+      "candidateId": "sarkaru-vaari-paata-2022:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Sarkaru Vaari Paata",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mahesh / Mahi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarkaru-vaari-paata-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+      ]
+    },
+    {
+      "candidateId": "guntur-kaaram-2024:mahesh-babu:acting_lead:mahesh-babu",
+      "title": "Guntur Kaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veera Venkata Ramana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "guntur-kaaram-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

@@ -1,0 +1,149 @@
+{
+  "cardId": "gopi-sundar",
+  "displayName": "Gopi Sundar",
+  "wikidataQid": "Q5584286",
+  "queriedQids": [
+    "Q5584286"
+  ],
+  "fetchedAt": "2026-12-30T11:53:08.862Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 17,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19627365",
+      "title": "Bhale Bhale Magadivoy",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19263801",
+      "title": "Malli Malli Idi Rani Roju",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27958476",
+      "title": "Majnu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19899083",
+      "title": "Oopiri",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q23013780",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q22674214",
+      "title": "Seethamma Andalu Ramayya Sitralu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48671804",
+      "title": "2 Countries",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q29344610",
+      "title": "Ninnu Kori",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55639773",
+      "title": "Geetha Govindam",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55080296",
+      "title": "Pantham",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q54319709",
+      "title": "Raju Gadu",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48671172",
+      "title": "Sailaja Reddy Alludu",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55392214",
+      "title": "Tej I Love You",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738432",
+      "title": "Majili",
+      "releaseYear": 2019,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q118246710",
+      "title": "Samajavaragamana",
+      "releaseYear": 2023,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q129750759",
+      "title": "Dhoom Dhaam",
+      "releaseYear": 2024,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q128872324",
+      "title": "Purushothamudu",
+      "releaseYear": 2024,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q5584286",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

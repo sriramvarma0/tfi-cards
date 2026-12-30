@@ -9,7 +9,12 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "typecheck": "tsc --noEmit -p tsconfig.json"
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "data:generate": "node scripts/generate-index.mjs",
+    "data:validate": "node scripts/generate-index.mjs --check",
+    "data:report": "node scripts/build-reports.mjs",
+    "data:reconcile": "node scripts/reconcile-sources.mjs",
+    "data:collect-wikidata": "node scripts/collect-wikidata.mjs"
   },
   "dependencies": {
     "@tfi-cards/shared-types": "*"

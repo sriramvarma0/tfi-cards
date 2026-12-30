@@ -1,0 +1,336 @@
+{
+  "cardId": "nayanthara",
+  "displayName": "Nayanthara",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q2748319",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 10
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q2748319",
+      "fetchedAt": "2026-12-30T11:51:27.667Z",
+      "rawCandidateCount": 16,
+      "deduplicatedCandidateCount": 16
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "adhurs-2010",
+      "title": "Adhurs",
+      "releaseYear": 2010,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adhurs",
+          "reference": "Adhurs (2010) - Wikipedia"
+        },
+        {
+          "sourceName": "Filmibeat",
+          "reference": "Adhurs listed in Nayanthara Telugu filmography"
+        }
+      ]
+    },
+    {
+      "movieId": "babu-bangaram-2016",
+      "title": "Babu Bangaram",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Babu_Bangaram",
+          "reference": "Babu Bangaram (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Filmibeat",
+          "reference": "Babu Bangaram cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "godfather-2022",
+      "title": "Godfather",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Godfather_(2022_film)",
+          "reference": "Godfather (2022 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jai-simha-2018",
+      "title": "Jai Simha",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jai_Simha",
+          "reference": "Jai Simha (2018) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Jai Simha listed in Nayanthara Telugu filmography"
+        }
+      ]
+    },
+    {
+      "movieId": "krishnam-vande-jagadgurum-2012",
+      "title": "Krishnam Vande Jagadgurum",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Krishnam_Vande_Jagadgurum",
+          "reference": "Krishnam Vande Jagadgurum (2012) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "lakshmi-2006",
+      "title": "Lakshmi",
+      "releaseYear": 2006,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lakshmi_(2006_film)",
+          "reference": "Lakshmi (2006 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari",
+          "reference": "Lakshmi (2006) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "simha-2010",
+      "title": "Simha",
+      "releaseYear": 2010,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simha_(2010_film)",
+          "reference": "Simha (2010 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Filmibeat",
+          "reference": "Simha listed in Nayanthara Telugu filmography"
+        }
+      ]
+    },
+    {
+      "movieId": "sri-rama-rajyam-2011",
+      "title": "Sri Rama Rajyam",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sri_Rama_Rajyam",
+          "reference": "Sri Rama Rajyam (2011) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Sri Rama Rajyam cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sye-raa-narasimha-reddy-2019",
+      "title": "Sye Raa Narasimha Reddy",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy",
+          "reference": "Sye Raa Narasimha Reddy - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "tulasi-2007",
+      "title": "Tulasi",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tulasi_(2007_film)",
+          "reference": "Tulasi (2007 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Tulasi (2007) cast corroborated via search results"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 8,
+    "inWikidataNotCanonicalCount": 8,
+    "inCanonicalNotWikidataCount": 2,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 17
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "babu-bangaram-2016",
+      "title": "Babu Bangaram",
+      "releaseYear": 2016,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "godfather-2022",
+      "title": "Godfather",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "nayanthara",
+      "displayName": "Nayanthara",
+      "title": "Boss",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13003980",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nayanthara",
+      "displayName": "Nayanthara",
+      "title": "Dubai Seenu",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15704315",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nayanthara",
+      "displayName": "Nayanthara",
+      "title": "Yogi",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764571",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nayanthara",
+      "displayName": "Nayanthara",
+      "title": "Kathanayakudu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16250236",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nayanthara",
+      "displayName": "Nayanthara",
+      "title": "Adhurs",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1008801",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nayanthara",
+      "displayName": "Nayanthara",
+      "title": "Anjaneyulu",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4765779",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nayanthara",
+      "displayName": "Nayanthara",
+      "title": "Anamika",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15616769",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nayanthara",
+      "displayName": "Nayanthara",
+      "title": "Mana Shankara Vara Prasad Garu",
+      "releaseYear": 2026,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135647565",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

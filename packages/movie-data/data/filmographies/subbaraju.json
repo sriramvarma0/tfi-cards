@@ -1,0 +1,124 @@
+{
+  "cardId": "subbaraju",
+  "displayName": "Subbaraju",
+  "category": "character_comedian",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q16314846",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 7,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 7,
+    "verifiedMovies": 7,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "arya-2004:subbaraju:acting_supporting:subbaraju",
+      "title": "Arya",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arya-2004",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Arya_(2004_film)"
+      ]
+    },
+    {
+      "candidateId": "leader-2010:subbaraju:acting_supporting:subbaraju",
+      "title": "Leader",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "leader-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Leader_(2010_film)"
+      ]
+    },
+    {
+      "candidateId": "mirchi-2013:subbaraju:acting_supporting:subbaraju",
+      "title": "Mirchi",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirchi-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mirchi_(2013_film)"
+      ]
+    },
+    {
+      "candidateId": "baahubali-2-the-conclusion-2017:subbaraju:acting_supporting:subbaraju",
+      "title": "Baahubali 2: The Conclusion",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Kumara Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-2-the-conclusion-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+      ]
+    },
+    {
+      "candidateId": "geetha-govindam-2018:subbaraju:acting_supporting:subbaraju",
+      "title": "Geetha Govindam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Phaneendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geetha-govindam-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Geetha_Govindam"
+      ]
+    },
+    {
+      "candidateId": "majili-2019:subbaraju:acting_supporting:subbaraju",
+      "title": "Majili",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Corporator Bhushan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "majili-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Majili"
+      ]
+    },
+    {
+      "candidateId": "sarkaru-vaari-paata-2022:subbaraju:acting_supporting:subbaraju",
+      "title": "Sarkaru Vaari Paata",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarkaru-vaari-paata-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

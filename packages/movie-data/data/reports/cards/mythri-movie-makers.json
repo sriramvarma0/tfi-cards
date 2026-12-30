@@ -1,0 +1,310 @@
+{
+  "cardId": "mythri-movie-makers",
+  "displayName": "Mythri Movie Makers",
+  "category": "producer",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q21190867",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 9
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q21190867",
+      "fetchedAt": "2026-12-30T11:52:45.998Z",
+      "rawCandidateCount": 11,
+      "deduplicatedCandidateCount": 11
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "gang-leader-2019",
+      "title": "Gang Leader",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gang_Leader_(2019_film)",
+          "reference": "Gang Leader (2019 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Gang Leader cast, Mythri producers & Anirudh corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "janatha-garage-2016",
+      "title": "Janatha Garage",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Janatha_Garage",
+          "reference": "Janatha Garage (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-2-the-rule-2024",
+      "title": "Pushpa 2: The Rule",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule",
+          "reference": "Pushpa 2: The Rule (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-the-rise-2021",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+          "reference": "Pushpa: The Rise (2021) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "rangasthalam-2018",
+      "title": "Rangasthalam",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rangasthalam",
+          "reference": "Rangasthalam (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarkaru-vaari-paata-2022",
+      "title": "Sarkaru Vaari Paata",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata",
+          "reference": "Sarkaru Vaari Paata (2022) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Sarkaru Vaari Paata cast, Mythri & Thaman corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "srimanthudu-2015",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Srimanthudu",
+          "reference": "Srimanthudu (2015) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "veera-simha-reddy-2023",
+      "title": "Veera Simha Reddy",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Veera_Simha_Reddy",
+          "reference": "Veera Simha Reddy (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "waltair-veerayya-2023",
+      "title": "Waltair Veerayya",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Waltair_Veerayya",
+          "reference": "Waltair Veerayya (2023) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 6,
+    "inWikidataNotCanonicalCount": 5,
+    "inCanonicalNotWikidataCount": 3,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 29
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "gang-leader-2019",
+      "title": "Gang Leader",
+      "releaseYear": 2019,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "veera-simha-reddy-2023",
+      "title": "Veera Simha Reddy",
+      "releaseYear": 2023,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "waltair-veerayya-2023",
+      "title": "Waltair Veerayya",
+      "releaseYear": 2023,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "mythri-movie-makers",
+      "displayName": "Mythri Movie Makers",
+      "title": "Savyasachi",
+      "releaseYear": 2018,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39074090",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mythri-movie-makers",
+      "displayName": "Mythri Movie Makers",
+      "title": "Chitralahari",
+      "releaseYear": 2019,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q63981881",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mythri-movie-makers",
+      "displayName": "Mythri Movie Makers",
+      "title": "Kushi",
+      "releaseYear": 2023,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mythri-movie-makers",
+      "displayName": "Mythri Movie Makers",
+      "title": "8 Vasanthalu",
+      "releaseYear": 2025,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135293772",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mythri-movie-makers",
+      "displayName": "Mythri Movie Makers",
+      "title": "Andhra King Taluka",
+      "releaseYear": 2025,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135336675",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

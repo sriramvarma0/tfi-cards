@@ -1,0 +1,688 @@
+{
+  "cardId": "ravi-teja",
+  "displayName": "Ravi Teja",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7296669",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 8
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q7296669",
+      "fetchedAt": "2026-12-30T11:51:17.184Z",
+      "rawCandidateCount": 52,
+      "deduplicatedCandidateCount": 52
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "dhamaka-2022",
+      "title": "Dhamaka",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dhamaka_(2022_film)",
+          "reference": "Dhamaka (2022 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "idiot-2002",
+      "title": "Idiot",
+      "releaseYear": 2002,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Idiot_(2002_film)",
+          "reference": "Idiot (2002 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Apple TV / RMDb",
+          "reference": "Idiot (2002) cast corroborated via search results"
+        },
+        {
+          "sourceName": "Moviebuff",
+          "reference": "Idiot (2002) — Puri Jagannadh credited as director, writer & producer (Vaishno Academy)"
+        }
+      ]
+    },
+    {
+      "movieId": "kick-2009",
+      "title": "Kick",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kick_(2009_film)",
+          "reference": "Kick (2009 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Prime Video",
+          "reference": "Kick (2009) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "krack-2021",
+      "title": "Krack",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Krack_(2021_film)",
+          "reference": "Krack (2021 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "mirapakay-2011",
+      "title": "Mirapakay",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mirapakay",
+          "reference": "Mirapakay (2011) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Mirapakay cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "raja-the-great-2017",
+      "title": "Raja the Great",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raja_the_Great",
+          "reference": "Raja the Great (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Raja the Great cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "vikramarkudu-2006",
+      "title": "Vikramarkudu",
+      "releaseYear": 2006,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vikramarkudu",
+          "reference": "Vikramarkudu (2006) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "waltair-veerayya-2023",
+      "title": "Waltair Veerayya",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Waltair_Veerayya",
+          "reference": "Waltair Veerayya (2023) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 5,
+    "inWikidataNotCanonicalCount": 47,
+    "inCanonicalNotWikidataCount": 3,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 19
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "dhamaka-2022",
+      "title": "Dhamaka",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "krack-2021",
+      "title": "Krack",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "raja-the-great-2017",
+      "title": "Raja the Great",
+      "releaseYear": 2017,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Dhamaka",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q110895691",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Disco Raja",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q77905394",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Krack",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85774973",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Allari Priyudu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4731163",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Sindhooram",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7522232",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Nee Kosam",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13001204",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Premaku Velayara",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16341387",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Samudram",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16317348",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Annayya",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4768044",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Itlu Sravani Subramanyam",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6094784",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Avunu Valliddaru Ista Paddaru!",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4829569",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Khadgam",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6398880",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Amma Nanna O Tamila Ammayi",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4747092",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Dongodu",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5295982",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Ee Abbai Chala Manchodu",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5347004",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Oka Raju Oka Rani",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16252563",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Veede",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7918052",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Chanti",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5072662",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Naa Autograph",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16251990",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Venky",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7920110",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Bhadra",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900534",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Bhageeratha",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900638",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Khatarnak",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6400894",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Shock",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7499818",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Dubai Seenu",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15704315",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Baladur",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4849786",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Krishna",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6437369",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Neninthe",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15705908",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Anjaneyulu",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4765779",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Don Seenu",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15702316",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Shambo Shiva Shambo",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7487480",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Dongala Mutha",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5295811",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Veera",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7918124",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Daruvu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15703991",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Devudu Chesina Manushulu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5267971",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Nippu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17072583",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Sarocharu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7424425",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Balupu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4279468",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Power",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17073246",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Romeo",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7363061",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Bengal Tiger",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19263528",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Kick 2",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18126814",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Amar Akbar Anthony",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55603764",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Nela Ticket",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q50819359",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Touch Chesi Chudu",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28532744",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Tiger Nageswara Rao",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q118695775",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "title": "Hanu Man",
+      "releaseYear": 2024,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q108940313",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

@@ -1,0 +1,396 @@
+{
+  "cardId": "pawan-kalyan",
+  "displayName": "Pawan Kalyan",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6067643",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 7
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q6067643",
+      "fetchedAt": "2026-12-30T11:51:03.508Z",
+      "rawCandidateCount": 28,
+      "deduplicatedCandidateCount": 28
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "agnyaathavaasi-2018",
+      "title": "Agnyaathavaasi",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agnyaathavaasi",
+          "reference": "Agnyaathavaasi (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "attarintiki-daredi-2013",
+      "title": "Attarintiki Daredi",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Attarintiki_Daredi",
+          "reference": "Attarintiki Daredi (2013) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bheemla-nayak-2022",
+      "title": "Bheemla Nayak",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bheemla_Nayak",
+          "reference": "Bheemla Nayak (2022) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "gabbar-singh-2012",
+      "title": "Gabbar Singh",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)",
+          "reference": "Gabbar Singh (film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Rotten Tomatoes",
+          "reference": "Gabbar Singh cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "jalsa-2008",
+      "title": "Jalsa",
+      "releaseYear": 2008,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jalsa",
+          "reference": "Jalsa (2008) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "thammudu-1999",
+      "title": "Thammudu",
+      "releaseYear": 1999,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thammudu",
+          "reference": "Thammudu (1999) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "vakeel-saab-2021",
+      "title": "Vakeel Saab",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vakeel_Saab",
+          "reference": "Vakeel Saab (2021) - Wikipedia"
+        },
+        {
+          "sourceName": "Wikidata / MovieMeter",
+          "reference": "Vakeel Saab cast & SVC producer corroborated via search results"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 6,
+    "inWikidataNotCanonicalCount": 22,
+    "inCanonicalNotWikidataCount": 1,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 18
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "bheemla-nayak-2022",
+      "title": "Bheemla Nayak",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Akkada Ammayi Ikkada Abbayi",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4701302",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Gokulamlo Seeta",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5578108",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Suswagatham",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7649825",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Tholi Prema",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7786685",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Badri",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841123",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Kushi",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6447927",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Gudumba Shankar",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5614702",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Johnny",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12982893",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Balu ABCDEFG",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4853026",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Annavaram",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4768032",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Bangaram",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3633077",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Puli",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7259306",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Panjaa",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7131224",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Teen Maar",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7694308",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Prince of Peace",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7244343",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Gopala Gopala",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17264867",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Sardar Gabbar Singh",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Katamarayudu",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27590159",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Sye Raa Narasimha Reddy",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q36801710",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Bro",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "title": "Hari Hara Veera Mallu",
+      "releaseYear": 2025,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105886670",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

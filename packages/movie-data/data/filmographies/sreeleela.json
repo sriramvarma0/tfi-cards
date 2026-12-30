@@ -1,0 +1,124 @@
+{
+  "cardId": "sreeleela",
+  "displayName": "Sreeleela",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q99263775",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 7,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 7,
+    "verifiedMovies": 7,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "pelli-sandad-2021:sreeleela:acting_lead:sreeleela",
+      "title": "Pelli SandaD",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sahasra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-sandad-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pelli_SandaD"
+      ]
+    },
+    {
+      "candidateId": "dhamaka-2022:sreeleela:acting_lead:sreeleela",
+      "title": "Dhamaka",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pranavi Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhamaka-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Dhamaka_(2022_film)"
+      ]
+    },
+    {
+      "candidateId": "bhagavanth-kesari-2023:sreeleela:acting_lead:sreeleela",
+      "title": "Bhagavanth Kesari",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vijayalakshmi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhagavanth-kesari-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bhagavanth_Kesari"
+      ]
+    },
+    {
+      "candidateId": "extra-ordinary-man-2023:sreeleela:acting_lead:sreeleela",
+      "title": "Extra Ordinary Man",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Likitha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "extra-ordinary-man-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Extra_Ordinary_Man"
+      ]
+    },
+    {
+      "candidateId": "skanda-2023:sreeleela:acting_lead:sreeleela",
+      "title": "Skanda",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lead role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "skanda-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Skanda_(film)"
+      ]
+    },
+    {
+      "candidateId": "guntur-kaaram-2024:sreeleela:acting_lead:sreeleela",
+      "title": "Guntur Kaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aamukta Malyada",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "guntur-kaaram-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+      ]
+    },
+    {
+      "candidateId": "pushpa-2-the-rule-2024:sreeleela:acting_special_appearance:sreeleela",
+      "title": "Pushpa 2: The Rule",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Special appearance (Kissik)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-2-the-rule-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

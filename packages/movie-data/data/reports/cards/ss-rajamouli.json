@@ -1,0 +1,308 @@
+{
+  "cardId": "ss-rajamouli",
+  "displayName": "S. S. Rajamouli",
+  "category": "director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3521531",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 7
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q3521531",
+      "fetchedAt": "2026-12-30T11:52:07.805Z",
+      "rawCandidateCount": 20,
+      "deduplicatedCandidateCount": 20
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "baahubali-2-the-conclusion-2017",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion",
+          "reference": "Baahubali 2: The Conclusion - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "baahubali-the-beginning-2015",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning",
+          "reference": "Baahubali: The Beginning - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "chatrapathi-2005",
+      "title": "Chatrapathi",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chatrapathi_(2005_film)",
+          "reference": "Chatrapathi (2005 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "eega-2012",
+      "title": "Eega",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "reference": "Eega (2012) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "magadheera-2009",
+      "title": "Magadheera",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Magadheera",
+          "reference": "Magadheera (2009) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "rrr-2022",
+      "title": "RRR",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/RRR",
+          "reference": "RRR (2022) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "vikramarkudu-2006",
+      "title": "Vikramarkudu",
+      "releaseYear": 2006,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vikramarkudu",
+          "reference": "Vikramarkudu (2006) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 6,
+    "inWikidataNotCanonicalCount": 14,
+    "inCanonicalNotWikidataCount": 1,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 17
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "chatrapathi-2005",
+      "title": "Chatrapathi",
+      "releaseYear": 2005,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Varanasi",
+      "releaseYear": null,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q133231406",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Student No.1",
+      "releaseYear": 2001,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7627724",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Simhadri",
+      "releaseYear": 2003,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Simhadri",
+      "releaseYear": 2004,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Sye",
+      "releaseYear": 2004,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7660264",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Chhatrapati",
+      "releaseYear": 2005,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q251908",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Simhadri",
+      "releaseYear": 2005,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Simhadri",
+      "releaseYear": 2006,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Yamadonga",
+      "releaseYear": 2007,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Maryada Ramanna",
+      "releaseYear": 2010,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6781058",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Rajanna",
+      "releaseYear": 2011,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7285741",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2016,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2017,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2018,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001674",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

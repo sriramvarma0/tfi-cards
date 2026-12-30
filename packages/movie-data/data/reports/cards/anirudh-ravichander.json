@@ -1,0 +1,158 @@
+{
+  "cardId": "anirudh-ravichander",
+  "displayName": "Anirudh Ravichander",
+  "category": "music_director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q4765271",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 4
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q4765271",
+      "fetchedAt": "2026-12-30T11:53:07.423Z",
+      "rawCandidateCount": 7,
+      "deduplicatedCandidateCount": 7
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "agnyaathavaasi-2018",
+      "title": "Agnyaathavaasi",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agnyaathavaasi",
+          "reference": "Agnyaathavaasi (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "devara-part-1-2024",
+      "title": "Devara: Part 1",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Devara:_Part_1",
+          "reference": "Devara: Part 1 (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "gang-leader-2019",
+      "title": "Gang Leader",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gang_Leader_(2019_film)",
+          "reference": "Gang Leader (2019 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Gang Leader cast, Mythri producers & Anirudh corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "jersey-2019",
+      "title": "Jersey",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "reference": "Jersey (2019 film) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 3,
+    "inWikidataNotCanonicalCount": 4,
+    "inCanonicalNotWikidataCount": 1,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 10
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "gang-leader-2019",
+      "title": "Gang Leader",
+      "releaseYear": 2019,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "anirudh-ravichander",
+      "displayName": "Anirudh Ravichander",
+      "title": "Remo",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21869688",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "anirudh-ravichander",
+      "displayName": "Anirudh Ravichander",
+      "title": "Remo",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21869688",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "anirudh-ravichander",
+      "displayName": "Anirudh Ravichander",
+      "title": "Andhra King Taluka",
+      "releaseYear": 2025,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135336675",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "anirudh-ravichander",
+      "displayName": "Anirudh Ravichander",
+      "title": "Kingdom",
+      "releaseYear": 2025,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q132240259",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

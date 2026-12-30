@@ -1,0 +1,602 @@
+{
+  "cardId": "sri-venkateswara-creations",
+  "displayName": "Sri Venkateswara Creations",
+  "category": "producer",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7586324",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 13
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q7586324",
+      "fetchedAt": "2026-12-30T11:52:30.165Z",
+      "rawCandidateCount": 67,
+      "deduplicatedCandidateCount": 38
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "arya-2004",
+      "title": "Arya",
+      "releaseYear": 2004,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arya_(2004_film)",
+          "reference": "Arya (2004 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "f2-fun-and-frustration-2019",
+      "title": "F2: Fun and Frustration",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F2:_Fun_and_Frustration",
+          "reference": "F2: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "f3-fun-and-frustration-2022",
+      "title": "F3: Fun and Frustration",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration",
+          "reference": "F3: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "game-changer-2025",
+      "title": "Game Changer",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Game_Changer_(film)",
+          "reference": "Game Changer (film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "maharshi-2019",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maharshi_(2019_film)",
+          "reference": "Maharshi (2019 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / FilmAffinity",
+          "reference": "Maharshi cast & dual banner producers corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "mr-perfect-2011",
+      "title": "Mr. Perfect",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mr._Perfect_(film)",
+          "reference": "Mr. Perfect (film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Mr. Perfect cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "nenu-local-2017",
+      "title": "Nenu Local",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nenu_Local",
+          "reference": "Nenu Local (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Prime Video",
+          "reference": "Nenu Local cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "raja-the-great-2017",
+      "title": "Raja the Great",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raja_the_Great",
+          "reference": "Raja the Great (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Raja the Great cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sankranthiki-vasthunam-2025",
+      "title": "Sankranthiki Vasthunam",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sankranthiki_Vasthunam",
+          "reference": "Sankranthiki Vasthunam (2025) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarileru-neekevvaru-2020",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru",
+          "reference": "Sarileru Neekevvaru (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "seethamma-vakitlo-sirimalle-chettu-2013",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Seethamma_Vakitlo_Sirimalle_Chettu",
+          "reference": "SVSC (2013) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "SVSC cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "vakeel-saab-2021",
+      "title": "Vakeel Saab",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vakeel_Saab",
+          "reference": "Vakeel Saab (2021) - Wikipedia"
+        },
+        {
+          "sourceName": "Wikidata / MovieMeter",
+          "reference": "Vakeel Saab cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "yevadu-2014",
+      "title": "Yevadu",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yevadu",
+          "reference": "Yevadu (2014) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 11,
+    "inWikidataNotCanonicalCount": 27,
+    "inCanonicalNotWikidataCount": 2,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 29
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "game-changer-2025",
+      "title": "Game Changer",
+      "releaseYear": 2025,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "raja-the-great-2017",
+      "title": "Raja the Great",
+      "releaseYear": 2017,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Dil",
+      "releaseYear": 2003,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q2914009",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Bhadra",
+      "releaseYear": 2005,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900534",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Bommarillu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3536183",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Munna",
+      "releaseYear": 2007,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6936779",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Kotha Bangaru Lokam",
+      "releaseYear": 2008,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6433960",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Parugu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765021",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Josh",
+      "releaseYear": 2009,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12998142",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Brindavanam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4968198",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Maro Charitra",
+      "releaseYear": 2010,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6772264",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Rama Rama Krishna Krishna",
+      "releaseYear": 2010,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7288649",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Oh My Friend",
+      "releaseYear": 2011,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7080500",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Tuneega Tuneega",
+      "releaseYear": 2012,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7852948",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Ramayya Vasthavayya",
+      "releaseYear": 2013,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5657915",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Kerintha",
+      "releaseYear": 2015,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095392",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Subramanyam For Sale",
+      "releaseYear": 2015,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095417",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Supreme",
+      "releaseYear": 2016,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21647070",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Fidaa",
+      "releaseYear": 2017,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26963071",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "MCA",
+      "releaseYear": 2017,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39071910",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Shatamanam Bhavati",
+      "releaseYear": 2017,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28035431",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Hello Guru Prema Kosame",
+      "releaseYear": 2018,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q58411508",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Srinivasa Kalyanam",
+      "releaseYear": 2018,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56277113",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Jaanu",
+      "releaseYear": 2020,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q81405504",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Shaadi Mubarak",
+      "releaseYear": 2021,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q115805016",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Rowdy Boys",
+      "releaseYear": 2022,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q108800325",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Balagam",
+      "releaseYear": 2023,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q116965297",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "title": "Thammudu",
+      "releaseYear": 2025,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135285259",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

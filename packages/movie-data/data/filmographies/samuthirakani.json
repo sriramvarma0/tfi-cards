@@ -1,0 +1,138 @@
+{
+  "cardId": "samuthirakani",
+  "displayName": "Samuthirakani",
+  "category": "villain",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7413131",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 8,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 8,
+    "verifiedMovies": 8,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "ala-vaikunthapurramuloo-2020:samuthirakani:acting_supporting:samuthirakani",
+      "title": "Ala Vaikunthapurramuloo",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Appala Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-vaikunthapurramuloo-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+      ]
+    },
+    {
+      "candidateId": "krack-2021:samuthirakani:acting_supporting:samuthirakani",
+      "title": "Krack",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Katari Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krack-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Krack_(2021_film)"
+      ]
+    },
+    {
+      "candidateId": "bheemla-nayak-2022:samuthirakani:acting_supporting:samuthirakani",
+      "title": "Bheemla Nayak",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheemla-nayak-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheemla_Nayak"
+      ]
+    },
+    {
+      "candidateId": "godfather-2022:samuthirakani:acting_supporting:samuthirakani",
+      "title": "Godfather",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "godfather-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Godfather_(2022_film)"
+      ]
+    },
+    {
+      "candidateId": "rrr-2022:samuthirakani:acting_supporting:samuthirakani",
+      "title": "RRR",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Venkateswarulu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rrr-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/RRR"
+      ]
+    },
+    {
+      "candidateId": "sarkaru-vaari-paata-2022:samuthirakani:acting_supporting:samuthirakani",
+      "title": "Sarkaru Vaari Paata",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Rajendranath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarkaru-vaari-paata-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+      ]
+    },
+    {
+      "candidateId": "dasara-2023:samuthirakani:acting_supporting:samuthirakani",
+      "title": "Dasara",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Shivanna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dasara-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Dasara_(2023_film)"
+      ]
+    },
+    {
+      "candidateId": "game-changer-2025:samuthirakani:acting_supporting:samuthirakani",
+      "title": "Game Changer",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "game-changer-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Game_Changer_(film)"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

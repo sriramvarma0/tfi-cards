@@ -1,0 +1,69 @@
+{
+  "cardId": "koratala-siva",
+  "displayName": "Koratala Siva",
+  "wikidataQid": "Q16222470",
+  "queriedQids": [
+    "Q16222470"
+  ],
+  "fetchedAt": "2026-12-30T11:52:13.819Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 7,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q133880410",
+      "title": "Devara: Part 2",
+      "releaseYear": null,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q16222470",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3986296",
+      "title": "Mirchi",
+      "releaseYear": 2013,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q16222470",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18395078",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q16222470",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21647252",
+      "title": "Janatha Garage",
+      "releaseYear": 2016,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q16222470",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q38805191",
+      "title": "Bharat Ane Nenu",
+      "releaseYear": 2018,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q16222470",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96371440",
+      "title": "Acharya",
+      "releaseYear": 2022,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q16222470",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q118502010",
+      "title": "Devara: Part 1",
+      "releaseYear": 2024,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q16222470",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

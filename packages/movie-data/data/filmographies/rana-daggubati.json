@@ -1,0 +1,124 @@
+{
+  "cardId": "rana-daggubati",
+  "displayName": "Rana Daggubati",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3418709",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 7,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 7,
+    "verifiedMovies": 7,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "leader-2010:rana-daggubati:acting_lead:rana-daggubati",
+      "title": "Leader",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Arjun Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "leader-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Leader_(2010_film)"
+      ]
+    },
+    {
+      "candidateId": "krishnam-vande-jagadgurum-2012:rana-daggubati:acting_lead:rana-daggubati",
+      "title": "Krishnam Vande Jagadgurum",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "B. Tech Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishnam-vande-jagadgurum-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Krishnam_Vande_Jagadgurum"
+      ]
+    },
+    {
+      "candidateId": "baahubali-the-beginning-2015:rana-daggubati:acting_lead:rana-daggubati",
+      "title": "Baahubali: The Beginning",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhallaladeva",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-the-beginning-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning"
+      ]
+    },
+    {
+      "candidateId": "baahubali-2-the-conclusion-2017:rana-daggubati:acting_lead:rana-daggubati",
+      "title": "Baahubali 2: The Conclusion",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhallaladeva",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-2-the-conclusion-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+      ]
+    },
+    {
+      "candidateId": "ghazi-2017:rana-daggubati:acting_lead:rana-daggubati",
+      "title": "Ghazi",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lt. Commander Arjun Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ghazi-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ghazi_(film)"
+      ]
+    },
+    {
+      "candidateId": "nene-raju-nene-mantri-2017:rana-daggubati:acting_lead:rana-daggubati",
+      "title": "Nene Raju Nene Mantri",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jogendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nene-raju-nene-mantri-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nene_Raju_Nene_Mantri"
+      ]
+    },
+    {
+      "candidateId": "bheemla-nayak-2022:rana-daggubati:acting_lead:rana-daggubati",
+      "title": "Bheemla Nayak",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Daniel Sekhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheemla-nayak-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheemla_Nayak"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

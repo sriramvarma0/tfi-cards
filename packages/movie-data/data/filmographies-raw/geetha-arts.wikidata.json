@@ -1,0 +1,342 @@
+{
+  "cardId": "geetha-arts",
+  "displayName": "Geetha Arts",
+  "wikidataQid": "Q5529977",
+  "queriedQids": [
+    "Q5529977",
+    "Q12990834"
+  ],
+  "fetchedAt": "2026-12-30T11:52:37.911Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 41,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16338615",
+      "title": "Subhalekha",
+      "releaseYear": 1982,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q8047835",
+      "title": "Yamakinkarudu",
+      "releaseYear": 1982,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7929336",
+      "title": "Vijetha",
+      "releaseYear": 1985,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4783631",
+      "title": "Aradhana",
+      "releaseYear": 1987,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q14472234",
+      "title": "Pasivadi Pranam",
+      "releaseYear": 1987,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q14472234",
+      "title": "Pasivadi Pranam",
+      "releaseYear": 1987,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4813185",
+      "title": "Athaku Yamudu Ammayiki Mogudu",
+      "releaseYear": 1989,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6804466",
+      "title": "Mechanic Alludu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6804466",
+      "title": "Mechanic Alludu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7387748",
+      "title": "S. P. Parasuram",
+      "releaseYear": 1994,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4701302",
+      "title": "Akkada Ammayi Ikkada Abbayi",
+      "releaseYear": 1996,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4701302",
+      "title": "Akkada Ammayi Ikkada Abbayi",
+      "releaseYear": 1996,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13002940",
+      "title": "Pelli Sandadi",
+      "releaseYear": 1996,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6784977",
+      "title": "Master",
+      "releaseYear": 1997,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5207985",
+      "title": "Daddy",
+      "releaseYear": 2001,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12982893",
+      "title": "Johnny",
+      "releaseYear": 2003,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12982893",
+      "title": "Johnny",
+      "releaseYear": 2003,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26720478",
+      "title": "Pellam Oorelithe",
+      "releaseYear": 2003,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
+      "title": "Andarivaadu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13522749",
+      "title": "Happy",
+      "releaseYear": 2006,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13522749",
+      "title": "Happy",
+      "releaseYear": 2006,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3424087",
+      "title": "Jalsa",
+      "releaseYear": 2008,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1134677",
+      "title": "Magadheera",
+      "releaseYear": 2009,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1134677",
+      "title": "Magadheera",
+      "releaseYear": 2009,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
+      "title": "Badrinadh",
+      "releaseYear": 2011,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
+      "title": "Badrinadh",
+      "releaseYear": 2011,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25302684",
+      "title": "Dhruva",
+      "releaseYear": 2016,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25302684",
+      "title": "Dhruva",
+      "releaseYear": 2016,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095448",
+      "title": "Sarainodu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095448",
+      "title": "Sarainodu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q23013815",
+      "title": "Srirastu Subhamastu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q23013815",
+      "title": "Srirastu Subhamastu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55639773",
+      "title": "Geetha Govindam",
+      "releaseYear": 2018,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55639773",
+      "title": "Geetha Govindam",
+      "releaseYear": 2018,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55642221",
+      "title": "Taxiwala",
+      "releaseYear": 2018,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q129169439",
+      "title": "Aay",
+      "releaseYear": 2024,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q134389880",
+      "title": "Single (film)",
+      "releaseYear": 2025,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q134389880",
+      "title": "Single (film)",
+      "releaseYear": 2025,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131583972",
+      "title": "Thandel",
+      "releaseYear": 2025,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q12990834",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131583972",
+      "title": "Thandel",
+      "releaseYear": 2025,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q5529977",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

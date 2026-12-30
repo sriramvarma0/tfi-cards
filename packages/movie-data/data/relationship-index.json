@@ -1,0 +1,6684 @@
+{
+  "schemaVersion": 1,
+  "cardIds": [
+    "ali",
+    "allu-arjun",
+    "anil-ravipudi",
+    "anirudh-ravichander",
+    "anushka-shetty",
+    "brahmaji",
+    "brahmanandam",
+    "chiranjeevi",
+    "devi-sri-prasad",
+    "geetha-arts",
+    "gopi-sundar",
+    "jagapathi-babu",
+    "jr-ntr",
+    "kajal-aggarwal",
+    "keerthy-suresh",
+    "koratala-siva",
+    "mahesh-babu",
+    "mm-keeravani",
+    "mukesh-rishi",
+    "mythri-movie-makers",
+    "naga-chaitanya",
+    "nagarjuna",
+    "nandamuri-balakrishna",
+    "nani",
+    "nayanthara",
+    "pawan-kalyan",
+    "pooja-hegde",
+    "prabhas",
+    "prakash-raj",
+    "puri-jagannadh",
+    "rajendra-prasad",
+    "ram-charan",
+    "rana-daggubati",
+    "rao-ramesh",
+    "rashmika-mandanna",
+    "ravi-teja",
+    "s-thaman",
+    "samantha-ruth-prabhu",
+    "samuthirakani",
+    "shruti-haasan",
+    "sithara-entertainments",
+    "sreeleela",
+    "sri-venkateswara-creations",
+    "ss-rajamouli",
+    "subbaraju",
+    "sukumar",
+    "sunil",
+    "tamannaah-bhatia",
+    "trivikram-srinivas",
+    "venkatesh",
+    "vennela-kishore",
+    "vyjayanthi-movies"
+  ],
+  "movieIds": [
+    "1-nenokkadine-2014",
+    "100-percent-love-2011",
+    "acharya-2022",
+    "adhurs-2010",
+    "agnyaathavaasi-2018",
+    "ala-vaikunthapurramuloo-2020",
+    "annamayya-1997",
+    "aravinda-sametha-veera-raghava-2018",
+    "arya-2-2009",
+    "arya-2004",
+    "athadu-2005",
+    "attarintiki-daredi-2013",
+    "baahubali-2-the-conclusion-2017",
+    "baahubali-the-beginning-2015",
+    "babu-bangaram-2016",
+    "bangarraju-2022",
+    "bhagavanth-kesari-2023",
+    "bhale-bhale-magadivoy-2015",
+    "bharat-ane-nenu-2018",
+    "bheemla-nayak-2022",
+    "bheeshma-2020",
+    "bholaa-shankar-2023",
+    "bobbili-raja-1990",
+    "businessman-2012",
+    "chatrapathi-2005",
+    "choodalani-vundi-1998",
+    "daaku-maharaaj-2025",
+    "dasara-2023",
+    "devadas-2018",
+    "devara-part-1-2024",
+    "dhamaka-2022",
+    "dookudu-2011",
+    "eega-2012",
+    "extra-ordinary-man-2023",
+    "f2-fun-and-frustration-2019",
+    "f3-fun-and-frustration-2022",
+    "gabbar-singh-2012",
+    "game-changer-2025",
+    "gang-leader-2019",
+    "geetanjali-1989",
+    "geetha-govindam-2018",
+    "gharana-mogudu-1992",
+    "ghazi-2017",
+    "godfather-2022",
+    "guntur-kaaram-2024",
+    "iddarammayilatho-2013",
+    "idiot-2002",
+    "indra-2002",
+    "jagadam-2007",
+    "jai-simha-2018",
+    "jalsa-2008",
+    "janatha-garage-2016",
+    "jersey-2019",
+    "julayi-2012",
+    "kalki-2898-ad-2024",
+    "kantri-2008",
+    "khaidi-no-150-2017",
+    "khaleja-2010",
+    "kick-2009",
+    "king-2008",
+    "krack-2021",
+    "krishnam-vande-jagadgurum-2012",
+    "lakshmi-2006",
+    "leader-2010",
+    "lucky-baskhar-2024",
+    "magadheera-2009",
+    "mahanati-2018",
+    "maharshi-2019",
+    "majili-2019",
+    "manam-2014",
+    "mass-2004",
+    "mirapakay-2011",
+    "mirchi-2013",
+    "most-eligible-bachelor-2021",
+    "mr-perfect-2011",
+    "nannaku-prematho-2016",
+    "nene-raju-nene-mantri-2017",
+    "nenu-local-2017",
+    "nenu-sailaja-2016",
+    "ninnu-kori-2017",
+    "oopiri-2016",
+    "pelli-sandad-2021",
+    "pokiri-2006",
+    "premam-2016",
+    "pushpa-2-the-rule-2024",
+    "pushpa-the-rise-2021",
+    "race-gurram-2014",
+    "raja-the-great-2017",
+    "rajakumarudu-1999",
+    "rangasthalam-2018",
+    "rrr-2022",
+    "samarasimha-reddy-1999",
+    "sankranthiki-vasthunam-2025",
+    "sarileru-neekevvaru-2020",
+    "sarkaru-vaari-paata-2022",
+    "sarrainodu-2016",
+    "seethamma-vakitlo-sirimalle-chettu-2013",
+    "shiva-1989",
+    "simha-2010",
+    "simhadri-2003",
+    "sita-ramam-2022",
+    "skanda-2023",
+    "so-satyamurthy-2015",
+    "soggade-chinni-nayana-2016",
+    "sri-rama-rajyam-2011",
+    "srimanthudu-2015",
+    "sye-raa-narasimha-reddy-2019",
+    "temper-2015",
+    "thammudu-1999",
+    "tillu-square-2024",
+    "tulasi-2007",
+    "vakeel-saab-2021",
+    "veera-simha-reddy-2023",
+    "venky-mama-2019",
+    "vikramarkudu-2006",
+    "waltair-veerayya-2023",
+    "yevadu-2014"
+  ],
+  "cardToMovies": {
+    "ali": [
+      "attarintiki-daredi-2013",
+      "f3-fun-and-frustration-2022",
+      "gabbar-singh-2012",
+      "iddarammayilatho-2013",
+      "idiot-2002",
+      "jalsa-2008",
+      "khaidi-no-150-2017",
+      "khaleja-2010",
+      "kick-2009",
+      "oopiri-2016",
+      "so-satyamurthy-2015",
+      "temper-2015",
+      "thammudu-1999"
+    ],
+    "allu-arjun": [
+      "ala-vaikunthapurramuloo-2020",
+      "arya-2-2009",
+      "arya-2004",
+      "iddarammayilatho-2013",
+      "julayi-2012",
+      "pushpa-2-the-rule-2024",
+      "pushpa-the-rise-2021",
+      "race-gurram-2014",
+      "sarrainodu-2016",
+      "so-satyamurthy-2015",
+      "yevadu-2014"
+    ],
+    "anil-ravipudi": [
+      "bhagavanth-kesari-2023",
+      "f2-fun-and-frustration-2019",
+      "f3-fun-and-frustration-2022",
+      "sankranthiki-vasthunam-2025",
+      "sarileru-neekevvaru-2020"
+    ],
+    "anirudh-ravichander": [
+      "agnyaathavaasi-2018",
+      "devara-part-1-2024",
+      "gang-leader-2019",
+      "jersey-2019"
+    ],
+    "anushka-shetty": [
+      "baahubali-2-the-conclusion-2017",
+      "baahubali-the-beginning-2015",
+      "khaleja-2010",
+      "mirchi-2013",
+      "soggade-chinni-nayana-2016",
+      "sye-raa-narasimha-reddy-2019",
+      "vikramarkudu-2006"
+    ],
+    "brahmaji": [
+      "ala-vaikunthapurramuloo-2020",
+      "bheeshma-2020",
+      "godfather-2022",
+      "janatha-garage-2016",
+      "sye-raa-narasimha-reddy-2019"
+    ],
+    "brahmanandam": [
+      "adhurs-2010",
+      "arya-2-2009",
+      "athadu-2005",
+      "attarintiki-daredi-2013",
+      "babu-bangaram-2016",
+      "bobbili-raja-1990",
+      "choodalani-vundi-1998",
+      "dookudu-2011",
+      "gharana-mogudu-1992",
+      "iddarammayilatho-2013",
+      "jalsa-2008",
+      "julayi-2012",
+      "kalki-2898-ad-2024",
+      "kantri-2008",
+      "khaidi-no-150-2017",
+      "khaleja-2010",
+      "kick-2009",
+      "king-2008",
+      "krishnam-vande-jagadgurum-2012",
+      "mirchi-2013",
+      "race-gurram-2014",
+      "rajakumarudu-1999",
+      "sarrainodu-2016",
+      "simhadri-2003",
+      "so-satyamurthy-2015",
+      "soggade-chinni-nayana-2016",
+      "thammudu-1999",
+      "vikramarkudu-2006"
+    ],
+    "chiranjeevi": [
+      "acharya-2022",
+      "bholaa-shankar-2023",
+      "choodalani-vundi-1998",
+      "gharana-mogudu-1992",
+      "godfather-2022",
+      "indra-2002",
+      "khaidi-no-150-2017",
+      "magadheera-2009",
+      "sye-raa-narasimha-reddy-2019",
+      "waltair-veerayya-2023"
+    ],
+    "devi-sri-prasad": [
+      "1-nenokkadine-2014",
+      "100-percent-love-2011",
+      "adhurs-2010",
+      "arya-2-2009",
+      "arya-2004",
+      "attarintiki-daredi-2013",
+      "bharat-ane-nenu-2018",
+      "f2-fun-and-frustration-2019",
+      "f3-fun-and-frustration-2022",
+      "gabbar-singh-2012",
+      "iddarammayilatho-2013",
+      "jagadam-2007",
+      "jalsa-2008",
+      "janatha-garage-2016",
+      "julayi-2012",
+      "khaidi-no-150-2017",
+      "king-2008",
+      "maharshi-2019",
+      "mass-2004",
+      "mirchi-2013",
+      "mr-perfect-2011",
+      "nannaku-prematho-2016",
+      "nenu-local-2017",
+      "nenu-sailaja-2016",
+      "pushpa-2-the-rule-2024",
+      "pushpa-the-rise-2021",
+      "rangasthalam-2018",
+      "sarileru-neekevvaru-2020",
+      "so-satyamurthy-2015",
+      "srimanthudu-2015",
+      "tulasi-2007",
+      "waltair-veerayya-2023",
+      "yevadu-2014"
+    ],
+    "geetha-arts": [
+      "100-percent-love-2011",
+      "ala-vaikunthapurramuloo-2020",
+      "jalsa-2008",
+      "magadheera-2009",
+      "sarrainodu-2016"
+    ],
+    "gopi-sundar": [
+      "bhale-bhale-magadivoy-2015",
+      "geetha-govindam-2018",
+      "majili-2019",
+      "most-eligible-bachelor-2021",
+      "ninnu-kori-2017",
+      "oopiri-2016",
+      "premam-2016"
+    ],
+    "jagapathi-babu": [
+      "aravinda-sametha-veera-raghava-2018",
+      "guntur-kaaram-2024",
+      "maharshi-2019",
+      "nannaku-prematho-2016",
+      "pushpa-2-the-rule-2024",
+      "rangasthalam-2018",
+      "srimanthudu-2015",
+      "sye-raa-narasimha-reddy-2019"
+    ],
+    "jr-ntr": [
+      "adhurs-2010",
+      "aravinda-sametha-veera-raghava-2018",
+      "devara-part-1-2024",
+      "janatha-garage-2016",
+      "kantri-2008",
+      "nannaku-prematho-2016",
+      "rrr-2022",
+      "simhadri-2003",
+      "temper-2015"
+    ],
+    "kajal-aggarwal": [
+      "arya-2-2009",
+      "bhagavanth-kesari-2023",
+      "businessman-2012",
+      "khaidi-no-150-2017",
+      "magadheera-2009",
+      "mr-perfect-2011",
+      "nene-raju-nene-mantri-2017",
+      "temper-2015",
+      "yevadu-2014"
+    ],
+    "keerthy-suresh": [
+      "agnyaathavaasi-2018",
+      "bholaa-shankar-2023",
+      "dasara-2023",
+      "kalki-2898-ad-2024",
+      "mahanati-2018",
+      "nenu-local-2017",
+      "nenu-sailaja-2016",
+      "sarkaru-vaari-paata-2022"
+    ],
+    "koratala-siva": [
+      "acharya-2022",
+      "bharat-ane-nenu-2018",
+      "devara-part-1-2024",
+      "janatha-garage-2016",
+      "mirchi-2013",
+      "srimanthudu-2015"
+    ],
+    "mahesh-babu": [
+      "1-nenokkadine-2014",
+      "athadu-2005",
+      "bharat-ane-nenu-2018",
+      "businessman-2012",
+      "dookudu-2011",
+      "guntur-kaaram-2024",
+      "khaleja-2010",
+      "maharshi-2019",
+      "pokiri-2006",
+      "rajakumarudu-1999",
+      "sarileru-neekevvaru-2020",
+      "sarkaru-vaari-paata-2022",
+      "seethamma-vakitlo-sirimalle-chettu-2013",
+      "srimanthudu-2015"
+    ],
+    "mm-keeravani": [
+      "annamayya-1997",
+      "baahubali-2-the-conclusion-2017",
+      "baahubali-the-beginning-2015",
+      "chatrapathi-2005",
+      "eega-2012",
+      "gharana-mogudu-1992",
+      "magadheera-2009",
+      "pelli-sandad-2021",
+      "rrr-2022",
+      "simhadri-2003",
+      "vikramarkudu-2006"
+    ],
+    "mukesh-rishi": [
+      "arya-2-2009",
+      "indra-2002",
+      "jalsa-2008",
+      "kantri-2008",
+      "simhadri-2003",
+      "srimanthudu-2015"
+    ],
+    "mythri-movie-makers": [
+      "gang-leader-2019",
+      "janatha-garage-2016",
+      "pushpa-2-the-rule-2024",
+      "pushpa-the-rise-2021",
+      "rangasthalam-2018",
+      "sarkaru-vaari-paata-2022",
+      "srimanthudu-2015",
+      "veera-simha-reddy-2023",
+      "waltair-veerayya-2023"
+    ],
+    "naga-chaitanya": [
+      "100-percent-love-2011",
+      "bangarraju-2022",
+      "mahanati-2018",
+      "majili-2019",
+      "manam-2014",
+      "premam-2016",
+      "venky-mama-2019"
+    ],
+    "nagarjuna": [
+      "annamayya-1997",
+      "bangarraju-2022",
+      "devadas-2018",
+      "geetanjali-1989",
+      "king-2008",
+      "manam-2014",
+      "mass-2004",
+      "oopiri-2016",
+      "premam-2016",
+      "shiva-1989",
+      "soggade-chinni-nayana-2016"
+    ],
+    "nandamuri-balakrishna": [
+      "bhagavanth-kesari-2023",
+      "daaku-maharaaj-2025",
+      "jai-simha-2018",
+      "samarasimha-reddy-1999",
+      "simha-2010",
+      "sri-rama-rajyam-2011",
+      "veera-simha-reddy-2023"
+    ],
+    "nani": [
+      "bhale-bhale-magadivoy-2015",
+      "dasara-2023",
+      "devadas-2018",
+      "eega-2012",
+      "gang-leader-2019",
+      "jersey-2019",
+      "nenu-local-2017",
+      "ninnu-kori-2017"
+    ],
+    "nayanthara": [
+      "adhurs-2010",
+      "babu-bangaram-2016",
+      "godfather-2022",
+      "jai-simha-2018",
+      "krishnam-vande-jagadgurum-2012",
+      "lakshmi-2006",
+      "simha-2010",
+      "sri-rama-rajyam-2011",
+      "sye-raa-narasimha-reddy-2019",
+      "tulasi-2007"
+    ],
+    "pawan-kalyan": [
+      "agnyaathavaasi-2018",
+      "attarintiki-daredi-2013",
+      "bheemla-nayak-2022",
+      "gabbar-singh-2012",
+      "jalsa-2008",
+      "thammudu-1999",
+      "vakeel-saab-2021"
+    ],
+    "pooja-hegde": [
+      "acharya-2022",
+      "ala-vaikunthapurramuloo-2020",
+      "aravinda-sametha-veera-raghava-2018",
+      "maharshi-2019",
+      "most-eligible-bachelor-2021",
+      "rangasthalam-2018"
+    ],
+    "prabhas": [
+      "baahubali-2-the-conclusion-2017",
+      "baahubali-the-beginning-2015",
+      "chatrapathi-2005",
+      "kalki-2898-ad-2024",
+      "mirchi-2013",
+      "mr-perfect-2011"
+    ],
+    "prakash-raj": [
+      "athadu-2005",
+      "bharat-ane-nenu-2018",
+      "businessman-2012",
+      "choodalani-vundi-1998",
+      "devara-part-1-2024",
+      "dookudu-2011",
+      "f2-fun-and-frustration-2019",
+      "guntur-kaaram-2024",
+      "idiot-2002",
+      "indra-2002",
+      "jagadam-2007",
+      "jai-simha-2018",
+      "jalsa-2008",
+      "kantri-2008",
+      "khaleja-2010",
+      "kick-2009",
+      "mahanati-2018",
+      "maharshi-2019",
+      "mass-2004",
+      "mirapakay-2011",
+      "mr-perfect-2011",
+      "oopiri-2016",
+      "pelli-sandad-2021",
+      "pokiri-2006",
+      "raja-the-great-2017",
+      "rajakumarudu-1999",
+      "rangasthalam-2018",
+      "sarileru-neekevvaru-2020",
+      "seethamma-vakitlo-sirimalle-chettu-2013",
+      "sita-ramam-2022",
+      "so-satyamurthy-2015",
+      "temper-2015",
+      "vakeel-saab-2021",
+      "venky-mama-2019",
+      "vikramarkudu-2006",
+      "waltair-veerayya-2023"
+    ],
+    "puri-jagannadh": [
+      "businessman-2012",
+      "iddarammayilatho-2013",
+      "idiot-2002",
+      "pokiri-2006",
+      "temper-2015"
+    ],
+    "rajendra-prasad": [
+      "ala-vaikunthapurramuloo-2020",
+      "f2-fun-and-frustration-2019",
+      "f3-fun-and-frustration-2022",
+      "julayi-2012",
+      "kalki-2898-ad-2024",
+      "mahanati-2018",
+      "nannaku-prematho-2016",
+      "pelli-sandad-2021",
+      "raja-the-great-2017",
+      "sarileru-neekevvaru-2020",
+      "so-satyamurthy-2015",
+      "srimanthudu-2015",
+      "waltair-veerayya-2023"
+    ],
+    "ram-charan": [
+      "acharya-2022",
+      "game-changer-2025",
+      "khaidi-no-150-2017",
+      "magadheera-2009",
+      "rangasthalam-2018",
+      "rrr-2022",
+      "yevadu-2014"
+    ],
+    "rana-daggubati": [
+      "baahubali-2-the-conclusion-2017",
+      "baahubali-the-beginning-2015",
+      "bheemla-nayak-2022",
+      "ghazi-2017",
+      "krishnam-vande-jagadgurum-2012",
+      "leader-2010",
+      "nene-raju-nene-mantri-2017"
+    ],
+    "rao-ramesh": [
+      "aravinda-sametha-veera-raghava-2018",
+      "attarintiki-daredi-2013",
+      "bheemla-nayak-2022",
+      "devadas-2018",
+      "dhamaka-2022",
+      "extra-ordinary-man-2023",
+      "guntur-kaaram-2024",
+      "julayi-2012",
+      "majili-2019",
+      "nenu-local-2017",
+      "pelli-sandad-2021",
+      "pushpa-2-the-rule-2024",
+      "pushpa-the-rise-2021",
+      "sarileru-neekevvaru-2020",
+      "seethamma-vakitlo-sirimalle-chettu-2013",
+      "so-satyamurthy-2015",
+      "venky-mama-2019"
+    ],
+    "rashmika-mandanna": [
+      "bheeshma-2020",
+      "devadas-2018",
+      "geetha-govindam-2018",
+      "pushpa-2-the-rule-2024",
+      "pushpa-the-rise-2021",
+      "sarileru-neekevvaru-2020",
+      "sita-ramam-2022"
+    ],
+    "ravi-teja": [
+      "dhamaka-2022",
+      "idiot-2002",
+      "kick-2009",
+      "krack-2021",
+      "mirapakay-2011",
+      "raja-the-great-2017",
+      "vikramarkudu-2006",
+      "waltair-veerayya-2023"
+    ],
+    "s-thaman": [
+      "ala-vaikunthapurramuloo-2020",
+      "aravinda-sametha-veera-raghava-2018",
+      "bhagavanth-kesari-2023",
+      "bheemla-nayak-2022",
+      "businessman-2012",
+      "daaku-maharaaj-2025",
+      "dookudu-2011",
+      "game-changer-2025",
+      "godfather-2022",
+      "guntur-kaaram-2024",
+      "kick-2009",
+      "krack-2021",
+      "majili-2019",
+      "mirapakay-2011",
+      "race-gurram-2014",
+      "sarkaru-vaari-paata-2022",
+      "sarrainodu-2016",
+      "skanda-2023",
+      "vakeel-saab-2021",
+      "veera-simha-reddy-2023",
+      "venky-mama-2019"
+    ],
+    "samantha-ruth-prabhu": [
+      "attarintiki-daredi-2013",
+      "dookudu-2011",
+      "eega-2012",
+      "janatha-garage-2016",
+      "mahanati-2018",
+      "majili-2019",
+      "manam-2014",
+      "pushpa-the-rise-2021",
+      "rangasthalam-2018",
+      "seethamma-vakitlo-sirimalle-chettu-2013",
+      "so-satyamurthy-2015"
+    ],
+    "samuthirakani": [
+      "ala-vaikunthapurramuloo-2020",
+      "bheemla-nayak-2022",
+      "dasara-2023",
+      "game-changer-2025",
+      "godfather-2022",
+      "krack-2021",
+      "rrr-2022",
+      "sarkaru-vaari-paata-2022"
+    ],
+    "shruti-haasan": [
+      "gabbar-singh-2012",
+      "krack-2021",
+      "premam-2016",
+      "race-gurram-2014",
+      "srimanthudu-2015",
+      "vakeel-saab-2021",
+      "veera-simha-reddy-2023",
+      "waltair-veerayya-2023",
+      "yevadu-2014"
+    ],
+    "sithara-entertainments": [
+      "babu-bangaram-2016",
+      "bheemla-nayak-2022",
+      "bheeshma-2020",
+      "daaku-maharaaj-2025",
+      "jersey-2019",
+      "lucky-baskhar-2024",
+      "premam-2016",
+      "tillu-square-2024"
+    ],
+    "sreeleela": [
+      "bhagavanth-kesari-2023",
+      "dhamaka-2022",
+      "extra-ordinary-man-2023",
+      "guntur-kaaram-2024",
+      "pelli-sandad-2021",
+      "pushpa-2-the-rule-2024",
+      "skanda-2023"
+    ],
+    "sri-venkateswara-creations": [
+      "arya-2004",
+      "f2-fun-and-frustration-2019",
+      "f3-fun-and-frustration-2022",
+      "game-changer-2025",
+      "maharshi-2019",
+      "mr-perfect-2011",
+      "nenu-local-2017",
+      "raja-the-great-2017",
+      "sankranthiki-vasthunam-2025",
+      "sarileru-neekevvaru-2020",
+      "seethamma-vakitlo-sirimalle-chettu-2013",
+      "vakeel-saab-2021",
+      "yevadu-2014"
+    ],
+    "ss-rajamouli": [
+      "baahubali-2-the-conclusion-2017",
+      "baahubali-the-beginning-2015",
+      "chatrapathi-2005",
+      "eega-2012",
+      "magadheera-2009",
+      "rrr-2022",
+      "vikramarkudu-2006"
+    ],
+    "subbaraju": [
+      "arya-2004",
+      "baahubali-2-the-conclusion-2017",
+      "geetha-govindam-2018",
+      "leader-2010",
+      "majili-2019",
+      "mirchi-2013",
+      "sarkaru-vaari-paata-2022"
+    ],
+    "sukumar": [
+      "1-nenokkadine-2014",
+      "100-percent-love-2011",
+      "arya-2-2009",
+      "arya-2004",
+      "jagadam-2007",
+      "nannaku-prematho-2016",
+      "pushpa-2-the-rule-2024",
+      "pushpa-the-rise-2021",
+      "rangasthalam-2018"
+    ],
+    "sunil": [
+      "ala-vaikunthapurramuloo-2020",
+      "aravinda-sametha-veera-raghava-2018",
+      "arya-2004",
+      "f3-fun-and-frustration-2022",
+      "game-changer-2025",
+      "godfather-2022",
+      "guntur-kaaram-2024",
+      "jalsa-2008",
+      "khaleja-2010",
+      "lakshmi-2006",
+      "mirapakay-2011",
+      "pushpa-2-the-rule-2024",
+      "pushpa-the-rise-2021"
+    ],
+    "tamannaah-bhatia": [
+      "100-percent-love-2011",
+      "baahubali-2-the-conclusion-2017",
+      "baahubali-the-beginning-2015",
+      "bholaa-shankar-2023",
+      "f2-fun-and-frustration-2019",
+      "f3-fun-and-frustration-2022",
+      "oopiri-2016",
+      "sarileru-neekevvaru-2020",
+      "sye-raa-narasimha-reddy-2019"
+    ],
+    "trivikram-srinivas": [
+      "agnyaathavaasi-2018",
+      "ala-vaikunthapurramuloo-2020",
+      "aravinda-sametha-veera-raghava-2018",
+      "athadu-2005",
+      "attarintiki-daredi-2013",
+      "guntur-kaaram-2024",
+      "jalsa-2008"
+    ],
+    "venkatesh": [
+      "babu-bangaram-2016",
+      "bobbili-raja-1990",
+      "f2-fun-and-frustration-2019",
+      "f3-fun-and-frustration-2022",
+      "lakshmi-2006",
+      "premam-2016",
+      "sankranthiki-vasthunam-2025",
+      "seethamma-vakitlo-sirimalle-chettu-2013",
+      "tulasi-2007",
+      "venky-mama-2019"
+    ],
+    "vennela-kishore": [
+      "ala-vaikunthapurramuloo-2020",
+      "babu-bangaram-2016",
+      "bhale-bhale-magadivoy-2015",
+      "bheeshma-2020",
+      "bholaa-shankar-2023",
+      "devadas-2018",
+      "f2-fun-and-frustration-2019",
+      "gang-leader-2019",
+      "geetha-govindam-2018",
+      "guntur-kaaram-2024",
+      "maharshi-2019",
+      "most-eligible-bachelor-2021",
+      "sarileru-neekevvaru-2020",
+      "sarkaru-vaari-paata-2022",
+      "sita-ramam-2022",
+      "so-satyamurthy-2015",
+      "soggade-chinni-nayana-2016",
+      "srimanthudu-2015",
+      "waltair-veerayya-2023"
+    ],
+    "vyjayanthi-movies": [
+      "choodalani-vundi-1998",
+      "devadas-2018",
+      "indra-2002",
+      "kalki-2898-ad-2024",
+      "kantri-2008",
+      "mahanati-2018",
+      "maharshi-2019",
+      "rajakumarudu-1999",
+      "sita-ramam-2022"
+    ]
+  },
+  "movieToCards": {
+    "1-nenokkadine-2014": [
+      "devi-sri-prasad",
+      "mahesh-babu",
+      "sukumar"
+    ],
+    "100-percent-love-2011": [
+      "devi-sri-prasad",
+      "geetha-arts",
+      "naga-chaitanya",
+      "sukumar",
+      "tamannaah-bhatia"
+    ],
+    "acharya-2022": [
+      "chiranjeevi",
+      "koratala-siva",
+      "pooja-hegde",
+      "ram-charan"
+    ],
+    "adhurs-2010": [
+      "brahmanandam",
+      "devi-sri-prasad",
+      "jr-ntr",
+      "nayanthara"
+    ],
+    "agnyaathavaasi-2018": [
+      "anirudh-ravichander",
+      "keerthy-suresh",
+      "pawan-kalyan",
+      "trivikram-srinivas"
+    ],
+    "ala-vaikunthapurramuloo-2020": [
+      "allu-arjun",
+      "brahmaji",
+      "geetha-arts",
+      "pooja-hegde",
+      "rajendra-prasad",
+      "s-thaman",
+      "samuthirakani",
+      "sunil",
+      "trivikram-srinivas",
+      "vennela-kishore"
+    ],
+    "annamayya-1997": [
+      "mm-keeravani",
+      "nagarjuna"
+    ],
+    "aravinda-sametha-veera-raghava-2018": [
+      "jagapathi-babu",
+      "jr-ntr",
+      "pooja-hegde",
+      "rao-ramesh",
+      "s-thaman",
+      "sunil",
+      "trivikram-srinivas"
+    ],
+    "arya-2-2009": [
+      "allu-arjun",
+      "brahmanandam",
+      "devi-sri-prasad",
+      "kajal-aggarwal",
+      "mukesh-rishi",
+      "sukumar"
+    ],
+    "arya-2004": [
+      "allu-arjun",
+      "devi-sri-prasad",
+      "sri-venkateswara-creations",
+      "subbaraju",
+      "sukumar",
+      "sunil"
+    ],
+    "athadu-2005": [
+      "brahmanandam",
+      "mahesh-babu",
+      "prakash-raj",
+      "trivikram-srinivas"
+    ],
+    "attarintiki-daredi-2013": [
+      "ali",
+      "brahmanandam",
+      "devi-sri-prasad",
+      "pawan-kalyan",
+      "rao-ramesh",
+      "samantha-ruth-prabhu",
+      "trivikram-srinivas"
+    ],
+    "baahubali-2-the-conclusion-2017": [
+      "anushka-shetty",
+      "mm-keeravani",
+      "prabhas",
+      "rana-daggubati",
+      "ss-rajamouli",
+      "subbaraju",
+      "tamannaah-bhatia"
+    ],
+    "baahubali-the-beginning-2015": [
+      "anushka-shetty",
+      "mm-keeravani",
+      "prabhas",
+      "rana-daggubati",
+      "ss-rajamouli",
+      "tamannaah-bhatia"
+    ],
+    "babu-bangaram-2016": [
+      "brahmanandam",
+      "nayanthara",
+      "sithara-entertainments",
+      "venkatesh",
+      "vennela-kishore"
+    ],
+    "bangarraju-2022": [
+      "naga-chaitanya",
+      "nagarjuna"
+    ],
+    "bhagavanth-kesari-2023": [
+      "anil-ravipudi",
+      "kajal-aggarwal",
+      "nandamuri-balakrishna",
+      "s-thaman",
+      "sreeleela"
+    ],
+    "bhale-bhale-magadivoy-2015": [
+      "gopi-sundar",
+      "nani",
+      "vennela-kishore"
+    ],
+    "bharat-ane-nenu-2018": [
+      "devi-sri-prasad",
+      "koratala-siva",
+      "mahesh-babu",
+      "prakash-raj"
+    ],
+    "bheemla-nayak-2022": [
+      "pawan-kalyan",
+      "rana-daggubati",
+      "rao-ramesh",
+      "s-thaman",
+      "samuthirakani",
+      "sithara-entertainments"
+    ],
+    "bheeshma-2020": [
+      "brahmaji",
+      "rashmika-mandanna",
+      "sithara-entertainments",
+      "vennela-kishore"
+    ],
+    "bholaa-shankar-2023": [
+      "chiranjeevi",
+      "keerthy-suresh",
+      "tamannaah-bhatia",
+      "vennela-kishore"
+    ],
+    "bobbili-raja-1990": [
+      "brahmanandam",
+      "venkatesh"
+    ],
+    "businessman-2012": [
+      "kajal-aggarwal",
+      "mahesh-babu",
+      "prakash-raj",
+      "puri-jagannadh",
+      "s-thaman"
+    ],
+    "chatrapathi-2005": [
+      "mm-keeravani",
+      "prabhas",
+      "ss-rajamouli"
+    ],
+    "choodalani-vundi-1998": [
+      "brahmanandam",
+      "chiranjeevi",
+      "prakash-raj",
+      "vyjayanthi-movies"
+    ],
+    "daaku-maharaaj-2025": [
+      "nandamuri-balakrishna",
+      "s-thaman",
+      "sithara-entertainments"
+    ],
+    "dasara-2023": [
+      "keerthy-suresh",
+      "nani",
+      "samuthirakani"
+    ],
+    "devadas-2018": [
+      "nagarjuna",
+      "nani",
+      "rao-ramesh",
+      "rashmika-mandanna",
+      "vennela-kishore",
+      "vyjayanthi-movies"
+    ],
+    "devara-part-1-2024": [
+      "anirudh-ravichander",
+      "jr-ntr",
+      "koratala-siva",
+      "prakash-raj"
+    ],
+    "dhamaka-2022": [
+      "rao-ramesh",
+      "ravi-teja",
+      "sreeleela"
+    ],
+    "dookudu-2011": [
+      "brahmanandam",
+      "mahesh-babu",
+      "prakash-raj",
+      "s-thaman",
+      "samantha-ruth-prabhu"
+    ],
+    "eega-2012": [
+      "mm-keeravani",
+      "nani",
+      "samantha-ruth-prabhu",
+      "ss-rajamouli"
+    ],
+    "extra-ordinary-man-2023": [
+      "rao-ramesh",
+      "sreeleela"
+    ],
+    "f2-fun-and-frustration-2019": [
+      "anil-ravipudi",
+      "devi-sri-prasad",
+      "prakash-raj",
+      "rajendra-prasad",
+      "sri-venkateswara-creations",
+      "tamannaah-bhatia",
+      "venkatesh",
+      "vennela-kishore"
+    ],
+    "f3-fun-and-frustration-2022": [
+      "ali",
+      "anil-ravipudi",
+      "devi-sri-prasad",
+      "rajendra-prasad",
+      "sri-venkateswara-creations",
+      "sunil",
+      "tamannaah-bhatia",
+      "venkatesh"
+    ],
+    "gabbar-singh-2012": [
+      "ali",
+      "devi-sri-prasad",
+      "pawan-kalyan",
+      "shruti-haasan"
+    ],
+    "game-changer-2025": [
+      "ram-charan",
+      "s-thaman",
+      "samuthirakani",
+      "sri-venkateswara-creations",
+      "sunil"
+    ],
+    "gang-leader-2019": [
+      "anirudh-ravichander",
+      "mythri-movie-makers",
+      "nani",
+      "vennela-kishore"
+    ],
+    "geetanjali-1989": [
+      "nagarjuna"
+    ],
+    "geetha-govindam-2018": [
+      "gopi-sundar",
+      "rashmika-mandanna",
+      "subbaraju",
+      "vennela-kishore"
+    ],
+    "gharana-mogudu-1992": [
+      "brahmanandam",
+      "chiranjeevi",
+      "mm-keeravani"
+    ],
+    "ghazi-2017": [
+      "rana-daggubati"
+    ],
+    "godfather-2022": [
+      "brahmaji",
+      "chiranjeevi",
+      "nayanthara",
+      "s-thaman",
+      "samuthirakani",
+      "sunil"
+    ],
+    "guntur-kaaram-2024": [
+      "jagapathi-babu",
+      "mahesh-babu",
+      "prakash-raj",
+      "rao-ramesh",
+      "s-thaman",
+      "sreeleela",
+      "sunil",
+      "trivikram-srinivas",
+      "vennela-kishore"
+    ],
+    "iddarammayilatho-2013": [
+      "ali",
+      "allu-arjun",
+      "brahmanandam",
+      "devi-sri-prasad",
+      "puri-jagannadh"
+    ],
+    "idiot-2002": [
+      "ali",
+      "prakash-raj",
+      "puri-jagannadh",
+      "ravi-teja"
+    ],
+    "indra-2002": [
+      "chiranjeevi",
+      "mukesh-rishi",
+      "prakash-raj",
+      "vyjayanthi-movies"
+    ],
+    "jagadam-2007": [
+      "devi-sri-prasad",
+      "prakash-raj",
+      "sukumar"
+    ],
+    "jai-simha-2018": [
+      "nandamuri-balakrishna",
+      "nayanthara",
+      "prakash-raj"
+    ],
+    "jalsa-2008": [
+      "ali",
+      "brahmanandam",
+      "devi-sri-prasad",
+      "geetha-arts",
+      "mukesh-rishi",
+      "pawan-kalyan",
+      "prakash-raj",
+      "sunil",
+      "trivikram-srinivas"
+    ],
+    "janatha-garage-2016": [
+      "brahmaji",
+      "devi-sri-prasad",
+      "jr-ntr",
+      "koratala-siva",
+      "mythri-movie-makers",
+      "samantha-ruth-prabhu"
+    ],
+    "jersey-2019": [
+      "anirudh-ravichander",
+      "nani",
+      "sithara-entertainments"
+    ],
+    "julayi-2012": [
+      "allu-arjun",
+      "brahmanandam",
+      "devi-sri-prasad",
+      "rajendra-prasad",
+      "rao-ramesh"
+    ],
+    "kalki-2898-ad-2024": [
+      "brahmanandam",
+      "keerthy-suresh",
+      "prabhas",
+      "rajendra-prasad",
+      "vyjayanthi-movies"
+    ],
+    "kantri-2008": [
+      "brahmanandam",
+      "jr-ntr",
+      "mukesh-rishi",
+      "prakash-raj",
+      "vyjayanthi-movies"
+    ],
+    "khaidi-no-150-2017": [
+      "ali",
+      "brahmanandam",
+      "chiranjeevi",
+      "devi-sri-prasad",
+      "kajal-aggarwal",
+      "ram-charan"
+    ],
+    "khaleja-2010": [
+      "ali",
+      "anushka-shetty",
+      "brahmanandam",
+      "mahesh-babu",
+      "prakash-raj",
+      "sunil"
+    ],
+    "kick-2009": [
+      "ali",
+      "brahmanandam",
+      "prakash-raj",
+      "ravi-teja",
+      "s-thaman"
+    ],
+    "king-2008": [
+      "brahmanandam",
+      "devi-sri-prasad",
+      "nagarjuna"
+    ],
+    "krack-2021": [
+      "ravi-teja",
+      "s-thaman",
+      "samuthirakani",
+      "shruti-haasan"
+    ],
+    "krishnam-vande-jagadgurum-2012": [
+      "brahmanandam",
+      "nayanthara",
+      "rana-daggubati"
+    ],
+    "lakshmi-2006": [
+      "nayanthara",
+      "sunil",
+      "venkatesh"
+    ],
+    "leader-2010": [
+      "rana-daggubati",
+      "subbaraju"
+    ],
+    "lucky-baskhar-2024": [
+      "sithara-entertainments"
+    ],
+    "magadheera-2009": [
+      "chiranjeevi",
+      "geetha-arts",
+      "kajal-aggarwal",
+      "mm-keeravani",
+      "ram-charan",
+      "ss-rajamouli"
+    ],
+    "mahanati-2018": [
+      "keerthy-suresh",
+      "naga-chaitanya",
+      "prakash-raj",
+      "rajendra-prasad",
+      "samantha-ruth-prabhu",
+      "vyjayanthi-movies"
+    ],
+    "maharshi-2019": [
+      "devi-sri-prasad",
+      "jagapathi-babu",
+      "mahesh-babu",
+      "pooja-hegde",
+      "prakash-raj",
+      "sri-venkateswara-creations",
+      "vennela-kishore",
+      "vyjayanthi-movies"
+    ],
+    "majili-2019": [
+      "gopi-sundar",
+      "naga-chaitanya",
+      "rao-ramesh",
+      "s-thaman",
+      "samantha-ruth-prabhu",
+      "subbaraju"
+    ],
+    "manam-2014": [
+      "naga-chaitanya",
+      "nagarjuna",
+      "samantha-ruth-prabhu"
+    ],
+    "mass-2004": [
+      "devi-sri-prasad",
+      "nagarjuna",
+      "prakash-raj"
+    ],
+    "mirapakay-2011": [
+      "prakash-raj",
+      "ravi-teja",
+      "s-thaman",
+      "sunil"
+    ],
+    "mirchi-2013": [
+      "anushka-shetty",
+      "brahmanandam",
+      "devi-sri-prasad",
+      "koratala-siva",
+      "prabhas",
+      "subbaraju"
+    ],
+    "most-eligible-bachelor-2021": [
+      "gopi-sundar",
+      "pooja-hegde",
+      "vennela-kishore"
+    ],
+    "mr-perfect-2011": [
+      "devi-sri-prasad",
+      "kajal-aggarwal",
+      "prabhas",
+      "prakash-raj",
+      "sri-venkateswara-creations"
+    ],
+    "nannaku-prematho-2016": [
+      "devi-sri-prasad",
+      "jagapathi-babu",
+      "jr-ntr",
+      "rajendra-prasad",
+      "sukumar"
+    ],
+    "nene-raju-nene-mantri-2017": [
+      "kajal-aggarwal",
+      "rana-daggubati"
+    ],
+    "nenu-local-2017": [
+      "devi-sri-prasad",
+      "keerthy-suresh",
+      "nani",
+      "rao-ramesh",
+      "sri-venkateswara-creations"
+    ],
+    "nenu-sailaja-2016": [
+      "devi-sri-prasad",
+      "keerthy-suresh"
+    ],
+    "ninnu-kori-2017": [
+      "gopi-sundar",
+      "nani"
+    ],
+    "oopiri-2016": [
+      "ali",
+      "gopi-sundar",
+      "nagarjuna",
+      "prakash-raj",
+      "tamannaah-bhatia"
+    ],
+    "pelli-sandad-2021": [
+      "mm-keeravani",
+      "prakash-raj",
+      "rajendra-prasad",
+      "rao-ramesh",
+      "sreeleela"
+    ],
+    "pokiri-2006": [
+      "mahesh-babu",
+      "prakash-raj",
+      "puri-jagannadh"
+    ],
+    "premam-2016": [
+      "gopi-sundar",
+      "naga-chaitanya",
+      "nagarjuna",
+      "shruti-haasan",
+      "sithara-entertainments",
+      "venkatesh"
+    ],
+    "pushpa-2-the-rule-2024": [
+      "allu-arjun",
+      "devi-sri-prasad",
+      "jagapathi-babu",
+      "mythri-movie-makers",
+      "rao-ramesh",
+      "rashmika-mandanna",
+      "sreeleela",
+      "sukumar",
+      "sunil"
+    ],
+    "pushpa-the-rise-2021": [
+      "allu-arjun",
+      "devi-sri-prasad",
+      "mythri-movie-makers",
+      "rao-ramesh",
+      "rashmika-mandanna",
+      "samantha-ruth-prabhu",
+      "sukumar",
+      "sunil"
+    ],
+    "race-gurram-2014": [
+      "allu-arjun",
+      "brahmanandam",
+      "s-thaman",
+      "shruti-haasan"
+    ],
+    "raja-the-great-2017": [
+      "prakash-raj",
+      "rajendra-prasad",
+      "ravi-teja",
+      "sri-venkateswara-creations"
+    ],
+    "rajakumarudu-1999": [
+      "brahmanandam",
+      "mahesh-babu",
+      "prakash-raj",
+      "vyjayanthi-movies"
+    ],
+    "rangasthalam-2018": [
+      "devi-sri-prasad",
+      "jagapathi-babu",
+      "mythri-movie-makers",
+      "pooja-hegde",
+      "prakash-raj",
+      "ram-charan",
+      "samantha-ruth-prabhu",
+      "sukumar"
+    ],
+    "rrr-2022": [
+      "jr-ntr",
+      "mm-keeravani",
+      "ram-charan",
+      "samuthirakani",
+      "ss-rajamouli"
+    ],
+    "samarasimha-reddy-1999": [
+      "nandamuri-balakrishna"
+    ],
+    "sankranthiki-vasthunam-2025": [
+      "anil-ravipudi",
+      "sri-venkateswara-creations",
+      "venkatesh"
+    ],
+    "sarileru-neekevvaru-2020": [
+      "anil-ravipudi",
+      "devi-sri-prasad",
+      "mahesh-babu",
+      "prakash-raj",
+      "rajendra-prasad",
+      "rao-ramesh",
+      "rashmika-mandanna",
+      "sri-venkateswara-creations",
+      "tamannaah-bhatia",
+      "vennela-kishore"
+    ],
+    "sarkaru-vaari-paata-2022": [
+      "keerthy-suresh",
+      "mahesh-babu",
+      "mythri-movie-makers",
+      "s-thaman",
+      "samuthirakani",
+      "subbaraju",
+      "vennela-kishore"
+    ],
+    "sarrainodu-2016": [
+      "allu-arjun",
+      "brahmanandam",
+      "geetha-arts",
+      "s-thaman"
+    ],
+    "seethamma-vakitlo-sirimalle-chettu-2013": [
+      "mahesh-babu",
+      "prakash-raj",
+      "rao-ramesh",
+      "samantha-ruth-prabhu",
+      "sri-venkateswara-creations",
+      "venkatesh"
+    ],
+    "shiva-1989": [
+      "nagarjuna"
+    ],
+    "simha-2010": [
+      "nandamuri-balakrishna",
+      "nayanthara"
+    ],
+    "simhadri-2003": [
+      "brahmanandam",
+      "jr-ntr",
+      "mm-keeravani",
+      "mukesh-rishi"
+    ],
+    "sita-ramam-2022": [
+      "prakash-raj",
+      "rashmika-mandanna",
+      "vennela-kishore",
+      "vyjayanthi-movies"
+    ],
+    "skanda-2023": [
+      "s-thaman",
+      "sreeleela"
+    ],
+    "so-satyamurthy-2015": [
+      "ali",
+      "allu-arjun",
+      "brahmanandam",
+      "devi-sri-prasad",
+      "prakash-raj",
+      "rajendra-prasad",
+      "rao-ramesh",
+      "samantha-ruth-prabhu",
+      "vennela-kishore"
+    ],
+    "soggade-chinni-nayana-2016": [
+      "anushka-shetty",
+      "brahmanandam",
+      "nagarjuna",
+      "vennela-kishore"
+    ],
+    "sri-rama-rajyam-2011": [
+      "nandamuri-balakrishna",
+      "nayanthara"
+    ],
+    "srimanthudu-2015": [
+      "devi-sri-prasad",
+      "jagapathi-babu",
+      "koratala-siva",
+      "mahesh-babu",
+      "mukesh-rishi",
+      "mythri-movie-makers",
+      "rajendra-prasad",
+      "shruti-haasan",
+      "vennela-kishore"
+    ],
+    "sye-raa-narasimha-reddy-2019": [
+      "anushka-shetty",
+      "brahmaji",
+      "chiranjeevi",
+      "jagapathi-babu",
+      "nayanthara",
+      "tamannaah-bhatia"
+    ],
+    "temper-2015": [
+      "ali",
+      "jr-ntr",
+      "kajal-aggarwal",
+      "prakash-raj",
+      "puri-jagannadh"
+    ],
+    "thammudu-1999": [
+      "ali",
+      "brahmanandam",
+      "pawan-kalyan"
+    ],
+    "tillu-square-2024": [
+      "sithara-entertainments"
+    ],
+    "tulasi-2007": [
+      "devi-sri-prasad",
+      "nayanthara",
+      "venkatesh"
+    ],
+    "vakeel-saab-2021": [
+      "pawan-kalyan",
+      "prakash-raj",
+      "s-thaman",
+      "shruti-haasan",
+      "sri-venkateswara-creations"
+    ],
+    "veera-simha-reddy-2023": [
+      "mythri-movie-makers",
+      "nandamuri-balakrishna",
+      "s-thaman",
+      "shruti-haasan"
+    ],
+    "venky-mama-2019": [
+      "naga-chaitanya",
+      "prakash-raj",
+      "rao-ramesh",
+      "s-thaman",
+      "venkatesh"
+    ],
+    "vikramarkudu-2006": [
+      "anushka-shetty",
+      "brahmanandam",
+      "mm-keeravani",
+      "prakash-raj",
+      "ravi-teja",
+      "ss-rajamouli"
+    ],
+    "waltair-veerayya-2023": [
+      "chiranjeevi",
+      "devi-sri-prasad",
+      "mythri-movie-makers",
+      "prakash-raj",
+      "rajendra-prasad",
+      "ravi-teja",
+      "shruti-haasan",
+      "vennela-kishore"
+    ],
+    "yevadu-2014": [
+      "allu-arjun",
+      "devi-sri-prasad",
+      "kajal-aggarwal",
+      "ram-charan",
+      "shruti-haasan",
+      "sri-venkateswara-creations"
+    ]
+  },
+  "cardAdjacency": {
+    "ali": {
+      "allu-arjun": [
+        "iddarammayilatho-2013",
+        "so-satyamurthy-2015"
+      ],
+      "anil-ravipudi": [
+        "f3-fun-and-frustration-2022"
+      ],
+      "anushka-shetty": [
+        "khaleja-2010"
+      ],
+      "brahmanandam": [
+        "attarintiki-daredi-2013",
+        "iddarammayilatho-2013",
+        "jalsa-2008",
+        "khaidi-no-150-2017",
+        "khaleja-2010",
+        "kick-2009",
+        "so-satyamurthy-2015",
+        "thammudu-1999"
+      ],
+      "chiranjeevi": [
+        "khaidi-no-150-2017"
+      ],
+      "devi-sri-prasad": [
+        "attarintiki-daredi-2013",
+        "f3-fun-and-frustration-2022",
+        "gabbar-singh-2012",
+        "iddarammayilatho-2013",
+        "jalsa-2008",
+        "khaidi-no-150-2017",
+        "so-satyamurthy-2015"
+      ],
+      "geetha-arts": [
+        "jalsa-2008"
+      ],
+      "gopi-sundar": [
+        "oopiri-2016"
+      ],
+      "jr-ntr": [
+        "temper-2015"
+      ],
+      "kajal-aggarwal": [
+        "khaidi-no-150-2017",
+        "temper-2015"
+      ],
+      "mahesh-babu": [
+        "khaleja-2010"
+      ],
+      "mukesh-rishi": [
+        "jalsa-2008"
+      ],
+      "nagarjuna": [
+        "oopiri-2016"
+      ],
+      "pawan-kalyan": [
+        "attarintiki-daredi-2013",
+        "gabbar-singh-2012",
+        "jalsa-2008",
+        "thammudu-1999"
+      ],
+      "prakash-raj": [
+        "idiot-2002",
+        "jalsa-2008",
+        "khaleja-2010",
+        "kick-2009",
+        "oopiri-2016",
+        "so-satyamurthy-2015",
+        "temper-2015"
+      ],
+      "puri-jagannadh": [
+        "iddarammayilatho-2013",
+        "idiot-2002",
+        "temper-2015"
+      ],
+      "rajendra-prasad": [
+        "f3-fun-and-frustration-2022",
+        "so-satyamurthy-2015"
+      ],
+      "ram-charan": [
+        "khaidi-no-150-2017"
+      ],
+      "rao-ramesh": [
+        "attarintiki-daredi-2013",
+        "so-satyamurthy-2015"
+      ],
+      "ravi-teja": [
+        "idiot-2002",
+        "kick-2009"
+      ],
+      "s-thaman": [
+        "kick-2009"
+      ],
+      "samantha-ruth-prabhu": [
+        "attarintiki-daredi-2013",
+        "so-satyamurthy-2015"
+      ],
+      "shruti-haasan": [
+        "gabbar-singh-2012"
+      ],
+      "sri-venkateswara-creations": [
+        "f3-fun-and-frustration-2022"
+      ],
+      "sunil": [
+        "f3-fun-and-frustration-2022",
+        "jalsa-2008",
+        "khaleja-2010"
+      ],
+      "tamannaah-bhatia": [
+        "f3-fun-and-frustration-2022",
+        "oopiri-2016"
+      ],
+      "trivikram-srinivas": [
+        "attarintiki-daredi-2013",
+        "jalsa-2008"
+      ],
+      "venkatesh": [
+        "f3-fun-and-frustration-2022"
+      ],
+      "vennela-kishore": [
+        "so-satyamurthy-2015"
+      ]
+    },
+    "allu-arjun": {
+      "ali": [
+        "iddarammayilatho-2013",
+        "so-satyamurthy-2015"
+      ],
+      "brahmaji": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "brahmanandam": [
+        "arya-2-2009",
+        "iddarammayilatho-2013",
+        "julayi-2012",
+        "race-gurram-2014",
+        "sarrainodu-2016",
+        "so-satyamurthy-2015"
+      ],
+      "devi-sri-prasad": [
+        "arya-2-2009",
+        "arya-2004",
+        "iddarammayilatho-2013",
+        "julayi-2012",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "so-satyamurthy-2015",
+        "yevadu-2014"
+      ],
+      "geetha-arts": [
+        "ala-vaikunthapurramuloo-2020",
+        "sarrainodu-2016"
+      ],
+      "jagapathi-babu": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "kajal-aggarwal": [
+        "arya-2-2009",
+        "yevadu-2014"
+      ],
+      "mukesh-rishi": [
+        "arya-2-2009"
+      ],
+      "mythri-movie-makers": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "pooja-hegde": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "prakash-raj": [
+        "so-satyamurthy-2015"
+      ],
+      "puri-jagannadh": [
+        "iddarammayilatho-2013"
+      ],
+      "rajendra-prasad": [
+        "ala-vaikunthapurramuloo-2020",
+        "julayi-2012",
+        "so-satyamurthy-2015"
+      ],
+      "ram-charan": [
+        "yevadu-2014"
+      ],
+      "rao-ramesh": [
+        "julayi-2012",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "so-satyamurthy-2015"
+      ],
+      "rashmika-mandanna": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "s-thaman": [
+        "ala-vaikunthapurramuloo-2020",
+        "race-gurram-2014",
+        "sarrainodu-2016"
+      ],
+      "samantha-ruth-prabhu": [
+        "pushpa-the-rise-2021",
+        "so-satyamurthy-2015"
+      ],
+      "samuthirakani": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "shruti-haasan": [
+        "race-gurram-2014",
+        "yevadu-2014"
+      ],
+      "sreeleela": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "sri-venkateswara-creations": [
+        "arya-2004",
+        "yevadu-2014"
+      ],
+      "subbaraju": [
+        "arya-2004"
+      ],
+      "sukumar": [
+        "arya-2-2009",
+        "arya-2004",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "sunil": [
+        "ala-vaikunthapurramuloo-2020",
+        "arya-2004",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "trivikram-srinivas": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "vennela-kishore": [
+        "ala-vaikunthapurramuloo-2020",
+        "so-satyamurthy-2015"
+      ]
+    },
+    "anil-ravipudi": {
+      "ali": [
+        "f3-fun-and-frustration-2022"
+      ],
+      "devi-sri-prasad": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "kajal-aggarwal": [
+        "bhagavanth-kesari-2023"
+      ],
+      "mahesh-babu": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "nandamuri-balakrishna": [
+        "bhagavanth-kesari-2023"
+      ],
+      "prakash-raj": [
+        "f2-fun-and-frustration-2019",
+        "sarileru-neekevvaru-2020"
+      ],
+      "rajendra-prasad": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "rao-ramesh": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "rashmika-mandanna": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "s-thaman": [
+        "bhagavanth-kesari-2023"
+      ],
+      "sreeleela": [
+        "bhagavanth-kesari-2023"
+      ],
+      "sri-venkateswara-creations": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sankranthiki-vasthunam-2025",
+        "sarileru-neekevvaru-2020"
+      ],
+      "sunil": [
+        "f3-fun-and-frustration-2022"
+      ],
+      "tamannaah-bhatia": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "venkatesh": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sankranthiki-vasthunam-2025"
+      ],
+      "vennela-kishore": [
+        "f2-fun-and-frustration-2019",
+        "sarileru-neekevvaru-2020"
+      ]
+    },
+    "anirudh-ravichander": {
+      "jr-ntr": [
+        "devara-part-1-2024"
+      ],
+      "keerthy-suresh": [
+        "agnyaathavaasi-2018"
+      ],
+      "koratala-siva": [
+        "devara-part-1-2024"
+      ],
+      "mythri-movie-makers": [
+        "gang-leader-2019"
+      ],
+      "nani": [
+        "gang-leader-2019",
+        "jersey-2019"
+      ],
+      "pawan-kalyan": [
+        "agnyaathavaasi-2018"
+      ],
+      "prakash-raj": [
+        "devara-part-1-2024"
+      ],
+      "sithara-entertainments": [
+        "jersey-2019"
+      ],
+      "trivikram-srinivas": [
+        "agnyaathavaasi-2018"
+      ],
+      "vennela-kishore": [
+        "gang-leader-2019"
+      ]
+    },
+    "anushka-shetty": {
+      "ali": [
+        "khaleja-2010"
+      ],
+      "brahmaji": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "brahmanandam": [
+        "khaleja-2010",
+        "mirchi-2013",
+        "soggade-chinni-nayana-2016",
+        "vikramarkudu-2006"
+      ],
+      "chiranjeevi": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "devi-sri-prasad": [
+        "mirchi-2013"
+      ],
+      "jagapathi-babu": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "koratala-siva": [
+        "mirchi-2013"
+      ],
+      "mahesh-babu": [
+        "khaleja-2010"
+      ],
+      "mm-keeravani": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "vikramarkudu-2006"
+      ],
+      "nagarjuna": [
+        "soggade-chinni-nayana-2016"
+      ],
+      "nayanthara": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "prabhas": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "mirchi-2013"
+      ],
+      "prakash-raj": [
+        "khaleja-2010",
+        "vikramarkudu-2006"
+      ],
+      "rana-daggubati": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "ravi-teja": [
+        "vikramarkudu-2006"
+      ],
+      "ss-rajamouli": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "vikramarkudu-2006"
+      ],
+      "subbaraju": [
+        "baahubali-2-the-conclusion-2017",
+        "mirchi-2013"
+      ],
+      "sunil": [
+        "khaleja-2010"
+      ],
+      "tamannaah-bhatia": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "vennela-kishore": [
+        "soggade-chinni-nayana-2016"
+      ]
+    },
+    "brahmaji": {
+      "allu-arjun": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "anushka-shetty": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "chiranjeevi": [
+        "godfather-2022",
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "devi-sri-prasad": [
+        "janatha-garage-2016"
+      ],
+      "geetha-arts": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "jagapathi-babu": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "jr-ntr": [
+        "janatha-garage-2016"
+      ],
+      "koratala-siva": [
+        "janatha-garage-2016"
+      ],
+      "mythri-movie-makers": [
+        "janatha-garage-2016"
+      ],
+      "nayanthara": [
+        "godfather-2022",
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "pooja-hegde": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "rajendra-prasad": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "rashmika-mandanna": [
+        "bheeshma-2020"
+      ],
+      "s-thaman": [
+        "ala-vaikunthapurramuloo-2020",
+        "godfather-2022"
+      ],
+      "samantha-ruth-prabhu": [
+        "janatha-garage-2016"
+      ],
+      "samuthirakani": [
+        "ala-vaikunthapurramuloo-2020",
+        "godfather-2022"
+      ],
+      "sithara-entertainments": [
+        "bheeshma-2020"
+      ],
+      "sunil": [
+        "ala-vaikunthapurramuloo-2020",
+        "godfather-2022"
+      ],
+      "tamannaah-bhatia": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "trivikram-srinivas": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "vennela-kishore": [
+        "ala-vaikunthapurramuloo-2020",
+        "bheeshma-2020"
+      ]
+    },
+    "brahmanandam": {
+      "ali": [
+        "attarintiki-daredi-2013",
+        "iddarammayilatho-2013",
+        "jalsa-2008",
+        "khaidi-no-150-2017",
+        "khaleja-2010",
+        "kick-2009",
+        "so-satyamurthy-2015",
+        "thammudu-1999"
+      ],
+      "allu-arjun": [
+        "arya-2-2009",
+        "iddarammayilatho-2013",
+        "julayi-2012",
+        "race-gurram-2014",
+        "sarrainodu-2016",
+        "so-satyamurthy-2015"
+      ],
+      "anushka-shetty": [
+        "khaleja-2010",
+        "mirchi-2013",
+        "soggade-chinni-nayana-2016",
+        "vikramarkudu-2006"
+      ],
+      "chiranjeevi": [
+        "choodalani-vundi-1998",
+        "gharana-mogudu-1992",
+        "khaidi-no-150-2017"
+      ],
+      "devi-sri-prasad": [
+        "adhurs-2010",
+        "arya-2-2009",
+        "attarintiki-daredi-2013",
+        "iddarammayilatho-2013",
+        "jalsa-2008",
+        "julayi-2012",
+        "khaidi-no-150-2017",
+        "king-2008",
+        "mirchi-2013",
+        "so-satyamurthy-2015"
+      ],
+      "geetha-arts": [
+        "jalsa-2008",
+        "sarrainodu-2016"
+      ],
+      "jr-ntr": [
+        "adhurs-2010",
+        "kantri-2008",
+        "simhadri-2003"
+      ],
+      "kajal-aggarwal": [
+        "arya-2-2009",
+        "khaidi-no-150-2017"
+      ],
+      "keerthy-suresh": [
+        "kalki-2898-ad-2024"
+      ],
+      "koratala-siva": [
+        "mirchi-2013"
+      ],
+      "mahesh-babu": [
+        "athadu-2005",
+        "dookudu-2011",
+        "khaleja-2010",
+        "rajakumarudu-1999"
+      ],
+      "mm-keeravani": [
+        "gharana-mogudu-1992",
+        "simhadri-2003",
+        "vikramarkudu-2006"
+      ],
+      "mukesh-rishi": [
+        "arya-2-2009",
+        "jalsa-2008",
+        "kantri-2008",
+        "simhadri-2003"
+      ],
+      "nagarjuna": [
+        "king-2008",
+        "soggade-chinni-nayana-2016"
+      ],
+      "nayanthara": [
+        "adhurs-2010",
+        "babu-bangaram-2016",
+        "krishnam-vande-jagadgurum-2012"
+      ],
+      "pawan-kalyan": [
+        "attarintiki-daredi-2013",
+        "jalsa-2008",
+        "thammudu-1999"
+      ],
+      "prabhas": [
+        "kalki-2898-ad-2024",
+        "mirchi-2013"
+      ],
+      "prakash-raj": [
+        "athadu-2005",
+        "choodalani-vundi-1998",
+        "dookudu-2011",
+        "jalsa-2008",
+        "kantri-2008",
+        "khaleja-2010",
+        "kick-2009",
+        "rajakumarudu-1999",
+        "so-satyamurthy-2015",
+        "vikramarkudu-2006"
+      ],
+      "puri-jagannadh": [
+        "iddarammayilatho-2013"
+      ],
+      "rajendra-prasad": [
+        "julayi-2012",
+        "kalki-2898-ad-2024",
+        "so-satyamurthy-2015"
+      ],
+      "ram-charan": [
+        "khaidi-no-150-2017"
+      ],
+      "rana-daggubati": [
+        "krishnam-vande-jagadgurum-2012"
+      ],
+      "rao-ramesh": [
+        "attarintiki-daredi-2013",
+        "julayi-2012",
+        "so-satyamurthy-2015"
+      ],
+      "ravi-teja": [
+        "kick-2009",
+        "vikramarkudu-2006"
+      ],
+      "s-thaman": [
+        "dookudu-2011",
+        "kick-2009",
+        "race-gurram-2014",
+        "sarrainodu-2016"
+      ],
+      "samantha-ruth-prabhu": [
+        "attarintiki-daredi-2013",
+        "dookudu-2011",
+        "so-satyamurthy-2015"
+      ],
+      "shruti-haasan": [
+        "race-gurram-2014"
+      ],
+      "sithara-entertainments": [
+        "babu-bangaram-2016"
+      ],
+      "ss-rajamouli": [
+        "vikramarkudu-2006"
+      ],
+      "subbaraju": [
+        "mirchi-2013"
+      ],
+      "sukumar": [
+        "arya-2-2009"
+      ],
+      "sunil": [
+        "jalsa-2008",
+        "khaleja-2010"
+      ],
+      "trivikram-srinivas": [
+        "athadu-2005",
+        "attarintiki-daredi-2013",
+        "jalsa-2008"
+      ],
+      "venkatesh": [
+        "babu-bangaram-2016",
+        "bobbili-raja-1990"
+      ],
+      "vennela-kishore": [
+        "babu-bangaram-2016",
+        "so-satyamurthy-2015",
+        "soggade-chinni-nayana-2016"
+      ],
+      "vyjayanthi-movies": [
+        "choodalani-vundi-1998",
+        "kalki-2898-ad-2024",
+        "kantri-2008",
+        "rajakumarudu-1999"
+      ]
+    },
+    "chiranjeevi": {
+      "ali": [
+        "khaidi-no-150-2017"
+      ],
+      "anushka-shetty": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "brahmaji": [
+        "godfather-2022",
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "brahmanandam": [
+        "choodalani-vundi-1998",
+        "gharana-mogudu-1992",
+        "khaidi-no-150-2017"
+      ],
+      "devi-sri-prasad": [
+        "khaidi-no-150-2017",
+        "waltair-veerayya-2023"
+      ],
+      "geetha-arts": [
+        "magadheera-2009"
+      ],
+      "jagapathi-babu": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "kajal-aggarwal": [
+        "khaidi-no-150-2017",
+        "magadheera-2009"
+      ],
+      "keerthy-suresh": [
+        "bholaa-shankar-2023"
+      ],
+      "koratala-siva": [
+        "acharya-2022"
+      ],
+      "mm-keeravani": [
+        "gharana-mogudu-1992",
+        "magadheera-2009"
+      ],
+      "mukesh-rishi": [
+        "indra-2002"
+      ],
+      "mythri-movie-makers": [
+        "waltair-veerayya-2023"
+      ],
+      "nayanthara": [
+        "godfather-2022",
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "pooja-hegde": [
+        "acharya-2022"
+      ],
+      "prakash-raj": [
+        "choodalani-vundi-1998",
+        "indra-2002",
+        "waltair-veerayya-2023"
+      ],
+      "rajendra-prasad": [
+        "waltair-veerayya-2023"
+      ],
+      "ram-charan": [
+        "acharya-2022",
+        "khaidi-no-150-2017",
+        "magadheera-2009"
+      ],
+      "ravi-teja": [
+        "waltair-veerayya-2023"
+      ],
+      "s-thaman": [
+        "godfather-2022"
+      ],
+      "samuthirakani": [
+        "godfather-2022"
+      ],
+      "shruti-haasan": [
+        "waltair-veerayya-2023"
+      ],
+      "ss-rajamouli": [
+        "magadheera-2009"
+      ],
+      "sunil": [
+        "godfather-2022"
+      ],
+      "tamannaah-bhatia": [
+        "bholaa-shankar-2023",
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "vennela-kishore": [
+        "bholaa-shankar-2023",
+        "waltair-veerayya-2023"
+      ],
+      "vyjayanthi-movies": [
+        "choodalani-vundi-1998",
+        "indra-2002"
+      ]
+    },
+    "devi-sri-prasad": {
+      "ali": [
+        "attarintiki-daredi-2013",
+        "f3-fun-and-frustration-2022",
+        "gabbar-singh-2012",
+        "iddarammayilatho-2013",
+        "jalsa-2008",
+        "khaidi-no-150-2017",
+        "so-satyamurthy-2015"
+      ],
+      "allu-arjun": [
+        "arya-2-2009",
+        "arya-2004",
+        "iddarammayilatho-2013",
+        "julayi-2012",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "so-satyamurthy-2015",
+        "yevadu-2014"
+      ],
+      "anil-ravipudi": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "anushka-shetty": [
+        "mirchi-2013"
+      ],
+      "brahmaji": [
+        "janatha-garage-2016"
+      ],
+      "brahmanandam": [
+        "adhurs-2010",
+        "arya-2-2009",
+        "attarintiki-daredi-2013",
+        "iddarammayilatho-2013",
+        "jalsa-2008",
+        "julayi-2012",
+        "khaidi-no-150-2017",
+        "king-2008",
+        "mirchi-2013",
+        "so-satyamurthy-2015"
+      ],
+      "chiranjeevi": [
+        "khaidi-no-150-2017",
+        "waltair-veerayya-2023"
+      ],
+      "geetha-arts": [
+        "100-percent-love-2011",
+        "jalsa-2008"
+      ],
+      "jagapathi-babu": [
+        "maharshi-2019",
+        "nannaku-prematho-2016",
+        "pushpa-2-the-rule-2024",
+        "rangasthalam-2018",
+        "srimanthudu-2015"
+      ],
+      "jr-ntr": [
+        "adhurs-2010",
+        "janatha-garage-2016",
+        "nannaku-prematho-2016"
+      ],
+      "kajal-aggarwal": [
+        "arya-2-2009",
+        "khaidi-no-150-2017",
+        "mr-perfect-2011",
+        "yevadu-2014"
+      ],
+      "keerthy-suresh": [
+        "nenu-local-2017",
+        "nenu-sailaja-2016"
+      ],
+      "koratala-siva": [
+        "bharat-ane-nenu-2018",
+        "janatha-garage-2016",
+        "mirchi-2013",
+        "srimanthudu-2015"
+      ],
+      "mahesh-babu": [
+        "1-nenokkadine-2014",
+        "bharat-ane-nenu-2018",
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020",
+        "srimanthudu-2015"
+      ],
+      "mukesh-rishi": [
+        "arya-2-2009",
+        "jalsa-2008",
+        "srimanthudu-2015"
+      ],
+      "mythri-movie-makers": [
+        "janatha-garage-2016",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "naga-chaitanya": [
+        "100-percent-love-2011"
+      ],
+      "nagarjuna": [
+        "king-2008",
+        "mass-2004"
+      ],
+      "nani": [
+        "nenu-local-2017"
+      ],
+      "nayanthara": [
+        "adhurs-2010",
+        "tulasi-2007"
+      ],
+      "pawan-kalyan": [
+        "attarintiki-daredi-2013",
+        "gabbar-singh-2012",
+        "jalsa-2008"
+      ],
+      "pooja-hegde": [
+        "maharshi-2019",
+        "rangasthalam-2018"
+      ],
+      "prabhas": [
+        "mirchi-2013",
+        "mr-perfect-2011"
+      ],
+      "prakash-raj": [
+        "bharat-ane-nenu-2018",
+        "f2-fun-and-frustration-2019",
+        "jagadam-2007",
+        "jalsa-2008",
+        "maharshi-2019",
+        "mass-2004",
+        "mr-perfect-2011",
+        "rangasthalam-2018",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015",
+        "waltair-veerayya-2023"
+      ],
+      "puri-jagannadh": [
+        "iddarammayilatho-2013"
+      ],
+      "rajendra-prasad": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "julayi-2012",
+        "nannaku-prematho-2016",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "ram-charan": [
+        "khaidi-no-150-2017",
+        "rangasthalam-2018",
+        "yevadu-2014"
+      ],
+      "rao-ramesh": [
+        "attarintiki-daredi-2013",
+        "julayi-2012",
+        "nenu-local-2017",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015"
+      ],
+      "rashmika-mandanna": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "sarileru-neekevvaru-2020"
+      ],
+      "ravi-teja": [
+        "waltair-veerayya-2023"
+      ],
+      "samantha-ruth-prabhu": [
+        "attarintiki-daredi-2013",
+        "janatha-garage-2016",
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018",
+        "so-satyamurthy-2015"
+      ],
+      "shruti-haasan": [
+        "gabbar-singh-2012",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023",
+        "yevadu-2014"
+      ],
+      "sreeleela": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "sri-venkateswara-creations": [
+        "arya-2004",
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "maharshi-2019",
+        "mr-perfect-2011",
+        "nenu-local-2017",
+        "sarileru-neekevvaru-2020",
+        "yevadu-2014"
+      ],
+      "subbaraju": [
+        "arya-2004",
+        "mirchi-2013"
+      ],
+      "sukumar": [
+        "1-nenokkadine-2014",
+        "100-percent-love-2011",
+        "arya-2-2009",
+        "arya-2004",
+        "jagadam-2007",
+        "nannaku-prematho-2016",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018"
+      ],
+      "sunil": [
+        "arya-2004",
+        "f3-fun-and-frustration-2022",
+        "jalsa-2008",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "tamannaah-bhatia": [
+        "100-percent-love-2011",
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "trivikram-srinivas": [
+        "attarintiki-daredi-2013",
+        "jalsa-2008"
+      ],
+      "venkatesh": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "tulasi-2007"
+      ],
+      "vennela-kishore": [
+        "f2-fun-and-frustration-2019",
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "vyjayanthi-movies": [
+        "maharshi-2019"
+      ]
+    },
+    "geetha-arts": {
+      "ali": [
+        "jalsa-2008"
+      ],
+      "allu-arjun": [
+        "ala-vaikunthapurramuloo-2020",
+        "sarrainodu-2016"
+      ],
+      "brahmaji": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "brahmanandam": [
+        "jalsa-2008",
+        "sarrainodu-2016"
+      ],
+      "chiranjeevi": [
+        "magadheera-2009"
+      ],
+      "devi-sri-prasad": [
+        "100-percent-love-2011",
+        "jalsa-2008"
+      ],
+      "kajal-aggarwal": [
+        "magadheera-2009"
+      ],
+      "mm-keeravani": [
+        "magadheera-2009"
+      ],
+      "mukesh-rishi": [
+        "jalsa-2008"
+      ],
+      "naga-chaitanya": [
+        "100-percent-love-2011"
+      ],
+      "pawan-kalyan": [
+        "jalsa-2008"
+      ],
+      "pooja-hegde": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "prakash-raj": [
+        "jalsa-2008"
+      ],
+      "rajendra-prasad": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "ram-charan": [
+        "magadheera-2009"
+      ],
+      "s-thaman": [
+        "ala-vaikunthapurramuloo-2020",
+        "sarrainodu-2016"
+      ],
+      "samuthirakani": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "ss-rajamouli": [
+        "magadheera-2009"
+      ],
+      "sukumar": [
+        "100-percent-love-2011"
+      ],
+      "sunil": [
+        "ala-vaikunthapurramuloo-2020",
+        "jalsa-2008"
+      ],
+      "tamannaah-bhatia": [
+        "100-percent-love-2011"
+      ],
+      "trivikram-srinivas": [
+        "ala-vaikunthapurramuloo-2020",
+        "jalsa-2008"
+      ],
+      "vennela-kishore": [
+        "ala-vaikunthapurramuloo-2020"
+      ]
+    },
+    "gopi-sundar": {
+      "ali": [
+        "oopiri-2016"
+      ],
+      "naga-chaitanya": [
+        "majili-2019",
+        "premam-2016"
+      ],
+      "nagarjuna": [
+        "oopiri-2016",
+        "premam-2016"
+      ],
+      "nani": [
+        "bhale-bhale-magadivoy-2015",
+        "ninnu-kori-2017"
+      ],
+      "pooja-hegde": [
+        "most-eligible-bachelor-2021"
+      ],
+      "prakash-raj": [
+        "oopiri-2016"
+      ],
+      "rao-ramesh": [
+        "majili-2019"
+      ],
+      "rashmika-mandanna": [
+        "geetha-govindam-2018"
+      ],
+      "s-thaman": [
+        "majili-2019"
+      ],
+      "samantha-ruth-prabhu": [
+        "majili-2019"
+      ],
+      "shruti-haasan": [
+        "premam-2016"
+      ],
+      "sithara-entertainments": [
+        "premam-2016"
+      ],
+      "subbaraju": [
+        "geetha-govindam-2018",
+        "majili-2019"
+      ],
+      "tamannaah-bhatia": [
+        "oopiri-2016"
+      ],
+      "venkatesh": [
+        "premam-2016"
+      ],
+      "vennela-kishore": [
+        "bhale-bhale-magadivoy-2015",
+        "geetha-govindam-2018",
+        "most-eligible-bachelor-2021"
+      ]
+    },
+    "jagapathi-babu": {
+      "allu-arjun": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "anushka-shetty": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "brahmaji": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "chiranjeevi": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "devi-sri-prasad": [
+        "maharshi-2019",
+        "nannaku-prematho-2016",
+        "pushpa-2-the-rule-2024",
+        "rangasthalam-2018",
+        "srimanthudu-2015"
+      ],
+      "jr-ntr": [
+        "aravinda-sametha-veera-raghava-2018",
+        "nannaku-prematho-2016"
+      ],
+      "koratala-siva": [
+        "srimanthudu-2015"
+      ],
+      "mahesh-babu": [
+        "guntur-kaaram-2024",
+        "maharshi-2019",
+        "srimanthudu-2015"
+      ],
+      "mukesh-rishi": [
+        "srimanthudu-2015"
+      ],
+      "mythri-movie-makers": [
+        "pushpa-2-the-rule-2024",
+        "rangasthalam-2018",
+        "srimanthudu-2015"
+      ],
+      "nayanthara": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "pooja-hegde": [
+        "aravinda-sametha-veera-raghava-2018",
+        "maharshi-2019",
+        "rangasthalam-2018"
+      ],
+      "prakash-raj": [
+        "guntur-kaaram-2024",
+        "maharshi-2019",
+        "rangasthalam-2018"
+      ],
+      "rajendra-prasad": [
+        "nannaku-prematho-2016",
+        "srimanthudu-2015"
+      ],
+      "ram-charan": [
+        "rangasthalam-2018"
+      ],
+      "rao-ramesh": [
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024",
+        "pushpa-2-the-rule-2024"
+      ],
+      "rashmika-mandanna": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "s-thaman": [
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024"
+      ],
+      "samantha-ruth-prabhu": [
+        "rangasthalam-2018"
+      ],
+      "shruti-haasan": [
+        "srimanthudu-2015"
+      ],
+      "sreeleela": [
+        "guntur-kaaram-2024",
+        "pushpa-2-the-rule-2024"
+      ],
+      "sri-venkateswara-creations": [
+        "maharshi-2019"
+      ],
+      "sukumar": [
+        "nannaku-prematho-2016",
+        "pushpa-2-the-rule-2024",
+        "rangasthalam-2018"
+      ],
+      "sunil": [
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024",
+        "pushpa-2-the-rule-2024"
+      ],
+      "tamannaah-bhatia": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "trivikram-srinivas": [
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024"
+      ],
+      "vennela-kishore": [
+        "guntur-kaaram-2024",
+        "maharshi-2019",
+        "srimanthudu-2015"
+      ],
+      "vyjayanthi-movies": [
+        "maharshi-2019"
+      ]
+    },
+    "jr-ntr": {
+      "ali": [
+        "temper-2015"
+      ],
+      "anirudh-ravichander": [
+        "devara-part-1-2024"
+      ],
+      "brahmaji": [
+        "janatha-garage-2016"
+      ],
+      "brahmanandam": [
+        "adhurs-2010",
+        "kantri-2008",
+        "simhadri-2003"
+      ],
+      "devi-sri-prasad": [
+        "adhurs-2010",
+        "janatha-garage-2016",
+        "nannaku-prematho-2016"
+      ],
+      "jagapathi-babu": [
+        "aravinda-sametha-veera-raghava-2018",
+        "nannaku-prematho-2016"
+      ],
+      "kajal-aggarwal": [
+        "temper-2015"
+      ],
+      "koratala-siva": [
+        "devara-part-1-2024",
+        "janatha-garage-2016"
+      ],
+      "mm-keeravani": [
+        "rrr-2022",
+        "simhadri-2003"
+      ],
+      "mukesh-rishi": [
+        "kantri-2008",
+        "simhadri-2003"
+      ],
+      "mythri-movie-makers": [
+        "janatha-garage-2016"
+      ],
+      "nayanthara": [
+        "adhurs-2010"
+      ],
+      "pooja-hegde": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "prakash-raj": [
+        "devara-part-1-2024",
+        "kantri-2008",
+        "temper-2015"
+      ],
+      "puri-jagannadh": [
+        "temper-2015"
+      ],
+      "rajendra-prasad": [
+        "nannaku-prematho-2016"
+      ],
+      "ram-charan": [
+        "rrr-2022"
+      ],
+      "rao-ramesh": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "s-thaman": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "samantha-ruth-prabhu": [
+        "janatha-garage-2016"
+      ],
+      "samuthirakani": [
+        "rrr-2022"
+      ],
+      "ss-rajamouli": [
+        "rrr-2022"
+      ],
+      "sukumar": [
+        "nannaku-prematho-2016"
+      ],
+      "sunil": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "trivikram-srinivas": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "vyjayanthi-movies": [
+        "kantri-2008"
+      ]
+    },
+    "kajal-aggarwal": {
+      "ali": [
+        "khaidi-no-150-2017",
+        "temper-2015"
+      ],
+      "allu-arjun": [
+        "arya-2-2009",
+        "yevadu-2014"
+      ],
+      "anil-ravipudi": [
+        "bhagavanth-kesari-2023"
+      ],
+      "brahmanandam": [
+        "arya-2-2009",
+        "khaidi-no-150-2017"
+      ],
+      "chiranjeevi": [
+        "khaidi-no-150-2017",
+        "magadheera-2009"
+      ],
+      "devi-sri-prasad": [
+        "arya-2-2009",
+        "khaidi-no-150-2017",
+        "mr-perfect-2011",
+        "yevadu-2014"
+      ],
+      "geetha-arts": [
+        "magadheera-2009"
+      ],
+      "jr-ntr": [
+        "temper-2015"
+      ],
+      "mahesh-babu": [
+        "businessman-2012"
+      ],
+      "mm-keeravani": [
+        "magadheera-2009"
+      ],
+      "mukesh-rishi": [
+        "arya-2-2009"
+      ],
+      "nandamuri-balakrishna": [
+        "bhagavanth-kesari-2023"
+      ],
+      "prabhas": [
+        "mr-perfect-2011"
+      ],
+      "prakash-raj": [
+        "businessman-2012",
+        "mr-perfect-2011",
+        "temper-2015"
+      ],
+      "puri-jagannadh": [
+        "businessman-2012",
+        "temper-2015"
+      ],
+      "ram-charan": [
+        "khaidi-no-150-2017",
+        "magadheera-2009",
+        "yevadu-2014"
+      ],
+      "rana-daggubati": [
+        "nene-raju-nene-mantri-2017"
+      ],
+      "s-thaman": [
+        "bhagavanth-kesari-2023",
+        "businessman-2012"
+      ],
+      "shruti-haasan": [
+        "yevadu-2014"
+      ],
+      "sreeleela": [
+        "bhagavanth-kesari-2023"
+      ],
+      "sri-venkateswara-creations": [
+        "mr-perfect-2011",
+        "yevadu-2014"
+      ],
+      "ss-rajamouli": [
+        "magadheera-2009"
+      ],
+      "sukumar": [
+        "arya-2-2009"
+      ]
+    },
+    "keerthy-suresh": {
+      "anirudh-ravichander": [
+        "agnyaathavaasi-2018"
+      ],
+      "brahmanandam": [
+        "kalki-2898-ad-2024"
+      ],
+      "chiranjeevi": [
+        "bholaa-shankar-2023"
+      ],
+      "devi-sri-prasad": [
+        "nenu-local-2017",
+        "nenu-sailaja-2016"
+      ],
+      "mahesh-babu": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "mythri-movie-makers": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "naga-chaitanya": [
+        "mahanati-2018"
+      ],
+      "nani": [
+        "dasara-2023",
+        "nenu-local-2017"
+      ],
+      "pawan-kalyan": [
+        "agnyaathavaasi-2018"
+      ],
+      "prabhas": [
+        "kalki-2898-ad-2024"
+      ],
+      "prakash-raj": [
+        "mahanati-2018"
+      ],
+      "rajendra-prasad": [
+        "kalki-2898-ad-2024",
+        "mahanati-2018"
+      ],
+      "rao-ramesh": [
+        "nenu-local-2017"
+      ],
+      "s-thaman": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "samantha-ruth-prabhu": [
+        "mahanati-2018"
+      ],
+      "samuthirakani": [
+        "dasara-2023",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "sri-venkateswara-creations": [
+        "nenu-local-2017"
+      ],
+      "subbaraju": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "tamannaah-bhatia": [
+        "bholaa-shankar-2023"
+      ],
+      "trivikram-srinivas": [
+        "agnyaathavaasi-2018"
+      ],
+      "vennela-kishore": [
+        "bholaa-shankar-2023",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "vyjayanthi-movies": [
+        "kalki-2898-ad-2024",
+        "mahanati-2018"
+      ]
+    },
+    "koratala-siva": {
+      "anirudh-ravichander": [
+        "devara-part-1-2024"
+      ],
+      "anushka-shetty": [
+        "mirchi-2013"
+      ],
+      "brahmaji": [
+        "janatha-garage-2016"
+      ],
+      "brahmanandam": [
+        "mirchi-2013"
+      ],
+      "chiranjeevi": [
+        "acharya-2022"
+      ],
+      "devi-sri-prasad": [
+        "bharat-ane-nenu-2018",
+        "janatha-garage-2016",
+        "mirchi-2013",
+        "srimanthudu-2015"
+      ],
+      "jagapathi-babu": [
+        "srimanthudu-2015"
+      ],
+      "jr-ntr": [
+        "devara-part-1-2024",
+        "janatha-garage-2016"
+      ],
+      "mahesh-babu": [
+        "bharat-ane-nenu-2018",
+        "srimanthudu-2015"
+      ],
+      "mukesh-rishi": [
+        "srimanthudu-2015"
+      ],
+      "mythri-movie-makers": [
+        "janatha-garage-2016",
+        "srimanthudu-2015"
+      ],
+      "pooja-hegde": [
+        "acharya-2022"
+      ],
+      "prabhas": [
+        "mirchi-2013"
+      ],
+      "prakash-raj": [
+        "bharat-ane-nenu-2018",
+        "devara-part-1-2024"
+      ],
+      "rajendra-prasad": [
+        "srimanthudu-2015"
+      ],
+      "ram-charan": [
+        "acharya-2022"
+      ],
+      "samantha-ruth-prabhu": [
+        "janatha-garage-2016"
+      ],
+      "shruti-haasan": [
+        "srimanthudu-2015"
+      ],
+      "subbaraju": [
+        "mirchi-2013"
+      ],
+      "vennela-kishore": [
+        "srimanthudu-2015"
+      ]
+    },
+    "mahesh-babu": {
+      "ali": [
+        "khaleja-2010"
+      ],
+      "anil-ravipudi": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "anushka-shetty": [
+        "khaleja-2010"
+      ],
+      "brahmanandam": [
+        "athadu-2005",
+        "dookudu-2011",
+        "khaleja-2010",
+        "rajakumarudu-1999"
+      ],
+      "devi-sri-prasad": [
+        "1-nenokkadine-2014",
+        "bharat-ane-nenu-2018",
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020",
+        "srimanthudu-2015"
+      ],
+      "jagapathi-babu": [
+        "guntur-kaaram-2024",
+        "maharshi-2019",
+        "srimanthudu-2015"
+      ],
+      "kajal-aggarwal": [
+        "businessman-2012"
+      ],
+      "keerthy-suresh": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "koratala-siva": [
+        "bharat-ane-nenu-2018",
+        "srimanthudu-2015"
+      ],
+      "mukesh-rishi": [
+        "srimanthudu-2015"
+      ],
+      "mythri-movie-makers": [
+        "sarkaru-vaari-paata-2022",
+        "srimanthudu-2015"
+      ],
+      "pooja-hegde": [
+        "maharshi-2019"
+      ],
+      "prakash-raj": [
+        "athadu-2005",
+        "bharat-ane-nenu-2018",
+        "businessman-2012",
+        "dookudu-2011",
+        "guntur-kaaram-2024",
+        "khaleja-2010",
+        "maharshi-2019",
+        "pokiri-2006",
+        "rajakumarudu-1999",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "puri-jagannadh": [
+        "businessman-2012",
+        "pokiri-2006"
+      ],
+      "rajendra-prasad": [
+        "sarileru-neekevvaru-2020",
+        "srimanthudu-2015"
+      ],
+      "rao-ramesh": [
+        "guntur-kaaram-2024",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "rashmika-mandanna": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "s-thaman": [
+        "businessman-2012",
+        "dookudu-2011",
+        "guntur-kaaram-2024",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "samantha-ruth-prabhu": [
+        "dookudu-2011",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "samuthirakani": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "shruti-haasan": [
+        "srimanthudu-2015"
+      ],
+      "sreeleela": [
+        "guntur-kaaram-2024"
+      ],
+      "sri-venkateswara-creations": [
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "subbaraju": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "sukumar": [
+        "1-nenokkadine-2014"
+      ],
+      "sunil": [
+        "guntur-kaaram-2024",
+        "khaleja-2010"
+      ],
+      "tamannaah-bhatia": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "trivikram-srinivas": [
+        "athadu-2005",
+        "guntur-kaaram-2024"
+      ],
+      "venkatesh": [
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "vennela-kishore": [
+        "guntur-kaaram-2024",
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020",
+        "sarkaru-vaari-paata-2022",
+        "srimanthudu-2015"
+      ],
+      "vyjayanthi-movies": [
+        "maharshi-2019",
+        "rajakumarudu-1999"
+      ]
+    },
+    "mm-keeravani": {
+      "anushka-shetty": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "vikramarkudu-2006"
+      ],
+      "brahmanandam": [
+        "gharana-mogudu-1992",
+        "simhadri-2003",
+        "vikramarkudu-2006"
+      ],
+      "chiranjeevi": [
+        "gharana-mogudu-1992",
+        "magadheera-2009"
+      ],
+      "geetha-arts": [
+        "magadheera-2009"
+      ],
+      "jr-ntr": [
+        "rrr-2022",
+        "simhadri-2003"
+      ],
+      "kajal-aggarwal": [
+        "magadheera-2009"
+      ],
+      "mukesh-rishi": [
+        "simhadri-2003"
+      ],
+      "nagarjuna": [
+        "annamayya-1997"
+      ],
+      "nani": [
+        "eega-2012"
+      ],
+      "prabhas": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "chatrapathi-2005"
+      ],
+      "prakash-raj": [
+        "pelli-sandad-2021",
+        "vikramarkudu-2006"
+      ],
+      "rajendra-prasad": [
+        "pelli-sandad-2021"
+      ],
+      "ram-charan": [
+        "magadheera-2009",
+        "rrr-2022"
+      ],
+      "rana-daggubati": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "rao-ramesh": [
+        "pelli-sandad-2021"
+      ],
+      "ravi-teja": [
+        "vikramarkudu-2006"
+      ],
+      "samantha-ruth-prabhu": [
+        "eega-2012"
+      ],
+      "samuthirakani": [
+        "rrr-2022"
+      ],
+      "sreeleela": [
+        "pelli-sandad-2021"
+      ],
+      "ss-rajamouli": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "chatrapathi-2005",
+        "eega-2012",
+        "magadheera-2009",
+        "rrr-2022",
+        "vikramarkudu-2006"
+      ],
+      "subbaraju": [
+        "baahubali-2-the-conclusion-2017"
+      ],
+      "tamannaah-bhatia": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ]
+    },
+    "mukesh-rishi": {
+      "ali": [
+        "jalsa-2008"
+      ],
+      "allu-arjun": [
+        "arya-2-2009"
+      ],
+      "brahmanandam": [
+        "arya-2-2009",
+        "jalsa-2008",
+        "kantri-2008",
+        "simhadri-2003"
+      ],
+      "chiranjeevi": [
+        "indra-2002"
+      ],
+      "devi-sri-prasad": [
+        "arya-2-2009",
+        "jalsa-2008",
+        "srimanthudu-2015"
+      ],
+      "geetha-arts": [
+        "jalsa-2008"
+      ],
+      "jagapathi-babu": [
+        "srimanthudu-2015"
+      ],
+      "jr-ntr": [
+        "kantri-2008",
+        "simhadri-2003"
+      ],
+      "kajal-aggarwal": [
+        "arya-2-2009"
+      ],
+      "koratala-siva": [
+        "srimanthudu-2015"
+      ],
+      "mahesh-babu": [
+        "srimanthudu-2015"
+      ],
+      "mm-keeravani": [
+        "simhadri-2003"
+      ],
+      "mythri-movie-makers": [
+        "srimanthudu-2015"
+      ],
+      "pawan-kalyan": [
+        "jalsa-2008"
+      ],
+      "prakash-raj": [
+        "indra-2002",
+        "jalsa-2008",
+        "kantri-2008"
+      ],
+      "rajendra-prasad": [
+        "srimanthudu-2015"
+      ],
+      "shruti-haasan": [
+        "srimanthudu-2015"
+      ],
+      "sukumar": [
+        "arya-2-2009"
+      ],
+      "sunil": [
+        "jalsa-2008"
+      ],
+      "trivikram-srinivas": [
+        "jalsa-2008"
+      ],
+      "vennela-kishore": [
+        "srimanthudu-2015"
+      ],
+      "vyjayanthi-movies": [
+        "indra-2002",
+        "kantri-2008"
+      ]
+    },
+    "mythri-movie-makers": {
+      "allu-arjun": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "anirudh-ravichander": [
+        "gang-leader-2019"
+      ],
+      "brahmaji": [
+        "janatha-garage-2016"
+      ],
+      "chiranjeevi": [
+        "waltair-veerayya-2023"
+      ],
+      "devi-sri-prasad": [
+        "janatha-garage-2016",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "jagapathi-babu": [
+        "pushpa-2-the-rule-2024",
+        "rangasthalam-2018",
+        "srimanthudu-2015"
+      ],
+      "jr-ntr": [
+        "janatha-garage-2016"
+      ],
+      "keerthy-suresh": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "koratala-siva": [
+        "janatha-garage-2016",
+        "srimanthudu-2015"
+      ],
+      "mahesh-babu": [
+        "sarkaru-vaari-paata-2022",
+        "srimanthudu-2015"
+      ],
+      "mukesh-rishi": [
+        "srimanthudu-2015"
+      ],
+      "nandamuri-balakrishna": [
+        "veera-simha-reddy-2023"
+      ],
+      "nani": [
+        "gang-leader-2019"
+      ],
+      "pooja-hegde": [
+        "rangasthalam-2018"
+      ],
+      "prakash-raj": [
+        "rangasthalam-2018",
+        "waltair-veerayya-2023"
+      ],
+      "rajendra-prasad": [
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "ram-charan": [
+        "rangasthalam-2018"
+      ],
+      "rao-ramesh": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "rashmika-mandanna": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "ravi-teja": [
+        "waltair-veerayya-2023"
+      ],
+      "s-thaman": [
+        "sarkaru-vaari-paata-2022",
+        "veera-simha-reddy-2023"
+      ],
+      "samantha-ruth-prabhu": [
+        "janatha-garage-2016",
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018"
+      ],
+      "samuthirakani": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "shruti-haasan": [
+        "srimanthudu-2015",
+        "veera-simha-reddy-2023",
+        "waltair-veerayya-2023"
+      ],
+      "sreeleela": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "subbaraju": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "sukumar": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018"
+      ],
+      "sunil": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "vennela-kishore": [
+        "gang-leader-2019",
+        "sarkaru-vaari-paata-2022",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ]
+    },
+    "naga-chaitanya": {
+      "devi-sri-prasad": [
+        "100-percent-love-2011"
+      ],
+      "geetha-arts": [
+        "100-percent-love-2011"
+      ],
+      "gopi-sundar": [
+        "majili-2019",
+        "premam-2016"
+      ],
+      "keerthy-suresh": [
+        "mahanati-2018"
+      ],
+      "nagarjuna": [
+        "bangarraju-2022",
+        "manam-2014",
+        "premam-2016"
+      ],
+      "prakash-raj": [
+        "mahanati-2018",
+        "venky-mama-2019"
+      ],
+      "rajendra-prasad": [
+        "mahanati-2018"
+      ],
+      "rao-ramesh": [
+        "majili-2019",
+        "venky-mama-2019"
+      ],
+      "s-thaman": [
+        "majili-2019",
+        "venky-mama-2019"
+      ],
+      "samantha-ruth-prabhu": [
+        "mahanati-2018",
+        "majili-2019",
+        "manam-2014"
+      ],
+      "shruti-haasan": [
+        "premam-2016"
+      ],
+      "sithara-entertainments": [
+        "premam-2016"
+      ],
+      "subbaraju": [
+        "majili-2019"
+      ],
+      "sukumar": [
+        "100-percent-love-2011"
+      ],
+      "tamannaah-bhatia": [
+        "100-percent-love-2011"
+      ],
+      "venkatesh": [
+        "premam-2016",
+        "venky-mama-2019"
+      ],
+      "vyjayanthi-movies": [
+        "mahanati-2018"
+      ]
+    },
+    "nagarjuna": {
+      "ali": [
+        "oopiri-2016"
+      ],
+      "anushka-shetty": [
+        "soggade-chinni-nayana-2016"
+      ],
+      "brahmanandam": [
+        "king-2008",
+        "soggade-chinni-nayana-2016"
+      ],
+      "devi-sri-prasad": [
+        "king-2008",
+        "mass-2004"
+      ],
+      "gopi-sundar": [
+        "oopiri-2016",
+        "premam-2016"
+      ],
+      "mm-keeravani": [
+        "annamayya-1997"
+      ],
+      "naga-chaitanya": [
+        "bangarraju-2022",
+        "manam-2014",
+        "premam-2016"
+      ],
+      "nani": [
+        "devadas-2018"
+      ],
+      "prakash-raj": [
+        "mass-2004",
+        "oopiri-2016"
+      ],
+      "rao-ramesh": [
+        "devadas-2018"
+      ],
+      "rashmika-mandanna": [
+        "devadas-2018"
+      ],
+      "samantha-ruth-prabhu": [
+        "manam-2014"
+      ],
+      "shruti-haasan": [
+        "premam-2016"
+      ],
+      "sithara-entertainments": [
+        "premam-2016"
+      ],
+      "tamannaah-bhatia": [
+        "oopiri-2016"
+      ],
+      "venkatesh": [
+        "premam-2016"
+      ],
+      "vennela-kishore": [
+        "devadas-2018",
+        "soggade-chinni-nayana-2016"
+      ],
+      "vyjayanthi-movies": [
+        "devadas-2018"
+      ]
+    },
+    "nandamuri-balakrishna": {
+      "anil-ravipudi": [
+        "bhagavanth-kesari-2023"
+      ],
+      "kajal-aggarwal": [
+        "bhagavanth-kesari-2023"
+      ],
+      "mythri-movie-makers": [
+        "veera-simha-reddy-2023"
+      ],
+      "nayanthara": [
+        "jai-simha-2018",
+        "simha-2010",
+        "sri-rama-rajyam-2011"
+      ],
+      "prakash-raj": [
+        "jai-simha-2018"
+      ],
+      "s-thaman": [
+        "bhagavanth-kesari-2023",
+        "daaku-maharaaj-2025",
+        "veera-simha-reddy-2023"
+      ],
+      "shruti-haasan": [
+        "veera-simha-reddy-2023"
+      ],
+      "sithara-entertainments": [
+        "daaku-maharaaj-2025"
+      ],
+      "sreeleela": [
+        "bhagavanth-kesari-2023"
+      ]
+    },
+    "nani": {
+      "anirudh-ravichander": [
+        "gang-leader-2019",
+        "jersey-2019"
+      ],
+      "devi-sri-prasad": [
+        "nenu-local-2017"
+      ],
+      "gopi-sundar": [
+        "bhale-bhale-magadivoy-2015",
+        "ninnu-kori-2017"
+      ],
+      "keerthy-suresh": [
+        "dasara-2023",
+        "nenu-local-2017"
+      ],
+      "mm-keeravani": [
+        "eega-2012"
+      ],
+      "mythri-movie-makers": [
+        "gang-leader-2019"
+      ],
+      "nagarjuna": [
+        "devadas-2018"
+      ],
+      "rao-ramesh": [
+        "devadas-2018",
+        "nenu-local-2017"
+      ],
+      "rashmika-mandanna": [
+        "devadas-2018"
+      ],
+      "samantha-ruth-prabhu": [
+        "eega-2012"
+      ],
+      "samuthirakani": [
+        "dasara-2023"
+      ],
+      "sithara-entertainments": [
+        "jersey-2019"
+      ],
+      "sri-venkateswara-creations": [
+        "nenu-local-2017"
+      ],
+      "ss-rajamouli": [
+        "eega-2012"
+      ],
+      "vennela-kishore": [
+        "bhale-bhale-magadivoy-2015",
+        "devadas-2018",
+        "gang-leader-2019"
+      ],
+      "vyjayanthi-movies": [
+        "devadas-2018"
+      ]
+    },
+    "nayanthara": {
+      "anushka-shetty": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "brahmaji": [
+        "godfather-2022",
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "brahmanandam": [
+        "adhurs-2010",
+        "babu-bangaram-2016",
+        "krishnam-vande-jagadgurum-2012"
+      ],
+      "chiranjeevi": [
+        "godfather-2022",
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "devi-sri-prasad": [
+        "adhurs-2010",
+        "tulasi-2007"
+      ],
+      "jagapathi-babu": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "jr-ntr": [
+        "adhurs-2010"
+      ],
+      "nandamuri-balakrishna": [
+        "jai-simha-2018",
+        "simha-2010",
+        "sri-rama-rajyam-2011"
+      ],
+      "prakash-raj": [
+        "jai-simha-2018"
+      ],
+      "rana-daggubati": [
+        "krishnam-vande-jagadgurum-2012"
+      ],
+      "s-thaman": [
+        "godfather-2022"
+      ],
+      "samuthirakani": [
+        "godfather-2022"
+      ],
+      "sithara-entertainments": [
+        "babu-bangaram-2016"
+      ],
+      "sunil": [
+        "godfather-2022",
+        "lakshmi-2006"
+      ],
+      "tamannaah-bhatia": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "venkatesh": [
+        "babu-bangaram-2016",
+        "lakshmi-2006",
+        "tulasi-2007"
+      ],
+      "vennela-kishore": [
+        "babu-bangaram-2016"
+      ]
+    },
+    "pawan-kalyan": {
+      "ali": [
+        "attarintiki-daredi-2013",
+        "gabbar-singh-2012",
+        "jalsa-2008",
+        "thammudu-1999"
+      ],
+      "anirudh-ravichander": [
+        "agnyaathavaasi-2018"
+      ],
+      "brahmanandam": [
+        "attarintiki-daredi-2013",
+        "jalsa-2008",
+        "thammudu-1999"
+      ],
+      "devi-sri-prasad": [
+        "attarintiki-daredi-2013",
+        "gabbar-singh-2012",
+        "jalsa-2008"
+      ],
+      "geetha-arts": [
+        "jalsa-2008"
+      ],
+      "keerthy-suresh": [
+        "agnyaathavaasi-2018"
+      ],
+      "mukesh-rishi": [
+        "jalsa-2008"
+      ],
+      "prakash-raj": [
+        "jalsa-2008",
+        "vakeel-saab-2021"
+      ],
+      "rana-daggubati": [
+        "bheemla-nayak-2022"
+      ],
+      "rao-ramesh": [
+        "attarintiki-daredi-2013",
+        "bheemla-nayak-2022"
+      ],
+      "s-thaman": [
+        "bheemla-nayak-2022",
+        "vakeel-saab-2021"
+      ],
+      "samantha-ruth-prabhu": [
+        "attarintiki-daredi-2013"
+      ],
+      "samuthirakani": [
+        "bheemla-nayak-2022"
+      ],
+      "shruti-haasan": [
+        "gabbar-singh-2012",
+        "vakeel-saab-2021"
+      ],
+      "sithara-entertainments": [
+        "bheemla-nayak-2022"
+      ],
+      "sri-venkateswara-creations": [
+        "vakeel-saab-2021"
+      ],
+      "sunil": [
+        "jalsa-2008"
+      ],
+      "trivikram-srinivas": [
+        "agnyaathavaasi-2018",
+        "attarintiki-daredi-2013",
+        "jalsa-2008"
+      ]
+    },
+    "pooja-hegde": {
+      "allu-arjun": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "brahmaji": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "chiranjeevi": [
+        "acharya-2022"
+      ],
+      "devi-sri-prasad": [
+        "maharshi-2019",
+        "rangasthalam-2018"
+      ],
+      "geetha-arts": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "gopi-sundar": [
+        "most-eligible-bachelor-2021"
+      ],
+      "jagapathi-babu": [
+        "aravinda-sametha-veera-raghava-2018",
+        "maharshi-2019",
+        "rangasthalam-2018"
+      ],
+      "jr-ntr": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "koratala-siva": [
+        "acharya-2022"
+      ],
+      "mahesh-babu": [
+        "maharshi-2019"
+      ],
+      "mythri-movie-makers": [
+        "rangasthalam-2018"
+      ],
+      "prakash-raj": [
+        "maharshi-2019",
+        "rangasthalam-2018"
+      ],
+      "rajendra-prasad": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "ram-charan": [
+        "acharya-2022",
+        "rangasthalam-2018"
+      ],
+      "rao-ramesh": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "s-thaman": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "samantha-ruth-prabhu": [
+        "rangasthalam-2018"
+      ],
+      "samuthirakani": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "sri-venkateswara-creations": [
+        "maharshi-2019"
+      ],
+      "sukumar": [
+        "rangasthalam-2018"
+      ],
+      "sunil": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "trivikram-srinivas": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "vennela-kishore": [
+        "ala-vaikunthapurramuloo-2020",
+        "maharshi-2019",
+        "most-eligible-bachelor-2021"
+      ],
+      "vyjayanthi-movies": [
+        "maharshi-2019"
+      ]
+    },
+    "prabhas": {
+      "anushka-shetty": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "mirchi-2013"
+      ],
+      "brahmanandam": [
+        "kalki-2898-ad-2024",
+        "mirchi-2013"
+      ],
+      "devi-sri-prasad": [
+        "mirchi-2013",
+        "mr-perfect-2011"
+      ],
+      "kajal-aggarwal": [
+        "mr-perfect-2011"
+      ],
+      "keerthy-suresh": [
+        "kalki-2898-ad-2024"
+      ],
+      "koratala-siva": [
+        "mirchi-2013"
+      ],
+      "mm-keeravani": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "chatrapathi-2005"
+      ],
+      "prakash-raj": [
+        "mr-perfect-2011"
+      ],
+      "rajendra-prasad": [
+        "kalki-2898-ad-2024"
+      ],
+      "rana-daggubati": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "sri-venkateswara-creations": [
+        "mr-perfect-2011"
+      ],
+      "ss-rajamouli": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "chatrapathi-2005"
+      ],
+      "subbaraju": [
+        "baahubali-2-the-conclusion-2017",
+        "mirchi-2013"
+      ],
+      "tamannaah-bhatia": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "vyjayanthi-movies": [
+        "kalki-2898-ad-2024"
+      ]
+    },
+    "prakash-raj": {
+      "ali": [
+        "idiot-2002",
+        "jalsa-2008",
+        "khaleja-2010",
+        "kick-2009",
+        "oopiri-2016",
+        "so-satyamurthy-2015",
+        "temper-2015"
+      ],
+      "allu-arjun": [
+        "so-satyamurthy-2015"
+      ],
+      "anil-ravipudi": [
+        "f2-fun-and-frustration-2019",
+        "sarileru-neekevvaru-2020"
+      ],
+      "anirudh-ravichander": [
+        "devara-part-1-2024"
+      ],
+      "anushka-shetty": [
+        "khaleja-2010",
+        "vikramarkudu-2006"
+      ],
+      "brahmanandam": [
+        "athadu-2005",
+        "choodalani-vundi-1998",
+        "dookudu-2011",
+        "jalsa-2008",
+        "kantri-2008",
+        "khaleja-2010",
+        "kick-2009",
+        "rajakumarudu-1999",
+        "so-satyamurthy-2015",
+        "vikramarkudu-2006"
+      ],
+      "chiranjeevi": [
+        "choodalani-vundi-1998",
+        "indra-2002",
+        "waltair-veerayya-2023"
+      ],
+      "devi-sri-prasad": [
+        "bharat-ane-nenu-2018",
+        "f2-fun-and-frustration-2019",
+        "jagadam-2007",
+        "jalsa-2008",
+        "maharshi-2019",
+        "mass-2004",
+        "mr-perfect-2011",
+        "rangasthalam-2018",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015",
+        "waltair-veerayya-2023"
+      ],
+      "geetha-arts": [
+        "jalsa-2008"
+      ],
+      "gopi-sundar": [
+        "oopiri-2016"
+      ],
+      "jagapathi-babu": [
+        "guntur-kaaram-2024",
+        "maharshi-2019",
+        "rangasthalam-2018"
+      ],
+      "jr-ntr": [
+        "devara-part-1-2024",
+        "kantri-2008",
+        "temper-2015"
+      ],
+      "kajal-aggarwal": [
+        "businessman-2012",
+        "mr-perfect-2011",
+        "temper-2015"
+      ],
+      "keerthy-suresh": [
+        "mahanati-2018"
+      ],
+      "koratala-siva": [
+        "bharat-ane-nenu-2018",
+        "devara-part-1-2024"
+      ],
+      "mahesh-babu": [
+        "athadu-2005",
+        "bharat-ane-nenu-2018",
+        "businessman-2012",
+        "dookudu-2011",
+        "guntur-kaaram-2024",
+        "khaleja-2010",
+        "maharshi-2019",
+        "pokiri-2006",
+        "rajakumarudu-1999",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "mm-keeravani": [
+        "pelli-sandad-2021",
+        "vikramarkudu-2006"
+      ],
+      "mukesh-rishi": [
+        "indra-2002",
+        "jalsa-2008",
+        "kantri-2008"
+      ],
+      "mythri-movie-makers": [
+        "rangasthalam-2018",
+        "waltair-veerayya-2023"
+      ],
+      "naga-chaitanya": [
+        "mahanati-2018",
+        "venky-mama-2019"
+      ],
+      "nagarjuna": [
+        "mass-2004",
+        "oopiri-2016"
+      ],
+      "nandamuri-balakrishna": [
+        "jai-simha-2018"
+      ],
+      "nayanthara": [
+        "jai-simha-2018"
+      ],
+      "pawan-kalyan": [
+        "jalsa-2008",
+        "vakeel-saab-2021"
+      ],
+      "pooja-hegde": [
+        "maharshi-2019",
+        "rangasthalam-2018"
+      ],
+      "prabhas": [
+        "mr-perfect-2011"
+      ],
+      "puri-jagannadh": [
+        "businessman-2012",
+        "idiot-2002",
+        "pokiri-2006",
+        "temper-2015"
+      ],
+      "rajendra-prasad": [
+        "f2-fun-and-frustration-2019",
+        "mahanati-2018",
+        "pelli-sandad-2021",
+        "raja-the-great-2017",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015",
+        "waltair-veerayya-2023"
+      ],
+      "ram-charan": [
+        "rangasthalam-2018"
+      ],
+      "rao-ramesh": [
+        "guntur-kaaram-2024",
+        "pelli-sandad-2021",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "so-satyamurthy-2015",
+        "venky-mama-2019"
+      ],
+      "rashmika-mandanna": [
+        "sarileru-neekevvaru-2020",
+        "sita-ramam-2022"
+      ],
+      "ravi-teja": [
+        "idiot-2002",
+        "kick-2009",
+        "mirapakay-2011",
+        "raja-the-great-2017",
+        "vikramarkudu-2006",
+        "waltair-veerayya-2023"
+      ],
+      "s-thaman": [
+        "businessman-2012",
+        "dookudu-2011",
+        "guntur-kaaram-2024",
+        "kick-2009",
+        "mirapakay-2011",
+        "vakeel-saab-2021",
+        "venky-mama-2019"
+      ],
+      "samantha-ruth-prabhu": [
+        "dookudu-2011",
+        "mahanati-2018",
+        "rangasthalam-2018",
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "so-satyamurthy-2015"
+      ],
+      "shruti-haasan": [
+        "vakeel-saab-2021",
+        "waltair-veerayya-2023"
+      ],
+      "sreeleela": [
+        "guntur-kaaram-2024",
+        "pelli-sandad-2021"
+      ],
+      "sri-venkateswara-creations": [
+        "f2-fun-and-frustration-2019",
+        "maharshi-2019",
+        "mr-perfect-2011",
+        "raja-the-great-2017",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "vakeel-saab-2021"
+      ],
+      "ss-rajamouli": [
+        "vikramarkudu-2006"
+      ],
+      "sukumar": [
+        "jagadam-2007",
+        "rangasthalam-2018"
+      ],
+      "sunil": [
+        "guntur-kaaram-2024",
+        "jalsa-2008",
+        "khaleja-2010",
+        "mirapakay-2011"
+      ],
+      "tamannaah-bhatia": [
+        "f2-fun-and-frustration-2019",
+        "oopiri-2016",
+        "sarileru-neekevvaru-2020"
+      ],
+      "trivikram-srinivas": [
+        "athadu-2005",
+        "guntur-kaaram-2024",
+        "jalsa-2008"
+      ],
+      "venkatesh": [
+        "f2-fun-and-frustration-2019",
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "venky-mama-2019"
+      ],
+      "vennela-kishore": [
+        "f2-fun-and-frustration-2019",
+        "guntur-kaaram-2024",
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020",
+        "sita-ramam-2022",
+        "so-satyamurthy-2015",
+        "waltair-veerayya-2023"
+      ],
+      "vyjayanthi-movies": [
+        "choodalani-vundi-1998",
+        "indra-2002",
+        "kantri-2008",
+        "mahanati-2018",
+        "maharshi-2019",
+        "rajakumarudu-1999",
+        "sita-ramam-2022"
+      ]
+    },
+    "puri-jagannadh": {
+      "ali": [
+        "iddarammayilatho-2013",
+        "idiot-2002",
+        "temper-2015"
+      ],
+      "allu-arjun": [
+        "iddarammayilatho-2013"
+      ],
+      "brahmanandam": [
+        "iddarammayilatho-2013"
+      ],
+      "devi-sri-prasad": [
+        "iddarammayilatho-2013"
+      ],
+      "jr-ntr": [
+        "temper-2015"
+      ],
+      "kajal-aggarwal": [
+        "businessman-2012",
+        "temper-2015"
+      ],
+      "mahesh-babu": [
+        "businessman-2012",
+        "pokiri-2006"
+      ],
+      "prakash-raj": [
+        "businessman-2012",
+        "idiot-2002",
+        "pokiri-2006",
+        "temper-2015"
+      ],
+      "ravi-teja": [
+        "idiot-2002"
+      ],
+      "s-thaman": [
+        "businessman-2012"
+      ]
+    },
+    "rajendra-prasad": {
+      "ali": [
+        "f3-fun-and-frustration-2022",
+        "so-satyamurthy-2015"
+      ],
+      "allu-arjun": [
+        "ala-vaikunthapurramuloo-2020",
+        "julayi-2012",
+        "so-satyamurthy-2015"
+      ],
+      "anil-ravipudi": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "brahmaji": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "brahmanandam": [
+        "julayi-2012",
+        "kalki-2898-ad-2024",
+        "so-satyamurthy-2015"
+      ],
+      "chiranjeevi": [
+        "waltair-veerayya-2023"
+      ],
+      "devi-sri-prasad": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "julayi-2012",
+        "nannaku-prematho-2016",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "geetha-arts": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "jagapathi-babu": [
+        "nannaku-prematho-2016",
+        "srimanthudu-2015"
+      ],
+      "jr-ntr": [
+        "nannaku-prematho-2016"
+      ],
+      "keerthy-suresh": [
+        "kalki-2898-ad-2024",
+        "mahanati-2018"
+      ],
+      "koratala-siva": [
+        "srimanthudu-2015"
+      ],
+      "mahesh-babu": [
+        "sarileru-neekevvaru-2020",
+        "srimanthudu-2015"
+      ],
+      "mm-keeravani": [
+        "pelli-sandad-2021"
+      ],
+      "mukesh-rishi": [
+        "srimanthudu-2015"
+      ],
+      "mythri-movie-makers": [
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "naga-chaitanya": [
+        "mahanati-2018"
+      ],
+      "pooja-hegde": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "prabhas": [
+        "kalki-2898-ad-2024"
+      ],
+      "prakash-raj": [
+        "f2-fun-and-frustration-2019",
+        "mahanati-2018",
+        "pelli-sandad-2021",
+        "raja-the-great-2017",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015",
+        "waltair-veerayya-2023"
+      ],
+      "rao-ramesh": [
+        "julayi-2012",
+        "pelli-sandad-2021",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015"
+      ],
+      "rashmika-mandanna": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "ravi-teja": [
+        "raja-the-great-2017",
+        "waltair-veerayya-2023"
+      ],
+      "s-thaman": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "samantha-ruth-prabhu": [
+        "mahanati-2018",
+        "so-satyamurthy-2015"
+      ],
+      "samuthirakani": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "shruti-haasan": [
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "sreeleela": [
+        "pelli-sandad-2021"
+      ],
+      "sri-venkateswara-creations": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "raja-the-great-2017",
+        "sarileru-neekevvaru-2020"
+      ],
+      "sukumar": [
+        "nannaku-prematho-2016"
+      ],
+      "sunil": [
+        "ala-vaikunthapurramuloo-2020",
+        "f3-fun-and-frustration-2022"
+      ],
+      "tamannaah-bhatia": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "trivikram-srinivas": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "venkatesh": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022"
+      ],
+      "vennela-kishore": [
+        "ala-vaikunthapurramuloo-2020",
+        "f2-fun-and-frustration-2019",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "vyjayanthi-movies": [
+        "kalki-2898-ad-2024",
+        "mahanati-2018"
+      ]
+    },
+    "ram-charan": {
+      "ali": [
+        "khaidi-no-150-2017"
+      ],
+      "allu-arjun": [
+        "yevadu-2014"
+      ],
+      "brahmanandam": [
+        "khaidi-no-150-2017"
+      ],
+      "chiranjeevi": [
+        "acharya-2022",
+        "khaidi-no-150-2017",
+        "magadheera-2009"
+      ],
+      "devi-sri-prasad": [
+        "khaidi-no-150-2017",
+        "rangasthalam-2018",
+        "yevadu-2014"
+      ],
+      "geetha-arts": [
+        "magadheera-2009"
+      ],
+      "jagapathi-babu": [
+        "rangasthalam-2018"
+      ],
+      "jr-ntr": [
+        "rrr-2022"
+      ],
+      "kajal-aggarwal": [
+        "khaidi-no-150-2017",
+        "magadheera-2009",
+        "yevadu-2014"
+      ],
+      "koratala-siva": [
+        "acharya-2022"
+      ],
+      "mm-keeravani": [
+        "magadheera-2009",
+        "rrr-2022"
+      ],
+      "mythri-movie-makers": [
+        "rangasthalam-2018"
+      ],
+      "pooja-hegde": [
+        "acharya-2022",
+        "rangasthalam-2018"
+      ],
+      "prakash-raj": [
+        "rangasthalam-2018"
+      ],
+      "s-thaman": [
+        "game-changer-2025"
+      ],
+      "samantha-ruth-prabhu": [
+        "rangasthalam-2018"
+      ],
+      "samuthirakani": [
+        "game-changer-2025",
+        "rrr-2022"
+      ],
+      "shruti-haasan": [
+        "yevadu-2014"
+      ],
+      "sri-venkateswara-creations": [
+        "game-changer-2025",
+        "yevadu-2014"
+      ],
+      "ss-rajamouli": [
+        "magadheera-2009",
+        "rrr-2022"
+      ],
+      "sukumar": [
+        "rangasthalam-2018"
+      ],
+      "sunil": [
+        "game-changer-2025"
+      ]
+    },
+    "rana-daggubati": {
+      "anushka-shetty": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "brahmanandam": [
+        "krishnam-vande-jagadgurum-2012"
+      ],
+      "kajal-aggarwal": [
+        "nene-raju-nene-mantri-2017"
+      ],
+      "mm-keeravani": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "nayanthara": [
+        "krishnam-vande-jagadgurum-2012"
+      ],
+      "pawan-kalyan": [
+        "bheemla-nayak-2022"
+      ],
+      "prabhas": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "rao-ramesh": [
+        "bheemla-nayak-2022"
+      ],
+      "s-thaman": [
+        "bheemla-nayak-2022"
+      ],
+      "samuthirakani": [
+        "bheemla-nayak-2022"
+      ],
+      "sithara-entertainments": [
+        "bheemla-nayak-2022"
+      ],
+      "ss-rajamouli": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "subbaraju": [
+        "baahubali-2-the-conclusion-2017",
+        "leader-2010"
+      ],
+      "tamannaah-bhatia": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ]
+    },
+    "rao-ramesh": {
+      "ali": [
+        "attarintiki-daredi-2013",
+        "so-satyamurthy-2015"
+      ],
+      "allu-arjun": [
+        "julayi-2012",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "so-satyamurthy-2015"
+      ],
+      "anil-ravipudi": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "brahmanandam": [
+        "attarintiki-daredi-2013",
+        "julayi-2012",
+        "so-satyamurthy-2015"
+      ],
+      "devi-sri-prasad": [
+        "attarintiki-daredi-2013",
+        "julayi-2012",
+        "nenu-local-2017",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015"
+      ],
+      "gopi-sundar": [
+        "majili-2019"
+      ],
+      "jagapathi-babu": [
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024",
+        "pushpa-2-the-rule-2024"
+      ],
+      "jr-ntr": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "keerthy-suresh": [
+        "nenu-local-2017"
+      ],
+      "mahesh-babu": [
+        "guntur-kaaram-2024",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "mm-keeravani": [
+        "pelli-sandad-2021"
+      ],
+      "mythri-movie-makers": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "naga-chaitanya": [
+        "majili-2019",
+        "venky-mama-2019"
+      ],
+      "nagarjuna": [
+        "devadas-2018"
+      ],
+      "nani": [
+        "devadas-2018",
+        "nenu-local-2017"
+      ],
+      "pawan-kalyan": [
+        "attarintiki-daredi-2013",
+        "bheemla-nayak-2022"
+      ],
+      "pooja-hegde": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "prakash-raj": [
+        "guntur-kaaram-2024",
+        "pelli-sandad-2021",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "so-satyamurthy-2015",
+        "venky-mama-2019"
+      ],
+      "rajendra-prasad": [
+        "julayi-2012",
+        "pelli-sandad-2021",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015"
+      ],
+      "rana-daggubati": [
+        "bheemla-nayak-2022"
+      ],
+      "rashmika-mandanna": [
+        "devadas-2018",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "sarileru-neekevvaru-2020"
+      ],
+      "ravi-teja": [
+        "dhamaka-2022"
+      ],
+      "s-thaman": [
+        "aravinda-sametha-veera-raghava-2018",
+        "bheemla-nayak-2022",
+        "guntur-kaaram-2024",
+        "majili-2019",
+        "venky-mama-2019"
+      ],
+      "samantha-ruth-prabhu": [
+        "attarintiki-daredi-2013",
+        "majili-2019",
+        "pushpa-the-rise-2021",
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "so-satyamurthy-2015"
+      ],
+      "samuthirakani": [
+        "bheemla-nayak-2022"
+      ],
+      "sithara-entertainments": [
+        "bheemla-nayak-2022"
+      ],
+      "sreeleela": [
+        "dhamaka-2022",
+        "extra-ordinary-man-2023",
+        "guntur-kaaram-2024",
+        "pelli-sandad-2021",
+        "pushpa-2-the-rule-2024"
+      ],
+      "sri-venkateswara-creations": [
+        "nenu-local-2017",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "subbaraju": [
+        "majili-2019"
+      ],
+      "sukumar": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "sunil": [
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "tamannaah-bhatia": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "trivikram-srinivas": [
+        "aravinda-sametha-veera-raghava-2018",
+        "attarintiki-daredi-2013",
+        "guntur-kaaram-2024"
+      ],
+      "venkatesh": [
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "venky-mama-2019"
+      ],
+      "vennela-kishore": [
+        "devadas-2018",
+        "guntur-kaaram-2024",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015"
+      ],
+      "vyjayanthi-movies": [
+        "devadas-2018"
+      ]
+    },
+    "rashmika-mandanna": {
+      "allu-arjun": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "anil-ravipudi": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "brahmaji": [
+        "bheeshma-2020"
+      ],
+      "devi-sri-prasad": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "sarileru-neekevvaru-2020"
+      ],
+      "gopi-sundar": [
+        "geetha-govindam-2018"
+      ],
+      "jagapathi-babu": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "mahesh-babu": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "mythri-movie-makers": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "nagarjuna": [
+        "devadas-2018"
+      ],
+      "nani": [
+        "devadas-2018"
+      ],
+      "prakash-raj": [
+        "sarileru-neekevvaru-2020",
+        "sita-ramam-2022"
+      ],
+      "rajendra-prasad": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "rao-ramesh": [
+        "devadas-2018",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "sarileru-neekevvaru-2020"
+      ],
+      "samantha-ruth-prabhu": [
+        "pushpa-the-rise-2021"
+      ],
+      "sithara-entertainments": [
+        "bheeshma-2020"
+      ],
+      "sreeleela": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "sri-venkateswara-creations": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "subbaraju": [
+        "geetha-govindam-2018"
+      ],
+      "sukumar": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "sunil": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "tamannaah-bhatia": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "vennela-kishore": [
+        "bheeshma-2020",
+        "devadas-2018",
+        "geetha-govindam-2018",
+        "sarileru-neekevvaru-2020",
+        "sita-ramam-2022"
+      ],
+      "vyjayanthi-movies": [
+        "devadas-2018",
+        "sita-ramam-2022"
+      ]
+    },
+    "ravi-teja": {
+      "ali": [
+        "idiot-2002",
+        "kick-2009"
+      ],
+      "anushka-shetty": [
+        "vikramarkudu-2006"
+      ],
+      "brahmanandam": [
+        "kick-2009",
+        "vikramarkudu-2006"
+      ],
+      "chiranjeevi": [
+        "waltair-veerayya-2023"
+      ],
+      "devi-sri-prasad": [
+        "waltair-veerayya-2023"
+      ],
+      "mm-keeravani": [
+        "vikramarkudu-2006"
+      ],
+      "mythri-movie-makers": [
+        "waltair-veerayya-2023"
+      ],
+      "prakash-raj": [
+        "idiot-2002",
+        "kick-2009",
+        "mirapakay-2011",
+        "raja-the-great-2017",
+        "vikramarkudu-2006",
+        "waltair-veerayya-2023"
+      ],
+      "puri-jagannadh": [
+        "idiot-2002"
+      ],
+      "rajendra-prasad": [
+        "raja-the-great-2017",
+        "waltair-veerayya-2023"
+      ],
+      "rao-ramesh": [
+        "dhamaka-2022"
+      ],
+      "s-thaman": [
+        "kick-2009",
+        "krack-2021",
+        "mirapakay-2011"
+      ],
+      "samuthirakani": [
+        "krack-2021"
+      ],
+      "shruti-haasan": [
+        "krack-2021",
+        "waltair-veerayya-2023"
+      ],
+      "sreeleela": [
+        "dhamaka-2022"
+      ],
+      "sri-venkateswara-creations": [
+        "raja-the-great-2017"
+      ],
+      "ss-rajamouli": [
+        "vikramarkudu-2006"
+      ],
+      "sunil": [
+        "mirapakay-2011"
+      ],
+      "vennela-kishore": [
+        "waltair-veerayya-2023"
+      ]
+    },
+    "s-thaman": {
+      "ali": [
+        "kick-2009"
+      ],
+      "allu-arjun": [
+        "ala-vaikunthapurramuloo-2020",
+        "race-gurram-2014",
+        "sarrainodu-2016"
+      ],
+      "anil-ravipudi": [
+        "bhagavanth-kesari-2023"
+      ],
+      "brahmaji": [
+        "ala-vaikunthapurramuloo-2020",
+        "godfather-2022"
+      ],
+      "brahmanandam": [
+        "dookudu-2011",
+        "kick-2009",
+        "race-gurram-2014",
+        "sarrainodu-2016"
+      ],
+      "chiranjeevi": [
+        "godfather-2022"
+      ],
+      "geetha-arts": [
+        "ala-vaikunthapurramuloo-2020",
+        "sarrainodu-2016"
+      ],
+      "gopi-sundar": [
+        "majili-2019"
+      ],
+      "jagapathi-babu": [
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024"
+      ],
+      "jr-ntr": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "kajal-aggarwal": [
+        "bhagavanth-kesari-2023",
+        "businessman-2012"
+      ],
+      "keerthy-suresh": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "mahesh-babu": [
+        "businessman-2012",
+        "dookudu-2011",
+        "guntur-kaaram-2024",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "mythri-movie-makers": [
+        "sarkaru-vaari-paata-2022",
+        "veera-simha-reddy-2023"
+      ],
+      "naga-chaitanya": [
+        "majili-2019",
+        "venky-mama-2019"
+      ],
+      "nandamuri-balakrishna": [
+        "bhagavanth-kesari-2023",
+        "daaku-maharaaj-2025",
+        "veera-simha-reddy-2023"
+      ],
+      "nayanthara": [
+        "godfather-2022"
+      ],
+      "pawan-kalyan": [
+        "bheemla-nayak-2022",
+        "vakeel-saab-2021"
+      ],
+      "pooja-hegde": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "prakash-raj": [
+        "businessman-2012",
+        "dookudu-2011",
+        "guntur-kaaram-2024",
+        "kick-2009",
+        "mirapakay-2011",
+        "vakeel-saab-2021",
+        "venky-mama-2019"
+      ],
+      "puri-jagannadh": [
+        "businessman-2012"
+      ],
+      "rajendra-prasad": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "ram-charan": [
+        "game-changer-2025"
+      ],
+      "rana-daggubati": [
+        "bheemla-nayak-2022"
+      ],
+      "rao-ramesh": [
+        "aravinda-sametha-veera-raghava-2018",
+        "bheemla-nayak-2022",
+        "guntur-kaaram-2024",
+        "majili-2019",
+        "venky-mama-2019"
+      ],
+      "ravi-teja": [
+        "kick-2009",
+        "krack-2021",
+        "mirapakay-2011"
+      ],
+      "samantha-ruth-prabhu": [
+        "dookudu-2011",
+        "majili-2019"
+      ],
+      "samuthirakani": [
+        "ala-vaikunthapurramuloo-2020",
+        "bheemla-nayak-2022",
+        "game-changer-2025",
+        "godfather-2022",
+        "krack-2021",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "shruti-haasan": [
+        "krack-2021",
+        "race-gurram-2014",
+        "vakeel-saab-2021",
+        "veera-simha-reddy-2023"
+      ],
+      "sithara-entertainments": [
+        "bheemla-nayak-2022",
+        "daaku-maharaaj-2025"
+      ],
+      "sreeleela": [
+        "bhagavanth-kesari-2023",
+        "guntur-kaaram-2024",
+        "skanda-2023"
+      ],
+      "sri-venkateswara-creations": [
+        "game-changer-2025",
+        "vakeel-saab-2021"
+      ],
+      "subbaraju": [
+        "majili-2019",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "sunil": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018",
+        "game-changer-2025",
+        "godfather-2022",
+        "guntur-kaaram-2024",
+        "mirapakay-2011"
+      ],
+      "trivikram-srinivas": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024"
+      ],
+      "venkatesh": [
+        "venky-mama-2019"
+      ],
+      "vennela-kishore": [
+        "ala-vaikunthapurramuloo-2020",
+        "guntur-kaaram-2024",
+        "sarkaru-vaari-paata-2022"
+      ]
+    },
+    "samantha-ruth-prabhu": {
+      "ali": [
+        "attarintiki-daredi-2013",
+        "so-satyamurthy-2015"
+      ],
+      "allu-arjun": [
+        "pushpa-the-rise-2021",
+        "so-satyamurthy-2015"
+      ],
+      "brahmaji": [
+        "janatha-garage-2016"
+      ],
+      "brahmanandam": [
+        "attarintiki-daredi-2013",
+        "dookudu-2011",
+        "so-satyamurthy-2015"
+      ],
+      "devi-sri-prasad": [
+        "attarintiki-daredi-2013",
+        "janatha-garage-2016",
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018",
+        "so-satyamurthy-2015"
+      ],
+      "gopi-sundar": [
+        "majili-2019"
+      ],
+      "jagapathi-babu": [
+        "rangasthalam-2018"
+      ],
+      "jr-ntr": [
+        "janatha-garage-2016"
+      ],
+      "keerthy-suresh": [
+        "mahanati-2018"
+      ],
+      "koratala-siva": [
+        "janatha-garage-2016"
+      ],
+      "mahesh-babu": [
+        "dookudu-2011",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "mm-keeravani": [
+        "eega-2012"
+      ],
+      "mythri-movie-makers": [
+        "janatha-garage-2016",
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018"
+      ],
+      "naga-chaitanya": [
+        "mahanati-2018",
+        "majili-2019",
+        "manam-2014"
+      ],
+      "nagarjuna": [
+        "manam-2014"
+      ],
+      "nani": [
+        "eega-2012"
+      ],
+      "pawan-kalyan": [
+        "attarintiki-daredi-2013"
+      ],
+      "pooja-hegde": [
+        "rangasthalam-2018"
+      ],
+      "prakash-raj": [
+        "dookudu-2011",
+        "mahanati-2018",
+        "rangasthalam-2018",
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "so-satyamurthy-2015"
+      ],
+      "rajendra-prasad": [
+        "mahanati-2018",
+        "so-satyamurthy-2015"
+      ],
+      "ram-charan": [
+        "rangasthalam-2018"
+      ],
+      "rao-ramesh": [
+        "attarintiki-daredi-2013",
+        "majili-2019",
+        "pushpa-the-rise-2021",
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "so-satyamurthy-2015"
+      ],
+      "rashmika-mandanna": [
+        "pushpa-the-rise-2021"
+      ],
+      "s-thaman": [
+        "dookudu-2011",
+        "majili-2019"
+      ],
+      "sri-venkateswara-creations": [
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "ss-rajamouli": [
+        "eega-2012"
+      ],
+      "subbaraju": [
+        "majili-2019"
+      ],
+      "sukumar": [
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018"
+      ],
+      "sunil": [
+        "pushpa-the-rise-2021"
+      ],
+      "trivikram-srinivas": [
+        "attarintiki-daredi-2013"
+      ],
+      "venkatesh": [
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "vennela-kishore": [
+        "so-satyamurthy-2015"
+      ],
+      "vyjayanthi-movies": [
+        "mahanati-2018"
+      ]
+    },
+    "samuthirakani": {
+      "allu-arjun": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "brahmaji": [
+        "ala-vaikunthapurramuloo-2020",
+        "godfather-2022"
+      ],
+      "chiranjeevi": [
+        "godfather-2022"
+      ],
+      "geetha-arts": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "jr-ntr": [
+        "rrr-2022"
+      ],
+      "keerthy-suresh": [
+        "dasara-2023",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "mahesh-babu": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "mm-keeravani": [
+        "rrr-2022"
+      ],
+      "mythri-movie-makers": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "nani": [
+        "dasara-2023"
+      ],
+      "nayanthara": [
+        "godfather-2022"
+      ],
+      "pawan-kalyan": [
+        "bheemla-nayak-2022"
+      ],
+      "pooja-hegde": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "rajendra-prasad": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "ram-charan": [
+        "game-changer-2025",
+        "rrr-2022"
+      ],
+      "rana-daggubati": [
+        "bheemla-nayak-2022"
+      ],
+      "rao-ramesh": [
+        "bheemla-nayak-2022"
+      ],
+      "ravi-teja": [
+        "krack-2021"
+      ],
+      "s-thaman": [
+        "ala-vaikunthapurramuloo-2020",
+        "bheemla-nayak-2022",
+        "game-changer-2025",
+        "godfather-2022",
+        "krack-2021",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "shruti-haasan": [
+        "krack-2021"
+      ],
+      "sithara-entertainments": [
+        "bheemla-nayak-2022"
+      ],
+      "sri-venkateswara-creations": [
+        "game-changer-2025"
+      ],
+      "ss-rajamouli": [
+        "rrr-2022"
+      ],
+      "subbaraju": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "sunil": [
+        "ala-vaikunthapurramuloo-2020",
+        "game-changer-2025",
+        "godfather-2022"
+      ],
+      "trivikram-srinivas": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "vennela-kishore": [
+        "ala-vaikunthapurramuloo-2020",
+        "sarkaru-vaari-paata-2022"
+      ]
+    },
+    "shruti-haasan": {
+      "ali": [
+        "gabbar-singh-2012"
+      ],
+      "allu-arjun": [
+        "race-gurram-2014",
+        "yevadu-2014"
+      ],
+      "brahmanandam": [
+        "race-gurram-2014"
+      ],
+      "chiranjeevi": [
+        "waltair-veerayya-2023"
+      ],
+      "devi-sri-prasad": [
+        "gabbar-singh-2012",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023",
+        "yevadu-2014"
+      ],
+      "gopi-sundar": [
+        "premam-2016"
+      ],
+      "jagapathi-babu": [
+        "srimanthudu-2015"
+      ],
+      "kajal-aggarwal": [
+        "yevadu-2014"
+      ],
+      "koratala-siva": [
+        "srimanthudu-2015"
+      ],
+      "mahesh-babu": [
+        "srimanthudu-2015"
+      ],
+      "mukesh-rishi": [
+        "srimanthudu-2015"
+      ],
+      "mythri-movie-makers": [
+        "srimanthudu-2015",
+        "veera-simha-reddy-2023",
+        "waltair-veerayya-2023"
+      ],
+      "naga-chaitanya": [
+        "premam-2016"
+      ],
+      "nagarjuna": [
+        "premam-2016"
+      ],
+      "nandamuri-balakrishna": [
+        "veera-simha-reddy-2023"
+      ],
+      "pawan-kalyan": [
+        "gabbar-singh-2012",
+        "vakeel-saab-2021"
+      ],
+      "prakash-raj": [
+        "vakeel-saab-2021",
+        "waltair-veerayya-2023"
+      ],
+      "rajendra-prasad": [
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "ram-charan": [
+        "yevadu-2014"
+      ],
+      "ravi-teja": [
+        "krack-2021",
+        "waltair-veerayya-2023"
+      ],
+      "s-thaman": [
+        "krack-2021",
+        "race-gurram-2014",
+        "vakeel-saab-2021",
+        "veera-simha-reddy-2023"
+      ],
+      "samuthirakani": [
+        "krack-2021"
+      ],
+      "sithara-entertainments": [
+        "premam-2016"
+      ],
+      "sri-venkateswara-creations": [
+        "vakeel-saab-2021",
+        "yevadu-2014"
+      ],
+      "venkatesh": [
+        "premam-2016"
+      ],
+      "vennela-kishore": [
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ]
+    },
+    "sithara-entertainments": {
+      "anirudh-ravichander": [
+        "jersey-2019"
+      ],
+      "brahmaji": [
+        "bheeshma-2020"
+      ],
+      "brahmanandam": [
+        "babu-bangaram-2016"
+      ],
+      "gopi-sundar": [
+        "premam-2016"
+      ],
+      "naga-chaitanya": [
+        "premam-2016"
+      ],
+      "nagarjuna": [
+        "premam-2016"
+      ],
+      "nandamuri-balakrishna": [
+        "daaku-maharaaj-2025"
+      ],
+      "nani": [
+        "jersey-2019"
+      ],
+      "nayanthara": [
+        "babu-bangaram-2016"
+      ],
+      "pawan-kalyan": [
+        "bheemla-nayak-2022"
+      ],
+      "rana-daggubati": [
+        "bheemla-nayak-2022"
+      ],
+      "rao-ramesh": [
+        "bheemla-nayak-2022"
+      ],
+      "rashmika-mandanna": [
+        "bheeshma-2020"
+      ],
+      "s-thaman": [
+        "bheemla-nayak-2022",
+        "daaku-maharaaj-2025"
+      ],
+      "samuthirakani": [
+        "bheemla-nayak-2022"
+      ],
+      "shruti-haasan": [
+        "premam-2016"
+      ],
+      "venkatesh": [
+        "babu-bangaram-2016",
+        "premam-2016"
+      ],
+      "vennela-kishore": [
+        "babu-bangaram-2016",
+        "bheeshma-2020"
+      ]
+    },
+    "sreeleela": {
+      "allu-arjun": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "anil-ravipudi": [
+        "bhagavanth-kesari-2023"
+      ],
+      "devi-sri-prasad": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "jagapathi-babu": [
+        "guntur-kaaram-2024",
+        "pushpa-2-the-rule-2024"
+      ],
+      "kajal-aggarwal": [
+        "bhagavanth-kesari-2023"
+      ],
+      "mahesh-babu": [
+        "guntur-kaaram-2024"
+      ],
+      "mm-keeravani": [
+        "pelli-sandad-2021"
+      ],
+      "mythri-movie-makers": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "nandamuri-balakrishna": [
+        "bhagavanth-kesari-2023"
+      ],
+      "prakash-raj": [
+        "guntur-kaaram-2024",
+        "pelli-sandad-2021"
+      ],
+      "rajendra-prasad": [
+        "pelli-sandad-2021"
+      ],
+      "rao-ramesh": [
+        "dhamaka-2022",
+        "extra-ordinary-man-2023",
+        "guntur-kaaram-2024",
+        "pelli-sandad-2021",
+        "pushpa-2-the-rule-2024"
+      ],
+      "rashmika-mandanna": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "ravi-teja": [
+        "dhamaka-2022"
+      ],
+      "s-thaman": [
+        "bhagavanth-kesari-2023",
+        "guntur-kaaram-2024",
+        "skanda-2023"
+      ],
+      "sukumar": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "sunil": [
+        "guntur-kaaram-2024",
+        "pushpa-2-the-rule-2024"
+      ],
+      "trivikram-srinivas": [
+        "guntur-kaaram-2024"
+      ],
+      "vennela-kishore": [
+        "guntur-kaaram-2024"
+      ]
+    },
+    "sri-venkateswara-creations": {
+      "ali": [
+        "f3-fun-and-frustration-2022"
+      ],
+      "allu-arjun": [
+        "arya-2004",
+        "yevadu-2014"
+      ],
+      "anil-ravipudi": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sankranthiki-vasthunam-2025",
+        "sarileru-neekevvaru-2020"
+      ],
+      "devi-sri-prasad": [
+        "arya-2004",
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "maharshi-2019",
+        "mr-perfect-2011",
+        "nenu-local-2017",
+        "sarileru-neekevvaru-2020",
+        "yevadu-2014"
+      ],
+      "jagapathi-babu": [
+        "maharshi-2019"
+      ],
+      "kajal-aggarwal": [
+        "mr-perfect-2011",
+        "yevadu-2014"
+      ],
+      "keerthy-suresh": [
+        "nenu-local-2017"
+      ],
+      "mahesh-babu": [
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "nani": [
+        "nenu-local-2017"
+      ],
+      "pawan-kalyan": [
+        "vakeel-saab-2021"
+      ],
+      "pooja-hegde": [
+        "maharshi-2019"
+      ],
+      "prabhas": [
+        "mr-perfect-2011"
+      ],
+      "prakash-raj": [
+        "f2-fun-and-frustration-2019",
+        "maharshi-2019",
+        "mr-perfect-2011",
+        "raja-the-great-2017",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "vakeel-saab-2021"
+      ],
+      "rajendra-prasad": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "raja-the-great-2017",
+        "sarileru-neekevvaru-2020"
+      ],
+      "ram-charan": [
+        "game-changer-2025",
+        "yevadu-2014"
+      ],
+      "rao-ramesh": [
+        "nenu-local-2017",
+        "sarileru-neekevvaru-2020",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "rashmika-mandanna": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "ravi-teja": [
+        "raja-the-great-2017"
+      ],
+      "s-thaman": [
+        "game-changer-2025",
+        "vakeel-saab-2021"
+      ],
+      "samantha-ruth-prabhu": [
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "samuthirakani": [
+        "game-changer-2025"
+      ],
+      "shruti-haasan": [
+        "vakeel-saab-2021",
+        "yevadu-2014"
+      ],
+      "subbaraju": [
+        "arya-2004"
+      ],
+      "sukumar": [
+        "arya-2004"
+      ],
+      "sunil": [
+        "arya-2004",
+        "f3-fun-and-frustration-2022",
+        "game-changer-2025"
+      ],
+      "tamannaah-bhatia": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "venkatesh": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sankranthiki-vasthunam-2025",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "vennela-kishore": [
+        "f2-fun-and-frustration-2019",
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020"
+      ],
+      "vyjayanthi-movies": [
+        "maharshi-2019"
+      ]
+    },
+    "ss-rajamouli": {
+      "anushka-shetty": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "vikramarkudu-2006"
+      ],
+      "brahmanandam": [
+        "vikramarkudu-2006"
+      ],
+      "chiranjeevi": [
+        "magadheera-2009"
+      ],
+      "geetha-arts": [
+        "magadheera-2009"
+      ],
+      "jr-ntr": [
+        "rrr-2022"
+      ],
+      "kajal-aggarwal": [
+        "magadheera-2009"
+      ],
+      "mm-keeravani": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "chatrapathi-2005",
+        "eega-2012",
+        "magadheera-2009",
+        "rrr-2022",
+        "vikramarkudu-2006"
+      ],
+      "nani": [
+        "eega-2012"
+      ],
+      "prabhas": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "chatrapathi-2005"
+      ],
+      "prakash-raj": [
+        "vikramarkudu-2006"
+      ],
+      "ram-charan": [
+        "magadheera-2009",
+        "rrr-2022"
+      ],
+      "rana-daggubati": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "ravi-teja": [
+        "vikramarkudu-2006"
+      ],
+      "samantha-ruth-prabhu": [
+        "eega-2012"
+      ],
+      "samuthirakani": [
+        "rrr-2022"
+      ],
+      "subbaraju": [
+        "baahubali-2-the-conclusion-2017"
+      ],
+      "tamannaah-bhatia": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ]
+    },
+    "subbaraju": {
+      "allu-arjun": [
+        "arya-2004"
+      ],
+      "anushka-shetty": [
+        "baahubali-2-the-conclusion-2017",
+        "mirchi-2013"
+      ],
+      "brahmanandam": [
+        "mirchi-2013"
+      ],
+      "devi-sri-prasad": [
+        "arya-2004",
+        "mirchi-2013"
+      ],
+      "gopi-sundar": [
+        "geetha-govindam-2018",
+        "majili-2019"
+      ],
+      "keerthy-suresh": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "koratala-siva": [
+        "mirchi-2013"
+      ],
+      "mahesh-babu": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "mm-keeravani": [
+        "baahubali-2-the-conclusion-2017"
+      ],
+      "mythri-movie-makers": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "naga-chaitanya": [
+        "majili-2019"
+      ],
+      "prabhas": [
+        "baahubali-2-the-conclusion-2017",
+        "mirchi-2013"
+      ],
+      "rana-daggubati": [
+        "baahubali-2-the-conclusion-2017",
+        "leader-2010"
+      ],
+      "rao-ramesh": [
+        "majili-2019"
+      ],
+      "rashmika-mandanna": [
+        "geetha-govindam-2018"
+      ],
+      "s-thaman": [
+        "majili-2019",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "samantha-ruth-prabhu": [
+        "majili-2019"
+      ],
+      "samuthirakani": [
+        "sarkaru-vaari-paata-2022"
+      ],
+      "sri-venkateswara-creations": [
+        "arya-2004"
+      ],
+      "ss-rajamouli": [
+        "baahubali-2-the-conclusion-2017"
+      ],
+      "sukumar": [
+        "arya-2004"
+      ],
+      "sunil": [
+        "arya-2004"
+      ],
+      "tamannaah-bhatia": [
+        "baahubali-2-the-conclusion-2017"
+      ],
+      "vennela-kishore": [
+        "geetha-govindam-2018",
+        "sarkaru-vaari-paata-2022"
+      ]
+    },
+    "sukumar": {
+      "allu-arjun": [
+        "arya-2-2009",
+        "arya-2004",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "brahmanandam": [
+        "arya-2-2009"
+      ],
+      "devi-sri-prasad": [
+        "1-nenokkadine-2014",
+        "100-percent-love-2011",
+        "arya-2-2009",
+        "arya-2004",
+        "jagadam-2007",
+        "nannaku-prematho-2016",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018"
+      ],
+      "geetha-arts": [
+        "100-percent-love-2011"
+      ],
+      "jagapathi-babu": [
+        "nannaku-prematho-2016",
+        "pushpa-2-the-rule-2024",
+        "rangasthalam-2018"
+      ],
+      "jr-ntr": [
+        "nannaku-prematho-2016"
+      ],
+      "kajal-aggarwal": [
+        "arya-2-2009"
+      ],
+      "mahesh-babu": [
+        "1-nenokkadine-2014"
+      ],
+      "mukesh-rishi": [
+        "arya-2-2009"
+      ],
+      "mythri-movie-makers": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018"
+      ],
+      "naga-chaitanya": [
+        "100-percent-love-2011"
+      ],
+      "pooja-hegde": [
+        "rangasthalam-2018"
+      ],
+      "prakash-raj": [
+        "jagadam-2007",
+        "rangasthalam-2018"
+      ],
+      "rajendra-prasad": [
+        "nannaku-prematho-2016"
+      ],
+      "ram-charan": [
+        "rangasthalam-2018"
+      ],
+      "rao-ramesh": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "rashmika-mandanna": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "samantha-ruth-prabhu": [
+        "pushpa-the-rise-2021",
+        "rangasthalam-2018"
+      ],
+      "sreeleela": [
+        "pushpa-2-the-rule-2024"
+      ],
+      "sri-venkateswara-creations": [
+        "arya-2004"
+      ],
+      "subbaraju": [
+        "arya-2004"
+      ],
+      "sunil": [
+        "arya-2004",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "tamannaah-bhatia": [
+        "100-percent-love-2011"
+      ]
+    },
+    "sunil": {
+      "ali": [
+        "f3-fun-and-frustration-2022",
+        "jalsa-2008",
+        "khaleja-2010"
+      ],
+      "allu-arjun": [
+        "ala-vaikunthapurramuloo-2020",
+        "arya-2004",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "anil-ravipudi": [
+        "f3-fun-and-frustration-2022"
+      ],
+      "anushka-shetty": [
+        "khaleja-2010"
+      ],
+      "brahmaji": [
+        "ala-vaikunthapurramuloo-2020",
+        "godfather-2022"
+      ],
+      "brahmanandam": [
+        "jalsa-2008",
+        "khaleja-2010"
+      ],
+      "chiranjeevi": [
+        "godfather-2022"
+      ],
+      "devi-sri-prasad": [
+        "arya-2004",
+        "f3-fun-and-frustration-2022",
+        "jalsa-2008",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "geetha-arts": [
+        "ala-vaikunthapurramuloo-2020",
+        "jalsa-2008"
+      ],
+      "jagapathi-babu": [
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024",
+        "pushpa-2-the-rule-2024"
+      ],
+      "jr-ntr": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "mahesh-babu": [
+        "guntur-kaaram-2024",
+        "khaleja-2010"
+      ],
+      "mukesh-rishi": [
+        "jalsa-2008"
+      ],
+      "mythri-movie-makers": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "nayanthara": [
+        "godfather-2022",
+        "lakshmi-2006"
+      ],
+      "pawan-kalyan": [
+        "jalsa-2008"
+      ],
+      "pooja-hegde": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "prakash-raj": [
+        "guntur-kaaram-2024",
+        "jalsa-2008",
+        "khaleja-2010",
+        "mirapakay-2011"
+      ],
+      "rajendra-prasad": [
+        "ala-vaikunthapurramuloo-2020",
+        "f3-fun-and-frustration-2022"
+      ],
+      "ram-charan": [
+        "game-changer-2025"
+      ],
+      "rao-ramesh": [
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "rashmika-mandanna": [
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "ravi-teja": [
+        "mirapakay-2011"
+      ],
+      "s-thaman": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018",
+        "game-changer-2025",
+        "godfather-2022",
+        "guntur-kaaram-2024",
+        "mirapakay-2011"
+      ],
+      "samantha-ruth-prabhu": [
+        "pushpa-the-rise-2021"
+      ],
+      "samuthirakani": [
+        "ala-vaikunthapurramuloo-2020",
+        "game-changer-2025",
+        "godfather-2022"
+      ],
+      "sreeleela": [
+        "guntur-kaaram-2024",
+        "pushpa-2-the-rule-2024"
+      ],
+      "sri-venkateswara-creations": [
+        "arya-2004",
+        "f3-fun-and-frustration-2022",
+        "game-changer-2025"
+      ],
+      "subbaraju": [
+        "arya-2004"
+      ],
+      "sukumar": [
+        "arya-2004",
+        "pushpa-2-the-rule-2024",
+        "pushpa-the-rise-2021"
+      ],
+      "tamannaah-bhatia": [
+        "f3-fun-and-frustration-2022"
+      ],
+      "trivikram-srinivas": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024",
+        "jalsa-2008"
+      ],
+      "venkatesh": [
+        "f3-fun-and-frustration-2022",
+        "lakshmi-2006"
+      ],
+      "vennela-kishore": [
+        "ala-vaikunthapurramuloo-2020",
+        "guntur-kaaram-2024"
+      ]
+    },
+    "tamannaah-bhatia": {
+      "ali": [
+        "f3-fun-and-frustration-2022",
+        "oopiri-2016"
+      ],
+      "anil-ravipudi": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "anushka-shetty": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015",
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "brahmaji": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "chiranjeevi": [
+        "bholaa-shankar-2023",
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "devi-sri-prasad": [
+        "100-percent-love-2011",
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "geetha-arts": [
+        "100-percent-love-2011"
+      ],
+      "gopi-sundar": [
+        "oopiri-2016"
+      ],
+      "jagapathi-babu": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "keerthy-suresh": [
+        "bholaa-shankar-2023"
+      ],
+      "mahesh-babu": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "mm-keeravani": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "naga-chaitanya": [
+        "100-percent-love-2011"
+      ],
+      "nagarjuna": [
+        "oopiri-2016"
+      ],
+      "nayanthara": [
+        "sye-raa-narasimha-reddy-2019"
+      ],
+      "prabhas": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "prakash-raj": [
+        "f2-fun-and-frustration-2019",
+        "oopiri-2016",
+        "sarileru-neekevvaru-2020"
+      ],
+      "rajendra-prasad": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "rana-daggubati": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "rao-ramesh": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "rashmika-mandanna": [
+        "sarileru-neekevvaru-2020"
+      ],
+      "sri-venkateswara-creations": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sarileru-neekevvaru-2020"
+      ],
+      "ss-rajamouli": [
+        "baahubali-2-the-conclusion-2017",
+        "baahubali-the-beginning-2015"
+      ],
+      "subbaraju": [
+        "baahubali-2-the-conclusion-2017"
+      ],
+      "sukumar": [
+        "100-percent-love-2011"
+      ],
+      "sunil": [
+        "f3-fun-and-frustration-2022"
+      ],
+      "venkatesh": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022"
+      ],
+      "vennela-kishore": [
+        "bholaa-shankar-2023",
+        "f2-fun-and-frustration-2019",
+        "sarileru-neekevvaru-2020"
+      ]
+    },
+    "trivikram-srinivas": {
+      "ali": [
+        "attarintiki-daredi-2013",
+        "jalsa-2008"
+      ],
+      "allu-arjun": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "anirudh-ravichander": [
+        "agnyaathavaasi-2018"
+      ],
+      "brahmaji": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "brahmanandam": [
+        "athadu-2005",
+        "attarintiki-daredi-2013",
+        "jalsa-2008"
+      ],
+      "devi-sri-prasad": [
+        "attarintiki-daredi-2013",
+        "jalsa-2008"
+      ],
+      "geetha-arts": [
+        "ala-vaikunthapurramuloo-2020",
+        "jalsa-2008"
+      ],
+      "jagapathi-babu": [
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024"
+      ],
+      "jr-ntr": [
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "keerthy-suresh": [
+        "agnyaathavaasi-2018"
+      ],
+      "mahesh-babu": [
+        "athadu-2005",
+        "guntur-kaaram-2024"
+      ],
+      "mukesh-rishi": [
+        "jalsa-2008"
+      ],
+      "pawan-kalyan": [
+        "agnyaathavaasi-2018",
+        "attarintiki-daredi-2013",
+        "jalsa-2008"
+      ],
+      "pooja-hegde": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018"
+      ],
+      "prakash-raj": [
+        "athadu-2005",
+        "guntur-kaaram-2024",
+        "jalsa-2008"
+      ],
+      "rajendra-prasad": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "rao-ramesh": [
+        "aravinda-sametha-veera-raghava-2018",
+        "attarintiki-daredi-2013",
+        "guntur-kaaram-2024"
+      ],
+      "s-thaman": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024"
+      ],
+      "samantha-ruth-prabhu": [
+        "attarintiki-daredi-2013"
+      ],
+      "samuthirakani": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "sreeleela": [
+        "guntur-kaaram-2024"
+      ],
+      "sunil": [
+        "ala-vaikunthapurramuloo-2020",
+        "aravinda-sametha-veera-raghava-2018",
+        "guntur-kaaram-2024",
+        "jalsa-2008"
+      ],
+      "vennela-kishore": [
+        "ala-vaikunthapurramuloo-2020",
+        "guntur-kaaram-2024"
+      ]
+    },
+    "venkatesh": {
+      "ali": [
+        "f3-fun-and-frustration-2022"
+      ],
+      "anil-ravipudi": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sankranthiki-vasthunam-2025"
+      ],
+      "brahmanandam": [
+        "babu-bangaram-2016",
+        "bobbili-raja-1990"
+      ],
+      "devi-sri-prasad": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "tulasi-2007"
+      ],
+      "gopi-sundar": [
+        "premam-2016"
+      ],
+      "mahesh-babu": [
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "naga-chaitanya": [
+        "premam-2016",
+        "venky-mama-2019"
+      ],
+      "nagarjuna": [
+        "premam-2016"
+      ],
+      "nayanthara": [
+        "babu-bangaram-2016",
+        "lakshmi-2006",
+        "tulasi-2007"
+      ],
+      "prakash-raj": [
+        "f2-fun-and-frustration-2019",
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "venky-mama-2019"
+      ],
+      "rajendra-prasad": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022"
+      ],
+      "rao-ramesh": [
+        "seethamma-vakitlo-sirimalle-chettu-2013",
+        "venky-mama-2019"
+      ],
+      "s-thaman": [
+        "venky-mama-2019"
+      ],
+      "samantha-ruth-prabhu": [
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "shruti-haasan": [
+        "premam-2016"
+      ],
+      "sithara-entertainments": [
+        "babu-bangaram-2016",
+        "premam-2016"
+      ],
+      "sri-venkateswara-creations": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022",
+        "sankranthiki-vasthunam-2025",
+        "seethamma-vakitlo-sirimalle-chettu-2013"
+      ],
+      "sunil": [
+        "f3-fun-and-frustration-2022",
+        "lakshmi-2006"
+      ],
+      "tamannaah-bhatia": [
+        "f2-fun-and-frustration-2019",
+        "f3-fun-and-frustration-2022"
+      ],
+      "vennela-kishore": [
+        "babu-bangaram-2016",
+        "f2-fun-and-frustration-2019"
+      ]
+    },
+    "vennela-kishore": {
+      "ali": [
+        "so-satyamurthy-2015"
+      ],
+      "allu-arjun": [
+        "ala-vaikunthapurramuloo-2020",
+        "so-satyamurthy-2015"
+      ],
+      "anil-ravipudi": [
+        "f2-fun-and-frustration-2019",
+        "sarileru-neekevvaru-2020"
+      ],
+      "anirudh-ravichander": [
+        "gang-leader-2019"
+      ],
+      "anushka-shetty": [
+        "soggade-chinni-nayana-2016"
+      ],
+      "brahmaji": [
+        "ala-vaikunthapurramuloo-2020",
+        "bheeshma-2020"
+      ],
+      "brahmanandam": [
+        "babu-bangaram-2016",
+        "so-satyamurthy-2015",
+        "soggade-chinni-nayana-2016"
+      ],
+      "chiranjeevi": [
+        "bholaa-shankar-2023",
+        "waltair-veerayya-2023"
+      ],
+      "devi-sri-prasad": [
+        "f2-fun-and-frustration-2019",
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "geetha-arts": [
+        "ala-vaikunthapurramuloo-2020"
+      ],
+      "gopi-sundar": [
+        "bhale-bhale-magadivoy-2015",
+        "geetha-govindam-2018",
+        "most-eligible-bachelor-2021"
+      ],
+      "jagapathi-babu": [
+        "guntur-kaaram-2024",
+        "maharshi-2019",
+        "srimanthudu-2015"
+      ],
+      "keerthy-suresh": [
+        "bholaa-shankar-2023",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "koratala-siva": [
+        "srimanthudu-2015"
+      ],
+      "mahesh-babu": [
+        "guntur-kaaram-2024",
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020",
+        "sarkaru-vaari-paata-2022",
+        "srimanthudu-2015"
+      ],
+      "mukesh-rishi": [
+        "srimanthudu-2015"
+      ],
+      "mythri-movie-makers": [
+        "gang-leader-2019",
+        "sarkaru-vaari-paata-2022",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "nagarjuna": [
+        "devadas-2018",
+        "soggade-chinni-nayana-2016"
+      ],
+      "nani": [
+        "bhale-bhale-magadivoy-2015",
+        "devadas-2018",
+        "gang-leader-2019"
+      ],
+      "nayanthara": [
+        "babu-bangaram-2016"
+      ],
+      "pooja-hegde": [
+        "ala-vaikunthapurramuloo-2020",
+        "maharshi-2019",
+        "most-eligible-bachelor-2021"
+      ],
+      "prakash-raj": [
+        "f2-fun-and-frustration-2019",
+        "guntur-kaaram-2024",
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020",
+        "sita-ramam-2022",
+        "so-satyamurthy-2015",
+        "waltair-veerayya-2023"
+      ],
+      "rajendra-prasad": [
+        "ala-vaikunthapurramuloo-2020",
+        "f2-fun-and-frustration-2019",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015",
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "rao-ramesh": [
+        "devadas-2018",
+        "guntur-kaaram-2024",
+        "sarileru-neekevvaru-2020",
+        "so-satyamurthy-2015"
+      ],
+      "rashmika-mandanna": [
+        "bheeshma-2020",
+        "devadas-2018",
+        "geetha-govindam-2018",
+        "sarileru-neekevvaru-2020",
+        "sita-ramam-2022"
+      ],
+      "ravi-teja": [
+        "waltair-veerayya-2023"
+      ],
+      "s-thaman": [
+        "ala-vaikunthapurramuloo-2020",
+        "guntur-kaaram-2024",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "samantha-ruth-prabhu": [
+        "so-satyamurthy-2015"
+      ],
+      "samuthirakani": [
+        "ala-vaikunthapurramuloo-2020",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "shruti-haasan": [
+        "srimanthudu-2015",
+        "waltair-veerayya-2023"
+      ],
+      "sithara-entertainments": [
+        "babu-bangaram-2016",
+        "bheeshma-2020"
+      ],
+      "sreeleela": [
+        "guntur-kaaram-2024"
+      ],
+      "sri-venkateswara-creations": [
+        "f2-fun-and-frustration-2019",
+        "maharshi-2019",
+        "sarileru-neekevvaru-2020"
+      ],
+      "subbaraju": [
+        "geetha-govindam-2018",
+        "sarkaru-vaari-paata-2022"
+      ],
+      "sunil": [
+        "ala-vaikunthapurramuloo-2020",
+        "guntur-kaaram-2024"
+      ],
+      "tamannaah-bhatia": [
+        "bholaa-shankar-2023",
+        "f2-fun-and-frustration-2019",
+        "sarileru-neekevvaru-2020"
+      ],
+      "trivikram-srinivas": [
+        "ala-vaikunthapurramuloo-2020",
+        "guntur-kaaram-2024"
+      ],
+      "venkatesh": [
+        "babu-bangaram-2016",
+        "f2-fun-and-frustration-2019"
+      ],
+      "vyjayanthi-movies": [
+        "devadas-2018",
+        "maharshi-2019",
+        "sita-ramam-2022"
+      ]
+    },
+    "vyjayanthi-movies": {
+      "brahmanandam": [
+        "choodalani-vundi-1998",
+        "kalki-2898-ad-2024",
+        "kantri-2008",
+        "rajakumarudu-1999"
+      ],
+      "chiranjeevi": [
+        "choodalani-vundi-1998",
+        "indra-2002"
+      ],
+      "devi-sri-prasad": [
+        "maharshi-2019"
+      ],
+      "jagapathi-babu": [
+        "maharshi-2019"
+      ],
+      "jr-ntr": [
+        "kantri-2008"
+      ],
+      "keerthy-suresh": [
+        "kalki-2898-ad-2024",
+        "mahanati-2018"
+      ],
+      "mahesh-babu": [
+        "maharshi-2019",
+        "rajakumarudu-1999"
+      ],
+      "mukesh-rishi": [
+        "indra-2002",
+        "kantri-2008"
+      ],
+      "naga-chaitanya": [
+        "mahanati-2018"
+      ],
+      "nagarjuna": [
+        "devadas-2018"
+      ],
+      "nani": [
+        "devadas-2018"
+      ],
+      "pooja-hegde": [
+        "maharshi-2019"
+      ],
+      "prabhas": [
+        "kalki-2898-ad-2024"
+      ],
+      "prakash-raj": [
+        "choodalani-vundi-1998",
+        "indra-2002",
+        "kantri-2008",
+        "mahanati-2018",
+        "maharshi-2019",
+        "rajakumarudu-1999",
+        "sita-ramam-2022"
+      ],
+      "rajendra-prasad": [
+        "kalki-2898-ad-2024",
+        "mahanati-2018"
+      ],
+      "rao-ramesh": [
+        "devadas-2018"
+      ],
+      "rashmika-mandanna": [
+        "devadas-2018",
+        "sita-ramam-2022"
+      ],
+      "samantha-ruth-prabhu": [
+        "mahanati-2018"
+      ],
+      "sri-venkateswara-creations": [
+        "maharshi-2019"
+      ],
+      "vennela-kishore": [
+        "devadas-2018",
+        "maharshi-2019",
+        "sita-ramam-2022"
+      ]
+    }
+  },
+  "stats": {
+    "totalCards": 52,
+    "totalMovies": 117,
+    "confirmedMovies": 117,
+    "partiallyVerifiedMovies": 0,
+    "unresolvedMovies": 0,
+    "totalCredits": 603,
+    "confirmedCredits": 599,
+    "partiallyVerifiedCredits": 4,
+    "unresolvedCredits": 0,
+    "confirmedCardMovieLinks": 537,
+    "totalUndirectedCardPairs": 623,
+    "cardsWithNoConnections": [],
+    "cardEraWeightedScores": {
+      "ali": 27,
+      "allu-arjun": 25,
+      "anil-ravipudi": 15,
+      "anirudh-ravichander": 12,
+      "anushka-shetty": 17,
+      "brahmaji": 15,
+      "brahmanandam": 49,
+      "chiranjeevi": 22,
+      "devi-sri-prasad": 75,
+      "geetha-arts": 10,
+      "gopi-sundar": 21,
+      "jagapathi-babu": 24,
+      "jr-ntr": 22,
+      "kajal-aggarwal": 20,
+      "keerthy-suresh": 24,
+      "koratala-siva": 17,
+      "mahesh-babu": 31,
+      "mm-keeravani": 20,
+      "mukesh-rishi": 8,
+      "mythri-movie-makers": 27,
+      "naga-chaitanya": 19,
+      "nagarjuna": 22,
+      "nandamuri-balakrishna": 17,
+      "nani": 23,
+      "nayanthara": 22,
+      "pawan-kalyan": 15,
+      "pooja-hegde": 18,
+      "prabhas": 14,
+      "prakash-raj": 78,
+      "puri-jagannadh": 9,
+      "rajendra-prasad": 38,
+      "ram-charan": 18,
+      "rana-daggubati": 19,
+      "rao-ramesh": 48,
+      "rashmika-mandanna": 21,
+      "ravi-teja": 17,
+      "s-thaman": 57,
+      "samantha-ruth-prabhu": 28,
+      "samuthirakani": 24,
+      "shruti-haasan": 24,
+      "sithara-entertainments": 24,
+      "sreeleela": 21,
+      "sri-venkateswara-creations": 34,
+      "ss-rajamouli": 14,
+      "subbaraju": 17,
+      "sukumar": 19,
+      "sunil": 31,
+      "tamannaah-bhatia": 26,
+      "trivikram-srinivas": 16,
+      "venkatesh": 23,
+      "vennela-kishore": 57,
+      "vyjayanthi-movies": 19
+    }
+  }
+}

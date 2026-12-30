@@ -1,0 +1,565 @@
+{
+  "cardId": "s-thaman",
+  "displayName": "S. Thaman",
+  "wikidataQid": "Q7387939",
+  "queriedQids": [
+    "Q7387939"
+  ],
+  "fetchedAt": "2026-12-30T11:53:05.998Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 69,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q77905394",
+      "title": "Disco Raja",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q109701344",
+      "title": "Guntur Kaaram",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85774973",
+      "title": "Krack",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96405976",
+      "title": "Solo Brathuke So Better",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4765779",
+      "title": "Anjaneyulu",
+      "releaseYear": 2009,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6167775",
+      "title": "Jayeebhava",
+      "releaseYear": 2009,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12993457",
+      "title": "Kick",
+      "releaseYear": 2009,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7418710",
+      "title": "Sankham",
+      "releaseYear": 2009,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4968198",
+      "title": "Brindavanam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7282796",
+      "title": "Ragada",
+      "releaseYear": 2010,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3766013",
+      "title": "Dookudu",
+      "releaseYear": 2011,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6361536",
+      "title": "Kandireega",
+      "releaseYear": 2011,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6872885",
+      "title": "Mirapakay",
+      "releaseYear": 2011,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7918124",
+      "title": "Veera",
+      "releaseYear": 2011,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4937001",
+      "title": "Bodyguard",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5001753",
+      "title": "Businessman",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3473373",
+      "title": "Kadhalil Sodhappuvadhu Yeppadi",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17072583",
+      "title": "Nippu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
+      "title": "Baadshah",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4279468",
+      "title": "Balupu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5588391",
+      "title": "Gouravam",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166240",
+      "title": "Greeku Veerudu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17058423",
+      "title": "Jabardasth",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16251470",
+      "title": "Masala",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q2808683",
+      "title": "Naayak",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5657915",
+      "title": "Ramayya Vasthavayya",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4242547",
+      "title": "Shadow",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7708955",
+      "title": "Thadaka",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16057846",
+      "title": "Aagadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17073246",
+      "title": "Power",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16254989",
+      "title": "Rabhasa",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7278904",
+      "title": "Race Gurram",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21065431",
+      "title": "Beeruva",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19899081",
+      "title": "Bruce Lee - The Fighter",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18126814",
+      "title": "Kick 2",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18129165",
+      "title": "Pandaga Chesko",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18378313",
+      "title": "Sher",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20538760",
+      "title": "Tiger",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26720694",
+      "title": "Chuttalabbai",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20538696",
+      "title": "Dictator",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27230233",
+      "title": "Jaguar",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095448",
+      "title": "Sarainodu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q23013815",
+      "title": "Srirastu Subhamastu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25302972",
+      "title": "Thikka",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q29832047",
+      "title": "Goutham Nanda",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30612076",
+      "title": "Jawaan",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39056070",
+      "title": "Mahanubhavudu",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28127562",
+      "title": "Raju Gari Gadhi 2",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26720698",
+      "title": "Winner",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28797336",
+      "title": "Yaar Ivan",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q62024471",
+      "title": "Achari America Yatra",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55603764",
+      "title": "Amar Akbar Anthony",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56063323",
+      "title": "Aravinda Sametha Veera Raghava",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25302841",
+      "title": "Bhagmati",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55606929",
+      "title": "Chal Mohan Ranga",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56475833",
+      "title": "Gayatri",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48179271",
+      "title": "Inttelligent",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60737847",
+      "title": "Kavacham",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48527656",
+      "title": "Tholi Prema",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738449",
+      "title": "Mr. Majnu",
+      "releaseYear": 2019,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65057760",
+      "title": "Ala Vaikunthapurramloo",
+      "releaseYear": 2020,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96413414",
+      "title": "Vakeel Saab",
+      "releaseYear": 2021,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96419311",
+      "title": "Sarkaru Vaari Paata",
+      "releaseYear": 2022,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119625131",
+      "title": "Bhagavanth Kesari",
+      "releaseYear": 2023,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
+      "title": "Bro",
+      "releaseYear": 2023,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q121094718",
+      "title": "Skanda",
+      "releaseYear": 2023,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q136514093",
+      "title": "Akhanda 2",
+      "releaseYear": 2025,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q128474263",
+      "title": "Telusu Kada",
+      "releaseYear": 2025,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q124301053",
+      "title": "The RajaSaab",
+      "releaseYear": 2026,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q7387939",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "cardId": "venkatesh",
+  "displayName": "Venkatesh",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q5208551",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 10
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q5208551",
+      "fetchedAt": "2026-12-30T11:51:15.483Z",
+      "rawCandidateCount": 74,
+      "deduplicatedCandidateCount": 74
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "babu-bangaram-2016",
+      "title": "Babu Bangaram",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Babu_Bangaram",
+          "reference": "Babu Bangaram (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Filmibeat",
+          "reference": "Babu Bangaram cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "bobbili-raja-1990",
+      "title": "Bobbili Raja",
+      "releaseYear": 1990,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bobbili_Raja",
+          "reference": "Bobbili Raja (1990) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / ScrapeTable",
+          "reference": "Bobbili Raja cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "f2-fun-and-frustration-2019",
+      "title": "F2: Fun and Frustration",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F2:_Fun_and_Frustration",
+          "reference": "F2: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "f3-fun-and-frustration-2022",
+      "title": "F3: Fun and Frustration",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration",
+          "reference": "F3: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "lakshmi-2006",
+      "title": "Lakshmi",
+      "releaseYear": 2006,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lakshmi_(2006_film)",
+          "reference": "Lakshmi (2006 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari",
+          "reference": "Lakshmi (2006) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "premam-2016",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_cameo"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Premam_(2016_film)",
+          "reference": "Premam (2016 Telugu film) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff / RMDb",
+          "reference": "Premam cameos, producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sankranthiki-vasthunam-2025",
+      "title": "Sankranthiki Vasthunam",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sankranthiki_Vasthunam",
+          "reference": "Sankranthiki Vasthunam (2025) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "seethamma-vakitlo-sirimalle-chettu-2013",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Seethamma_Vakitlo_Sirimalle_Chettu",
+          "reference": "SVSC (2013) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "SVSC cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "tulasi-2007",
+      "title": "Tulasi",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tulasi_(2007_film)",
+          "reference": "Tulasi (2007 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Tulasi (2007) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "venky-mama-2019",
+      "title": "Venky Mama",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Venky_Mama",
+          "reference": "Venky Mama (2019) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 9,
+    "inWikidataNotCanonicalCount": 65,
+    "inCanonicalNotWikidataCount": 1,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 20
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "premam-2016",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Krack",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85774973",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Brahma Rudrulu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4955503",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Kaliyuga Pandavulu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6353293",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Ajeyudu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4699713",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Bharatamlo Arjunudu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4901169",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Srinivasa Kalyanam",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7586453",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Trimurtulu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7842271",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Vijetha Vikram",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13009534",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Brahma Puthrudu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4955502",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Raktha Tilakam",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17072471",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Swarnakamalam",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7653907",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Varasudochhadu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7915474",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Dhruva Nakshatram",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5269822",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Ontari Poratam",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7094572",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Prema",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7240185",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Two Town Rowdy",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7859306",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Aggiramudu",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4692223",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Coolie No. 1",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5167486",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Kshana Kshanam",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6440774",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Shatruvu",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13010368",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Surya IPS",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7647348",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Chanti",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5072661",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Chinarayudu",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5100119",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Sundarakanda",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7639231",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Abbaigaru",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4663690",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Kondapalli Raja",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6428952",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Muddula Priyudu",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6931622",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Super Police",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7642649",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Pokiri Raja",
+      "releaseYear": 1995,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7208663",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Dharma Chakram",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5269222",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Intlo Illalu Vantintlo Priyuralu",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16249298",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Pavithra Bandham",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4254248",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Sahasa Veerudu Sagara Kanya",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7399534",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Saradha Bullodu",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7421973",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Chinnabbayi",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5101154",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Pellichesukundam",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7161567",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Preminchukundam Raa",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7240408",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Ganesh",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5520816",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Premante Idera",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7240220",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Suryavamsam",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16254561",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Raja",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7285375",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Seenu",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7445923",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Jayam Manade Raa",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6167508",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Kalisundam Raa",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6353191",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Devi Putrudu",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5266961",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Nuvvu Naaku Nachav",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7070655",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Gemini",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5530622",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Vasu",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7917007",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Vasantham",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7916360",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Gharshana",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5555796",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Malliswari",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16343343",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Sankranthi",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7418748",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Subash Chandra Bose",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7630833",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "థ్రిల్",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q126093784",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Aadavari Matalaku Arthale Verule",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q2819997",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Chintakayala Ravi",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12996703",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Eeenadu",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5347033",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Nagavalli",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13000859",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Namo Venkatesa",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6961976",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Bodyguard",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4937001",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Masala",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16251470",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Shadow",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4242547",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Drushyam",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16248158",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Gopala Gopala",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17264867",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "title": "Guru",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27959514",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

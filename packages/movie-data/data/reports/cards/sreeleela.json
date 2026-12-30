@@ -1,0 +1,224 @@
+{
+  "cardId": "sreeleela",
+  "displayName": "Sreeleela",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q99263775",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 7
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q99263775",
+      "fetchedAt": "2026-12-30T11:51:36.475Z",
+      "rawCandidateCount": 6,
+      "deduplicatedCandidateCount": 6
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "bhagavanth-kesari-2023",
+      "title": "Bhagavanth Kesari",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bhagavanth_Kesari",
+          "reference": "Bhagavanth Kesari (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "dhamaka-2022",
+      "title": "Dhamaka",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dhamaka_(2022_film)",
+          "reference": "Dhamaka (2022 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "extra-ordinary-man-2023",
+      "title": "Extra Ordinary Man",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Extra_Ordinary_Man",
+          "reference": "Extra Ordinary Man (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guntur_Kaaram",
+          "reference": "Guntur Kaaram (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pelli-sandad-2021",
+      "title": "Pelli SandaD",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pelli_SandaD",
+          "reference": "Pelli SandaD (2021) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff",
+          "reference": "Pelli SandaD cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-2-the-rule-2024",
+      "title": "Pushpa 2: The Rule",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "acting_special_appearance"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule",
+          "reference": "Pushpa 2: The Rule (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "skanda-2023",
+      "title": "Skanda",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skanda_(film)",
+          "reference": "Skanda (2023) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari / Rotten Tomatoes",
+          "reference": "Skanda cast & music corroborated via search results"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 3,
+    "inWikidataNotCanonicalCount": 3,
+    "inCanonicalNotWikidataCount": 4,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 19
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "dhamaka-2022",
+      "title": "Dhamaka",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "extra-ordinary-man-2023",
+      "title": "Extra Ordinary Man",
+      "releaseYear": 2023,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram",
+      "releaseYear": 2024,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "pelli-sandad-2021",
+      "title": "Pelli SandaD",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "sreeleela",
+      "displayName": "Sreeleela",
+      "title": "Dhamaka",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q110895691",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "sreeleela",
+      "displayName": "Sreeleela",
+      "title": "Guntur Kaaram",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q109701344",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "sreeleela",
+      "displayName": "Sreeleela",
+      "title": "Aadikeshava",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q123529318",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

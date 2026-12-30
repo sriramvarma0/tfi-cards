@@ -1,0 +1,110 @@
+{
+  "cardId": "pooja-hegde",
+  "displayName": "Pooja Hegde",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7228519",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 6,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 6,
+    "verifiedMovies": 6,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "aravinda-sametha-veera-raghava-2018:pooja-hegde:acting_lead:pooja-hegde",
+      "title": "Aravinda Sametha Veera Raghava",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aravindha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aravinda-sametha-veera-raghava-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Aravinda_Sametha_Veera_Raghava"
+      ]
+    },
+    {
+      "candidateId": "rangasthalam-2018:pooja-hegde:acting_special_appearance:pooja-hegde",
+      "title": "Rangasthalam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Special appearance (Jigelu Rani)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rangasthalam-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Rangasthalam"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:pooja-hegde:acting_lead:pooja-hegde",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pooja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "ala-vaikunthapurramuloo-2020:pooja-hegde:acting_lead:pooja-hegde",
+      "title": "Ala Vaikunthapurramuloo",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Amulya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-vaikunthapurramuloo-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+      ]
+    },
+    {
+      "candidateId": "most-eligible-bachelor-2021:pooja-hegde:acting_lead:pooja-hegde",
+      "title": "Most Eligible Bachelor",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vibha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "most-eligible-bachelor-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Most_Eligible_Bachelor"
+      ]
+    },
+    {
+      "candidateId": "acharya-2022:pooja-hegde:acting_lead:pooja-hegde",
+      "title": "Acharya",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Neelambari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "acharya-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Acharya_(2022_film)"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

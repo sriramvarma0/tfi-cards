@@ -1,0 +1,256 @@
+{
+  "cardId": "samuthirakani",
+  "displayName": "Samuthirakani",
+  "category": "villain",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7413131",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 8
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q7413131",
+      "fetchedAt": "2026-12-30T11:52:02.684Z",
+      "rawCandidateCount": 10,
+      "deduplicatedCandidateCount": 10
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "ala-vaikunthapurramuloo-2020",
+      "title": "Ala Vaikunthapurramuloo",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo",
+          "reference": "Ala Vaikunthapurramuloo (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bheemla-nayak-2022",
+      "title": "Bheemla Nayak",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bheemla_Nayak",
+          "reference": "Bheemla Nayak (2022) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "dasara-2023",
+      "title": "Dasara",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dasara_(2023_film)",
+          "reference": "Dasara (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "FridayGrid / Fandango",
+          "reference": "Dasara cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "game-changer-2025",
+      "title": "Game Changer",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Game_Changer_(film)",
+          "reference": "Game Changer (film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "godfather-2022",
+      "title": "Godfather",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Godfather_(2022_film)",
+          "reference": "Godfather (2022 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "krack-2021",
+      "title": "Krack",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Krack_(2021_film)",
+          "reference": "Krack (2021 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "rrr-2022",
+      "title": "RRR",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/RRR",
+          "reference": "RRR (2022) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarkaru-vaari-paata-2022",
+      "title": "Sarkaru Vaari Paata",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata",
+          "reference": "Sarkaru Vaari Paata (2022) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Sarkaru Vaari Paata cast, Mythri & Thaman corroborated via search results"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 5,
+    "inWikidataNotCanonicalCount": 5,
+    "inCanonicalNotWikidataCount": 3,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 27
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "bheemla-nayak-2022",
+      "title": "Bheemla Nayak",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "godfather-2022",
+      "title": "Godfather",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "krack-2021",
+      "title": "Krack",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "samuthirakani",
+      "displayName": "Samuthirakani",
+      "title": "Krack",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85774973",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "samuthirakani",
+      "displayName": "Samuthirakani",
+      "title": "Bro",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samuthirakani",
+      "displayName": "Samuthirakani",
+      "title": "Vimanam",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119101745",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samuthirakani",
+      "displayName": "Samuthirakani",
+      "title": "Hanu Man",
+      "releaseYear": 2024,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q108940313",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "samuthirakani",
+      "displayName": "Samuthirakani",
+      "title": "Ramam Raghavam",
+      "releaseYear": 2025,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131363519",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

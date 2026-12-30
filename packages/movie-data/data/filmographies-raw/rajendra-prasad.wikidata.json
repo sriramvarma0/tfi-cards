@@ -1,0 +1,1245 @@
+{
+  "cardId": "rajendra-prasad",
+  "displayName": "Rajendra Prasad",
+  "wikidataQid": "Q5516315",
+  "queriedQids": [
+    "Q5516315"
+  ],
+  "fetchedAt": "2026-12-30T11:51:59.206Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 154,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q77518311",
+      "title": "Bewars",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96405976",
+      "title": "Solo Brathuke So Better",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q97255799",
+      "title": "భార్యాభర్తలు",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6747619",
+      "title": "Manchu Pallaki",
+      "releaseYear": 1982,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6935716",
+      "title": "Mundadugu",
+      "releaseYear": 1983,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25096962",
+      "title": "Preminchu Pelladu",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7312864",
+      "title": "Rendu Rella Aaru",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7914372",
+      "title": "Vande Mataram",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5036746",
+      "title": "Captain Nagarjun",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15692481",
+      "title": "Kashmora",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q11039570",
+      "title": "Ladies Tailor",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25999731",
+      "title": "Padaharella Ammayi",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25097143",
+      "title": "Pavitra",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25303046",
+      "title": "Punyasthree",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4694890",
+      "title": "Aha Naa Pellanta",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905499",
+      "title": "Bhale Mogudu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905885",
+      "title": "Dabbevariki Chedu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15702319",
+      "title": "Damit Katha Adam Thirigindi",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905914",
+      "title": "Gandhinagar Rendava Veedhi",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q22000422",
+      "title": "Gundamma Gari Krishnulu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24883769",
+      "title": "Kaboye Alludu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25999729",
+      "title": "Madana Gopaludu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24887368",
+      "title": "Manmadha Leela Kamaraju Gola",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24904763",
+      "title": "Naku Pellam Kavali",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25097118",
+      "title": "Aanimuthyam",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25344357",
+      "title": "Asthulu Anthasthulu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24901225",
+      "title": "Bava Marudula Saval",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24882674",
+      "title": "Bhama Kalapam",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24896793",
+      "title": "Bharya Bhartala Bhagotham",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905498",
+      "title": "Chikkadu Dorakadu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24883730",
+      "title": "Chinnodu Peddodu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5295801",
+      "title": "Donga Kollu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24891241",
+      "title": "Jeevana Ganga",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25097105",
+      "title": "Jhansi Rani",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25097092",
+      "title": "Pelli Chesi Choodu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25097001",
+      "title": "Sahasam Cheyara Dimbhaka",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25096677",
+      "title": "Station Master",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24882663",
+      "title": "Thodallullu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24883481",
+      "title": "Vivaha Bhojanambu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24898743",
+      "title": "Bandhuvulostunnaru Jagratha",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24883952",
+      "title": "Chalaki Mogudu Chadastapu Pellam",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16247514",
+      "title": "Chettu kinda pleader",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24882804",
+      "title": "Gaduggai",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24897088",
+      "title": "Gopala Rao Gari Abbayi",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25097036",
+      "title": "Jayammu Nischayammu Raa",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24895085",
+      "title": "Muthyamantha Muddu",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24884029",
+      "title": "Paila Pacheesu",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25097113",
+      "title": "Poola Rangadu",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27957957",
+      "title": "Preminchi Choodu",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25303001",
+      "title": "Sakshi",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24893001",
+      "title": "Zoo Laka Taka",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25216480",
+      "title": "Chevilo Puvvu",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905749",
+      "title": "Iddaru Pellala Muddula Police",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24896466",
+      "title": "Idem Pellam Baboi",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24894991",
+      "title": "Mahajananiki Maradalu Pilla",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24885577",
+      "title": "Mama Alludu",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16316757",
+      "title": "Master Kapuram",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24894389",
+      "title": "Navayugam",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25094782",
+      "title": "Prema Zindabad",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24887702",
+      "title": "Ramba Rambabu",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q8052648",
+      "title": "Yerra Mandaram",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4781787",
+      "title": "Appula Appa Rao",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4781907",
+      "title": "April 1st Vidudhala",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15688501",
+      "title": "Attintlo Adde Mogudu",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5341336",
+      "title": "Edurinti Mogudu Pakkinti Pellam",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12994533",
+      "title": "Kobbari Bondam",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24898637",
+      "title": "Minor Raja",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16252939",
+      "title": "Pelli Pustakam",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24895478",
+      "title": "Prema Thapassu",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25096977",
+      "title": "Teneteega",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905880",
+      "title": "Vichitra Prema",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4661036",
+      "title": "Aa Okkati Adakku",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905595",
+      "title": "Golmaal Govindam",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905584",
+      "title": "Pellaniki Premalekha Priyuraliki Subhalekha",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905557",
+      "title": "Seetapathi Chalo Tirupathi",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905614",
+      "title": "Subba Rayudi Pelli",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13009432",
+      "title": "Valu jada Tolu Beltu",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905548",
+      "title": "Akka Pettanam Chelleli Kapuram",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4978880",
+      "title": "Brundavanam",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25096715",
+      "title": "Joker",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15691767",
+      "title": "Kannayya Kittayya",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6796807",
+      "title": "Mayalodu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6880201",
+      "title": "Mister Pellam",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905603",
+      "title": "Pekata Papa Rao",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7286043",
+      "title": "Rajendrudu Gajendrudu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4725616",
+      "title": "Alibaba Aradajanu Dongalu",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905643",
+      "title": "Allarodu",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905586",
+      "title": "Bramhachari Mogudu",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905563",
+      "title": "Lucky Chance",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13006919",
+      "title": "Madam",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905712",
+      "title": "Parugo Parugu",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24887970",
+      "title": "Ketu Duplicatu",
+      "releaseYear": 1995,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13008829",
+      "title": "Lingababu Love Story",
+      "releaseYear": 1995,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24886103",
+      "title": "Mummy Mee Aayanochadu",
+      "releaseYear": 1995,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905667",
+      "title": "Vaddu Bava Thappu",
+      "releaseYear": 1995,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25096632",
+      "title": "Family",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25096940",
+      "title": "Ladies Doctor",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7289180",
+      "title": "Rambantu",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24884788",
+      "title": "Topi Raja Sweety Roja",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18111150",
+      "title": "Chilakkottudu",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5872013",
+      "title": "Hitler",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905908",
+      "title": "Jai Bajarangbali",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24884344",
+      "title": "Mama Bagunnava",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25096887",
+      "title": "All Rounder",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24905915",
+      "title": "Mee Aayana Jagratha",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24887520",
+      "title": "Navvulata",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12991921",
+      "title": "Ulta Palta",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25097000",
+      "title": "Chinni Chinni Aasa",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24039611",
+      "title": "Antha Mana Manchike",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13000063",
+      "title": "Devullu",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4700313",
+      "title": "Akasa Veedhilo",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24807569",
+      "title": "Ammaye Navvithe",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24807610",
+      "title": "Ammo Bomma",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24807611",
+      "title": "Apparao Ki Oka Nela Thappindi",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5207985",
+      "title": "Daddy",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571725",
+      "title": "Family Circus",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7415939",
+      "title": "Sandade Sandadi",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24039586",
+      "title": "Maa Alludu Very Good",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18392609",
+      "title": "Sriramachandrulu",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4661035",
+      "title": "Aa Naluguru",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753626",
+      "title": "Andaru Dongale Dorikithe",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24039595",
+      "title": "Apparao Driving School",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24039647",
+      "title": "Oka Pellam Muddu Rendo Pellam Vaddu",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25999741",
+      "title": "Andagadu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25999771",
+      "title": "Pellam Pichodu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900710",
+      "title": "Bhagyalakshmi Bumper Draw",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25999773",
+      "title": "Iddaru Attala Muddula Alludu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24039653",
+      "title": "Sarada Saradaga",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6807472",
+      "title": "Mee Sreyobhilashi",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25999787",
+      "title": "Brahmalokam To Yamalokam Via Bhulokam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25999791",
+      "title": "Gudu Gudu Gunjam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26000054",
+      "title": "Bhale Mogudu Bhale Pellam",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6890738",
+      "title": "Mogudu",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24521650",
+      "title": "Ayyare",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5306260",
+      "title": "Dream",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6305601",
+      "title": "Julai",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7091685",
+      "title": "Onamalu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q38805186",
+      "title": "Manushulatho Jagratha",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16057846",
+      "title": "Aagadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19263576",
+      "title": "Dagudumoota Dandakore",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13634265",
+      "title": "Noothi Lo Kappalu",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16254994",
+      "title": "S/O Satyamurthy",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18395078",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19898662",
+      "title": "Tommy",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28127850",
+      "title": "Intlo Deyyam Nakem Bhayam",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39048745",
+      "title": "Mahanati",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55611328",
+      "title": "F2 – Fun and Frustration",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738056",
+      "title": "O Baby! Yentha Sakkagunnave",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65057760",
+      "title": "Ala Vaikunthapurramloo",
+      "releaseYear": 2020,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96393472",
+      "title": "Miss India",
+      "releaseYear": 2020,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65052126",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105145336",
+      "title": "F3",
+      "releaseYear": 2022,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q113364967",
+      "title": "Waltair Veerayya",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112430183",
+      "title": "Kalki 2898 AD",
+      "releaseYear": 2024,
+      "wikidataProperty": "P161",
+      "matchedEntityQid": "Q5516315",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

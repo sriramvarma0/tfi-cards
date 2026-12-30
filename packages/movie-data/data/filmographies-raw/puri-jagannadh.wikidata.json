@@ -1,0 +1,261 @@
+{
+  "cardId": "puri-jagannadh",
+  "displayName": "Puri Jagannadh",
+  "wikidataQid": "Q7261235",
+  "queriedQids": [
+    "Q7261235"
+  ],
+  "fetchedAt": "2026-12-30T11:52:12.405Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 31,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q22315110",
+      "title": "Q22315110",
+      "releaseYear": null,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16246896",
+      "title": "Bachi",
+      "releaseYear": 2000,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841123",
+      "title": "Badri",
+      "releaseYear": 2000,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6094784",
+      "title": "Itlu Sravani Subramanyam",
+      "releaseYear": 2001,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12991459",
+      "title": "Idiot",
+      "releaseYear": 2002,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4747092",
+      "title": "Amma Nanna O Tamila Ammayi",
+      "releaseYear": 2003,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7499323",
+      "title": "Shivamani",
+      "releaseYear": 2003,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q14948446",
+      "title": "143 (and I miss you)",
+      "releaseYear": 2004,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4754413",
+      "title": "Andhrawala",
+      "releaseYear": 2004,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
+      "title": "Super",
+      "releaseYear": 2005,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3630260",
+      "title": "Pokiri",
+      "releaseYear": 2006,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765024",
+      "title": "Chirutha",
+      "releaseYear": 2007,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764544",
+      "title": "Desamuduru",
+      "releaseYear": 2007,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4986749",
+      "title": "Bujjigadu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15705908",
+      "title": "Neninthe",
+      "releaseYear": 2008,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5350225",
+      "title": "Ek Niranjan",
+      "releaseYear": 2009,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1007629",
+      "title": "Golimaar",
+      "releaseYear": 2010,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6991673",
+      "title": "Nenu Naa Rakshasi",
+      "releaseYear": 2011,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5001753",
+      "title": "Businessman",
+      "releaseYear": 2012,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5267971",
+      "title": "Devudu Chesina Manushulu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4242495",
+      "title": "Iddarammayilatho",
+      "releaseYear": 2013,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15694687",
+      "title": "Heart Attack",
+      "releaseYear": 2014,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19892266",
+      "title": "Jyothi Lakshmi",
+      "releaseYear": 2015,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21427700",
+      "title": "Loafer",
+      "releaseYear": 2015,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18170606",
+      "title": "Temper",
+      "releaseYear": 2015,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25344358",
+      "title": "Ism",
+      "releaseYear": 2016,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30611853",
+      "title": "Paisa Vasool",
+      "releaseYear": 2017,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q61989953",
+      "title": "Mehbooba",
+      "releaseYear": 2018,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q64768638",
+      "title": "ISmart Shankar",
+      "releaseYear": 2019,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q104904706",
+      "title": "Liger",
+      "releaseYear": 2022,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7261235",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

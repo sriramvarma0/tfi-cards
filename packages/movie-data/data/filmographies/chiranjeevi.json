@@ -1,0 +1,166 @@
+{
+  "cardId": "chiranjeevi",
+  "displayName": "Chiranjeevi",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q313243",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 10,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 10,
+    "verifiedMovies": 10,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "gharana-mogudu-1992:chiranjeevi:acting_lead:chiranjeevi",
+      "title": "Gharana Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gharana-mogudu-1992",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gharana_Mogudu"
+      ]
+    },
+    {
+      "candidateId": "choodalani-vundi-1998:chiranjeevi:acting_lead:chiranjeevi",
+      "title": "Choodalani Vundi",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramakrishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "choodalani-vundi-1998",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Choodalani_Vundi"
+      ]
+    },
+    {
+      "candidateId": "indra-2002:chiranjeevi:acting_lead:chiranjeevi",
+      "title": "Indra",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Indrasena Reddy / Shankar Narayan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "indra-2002",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Indra_(2002_film)"
+      ]
+    },
+    {
+      "candidateId": "magadheera-2009:chiranjeevi:acting_cameo:chiranjeevi",
+      "title": "Magadheera",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Himself (cameo after Bangaru Kodipetta)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "magadheera-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Magadheera"
+      ]
+    },
+    {
+      "candidateId": "khaidi-no-150-2017:chiranjeevi:acting_lead:chiranjeevi",
+      "title": "Khaidi No. 150",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kaththi Seenu / Konidela Siva Shankara Vara Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaidi-no-150-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Khaidi_No._150"
+      ]
+    },
+    {
+      "candidateId": "sye-raa-narasimha-reddy-2019:chiranjeevi:acting_lead:chiranjeevi",
+      "title": "Sye Raa Narasimha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Uyyalawada Narasimha Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sye-raa-narasimha-reddy-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "acharya-2022:chiranjeevi:acting_lead:chiranjeevi",
+      "title": "Acharya",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Acharya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "acharya-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Acharya_(2022_film)"
+      ]
+    },
+    {
+      "candidateId": "godfather-2022:chiranjeevi:acting_lead:chiranjeevi",
+      "title": "Godfather",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Brahma / Abraham Qureshi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "godfather-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Godfather_(2022_film)"
+      ]
+    },
+    {
+      "candidateId": "bholaa-shankar-2023:chiranjeevi:acting_lead:chiranjeevi",
+      "title": "Bholaa Shankar",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhola Shankar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bholaa-shankar-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bholaa_Shankar"
+      ]
+    },
+    {
+      "candidateId": "waltair-veerayya-2023:chiranjeevi:acting_lead:chiranjeevi",
+      "title": "Waltair Veerayya",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Waltair Veerayya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "waltair-veerayya-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

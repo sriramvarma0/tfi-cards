@@ -1,0 +1,472 @@
+{
+  "cardId": "geetha-arts",
+  "displayName": "Geetha Arts",
+  "category": "producer",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q5529977",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 8
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q5529977",
+      "fetchedAt": "2026-12-30T11:52:37.911Z",
+      "rawCandidateCount": 41,
+      "deduplicatedCandidateCount": 28
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "100-percent-love-2011",
+      "title": "100% Love",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)",
+          "reference": "100% Love (2011) - Sukumar filmography - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "ala-vaikunthapurramuloo-2020",
+      "title": "Ala Vaikunthapurramuloo",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo",
+          "reference": "Ala Vaikunthapurramuloo (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bhale-bhale-magadivoy-2015",
+      "title": "Bhale Bhale Magadivoy",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "producer_banner"
+      ],
+      "verificationStatuses": [
+        "partially_verified"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bhale_Bhale_Magadivoy",
+          "reference": "Bhale Bhale Magadivoy (2015) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "geetha-govindam-2018",
+      "title": "Geetha Govindam",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "partially_verified"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Geetha_Govindam",
+          "reference": "Geetha Govindam (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jalsa-2008",
+      "title": "Jalsa",
+      "releaseYear": 2008,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jalsa",
+          "reference": "Jalsa (2008) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "magadheera-2009",
+      "title": "Magadheera",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Magadheera",
+          "reference": "Magadheera (2009) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "most-eligible-bachelor-2021",
+      "title": "Most Eligible Bachelor",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "producer_banner"
+      ],
+      "verificationStatuses": [
+        "partially_verified"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Most_Eligible_Bachelor",
+          "reference": "Most Eligible Bachelor (2021) - Wikipedia"
+        },
+        {
+          "sourceName": "StudioFlicks",
+          "reference": "Most Eligible Bachelor cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sarrainodu-2016",
+      "title": "Sarrainodu",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarrainodu",
+          "reference": "Sarrainodu (2016) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 3,
+    "inWikidataNotCanonicalCount": 25,
+    "inCanonicalNotWikidataCount": 5,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 23
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "100-percent-love-2011",
+      "title": "100% Love",
+      "releaseYear": 2011,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "ala-vaikunthapurramuloo-2020",
+      "title": "Ala Vaikunthapurramuloo",
+      "releaseYear": 2020,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "bhale-bhale-magadivoy-2015",
+      "title": "Bhale Bhale Magadivoy",
+      "releaseYear": 2015,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "most-eligible-bachelor-2021",
+      "title": "Most Eligible Bachelor",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "sarrainodu-2016",
+      "title": "Sarrainodu",
+      "releaseYear": 2016,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Subhalekha",
+      "releaseYear": 1982,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16338615",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Yamakinkarudu",
+      "releaseYear": 1982,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q8047835",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Vijetha",
+      "releaseYear": 1985,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7929336",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Aradhana",
+      "releaseYear": 1987,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4783631",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Pasivadi Pranam",
+      "releaseYear": 1987,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q14472234",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Athaku Yamudu Ammayiki Mogudu",
+      "releaseYear": 1989,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4813185",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Mechanic Alludu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6804466",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "S. P. Parasuram",
+      "releaseYear": 1994,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7387748",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Akkada Ammayi Ikkada Abbayi",
+      "releaseYear": 1996,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4701302",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Pelli Sandadi",
+      "releaseYear": 1996,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13002940",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Master",
+      "releaseYear": 1997,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6784977",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Daddy",
+      "releaseYear": 2001,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5207985",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Johnny",
+      "releaseYear": 2003,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12982893",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Pellam Oorelithe",
+      "releaseYear": 2003,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26720478",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Andarivaadu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Happy",
+      "releaseYear": 2006,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13522749",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Badrinadh",
+      "releaseYear": 2011,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Dhruva",
+      "releaseYear": 2016,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25302684",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Sarainodu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095448",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Srirastu Subhamastu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q23013815",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Taxiwala",
+      "releaseYear": 2018,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55642221",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Aay",
+      "releaseYear": 2024,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q129169439",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Single (film)",
+      "releaseYear": 2025,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q134389880",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "title": "Thandel",
+      "releaseYear": 2025,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131583972",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

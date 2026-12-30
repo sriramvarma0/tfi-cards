@@ -1,0 +1,93 @@
+{
+  "cardId": "sukumar",
+  "displayName": "Sukumar",
+  "wikidataQid": "Q7635908",
+  "queriedQids": [
+    "Q7635908"
+  ],
+  "fetchedAt": "2026-12-30T11:52:09.240Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 10,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4802580",
+      "title": "Arya",
+      "releaseYear": 2004,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7635908",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6122063",
+      "title": "Jagadam",
+      "releaseYear": 2007,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7635908",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4802586",
+      "title": "Arya 2",
+      "releaseYear": 2009,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7635908",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4545957",
+      "title": "100% Love",
+      "releaseYear": 2011,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7635908",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7635909",
+      "title": "1: Nenokkadine",
+      "releaseYear": 2014,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7635908",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18125831",
+      "title": "I Am That Change",
+      "releaseYear": 2014,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7635908",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21010871",
+      "title": "Nannaku Prematho",
+      "releaseYear": 2016,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7635908",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q29832413",
+      "title": "Rangasthalam",
+      "releaseYear": 2018,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7635908",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q86751411",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7635908",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112083510",
+      "title": "Pushpa 2: The Rule",
+      "releaseYear": 2024,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7635908",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "cardId": "shruti-haasan",
+  "displayName": "Shruti Haasan",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q331155",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 9
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q331155",
+      "fetchedAt": "2026-12-30T11:51:37.906Z",
+      "rawCandidateCount": 13,
+      "deduplicatedCandidateCount": 13
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "gabbar-singh-2012",
+      "title": "Gabbar Singh",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)",
+          "reference": "Gabbar Singh (film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Rotten Tomatoes",
+          "reference": "Gabbar Singh cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "krack-2021",
+      "title": "Krack",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Krack_(2021_film)",
+          "reference": "Krack (2021 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "premam-2016",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Premam_(2016_film)",
+          "reference": "Premam (2016 Telugu film) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff / RMDb",
+          "reference": "Premam cameos, producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "race-gurram-2014",
+      "title": "Race Gurram",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Race_Gurram",
+          "reference": "Race Gurram (2014) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "srimanthudu-2015",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Srimanthudu",
+          "reference": "Srimanthudu (2015) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "vakeel-saab-2021",
+      "title": "Vakeel Saab",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "acting_supporting"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vakeel_Saab",
+          "reference": "Vakeel Saab (2021) - Wikipedia"
+        },
+        {
+          "sourceName": "Wikidata / MovieMeter",
+          "reference": "Vakeel Saab cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "veera-simha-reddy-2023",
+      "title": "Veera Simha Reddy",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Veera_Simha_Reddy",
+          "reference": "Veera Simha Reddy (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "waltair-veerayya-2023",
+      "title": "Waltair Veerayya",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Waltair_Veerayya",
+          "reference": "Waltair Veerayya (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "yevadu-2014",
+      "title": "Yevadu",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yevadu",
+          "reference": "Yevadu (2014) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 7,
+    "inWikidataNotCanonicalCount": 6,
+    "inCanonicalNotWikidataCount": 2,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 26
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "krack-2021",
+      "title": "Krack",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "premam-2016",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "shruti-haasan",
+      "displayName": "Shruti Haasan",
+      "title": "Krack",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85774973",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "shruti-haasan",
+      "displayName": "Shruti Haasan",
+      "title": "Oh My Friend",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7080500",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "shruti-haasan",
+      "displayName": "Shruti Haasan",
+      "title": "Once Upon a Warrior",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3473876",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "shruti-haasan",
+      "displayName": "Shruti Haasan",
+      "title": "Balupu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4279468",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "shruti-haasan",
+      "displayName": "Shruti Haasan",
+      "title": "Katamarayudu",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27590159",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "shruti-haasan",
+      "displayName": "Shruti Haasan",
+      "title": "Salaar",
+      "releaseYear": 2023,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q106298596",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

@@ -1,0 +1,408 @@
+{
+  "cardId": "tamannaah-bhatia",
+  "displayName": "Tamannaah Bhatia",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q151798",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 9
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q151798",
+      "fetchedAt": "2026-12-30T11:51:32.803Z",
+      "rawCandidateCount": 28,
+      "deduplicatedCandidateCount": 28
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "100-percent-love-2011",
+      "title": "100% Love",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)",
+          "reference": "100% Love (2011) - Sukumar filmography - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "baahubali-2-the-conclusion-2017",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion",
+          "reference": "Baahubali 2: The Conclusion - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "baahubali-the-beginning-2015",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning",
+          "reference": "Baahubali: The Beginning - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bholaa-shankar-2023",
+      "title": "Bholaa Shankar",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bholaa_Shankar",
+          "reference": "Bholaa Shankar (2023) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Fandango / Ragalahari",
+          "reference": "Bholaa Shankar cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "f2-fun-and-frustration-2019",
+      "title": "F2: Fun and Frustration",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F2:_Fun_and_Frustration",
+          "reference": "F2: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "f3-fun-and-frustration-2022",
+      "title": "F3: Fun and Frustration",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration",
+          "reference": "F3: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "oopiri-2016",
+      "title": "Oopiri",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Oopiri",
+          "reference": "Oopiri (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarileru-neekevvaru-2020",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "acting_special_appearance"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru",
+          "reference": "Sarileru Neekevvaru (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sye-raa-narasimha-reddy-2019",
+      "title": "Sye Raa Narasimha Reddy",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy",
+          "reference": "Sye Raa Narasimha Reddy - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 8,
+    "inWikidataNotCanonicalCount": 20,
+    "inCanonicalNotWikidataCount": 1,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 28
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "bholaa-shankar-2023",
+      "title": "Bholaa Shankar",
+      "releaseYear": 2023,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "That is Mahalakshmi",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q43302309",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Sree",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7585776",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Happy Days",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5652625",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Kalidasu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6352549",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Ananda Thandavam",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4751319",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Konchem Ishtam Konchem Kashtam",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6428911",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Badrinadh",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Oosaravelli",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764194",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Cameraman Gangatho Rambabu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5026025",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Endukante... Premanta!",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12992021",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Rachcha",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765055",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Rebel",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7302019",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Thadaka",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7708955",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Aagadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16057846",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001674",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Naa Nuvve",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48671498",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Next Enti",
+      "releaseYear": 2018,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30642757",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "title": "Odela 2",
+      "releaseYear": 2025,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q125137056",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

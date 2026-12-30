@@ -1,0 +1,117 @@
+{
+  "cardId": "trivikram-srinivas",
+  "displayName": "Trivikram Srinivas",
+  "wikidataQid": "Q7844679",
+  "queriedQids": [
+    "Q7844679"
+  ],
+  "fetchedAt": "2026-12-30T11:52:10.706Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 13,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q124884276",
+      "title": "AA22",
+      "releaseYear": null,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q109701344",
+      "title": "Guntur Kaaram",
+      "releaseYear": null,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7070650",
+      "title": "Nuvve Nuvve",
+      "releaseYear": 2002,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3568217",
+      "title": "Athadu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3424087",
+      "title": "Jalsa",
+      "releaseYear": 2008,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1010104",
+      "title": "Khaleja",
+      "releaseYear": 2010,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6305601",
+      "title": "Julai",
+      "releaseYear": 2012,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15286542",
+      "title": "Attarintiki Daredi",
+      "releaseYear": 2013,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16254994",
+      "title": "S/O Satyamurthy",
+      "releaseYear": 2015,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001650",
+      "title": "A Aa - Anasuya Ramalingam Vs Anand Vihari",
+      "releaseYear": 2016,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q43302292",
+      "title": "Agnyaathavaasi",
+      "releaseYear": 2018,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56063323",
+      "title": "Aravinda Sametha Veera Raghava",
+      "releaseYear": 2018,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65057760",
+      "title": "Ala Vaikunthapurramloo",
+      "releaseYear": 2020,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q7844679",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

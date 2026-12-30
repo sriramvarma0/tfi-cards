@@ -1,0 +1,77 @@
+{
+  "cardId": "anil-ravipudi",
+  "displayName": "Anil Ravipudi",
+  "wikidataQid": "Q22276830",
+  "queriedQids": [
+    "Q22276830"
+  ],
+  "fetchedAt": "2026-12-30T11:52:15.254Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 8,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18386955",
+      "title": "Pataas",
+      "releaseYear": 2015,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q22276830",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21647070",
+      "title": "Supreme",
+      "releaseYear": 2016,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q22276830",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55611328",
+      "title": "F2 – Fun and Frustration",
+      "releaseYear": 2019,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q22276830",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q65052126",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q22276830",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105145336",
+      "title": "F3",
+      "releaseYear": 2022,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q22276830",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119625131",
+      "title": "Bhagavanth Kesari",
+      "releaseYear": 2023,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q22276830",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131548050",
+      "title": "Sankranthiki Vasthunam",
+      "releaseYear": 2025,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q22276830",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135647565",
+      "title": "Mana Shankara Vara Prasad Garu",
+      "releaseYear": 2026,
+      "wikidataProperty": "P57",
+      "matchedEntityQid": "Q22276830",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

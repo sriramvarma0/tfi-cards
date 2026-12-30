@@ -1,0 +1,223 @@
+{
+  "cardId": "vyjayanthi-movies",
+  "displayName": "Vyjayanthi Movies",
+  "wikidataQid": "Q7943939",
+  "queriedQids": [
+    "Q7943939",
+    "Q56753554",
+    "Q22958173"
+  ],
+  "fetchedAt": "2026-12-30T11:52:59.826Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 26,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7073325",
+      "title": "O Seeta Katha",
+      "releaseYear": 1974,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48674170",
+      "title": "Eduruleni Manishi",
+      "releaseYear": 1975,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48671462",
+      "title": "Yuga Purushudu",
+      "releaseYear": 1978,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4693202",
+      "title": "Agni Parvatam",
+      "releaseYear": 1985,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4955503",
+      "title": "Brahma Rudrulu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4661335",
+      "title": "Aakhari Poratam",
+      "releaseYear": 1988,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q2817329",
+      "title": "Jagadeka Veerudu Athiloka Sundari",
+      "releaseYear": 1990,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5589865",
+      "title": "Govinda Govinda",
+      "releaseYear": 1993,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5589865",
+      "title": "Govinda Govinda",
+      "releaseYear": 1994,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13002940",
+      "title": "Pelli Sandadi",
+      "releaseYear": 1996,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5104735",
+      "title": "Choodalani Vundi",
+      "releaseYear": 1998,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7285474",
+      "title": "Rajakumarudu",
+      "releaseYear": 1999,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7296822",
+      "title": "Ravoyi Chandamama",
+      "releaseYear": 1999,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4832019",
+      "title": "Azad",
+      "releaseYear": 2000,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7627724",
+      "title": "Student No.1",
+      "releaseYear": 2001,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4853026",
+      "title": "Balu ABCDEFG",
+      "releaseYear": 2005,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7630833",
+      "title": "Subash Chandra Bose",
+      "releaseYear": 2005,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6365593",
+      "title": "Kantri",
+      "releaseYear": 2008,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16250236",
+      "title": "Kathanayakudu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13010360",
+      "title": "Shakti",
+      "releaseYear": 2011,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7424425",
+      "title": "Sarocharu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56694851",
+      "title": "Devadas",
+      "releaseYear": 2018,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q113455828",
+      "title": "Sita Ramam",
+      "releaseYear": 2022,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q113455828",
+      "title": "Sita Ramam",
+      "releaseYear": 2022,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q56753554",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112430183",
+      "title": "Kalki 2898 AD",
+      "releaseYear": 2024,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q56753554",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112430183",
+      "title": "Kalki 2898 AD",
+      "releaseYear": 2024,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q7943939",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

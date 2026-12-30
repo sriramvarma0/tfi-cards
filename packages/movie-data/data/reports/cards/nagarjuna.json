@@ -1,0 +1,979 @@
+{
+  "cardId": "nagarjuna",
+  "displayName": "Nagarjuna",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3345031",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 11
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q3345031",
+      "fetchedAt": "2026-12-30T11:51:01.863Z",
+      "rawCandidateCount": 75,
+      "deduplicatedCandidateCount": 75
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "annamayya-1997",
+      "title": "Annamayya",
+      "releaseYear": 1997,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Annamayya_(film)",
+          "reference": "Annamayya (film) - Wikipedia"
+        },
+        {
+          "sourceName": "Prime Video / Apple TV",
+          "reference": "Annamayya (1997) cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "bangarraju-2022",
+      "title": "Bangarraju",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bangarraju",
+          "reference": "Bangarraju (2022) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Bangarraju cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "devadas-2018",
+      "title": "Devadas",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Fandango",
+          "reference": "Devadas (2018) cast corroborated via search results"
+        },
+        {
+          "sourceName": "Galatta",
+          "reference": "Devadas (2018) producer (C. Ashwini Dutt / Vyjayanthi Movies) & composer Mani Sharma"
+        }
+      ]
+    },
+    {
+      "movieId": "geetanjali-1989",
+      "title": "Geetanjali",
+      "releaseYear": 1989,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Geetanjali_(1989_film)",
+          "reference": "Geetanjali (1989) - Wikipedia"
+        },
+        {
+          "sourceName": "Indiancine.ma / ScrapeTable",
+          "reference": "Geetanjali (1989) cast & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "king-2008",
+      "title": "King",
+      "releaseYear": 2008,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/King_(2008_film)",
+          "reference": "King (2008 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / Ragalahari",
+          "reference": "King (2008) cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "manam-2014",
+      "title": "Manam",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manam_(film)",
+          "reference": "Manam (film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "mass-2004",
+      "title": "Mass",
+      "releaseYear": 2004,
+      "creditTypes": [
+        "acting_lead",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mass_(2004_film)",
+          "reference": "Mass (2004 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Plex",
+          "reference": "Mass (2004) cast & credits corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "oopiri-2016",
+      "title": "Oopiri",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Oopiri",
+          "reference": "Oopiri (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "premam-2016",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_cameo"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Premam_(2016_film)",
+          "reference": "Premam (2016 Telugu film) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff / RMDb",
+          "reference": "Premam cameos, producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "shiva-1989",
+      "title": "Shiva",
+      "releaseYear": 1989,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Shiva_(1989_film)",
+          "reference": "Shiva (1989 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Apple TV",
+          "reference": "Shiva (1989) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "soggade-chinni-nayana-2016",
+      "title": "Soggade Chinni Nayana",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Soggade_Chinni_Nayana",
+          "reference": "Soggade Chinni Nayana (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Soggade Chinni Nayana cast corroborated via search results"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 7,
+    "inWikidataNotCanonicalCount": 68,
+    "inCanonicalNotWikidataCount": 4,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 18
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "bangarraju-2022",
+      "title": "Bangarraju",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "king-2008",
+      "title": "King",
+      "releaseYear": 2008,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "manam-2014",
+      "title": "Manam",
+      "releaseYear": 2014,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "premam-2016",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Captain Nagarjun",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5036746",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Vikram",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7929543",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Agni Putrudu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4693201",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Aranyakanda",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4784165",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Collector Gari Abbai",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5146208",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Kirai Dada",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6414779",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Majnu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1346773",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Sankeerthana",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7418692",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Aakhari Poratam",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4661335",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Chinababu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5100078",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Janaki Ramudu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6150711",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Murali Krishnudu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18128318",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Agni",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12990023",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Vicky Daada",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18210134",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Vijay",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18359138",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Neti Siddhartha",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16252346",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Prema Yuddham",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13003432",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Chaithanya",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5068132",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Jaitra Yatra",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18126177",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Killer",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6407438",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Nirnayam",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7040073",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Shanti Kranti",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7489069",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Antham",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4771454",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "President Gari Pellam",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7241222",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Allari Alludu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4731157",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Govinda Govinda",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5589865",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Rakshana",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18393311",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Varasudu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7915475",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Criminal",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5185521",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Govinda Govinda",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5589865",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Hello Brother",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5708631",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Sisindri",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7530819",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Gharana Bullodu",
+      "releaseYear": 1995,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5555687",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Vajram",
+      "releaseYear": 1995,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16345083",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Ninne Pelladata",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13001145",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Ramudochadu",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18209500",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Aavida Maa Aavide",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15690103",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Auto Driver",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4826100",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Chandralekha",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5071399",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Ravoyi Chandamama",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7296822",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Seetharama Raju",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18356636",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Azad",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4832019",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Ninne Premistha",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7038994",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Nuvvu Vastavani",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7070654",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Akasa Veedhilo",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4700313",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Bava Nachadu",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4873626",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Eduruleni Manishi",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18112160",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Snehamante Idera",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7547573",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Manmadhudu",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6750638",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Santosham",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7420676",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Shivamani",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7499323",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Nenunnanu",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16252330",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Super",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13011721",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Vikram",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7929543",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Boss",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13003980",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Sri Ramadasu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7586215",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Don",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5292128",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Krishnarjuna",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6437613",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Kedi",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6382605",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Ragada",
+      "releaseYear": 2010,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7282796",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Payanam",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7156673",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Rajanna",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7285741",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Dhamarukam",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Shirdi Sai",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7498347",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Bhai",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900725",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Greeku Veerudu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166240",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Om Namo Venkatesaya",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "title": "Raju Gari Gadhi 2",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28127562",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

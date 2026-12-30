@@ -1,0 +1,292 @@
+{
+  "cardId": "vennela-kishore",
+  "displayName": "Vennela Kishore",
+  "category": "character_comedian",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7920143",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 19,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 19,
+    "verifiedMovies": 19,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "bhale-bhale-magadivoy-2015:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Bhale Bhale Magadivoy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-bhale-magadivoy-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bhale_Bhale_Magadivoy"
+      ]
+    },
+    {
+      "candidateId": "so-satyamurthy-2015:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "S/O Satyamurthy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "so-satyamurthy-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
+      ]
+    },
+    {
+      "candidateId": "srimanthudu-2015:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Srimanthudu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimanthudu-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Srimanthudu"
+      ]
+    },
+    {
+      "candidateId": "babu-bangaram-2016:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Babu Bangaram",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "babu-bangaram-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Babu_Bangaram"
+      ]
+    },
+    {
+      "candidateId": "soggade-chinni-nayana-2016:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Soggade Chinni Nayana",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "soggade-chinni-nayana-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Soggade_Chinni_Nayana"
+      ]
+    },
+    {
+      "candidateId": "devadas-2018:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Devadas",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devadas-2018",
+      "sourceRefs": [
+        "Devadas (2018) cast corroborated via search results"
+      ]
+    },
+    {
+      "candidateId": "geetha-govindam-2018:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Geetha Govindam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geetha-govindam-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Geetha_Govindam"
+      ]
+    },
+    {
+      "candidateId": "f2-fun-and-frustration-2019:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "F2: Fun and Frustration",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "f2-fun-and-frustration-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/F2:_Fun_and_Frustration"
+      ]
+    },
+    {
+      "candidateId": "gang-leader-2019:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Gang Leader",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gang-leader-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gang_Leader_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "ala-vaikunthapurramuloo-2020:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Ala Vaikunthapurramuloo",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-vaikunthapurramuloo-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+      ]
+    },
+    {
+      "candidateId": "bheeshma-2020:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Bheeshma",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheeshma-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheeshma_(film)"
+      ]
+    },
+    {
+      "candidateId": "sarileru-neekevvaru-2020:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Sarileru Neekevvaru",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarileru-neekevvaru-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru"
+      ]
+    },
+    {
+      "candidateId": "most-eligible-bachelor-2021:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Most Eligible Bachelor",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "most-eligible-bachelor-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Most_Eligible_Bachelor"
+      ]
+    },
+    {
+      "candidateId": "sarkaru-vaari-paata-2022:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Sarkaru Vaari Paata",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarkaru-vaari-paata-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+      ]
+    },
+    {
+      "candidateId": "sita-ramam-2022:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Sita Ramam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sita-ramam-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sita_Ramam"
+      ]
+    },
+    {
+      "candidateId": "bholaa-shankar-2023:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Bholaa Shankar",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bholaa-shankar-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bholaa_Shankar"
+      ]
+    },
+    {
+      "candidateId": "waltair-veerayya-2023:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Waltair Veerayya",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "waltair-veerayya-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+      ]
+    },
+    {
+      "candidateId": "guntur-kaaram-2024:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Guntur Kaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Balasubramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "guntur-kaaram-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

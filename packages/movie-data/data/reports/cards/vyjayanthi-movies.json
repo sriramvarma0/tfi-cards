@@ -1,0 +1,433 @@
+{
+  "cardId": "vyjayanthi-movies",
+  "displayName": "Vyjayanthi Movies",
+  "category": "producer",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7943939",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 9
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q7943939",
+      "fetchedAt": "2026-12-30T11:52:59.826Z",
+      "rawCandidateCount": 26,
+      "deduplicatedCandidateCount": 24
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "choodalani-vundi-1998",
+      "title": "Choodalani Vundi",
+      "releaseYear": 1998,
+      "creditTypes": [
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Choodalani_Vundi",
+          "reference": "Choodalani Vundi (1998) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Rotten Tomatoes",
+          "reference": "Choodalani Vundi cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "devadas-2018",
+      "title": "Devadas",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Fandango",
+          "reference": "Devadas (2018) cast corroborated via search results"
+        },
+        {
+          "sourceName": "Galatta",
+          "reference": "Devadas (2018) producer (C. Ashwini Dutt / Vyjayanthi Movies) & composer Mani Sharma"
+        }
+      ]
+    },
+    {
+      "movieId": "indra-2002",
+      "title": "Indra",
+      "releaseYear": 2002,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Indra_(2002_film)",
+          "reference": "Indra (2002 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "kalki-2898-ad-2024",
+      "title": "Kalki 2898 AD",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+          "reference": "Kalki 2898 AD (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "kantri-2008",
+      "title": "Kantri",
+      "releaseYear": 2008,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kantri",
+          "reference": "Kantri (2008) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / TV Guide",
+          "reference": "Kantri cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "mahanati-2018",
+      "title": "Mahanati",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mahanati",
+          "reference": "Mahanati (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "maharshi-2019",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maharshi_(2019_film)",
+          "reference": "Maharshi (2019 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / FilmAffinity",
+          "reference": "Maharshi cast & dual banner producers corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "rajakumarudu-1999",
+      "title": "Rajakumarudu",
+      "releaseYear": 1999,
+      "creditTypes": [
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rajakumarudu",
+          "reference": "Rajakumarudu (1999) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff",
+          "reference": "Rajakumarudu producer C. Ashwini Dutt corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sita-ramam-2022",
+      "title": "Sita Ramam",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sita_Ramam",
+          "reference": "Sita Ramam (2022) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 6,
+    "inWikidataNotCanonicalCount": 18,
+    "inCanonicalNotWikidataCount": 3,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 20
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "indra-2002",
+      "title": "Indra",
+      "releaseYear": 2002,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "mahanati-2018",
+      "title": "Mahanati",
+      "releaseYear": 2018,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "maharshi-2019",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "O Seeta Katha",
+      "releaseYear": 1974,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7073325",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Eduruleni Manishi",
+      "releaseYear": 1975,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48674170",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Yuga Purushudu",
+      "releaseYear": 1978,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48671462",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Agni Parvatam",
+      "releaseYear": 1985,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4693202",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Brahma Rudrulu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4955503",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Aakhari Poratam",
+      "releaseYear": 1988,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4661335",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Jagadeka Veerudu Athiloka Sundari",
+      "releaseYear": 1990,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q2817329",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Govinda Govinda",
+      "releaseYear": 1993,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5589865",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Govinda Govinda",
+      "releaseYear": 1994,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5589865",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Pelli Sandadi",
+      "releaseYear": 1996,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13002940",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Ravoyi Chandamama",
+      "releaseYear": 1999,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7296822",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Azad",
+      "releaseYear": 2000,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4832019",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Student No.1",
+      "releaseYear": 2001,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7627724",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Balu ABCDEFG",
+      "releaseYear": 2005,
+      "wikidataProperty": "P162",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4853026",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Subash Chandra Bose",
+      "releaseYear": 2005,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7630833",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Kathanayakudu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16250236",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Shakti",
+      "releaseYear": 2011,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13010360",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "title": "Sarocharu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P272",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7424425",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

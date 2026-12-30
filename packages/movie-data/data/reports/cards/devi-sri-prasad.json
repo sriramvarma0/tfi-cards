@@ -1,0 +1,1230 @@
+{
+  "cardId": "devi-sri-prasad",
+  "displayName": "Devi Sri Prasad",
+  "category": "music_director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3523638",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 33
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q3523638",
+      "fetchedAt": "2026-12-30T11:53:04.022Z",
+      "rawCandidateCount": 82,
+      "deduplicatedCandidateCount": 82
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "1-nenokkadine-2014",
+      "title": "1: Nenokkadine",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1:_Nenokkadine",
+          "reference": "1: Nenokkadine (2014) - Sukumar filmography - Wikipedia"
+        },
+        {
+          "sourceName": "BookMyShow",
+          "reference": "1: Nenokkadine composer DSP corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "100-percent-love-2011",
+      "title": "100% Love",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)",
+          "reference": "100% Love (2011) - Sukumar filmography - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "adhurs-2010",
+      "title": "Adhurs",
+      "releaseYear": 2010,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Adhurs",
+          "reference": "Adhurs (2010) - Wikipedia"
+        },
+        {
+          "sourceName": "Filmibeat",
+          "reference": "Adhurs listed in Nayanthara Telugu filmography"
+        }
+      ]
+    },
+    {
+      "movieId": "arya-2-2009",
+      "title": "Arya 2",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arya_2",
+          "reference": "Arya 2 (2009) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Arya 2 cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "arya-2004",
+      "title": "Arya",
+      "releaseYear": 2004,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arya_(2004_film)",
+          "reference": "Arya (2004 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "attarintiki-daredi-2013",
+      "title": "Attarintiki Daredi",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Attarintiki_Daredi",
+          "reference": "Attarintiki Daredi (2013) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bharat-ane-nenu-2018",
+      "title": "Bharat Ane Nenu",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu",
+          "reference": "Bharat Ane Nenu (2018) - Wikipedia"
+        },
+        {
+          "sourceName": "Rotten Tomatoes / MovieMeter",
+          "reference": "Bharat Ane Nenu cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "f2-fun-and-frustration-2019",
+      "title": "F2: Fun and Frustration",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F2:_Fun_and_Frustration",
+          "reference": "F2: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "f3-fun-and-frustration-2022",
+      "title": "F3: Fun and Frustration",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration",
+          "reference": "F3: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "gabbar-singh-2012",
+      "title": "Gabbar Singh",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)",
+          "reference": "Gabbar Singh (film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Rotten Tomatoes",
+          "reference": "Gabbar Singh cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "iddarammayilatho-2013",
+      "title": "Iddarammayilatho",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Iddarammayilatho",
+          "reference": "Iddarammayilatho (2013) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jagadam-2007",
+      "title": "Jagadam",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jagadam",
+          "reference": "Jagadam (2007) - Sukumar filmography - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jalsa-2008",
+      "title": "Jalsa",
+      "releaseYear": 2008,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jalsa",
+          "reference": "Jalsa (2008) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "janatha-garage-2016",
+      "title": "Janatha Garage",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Janatha_Garage",
+          "reference": "Janatha Garage (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "julayi-2012",
+      "title": "Julayi",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Julayi",
+          "reference": "Julayi (2012) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "khaidi-no-150-2017",
+      "title": "Khaidi No. 150",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Khaidi_No._150",
+          "reference": "Khaidi No. 150 (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / FridayGrid / Ragalahari",
+          "reference": "Khaidi No. 150 cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "king-2008",
+      "title": "King",
+      "releaseYear": 2008,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/King_(2008_film)",
+          "reference": "King (2008 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango / Ragalahari",
+          "reference": "King (2008) cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "maharshi-2019",
+      "title": "Maharshi",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maharshi_(2019_film)",
+          "reference": "Maharshi (2019 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / FilmAffinity",
+          "reference": "Maharshi cast & dual banner producers corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "mass-2004",
+      "title": "Mass",
+      "releaseYear": 2004,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mass_(2004_film)",
+          "reference": "Mass (2004 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Plex",
+          "reference": "Mass (2004) cast & credits corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "mirchi-2013",
+      "title": "Mirchi",
+      "releaseYear": 2013,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mirchi_(2013_film)",
+          "reference": "Mirchi (2013 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "mr-perfect-2011",
+      "title": "Mr. Perfect",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mr._Perfect_(film)",
+          "reference": "Mr. Perfect (film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Mr. Perfect cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "nannaku-prematho-2016",
+      "title": "Nannaku Prematho",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nannaku_Prematho",
+          "reference": "Nannaku Prematho (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Nannaku Prematho cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "nenu-local-2017",
+      "title": "Nenu Local",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nenu_Local",
+          "reference": "Nenu Local (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Prime Video",
+          "reference": "Nenu Local cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "nenu-sailaja-2016",
+      "title": "Nenu Sailaja",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nenu_Sailaja",
+          "reference": "Nenu Sailaja (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Nenu Sailaja cast & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-2-the-rule-2024",
+      "title": "Pushpa 2: The Rule",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule",
+          "reference": "Pushpa 2: The Rule (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pushpa-the-rise-2021",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+          "reference": "Pushpa: The Rise (2021) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "rangasthalam-2018",
+      "title": "Rangasthalam",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "music_soundtrack",
+        "music_background_score"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rangasthalam",
+          "reference": "Rangasthalam (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarileru-neekevvaru-2020",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru",
+          "reference": "Sarileru Neekevvaru (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "so-satyamurthy-2015",
+      "title": "S/O Satyamurthy",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/S/O_Satyamurthy",
+          "reference": "S/O Satyamurthy (2015) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "S/O Satyamurthy cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "srimanthudu-2015",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Srimanthudu",
+          "reference": "Srimanthudu (2015) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "tulasi-2007",
+      "title": "Tulasi",
+      "releaseYear": 2007,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tulasi_(2007_film)",
+          "reference": "Tulasi (2007 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Tulasi (2007) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "waltair-veerayya-2023",
+      "title": "Waltair Veerayya",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Waltair_Veerayya",
+          "reference": "Waltair Veerayya (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "yevadu-2014",
+      "title": "Yevadu",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yevadu",
+          "reference": "Yevadu (2014) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 30,
+    "inWikidataNotCanonicalCount": 52,
+    "inCanonicalNotWikidataCount": 3,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 42
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "julayi-2012",
+      "title": "Julayi",
+      "releaseYear": 2012,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "king-2008",
+      "title": "King",
+      "releaseYear": 2008,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "pushpa-2-the-rule-2024",
+      "title": "Pushpa 2: The Rule",
+      "releaseYear": 2024,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Devi",
+      "releaseYear": 1999,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q9206626",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Anandam",
+      "releaseYear": 2001,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4751336",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Navvuthu Bathakalira",
+      "releaseYear": 2001,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16252214",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Kalusukovalani",
+      "releaseYear": 2002,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6354639",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Khadgam",
+      "releaseYear": 2002,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6398880",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Manmadhudu",
+      "releaseYear": 2002,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6750638",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Sontham",
+      "releaseYear": 2002,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16962204",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Thotti Gang",
+      "releaseYear": 2002,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7796936",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Shankar Dada MBBS",
+      "releaseYear": 2004,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7488679",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Varsham",
+      "releaseYear": 2004,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7916121",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Venky",
+      "releaseYear": 2004,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7920110",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Andarivaadu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4753618",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Bhadra",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900534",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Bunny",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4997836",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Naa Alludu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6956488",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Nuvvostanante Nenoddantana",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3536188",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Oka Oorilo",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7081692",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Bommarillu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3536183",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Pournami",
+      "releaseYear": 2006,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7235723",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Rakhi",
+      "releaseYear": 2006,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13007654",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Aata",
+      "releaseYear": 2007,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4662755",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Shankar Dada Zindabad",
+      "releaseYear": 2007,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7488680",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Ready",
+      "releaseYear": 2008,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7300646",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Adhurs",
+      "releaseYear": 2009,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1008801",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Current",
+      "releaseYear": 2009,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5195026",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Namo Venkatesa",
+      "releaseYear": 2010,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6961976",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Dhada",
+      "releaseYear": 2011,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268671",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Oosaravelli",
+      "releaseYear": 2011,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3764194",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Dhamarukam",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5268822",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Julai",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6305601",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Sarocharu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7424425",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Aravind 2",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4784507",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Bhai",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900725",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Alludu Seenu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16974667",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Legend",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15987830",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Kumari 21F",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19892994",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Shivam",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20647935",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Sardar Gabbar Singh",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20814736",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Duvvada Jagannadham",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27356397",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Gautamiputra Satakarni",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25210973",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Jai Lava Kusa",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q29344775",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Jaya Janaki Nayaka",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30645676",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "MCA",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39071910",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Rarandoi Veduka Chudham",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q29831847",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Vunnadhi Okate Zindagi",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39057414",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Hello Guru Prema Kosame",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q58411508",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Chitralahari",
+      "releaseYear": 2019,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q63981881",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Venky Mama",
+      "releaseYear": 2019,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738435",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Vinaya Vidheya Rama",
+      "releaseYear": 2019,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q58461436",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Uppena",
+      "releaseYear": 2020,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85812404",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "The Warrior",
+      "releaseYear": 2022,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q110625349",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "title": "Thandel",
+      "releaseYear": 2025,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q131583972",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

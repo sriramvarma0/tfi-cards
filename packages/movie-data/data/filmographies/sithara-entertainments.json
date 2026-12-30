@@ -1,0 +1,251 @@
+{
+  "cardId": "sithara-entertainments",
+  "displayName": "Sithara Entertainments",
+  "category": "producer",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": null,
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 9,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 9,
+    "verifiedMovies": 8,
+    "pendingVerification": 1,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "babu-bangaram-2016:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Babu Bangaram",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "babu-bangaram-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Babu_Bangaram"
+      ]
+    },
+    {
+      "candidateId": "babu-bangaram-2016:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Babu Bangaram",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "babu-bangaram-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Babu_Bangaram"
+      ]
+    },
+    {
+      "candidateId": "premam-2016:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Premam",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premam-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Premam_(2016_film)"
+      ]
+    },
+    {
+      "candidateId": "jersey-2019:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Jersey",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jersey-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "jersey-2019:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Jersey",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jersey-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "bheeshma-2020:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Bheeshma",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheeshma-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheeshma_(film)"
+      ]
+    },
+    {
+      "candidateId": "bheeshma-2020:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Bheeshma",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheeshma-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheeshma_(film)"
+      ]
+    },
+    {
+      "candidateId": "bheemla-nayak-2022:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Bheemla Nayak",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheemla-nayak-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheemla_Nayak"
+      ]
+    },
+    {
+      "candidateId": "bheemla-nayak-2022:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Bheemla Nayak",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheemla-nayak-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheemla_Nayak"
+      ]
+    },
+    {
+      "candidateId": "guntur-kaaram-2024:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Guntur Kaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Co/executive producer (Haarika & Hassine Creations main banner)",
+      "verificationStatus": "partially_verified",
+      "mappedMovieId": "guntur-kaaram-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+      ],
+      "notes": "Main production banner is Haarika & Hassine Creations; not promoted to confirmed Sithara Entertainments credit."
+    },
+    {
+      "candidateId": "lucky-baskhar-2024:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Lucky Baskhar",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lucky-baskhar-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Lucky_Baskhar"
+      ]
+    },
+    {
+      "candidateId": "lucky-baskhar-2024:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Lucky Baskhar",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lucky-baskhar-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Lucky_Baskhar"
+      ]
+    },
+    {
+      "candidateId": "tillu-square-2024:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Tillu Square",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tillu-square-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Tillu_Square"
+      ]
+    },
+    {
+      "candidateId": "tillu-square-2024:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Tillu Square",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tillu-square-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Tillu_Square"
+      ]
+    },
+    {
+      "candidateId": "daaku-maharaaj-2025:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Daaku Maharaaj",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daaku-maharaaj-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Daaku_Maharaaj"
+      ]
+    },
+    {
+      "candidateId": "daaku-maharaaj-2025:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Daaku Maharaaj",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daaku-maharaaj-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Daaku_Maharaaj"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

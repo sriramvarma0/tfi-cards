@@ -1,0 +1,278 @@
+{
+  "cardId": "sithara-entertainments",
+  "displayName": "Sithara Entertainments",
+  "category": "producer",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": null,
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 9
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "babu-bangaram-2016",
+      "title": "Babu Bangaram",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Babu_Bangaram",
+          "reference": "Babu Bangaram (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Filmibeat",
+          "reference": "Babu Bangaram cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "bheemla-nayak-2022",
+      "title": "Bheemla Nayak",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bheemla_Nayak",
+          "reference": "Bheemla Nayak (2022) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bheeshma-2020",
+      "title": "Bheeshma",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bheeshma_(film)",
+          "reference": "Bheeshma (2020) - Wikipedia"
+        },
+        {
+          "sourceName": "Metacritic / TV Guide",
+          "reference": "Bheeshma cast & Sithara producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "daaku-maharaaj-2025",
+      "title": "Daaku Maharaaj",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daaku_Maharaaj",
+          "reference": "Daaku Maharaaj (2025) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "partially_verified"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guntur_Kaaram",
+          "reference": "Guntur Kaaram (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jersey-2019",
+      "title": "Jersey",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jersey_(2019_film)",
+          "reference": "Jersey (2019 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "lucky-baskhar-2024",
+      "title": "Lucky Baskhar",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lucky_Baskhar",
+          "reference": "Lucky Baskhar (2024) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari / Fandango / TV Guide",
+          "reference": "Lucky Baskhar Sithara Entertainments credit corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "premam-2016",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Premam_(2016_film)",
+          "reference": "Premam (2016 Telugu film) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff / RMDb",
+          "reference": "Premam cameos, producer & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "tillu-square-2024",
+      "title": "Tillu Square",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "producer_banner",
+        "producer_individual"
+      ],
+      "verificationStatuses": [
+        "confirmed",
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tillu_Square",
+          "reference": "Tillu Square (2024) - Wikipedia"
+        },
+        {
+          "sourceName": "Filmibeat / District / TV Guide",
+          "reference": "Tillu Square Sithara Entertainments credit corroborated via search results"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 0,
+    "inWikidataNotCanonicalCount": 0,
+    "inCanonicalNotWikidataCount": 9,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 18
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "babu-bangaram-2016",
+      "title": "Babu Bangaram",
+      "releaseYear": 2016,
+      "reason": "No Wikidata raw snapshot collected yet."
+    },
+    {
+      "movieId": "bheemla-nayak-2022",
+      "title": "Bheemla Nayak",
+      "releaseYear": 2022,
+      "reason": "No Wikidata raw snapshot collected yet."
+    },
+    {
+      "movieId": "bheeshma-2020",
+      "title": "Bheeshma",
+      "releaseYear": 2020,
+      "reason": "No Wikidata raw snapshot collected yet."
+    },
+    {
+      "movieId": "daaku-maharaaj-2025",
+      "title": "Daaku Maharaaj",
+      "releaseYear": 2025,
+      "reason": "No Wikidata raw snapshot collected yet."
+    },
+    {
+      "movieId": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram",
+      "releaseYear": 2024,
+      "reason": "No Wikidata raw snapshot collected yet."
+    },
+    {
+      "movieId": "jersey-2019",
+      "title": "Jersey",
+      "releaseYear": 2019,
+      "reason": "No Wikidata raw snapshot collected yet."
+    },
+    {
+      "movieId": "lucky-baskhar-2024",
+      "title": "Lucky Baskhar",
+      "releaseYear": 2024,
+      "reason": "No Wikidata raw snapshot collected yet."
+    },
+    {
+      "movieId": "premam-2016",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "reason": "No Wikidata raw snapshot collected yet."
+    },
+    {
+      "movieId": "tillu-square-2024",
+      "title": "Tillu Square",
+      "releaseYear": 2024,
+      "reason": "No Wikidata raw snapshot collected yet."
+    }
+  ],
+  "inWikidataNotCanonical": [],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

@@ -1,0 +1,138 @@
+{
+  "cardId": "keerthy-suresh",
+  "displayName": "Keerthy Suresh",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q17403476",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 8,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 8,
+    "verifiedMovies": 8,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "nenu-sailaja-2016:keerthy-suresh:acting_lead:keerthy-suresh",
+      "title": "Nenu Sailaja",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sailaja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-sailaja-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nenu_Sailaja"
+      ]
+    },
+    {
+      "candidateId": "nenu-local-2017:keerthy-suresh:acting_lead:keerthy-suresh",
+      "title": "Nenu Local",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Keerthi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-local-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nenu_Local"
+      ]
+    },
+    {
+      "candidateId": "agnyaathavaasi-2018:keerthy-suresh:acting_lead:keerthy-suresh",
+      "title": "Agnyaathavaasi",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sukumari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "agnyaathavaasi-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Agnyaathavaasi"
+      ]
+    },
+    {
+      "candidateId": "mahanati-2018:keerthy-suresh:acting_lead:keerthy-suresh",
+      "title": "Mahanati",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Savitri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mahanati-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mahanati"
+      ]
+    },
+    {
+      "candidateId": "sarkaru-vaari-paata-2022:keerthy-suresh:acting_lead:keerthy-suresh",
+      "title": "Sarkaru Vaari Paata",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kalaavathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarkaru-vaari-paata-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+      ]
+    },
+    {
+      "candidateId": "bholaa-shankar-2023:keerthy-suresh:acting_lead:keerthy-suresh",
+      "title": "Bholaa Shankar",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mahalakshmi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bholaa-shankar-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bholaa_Shankar"
+      ]
+    },
+    {
+      "candidateId": "dasara-2023:keerthy-suresh:acting_lead:keerthy-suresh",
+      "title": "Dasara",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vennala",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dasara-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Dasara_(2023_film)"
+      ]
+    },
+    {
+      "candidateId": "kalki-2898-ad-2024:keerthy-suresh:acting_voice:keerthy-suresh",
+      "title": "Kalki 2898 AD",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_voice",
+      "roleOrContribution": "Voice of Bujji (BU-JZ-1)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalki-2898-ad-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kalki_2898_AD"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

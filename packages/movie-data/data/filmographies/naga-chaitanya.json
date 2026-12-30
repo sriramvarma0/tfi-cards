@@ -1,0 +1,124 @@
+{
+  "cardId": "naga-chaitanya",
+  "displayName": "Naga Chaitanya",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6958274",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 7,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 7,
+    "verifiedMovies": 7,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "100-percent-love-2011:naga-chaitanya:acting_lead:naga-chaitanya",
+      "title": "100% Love",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "100-percent-love-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "manam-2014:naga-chaitanya:acting_lead:naga-chaitanya",
+      "title": "Manam",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Radha Mohan / Nagarjuna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manam-2014",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Manam_(film)"
+      ]
+    },
+    {
+      "candidateId": "premam-2016:naga-chaitanya:acting_lead:naga-chaitanya",
+      "title": "Premam",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vikram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premam-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Premam_(2016_film)"
+      ]
+    },
+    {
+      "candidateId": "mahanati-2018:naga-chaitanya:acting_supporting:naga-chaitanya",
+      "title": "Mahanati",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Akkineni Nageswara Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mahanati-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mahanati"
+      ]
+    },
+    {
+      "candidateId": "majili-2019:naga-chaitanya:acting_lead:naga-chaitanya",
+      "title": "Majili",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Poorna Chandra Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "majili-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Majili"
+      ]
+    },
+    {
+      "candidateId": "venky-mama-2019:naga-chaitanya:acting_lead:naga-chaitanya",
+      "title": "Venky Mama",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Karthik",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "venky-mama-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Venky_Mama"
+      ]
+    },
+    {
+      "candidateId": "bangarraju-2022:naga-chaitanya:acting_lead:naga-chaitanya",
+      "title": "Bangarraju",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chinna Bangarraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bangarraju-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bangarraju"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

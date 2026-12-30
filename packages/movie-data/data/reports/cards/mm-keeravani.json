@@ -1,0 +1,1332 @@
+{
+  "cardId": "mm-keeravani",
+  "displayName": "M. M. Keeravani",
+  "category": "music_director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3765059",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 11
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q3765059",
+      "fetchedAt": "2026-12-30T11:53:02.178Z",
+      "rawCandidateCount": 116,
+      "deduplicatedCandidateCount": 116
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "annamayya-1997",
+      "title": "Annamayya",
+      "releaseYear": 1997,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Annamayya_(film)",
+          "reference": "Annamayya (film) - Wikipedia"
+        },
+        {
+          "sourceName": "Prime Video / Apple TV",
+          "reference": "Annamayya (1997) cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "baahubali-2-the-conclusion-2017",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion",
+          "reference": "Baahubali 2: The Conclusion - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "baahubali-the-beginning-2015",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning",
+          "reference": "Baahubali: The Beginning - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "chatrapathi-2005",
+      "title": "Chatrapathi",
+      "releaseYear": 2005,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chatrapathi_(2005_film)",
+          "reference": "Chatrapathi (2005 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "eega-2012",
+      "title": "Eega",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Eega",
+          "reference": "Eega (2012) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "gharana-mogudu-1992",
+      "title": "Gharana Mogudu",
+      "releaseYear": 1992,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gharana_Mogudu",
+          "reference": "Gharana Mogudu (1992) - Wikipedia"
+        },
+        {
+          "sourceName": "Plex / Rotten Tomatoes",
+          "reference": "Gharana Mogudu cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "magadheera-2009",
+      "title": "Magadheera",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Magadheera",
+          "reference": "Magadheera (2009) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "pelli-sandad-2021",
+      "title": "Pelli SandaD",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pelli_SandaD",
+          "reference": "Pelli SandaD (2021) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff",
+          "reference": "Pelli SandaD cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "rrr-2022",
+      "title": "RRR",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/RRR",
+          "reference": "RRR (2022) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "simhadri-2003",
+      "title": "Simhadri",
+      "releaseYear": 2003,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simhadri_(2003_film)",
+          "reference": "Simhadri (2003 film) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Simhadri (2003) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "vikramarkudu-2006",
+      "title": "Vikramarkudu",
+      "releaseYear": 2006,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vikramarkudu",
+          "reference": "Vikramarkudu (2006) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 9,
+    "inWikidataNotCanonicalCount": 107,
+    "inCanonicalNotWikidataCount": 2,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 22
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "chatrapathi-2005",
+      "title": "Chatrapathi",
+      "releaseYear": 2005,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "pelli-sandad-2021",
+      "title": "Pelli SandaD",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Pelli SandaD",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q108805666",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Varanasi",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q133231406",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Vishwambhara",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q124301051",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Dagudumuthala Dampathyam",
+      "releaseYear": 1990,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24886166",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Surya Putrulu",
+      "releaseYear": 1990,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16964543",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Aswani",
+      "releaseYear": 1991,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12990871",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Attintlo Adde Mogudu",
+      "releaseYear": 1991,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15688501",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Kshana Kshanam",
+      "releaseYear": 1991,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6440774",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "People's Encounter",
+      "releaseYear": 1991,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7165548",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Seetharamaiah Gari Manavaralu",
+      "releaseYear": 1991,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7445982",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Aapadbandhavudu",
+      "releaseYear": 1992,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4661635",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Allari Mogudu",
+      "releaseYear": 1992,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4731159",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Laati",
+      "releaseYear": 1992,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16250672",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "President Gari Pellam",
+      "releaseYear": 1992,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7241222",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Sahasam",
+      "releaseYear": 1992,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18809187",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Sundarakanda",
+      "releaseYear": 1992,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7639231",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Teja",
+      "releaseYear": 1992,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20875851",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Aadarsham",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18809198",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Abbaigaru",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4663690",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Allari Alludu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4731157",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Allari Priyudu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4731163",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Kondapalli Raja",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6428952",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Maatra Devo Bhava",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6787934",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Major Chandrakanth",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6738038",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Mister Pellam",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6880201",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Rajeswari Kalyanam",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q29026425",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Rakshana",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18393311",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Varasudu",
+      "releaseYear": 1993,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7915475",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Allari Premikudu",
+      "releaseYear": 1994,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q12990804",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Anna",
+      "releaseYear": 1994,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18209386",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Bobbili Simham",
+      "releaseYear": 1994,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4934672",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Criminal",
+      "releaseYear": 1994,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5185521",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Gandeevam",
+      "releaseYear": 1994,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5520622",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Muddula Priyudu",
+      "releaseYear": 1994,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6931622",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "S. P. Parasuram",
+      "releaseYear": 1994,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7387748",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Teerpu",
+      "releaseYear": 1994,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18809286",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Gharana Bullodu",
+      "releaseYear": 1995,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5555687",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Mounam",
+      "releaseYear": 1995,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6919084",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Subha Sankalpam",
+      "releaseYear": 1995,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7631164",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Bombay Priyudu",
+      "releaseYear": 1996,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4940573",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Jabilamma Pelli",
+      "releaseYear": 1996,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18809376",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Pavithra Bandham",
+      "releaseYear": 1996,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4254248",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Pelli Sandadi",
+      "releaseYear": 1996,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13002940",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Rambantu",
+      "releaseYear": 1996,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7289180",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Rayudugaru Nayudugaru",
+      "releaseYear": 1996,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13008152",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Sahasa Veerudu Sagara Kanya",
+      "releaseYear": 1996,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7399534",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Priyaragalu",
+      "releaseYear": 1997,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17495829",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Pandaga",
+      "releaseYear": 1998,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26720558",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Paradesi",
+      "releaseYear": 1998,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28179584",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Pelli Kanuka",
+      "releaseYear": 1998,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13002925",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Sri Sita Ramula Kalyanam Chootamu Raarandi",
+      "releaseYear": 1998,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16338895",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Wife of V. Varaprasad",
+      "releaseYear": 1998,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7999474",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Alludugaaru Vachcharu",
+      "releaseYear": 1999,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19881875",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Seetharama Raju",
+      "releaseYear": 1999,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18356636",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Choosoddaam Randi",
+      "releaseYear": 2000,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19891186",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Akasa Veedhilo",
+      "releaseYear": 2001,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4700313",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Bava Nachadu",
+      "releaseYear": 2001,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4873626",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Student No.1",
+      "releaseYear": 2001,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7627724",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Evare Atagaadu",
+      "releaseYear": 2002,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5416066",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Lahiri Lahiri Lahirilo",
+      "releaseYear": 2002,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26720516",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Seetayya",
+      "releaseYear": 2002,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16948192",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Ee Abbai Chala Manchodu",
+      "releaseYear": 2003,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5347004",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Gangotri",
+      "releaseYear": 2003,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5521175",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Maa Alludu Very Good",
+      "releaseYear": 2003,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q24039586",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Okariki Okaru",
+      "releaseYear": 2003,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7081831",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Pilisthe Palukutha",
+      "releaseYear": 2003,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16253012",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Naa Autograph",
+      "releaseYear": 2004,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16251990",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Nenunnanu",
+      "releaseYear": 2004,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16252330",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Simhadri",
+      "releaseYear": 2004,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Sye",
+      "releaseYear": 2004,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7660264",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Allari Bullodu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4731158",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Anukokunda Oka Roju",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4777773",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Chhatrapati",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q251908",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Jagapati",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25094924",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Simhadri",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Amma Cheppindi",
+      "releaseYear": 2006,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4747088",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Khatarnak",
+      "releaseYear": 2006,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6400894",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Simhadri",
+      "releaseYear": 2006,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7517709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Sri Ramadasu",
+      "releaseYear": 2006,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7586215",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Bhookailas",
+      "releaseYear": 2007,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4901964",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Okkadunnadu",
+      "releaseYear": 2007,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7082065",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Yamadonga",
+      "releaseYear": 2007,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3765015",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Gunde Jhallumandi",
+      "releaseYear": 2008,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q11702900",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Krishnarjuna",
+      "releaseYear": 2008,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6437613",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Panduranga",
+      "releaseYear": 2008,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7130776",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Pravarakhyudu",
+      "releaseYear": 2009,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16341178",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Jhummandi Naadam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q1010082",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Maryada Ramanna",
+      "releaseYear": 2010,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6781058",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Rama Rama Krishna Krishna",
+      "releaseYear": 2010,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7288649",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Vedam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5489917",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Badrinadh",
+      "releaseYear": 2011,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4841135",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Rajanna",
+      "releaseYear": 2011,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7285741",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Dammu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5212696",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Shirdi Sai",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7498347",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Emo Gurram Egaravachu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15691262",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Anamika",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15616769",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Dikkulu Choodaku Ramayya",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18220902",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Size Zero",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19363454",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Lacchimdeviki O Lekkundi",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21646631",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Baahubali: The Beginning",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13897247",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Om Namo Venkatesaya",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26158119",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21001674",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Savyasachi",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39074090",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "N.T.R: Kathanayukudu",
+      "releaseYear": 2019,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55641180",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "N.T.R: Mahanayakudu",
+      "releaseYear": 2019,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60737550",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "title": "Hari Hara Veera Mallu",
+      "releaseYear": 2025,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q105886670",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

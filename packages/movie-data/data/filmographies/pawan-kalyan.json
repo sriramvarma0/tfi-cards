@@ -1,0 +1,124 @@
+{
+  "cardId": "pawan-kalyan",
+  "displayName": "Pawan Kalyan",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6067643",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 7,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 7,
+    "verifiedMovies": 7,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "thammudu-1999:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Thammudu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Subbu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thammudu-1999",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Thammudu"
+      ]
+    },
+    {
+      "candidateId": "jalsa-2008:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Jalsa",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sanjay Sahu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jalsa-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jalsa"
+      ]
+    },
+    {
+      "candidateId": "gabbar-singh-2012:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Gabbar Singh",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Venkataratnam Naidu / Gabbar Singh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gabbar-singh-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)"
+      ]
+    },
+    {
+      "candidateId": "attarintiki-daredi-2013:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Attarintiki Daredi",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Goutham Nanda / Siddartha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "attarintiki-daredi-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
+      ]
+    },
+    {
+      "candidateId": "agnyaathavaasi-2018:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Agnyaathavaasi",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Abhijith Bhargav",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "agnyaathavaasi-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Agnyaathavaasi"
+      ]
+    },
+    {
+      "candidateId": "vakeel-saab-2021:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Vakeel Saab",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Advocate Konidela Satyadev",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vakeel-saab-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Vakeel_Saab"
+      ]
+    },
+    {
+      "candidateId": "bheemla-nayak-2022:pawan-kalyan:acting_lead:pawan-kalyan",
+      "title": "Bheemla Nayak",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bheemla Nayak",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheemla-nayak-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheemla_Nayak"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

@@ -1,0 +1,124 @@
+{
+  "cardId": "nandamuri-balakrishna",
+  "displayName": "Nandamuri Balakrishna",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6963169",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 7,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 7,
+    "verifiedMovies": 7,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "samarasimha-reddy-1999:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Samarasimha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Samarasimha Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "samarasimha-reddy-1999",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Samarasimha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "simha-2010:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Simha",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Srimannarayana / Narasimha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simha-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Simha_(2010_film)"
+      ]
+    },
+    {
+      "candidateId": "sri-rama-rajyam-2011:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Sri Rama Rajyam",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lord Rama",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-rama-rajyam-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sri_Rama_Rajyam"
+      ]
+    },
+    {
+      "candidateId": "jai-simha-2018:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Jai Simha",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Narasimha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jai-simha-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jai_Simha"
+      ]
+    },
+    {
+      "candidateId": "bhagavanth-kesari-2023:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Bhagavanth Kesari",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nelakonda Bhagavanth Kesari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhagavanth-kesari-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bhagavanth_Kesari"
+      ]
+    },
+    {
+      "candidateId": "veera-simha-reddy-2023:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Veera Simha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veera Simha Reddy / Jai Simha Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veera-simha-reddy-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Veera_Simha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "daaku-maharaaj-2025:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Daaku Maharaaj",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lead role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daaku-maharaaj-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Daaku_Maharaaj"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

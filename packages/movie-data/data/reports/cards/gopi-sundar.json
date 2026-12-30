@@ -1,0 +1,286 @@
+{
+  "cardId": "gopi-sundar",
+  "displayName": "Gopi Sundar",
+  "category": "music_director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q5584286",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 7
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q5584286",
+      "fetchedAt": "2026-12-30T11:53:08.862Z",
+      "rawCandidateCount": 17,
+      "deduplicatedCandidateCount": 17
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "bhale-bhale-magadivoy-2015",
+      "title": "Bhale Bhale Magadivoy",
+      "releaseYear": 2015,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bhale_Bhale_Magadivoy",
+          "reference": "Bhale Bhale Magadivoy (2015) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "geetha-govindam-2018",
+      "title": "Geetha Govindam",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Geetha_Govindam",
+          "reference": "Geetha Govindam (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "majili-2019",
+      "title": "Majili",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Majili",
+          "reference": "Majili (2019) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "most-eligible-bachelor-2021",
+      "title": "Most Eligible Bachelor",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Most_Eligible_Bachelor",
+          "reference": "Most Eligible Bachelor (2021) - Wikipedia"
+        },
+        {
+          "sourceName": "StudioFlicks",
+          "reference": "Most Eligible Bachelor cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "ninnu-kori-2017",
+      "title": "Ninnu Kori",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ninnu_Kori",
+          "reference": "Ninnu Kori (2017) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "oopiri-2016",
+      "title": "Oopiri",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Oopiri",
+          "reference": "Oopiri (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "premam-2016",
+      "title": "Premam",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Premam_(2016_film)",
+          "reference": "Premam (2016 Telugu film) - Wikipedia"
+        },
+        {
+          "sourceName": "Moviebuff / RMDb",
+          "reference": "Premam cameos, producer & music corroborated via search results"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 6,
+    "inWikidataNotCanonicalCount": 11,
+    "inCanonicalNotWikidataCount": 1,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 16
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "most-eligible-bachelor-2021",
+      "title": "Most Eligible Bachelor",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "Malli Malli Idi Rani Roju",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19263801",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "Majnu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27958476",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "Seethamma Andalu Ramayya Sitralu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q22674214",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "2 Countries",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48671804",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "Pantham",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55080296",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "Raju Gadu",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q54319709",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "Sailaja Reddy Alludu",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48671172",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "Tej I Love You",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55392214",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "Samajavaragamana",
+      "releaseYear": 2023,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q118246710",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "Dhoom Dhaam",
+      "releaseYear": 2024,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q129750759",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "title": "Purushothamudu",
+      "releaseYear": 2024,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q128872324",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

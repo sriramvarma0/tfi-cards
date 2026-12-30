@@ -1,0 +1,124 @@
+{
+  "cardId": "ss-rajamouli",
+  "displayName": "S. S. Rajamouli",
+  "category": "director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3521531",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 7,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 7,
+    "verifiedMovies": 7,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "chatrapathi-2005:ss-rajamouli:director:s-s-rajamouli",
+      "title": "Chatrapathi",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chatrapathi-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Chatrapathi_(2005_film)"
+      ]
+    },
+    {
+      "candidateId": "vikramarkudu-2006:ss-rajamouli:director:s-s-rajamouli",
+      "title": "Vikramarkudu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vikramarkudu-2006",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Vikramarkudu"
+      ]
+    },
+    {
+      "candidateId": "magadheera-2009:ss-rajamouli:director:s-s-rajamouli",
+      "title": "Magadheera",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "magadheera-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Magadheera"
+      ]
+    },
+    {
+      "candidateId": "eega-2012:ss-rajamouli:director:s-s-rajamouli",
+      "title": "Eega",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eega-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Eega"
+      ]
+    },
+    {
+      "candidateId": "baahubali-the-beginning-2015:ss-rajamouli:director:s-s-rajamouli",
+      "title": "Baahubali: The Beginning",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-the-beginning-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning"
+      ]
+    },
+    {
+      "candidateId": "baahubali-2-the-conclusion-2017:ss-rajamouli:director:s-s-rajamouli",
+      "title": "Baahubali 2: The Conclusion",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-2-the-conclusion-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+      ]
+    },
+    {
+      "candidateId": "rrr-2022:ss-rajamouli:director:s-s-rajamouli",
+      "title": "RRR",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rrr-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/RRR"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

@@ -1,0 +1,404 @@
+{
+  "cardId": "mythri-movie-makers",
+  "displayName": "Mythri Movie Makers",
+  "category": "producer",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q21190867",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 9,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 9,
+    "verifiedMovies": 9,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "srimanthudu-2015:mythri-movie-makers:producer_banner:mythri-movie-makers",
+      "title": "Srimanthudu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimanthudu-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Srimanthudu"
+      ]
+    },
+    {
+      "candidateId": "srimanthudu-2015:mythri-movie-makers:producer_individual:naveen-yerneni",
+      "title": "Srimanthudu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimanthudu-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Srimanthudu"
+      ]
+    },
+    {
+      "candidateId": "srimanthudu-2015:mythri-movie-makers:producer_individual:y-ravi-shankar",
+      "title": "Srimanthudu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimanthudu-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Srimanthudu"
+      ]
+    },
+    {
+      "candidateId": "janatha-garage-2016:mythri-movie-makers:producer_banner:mythri-movie-makers",
+      "title": "Janatha Garage",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janatha-garage-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Janatha_Garage"
+      ]
+    },
+    {
+      "candidateId": "janatha-garage-2016:mythri-movie-makers:producer_individual:naveen-yerneni",
+      "title": "Janatha Garage",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janatha-garage-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Janatha_Garage"
+      ]
+    },
+    {
+      "candidateId": "janatha-garage-2016:mythri-movie-makers:producer_individual:y-ravi-shankar",
+      "title": "Janatha Garage",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janatha-garage-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Janatha_Garage"
+      ]
+    },
+    {
+      "candidateId": "rangasthalam-2018:mythri-movie-makers:producer_banner:mythri-movie-makers",
+      "title": "Rangasthalam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rangasthalam-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Rangasthalam"
+      ]
+    },
+    {
+      "candidateId": "rangasthalam-2018:mythri-movie-makers:producer_individual:y-naveen",
+      "title": "Rangasthalam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rangasthalam-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Rangasthalam"
+      ]
+    },
+    {
+      "candidateId": "rangasthalam-2018:mythri-movie-makers:producer_individual:y-ravi-shankar",
+      "title": "Rangasthalam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rangasthalam-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Rangasthalam"
+      ]
+    },
+    {
+      "candidateId": "gang-leader-2019:mythri-movie-makers:producer_banner:mythri-movie-makers",
+      "title": "Gang Leader",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gang-leader-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gang_Leader_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "gang-leader-2019:mythri-movie-makers:producer_individual:naveen-yerneni",
+      "title": "Gang Leader",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gang-leader-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gang_Leader_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "gang-leader-2019:mythri-movie-makers:producer_individual:y-ravi-shankar",
+      "title": "Gang Leader",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gang-leader-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gang_Leader_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "pushpa-the-rise-2021:mythri-movie-makers:producer_banner:mythri-movie-makers",
+      "title": "Pushpa: The Rise",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-the-rise-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa:_The_Rise"
+      ]
+    },
+    {
+      "candidateId": "pushpa-the-rise-2021:mythri-movie-makers:producer_individual:naveen-yerneni",
+      "title": "Pushpa: The Rise",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-the-rise-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa:_The_Rise"
+      ]
+    },
+    {
+      "candidateId": "pushpa-the-rise-2021:mythri-movie-makers:producer_individual:yalamanchili-ravi-shankar",
+      "title": "Pushpa: The Rise",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-the-rise-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa:_The_Rise"
+      ]
+    },
+    {
+      "candidateId": "sarkaru-vaari-paata-2022:mythri-movie-makers:producer_banner:mythri-movie-makers",
+      "title": "Sarkaru Vaari Paata",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Co-production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarkaru-vaari-paata-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+      ]
+    },
+    {
+      "candidateId": "sarkaru-vaari-paata-2022:mythri-movie-makers:producer_individual:naveen-yerneni",
+      "title": "Sarkaru Vaari Paata",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Co-producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarkaru-vaari-paata-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+      ]
+    },
+    {
+      "candidateId": "sarkaru-vaari-paata-2022:mythri-movie-makers:producer_individual:y-ravi-shankar",
+      "title": "Sarkaru Vaari Paata",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Co-producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarkaru-vaari-paata-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+      ]
+    },
+    {
+      "candidateId": "veera-simha-reddy-2023:mythri-movie-makers:producer_banner:mythri-movie-makers",
+      "title": "Veera Simha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veera-simha-reddy-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Veera_Simha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "veera-simha-reddy-2023:mythri-movie-makers:producer_individual:naveen-yerneni",
+      "title": "Veera Simha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veera-simha-reddy-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Veera_Simha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "veera-simha-reddy-2023:mythri-movie-makers:producer_individual:yalamanchili-ravi-shankar",
+      "title": "Veera Simha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veera-simha-reddy-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Veera_Simha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "waltair-veerayya-2023:mythri-movie-makers:producer_banner:mythri-movie-makers",
+      "title": "Waltair Veerayya",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "waltair-veerayya-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+      ]
+    },
+    {
+      "candidateId": "waltair-veerayya-2023:mythri-movie-makers:producer_individual:naveen-yerneni",
+      "title": "Waltair Veerayya",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "waltair-veerayya-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+      ]
+    },
+    {
+      "candidateId": "waltair-veerayya-2023:mythri-movie-makers:producer_individual:y-ravi-shankar",
+      "title": "Waltair Veerayya",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "waltair-veerayya-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+      ]
+    },
+    {
+      "candidateId": "pushpa-2-the-rule-2024:mythri-movie-makers:producer_banner:mythri-movie-makers",
+      "title": "Pushpa 2: The Rule",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-2-the-rule-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+      ]
+    },
+    {
+      "candidateId": "pushpa-2-the-rule-2024:mythri-movie-makers:producer_individual:naveen-yerneni",
+      "title": "Pushpa 2: The Rule",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-2-the-rule-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+      ]
+    },
+    {
+      "candidateId": "pushpa-2-the-rule-2024:mythri-movie-makers:producer_individual:yalamanchili-ravi-shankar",
+      "title": "Pushpa 2: The Rule",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-2-the-rule-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

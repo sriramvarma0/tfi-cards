@@ -1,0 +1,1063 @@
+{
+  "cardId": "nandamuri-balakrishna",
+  "displayName": "Nandamuri Balakrishna",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6963169",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 7
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q6963169",
+      "fetchedAt": "2026-12-30T11:51:13.749Z",
+      "rawCandidateCount": 96,
+      "deduplicatedCandidateCount": 96
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "bhagavanth-kesari-2023",
+      "title": "Bhagavanth Kesari",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bhagavanth_Kesari",
+          "reference": "Bhagavanth Kesari (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "daaku-maharaaj-2025",
+      "title": "Daaku Maharaaj",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daaku_Maharaaj",
+          "reference": "Daaku Maharaaj (2025) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "jai-simha-2018",
+      "title": "Jai Simha",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jai_Simha",
+          "reference": "Jai Simha (2018) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Jai Simha listed in Nayanthara Telugu filmography"
+        }
+      ]
+    },
+    {
+      "movieId": "samarasimha-reddy-1999",
+      "title": "Samarasimha Reddy",
+      "releaseYear": 1999,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Samarasimha_Reddy",
+          "reference": "Samarasimha Reddy (1999) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "simha-2010",
+      "title": "Simha",
+      "releaseYear": 2010,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simha_(2010_film)",
+          "reference": "Simha (2010 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Filmibeat",
+          "reference": "Simha listed in Nayanthara Telugu filmography"
+        }
+      ]
+    },
+    {
+      "movieId": "sri-rama-rajyam-2011",
+      "title": "Sri Rama Rajyam",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sri_Rama_Rajyam",
+          "reference": "Sri Rama Rajyam (2011) - Wikipedia"
+        },
+        {
+          "sourceName": "Fandango",
+          "reference": "Sri Rama Rajyam cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "veera-simha-reddy-2023",
+      "title": "Veera Simha Reddy",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Veera_Simha_Reddy",
+          "reference": "Veera Simha Reddy (2023) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 7,
+    "inWikidataNotCanonicalCount": 89,
+    "inCanonicalNotWikidataCount": 0,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 9
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Aditya 999",
+      "releaseYear": null,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16058109",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Ram Raheem",
+      "releaseYear": 1974,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581292",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Tatamma Kala",
+      "releaseYear": 1974,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19599838",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Annadammula Anubandham",
+      "releaseYear": 1975,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4767763",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Daana Veera Soora Karna",
+      "releaseYear": 1977,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5207375",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Disco King",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571459",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Janani Janmabhoomi",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15701617",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Kathanayakudu",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19572410",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Mangammagari Manavadu",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6748753",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Palnati Puli",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19573563",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Sahasame Jeevitham",
+      "releaseYear": 1984,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581754",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Aatmabalam",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570724",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Babayi-Abbayi",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16341855",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Bhale Thammudu",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571046",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Kattula Kondaiah",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19572415",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Pattabhishekam",
+      "releaseYear": 1985,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13001552",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Anasuyamma Gari Alludu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570815",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Apoorva Sahodarulu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570862",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Deshoddharakudu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571416",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Kaliyuga Krishnudu",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19572366",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Muddula Krishnaiah",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19573102",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Nippulanti Manishi",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21869677",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Sita Rama Kalyanam",
+      "releaseYear": 1986,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19599620",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Allari Krishnaiah",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570787",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Bhanumati Gari Mogudu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13004827",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Bhargava Ramudu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571050",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Muvva Gopaludu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19573146",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "President Gari Abbai",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19580996",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Ramu",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16344614",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Sahasa Samrat",
+      "releaseYear": 1987,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581744",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Bharatamlo Bala Chandrudu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571049",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Donga Ramudu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13000113",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Inspector Pratap",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19572219",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Raktabhishekam",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581281",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Ramudu Bheemudu",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13008098",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Tiragabadda Telugubidda",
+      "releaseYear": 1988,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19600072",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Ashoka Chakravarthy",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570903",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Bala Gopaludu",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19570960",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Bhale Donga",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571043",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Muddula Mavayya",
+      "releaseYear": 1989,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19573104",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Lorry Driver",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6681742",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Muddula Menalludu",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19573105",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Nari Nari Naduma Murari",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6965919",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Prananiki Pranam",
+      "releaseYear": 1990,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19580843",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Aditya 369",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4683055",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Talli Tandrulu",
+      "releaseYear": 1991,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19599819",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Aswamedham",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15689310",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Dharma Kshetram",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19571442",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Rowdy Inspector",
+      "releaseYear": 1992,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581642",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Nippu Ravva",
+      "releaseYear": 1993,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13001146",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Bhairava Dweepam",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900802",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Bobbili Simham",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4934672",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Top Hero",
+      "releaseYear": 1994,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28164187",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Maato Pettukoku",
+      "releaseYear": 1995,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19572756",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Shri Krishnarjuna Vijayam",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18358257",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Vamsanikokkadu",
+      "releaseYear": 1996,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19600208",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Devudu",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18922817",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Muddula Mogudu",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18922844",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Peddannayya",
+      "releaseYear": 1997,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q13002759",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Pavitra Prema",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7155903",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Rana",
+      "releaseYear": 1998,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19581371",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Krishna Babu",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6437379",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Sultan",
+      "releaseYear": 1999,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7636583",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Goppinti Alludu",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5584325",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Vamsoddarakudu",
+      "releaseYear": 2000,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7913062",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Bhalevadivi Basu",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4900912",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Narasimha Naidu",
+      "releaseYear": 2001,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6965414",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Chennakeshava Reddy",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5091483",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Seema Simham",
+      "releaseYear": 2002,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7445876",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Palnati Brahmanayudu",
+      "releaseYear": 2003,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7128481",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Lakshmi Narasimha",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6479888",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Vijayendra Varma",
+      "releaseYear": 2004,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7929321",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Allari Pidugu",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4731161",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Veerabhadra",
+      "releaseYear": 2006,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7918140",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Maharadhi",
+      "releaseYear": 2007,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6733189",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Okka Magaadu",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7082063",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Panduranga",
+      "releaseYear": 2008,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7130776",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Mitrudu",
+      "releaseYear": 2009,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6882946",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Parama Veera Chakra",
+      "releaseYear": 2011,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7135105",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Adhinayakudu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4682538",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Srimannarayana",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7586411",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Uu Kodathara? Ulikki Padathara?",
+      "releaseYear": 2012,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7903521",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Legend",
+      "releaseYear": 2014,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q15987830",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Lion",
+      "releaseYear": 2015,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18702328",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Dictator",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20538696",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Gautamiputra Satakarni",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25210973",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Paisa Vasool",
+      "releaseYear": 2017,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30611853",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "N.T.R: Kathanayukudu",
+      "releaseYear": 2019,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55641180",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "title": "Akhanda 2",
+      "releaseYear": 2025,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q136514093",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

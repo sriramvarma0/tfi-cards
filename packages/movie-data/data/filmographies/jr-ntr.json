@@ -1,0 +1,152 @@
+{
+  "cardId": "jr-ntr",
+  "displayName": "Jr. NTR",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3498996",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 9,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 9,
+    "verifiedMovies": 9,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "simhadri-2003:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "Simhadri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Simhadri / Singamalai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simhadri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Simhadri_(2003_film)"
+      ]
+    },
+    {
+      "candidateId": "kantri-2008:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "Kantri",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kranthi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kantri-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kantri"
+      ]
+    },
+    {
+      "candidateId": "adhurs-2010:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "Adhurs",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chari / Narasimha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adhurs-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Adhurs"
+      ]
+    },
+    {
+      "candidateId": "temper-2015:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "Temper",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "SI Daya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "temper-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Temper_(film)"
+      ]
+    },
+    {
+      "candidateId": "janatha-garage-2016:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "Janatha Garage",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janatha-garage-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Janatha_Garage"
+      ]
+    },
+    {
+      "candidateId": "nannaku-prematho-2016:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "Nannaku Prematho",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Abhiram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nannaku-prematho-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nannaku_Prematho"
+      ]
+    },
+    {
+      "candidateId": "aravinda-sametha-veera-raghava-2018:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "Aravinda Sametha Veera Raghava",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veera Raghava Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aravinda-sametha-veera-raghava-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Aravinda_Sametha_Veera_Raghava"
+      ]
+    },
+    {
+      "candidateId": "rrr-2022:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "RRR",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Komaram Bheem",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rrr-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/RRR"
+      ]
+    },
+    {
+      "candidateId": "devara-part-1-2024:jr-ntr:acting_lead:n-t-rama-rao-jr",
+      "title": "Devara: Part 1",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Devara / Vara",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devara-part-1-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Devara:_Part_1"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

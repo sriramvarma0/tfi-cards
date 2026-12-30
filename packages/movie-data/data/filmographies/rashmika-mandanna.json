@@ -1,0 +1,124 @@
+{
+  "cardId": "rashmika-mandanna",
+  "displayName": "Rashmika Mandanna",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q28088964",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 7,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 7,
+    "verifiedMovies": 7,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "devadas-2018:rashmika-mandanna:acting_lead:rashmika-mandanna",
+      "title": "Devadas",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pooja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devadas-2018",
+      "sourceRefs": [
+        "Devadas (2018) cast corroborated via search results"
+      ]
+    },
+    {
+      "candidateId": "geetha-govindam-2018:rashmika-mandanna:acting_lead:rashmika-mandanna",
+      "title": "Geetha Govindam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Geetha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geetha-govindam-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Geetha_Govindam"
+      ]
+    },
+    {
+      "candidateId": "bheeshma-2020:rashmika-mandanna:acting_lead:rashmika-mandanna",
+      "title": "Bheeshma",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chaitra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheeshma-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheeshma_(film)"
+      ]
+    },
+    {
+      "candidateId": "sarileru-neekevvaru-2020:rashmika-mandanna:acting_lead:rashmika-mandanna",
+      "title": "Sarileru Neekevvaru",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Samskruthi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarileru-neekevvaru-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru"
+      ]
+    },
+    {
+      "candidateId": "pushpa-the-rise-2021:rashmika-mandanna:acting_lead:rashmika-mandanna",
+      "title": "Pushpa: The Rise",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Srivalli",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-the-rise-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa:_The_Rise"
+      ]
+    },
+    {
+      "candidateId": "sita-ramam-2022:rashmika-mandanna:acting_lead:rashmika-mandanna",
+      "title": "Sita Ramam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Afreen",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sita-ramam-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sita_Ramam"
+      ]
+    },
+    {
+      "candidateId": "pushpa-2-the-rule-2024:rashmika-mandanna:acting_lead:rashmika-mandanna",
+      "title": "Pushpa 2: The Rule",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Srivalli",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-2-the-rule-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

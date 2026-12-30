@@ -1,0 +1,69 @@
+{
+  "cardId": "anirudh-ravichander",
+  "displayName": "Anirudh Ravichander",
+  "wikidataQid": "Q4765271",
+  "queriedQids": [
+    "Q4765271"
+  ],
+  "fetchedAt": "2026-12-30T11:53:07.423Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 7,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21869688",
+      "title": "Remo",
+      "releaseYear": 2005,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q4765271",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21869688",
+      "title": "Remo",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q4765271",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q43302292",
+      "title": "Agnyaathavaasi",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q4765271",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738016",
+      "title": "Jersey",
+      "releaseYear": 2019,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q4765271",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q118502010",
+      "title": "Devara: Part 1",
+      "releaseYear": 2024,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q4765271",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135336675",
+      "title": "Andhra King Taluka",
+      "releaseYear": 2025,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q4765271",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q132240259",
+      "title": "Kingdom",
+      "releaseYear": 2025,
+      "wikidataProperty": "P86",
+      "matchedEntityQid": "Q4765271",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

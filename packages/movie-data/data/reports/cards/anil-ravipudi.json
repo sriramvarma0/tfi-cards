@@ -1,0 +1,155 @@
+{
+  "cardId": "anil-ravipudi",
+  "displayName": "Anil Ravipudi",
+  "category": "director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q22276830",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 5
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q22276830",
+      "fetchedAt": "2026-12-30T11:52:15.254Z",
+      "rawCandidateCount": 8,
+      "deduplicatedCandidateCount": 8
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "bhagavanth-kesari-2023",
+      "title": "Bhagavanth Kesari",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bhagavanth_Kesari",
+          "reference": "Bhagavanth Kesari (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "f2-fun-and-frustration-2019",
+      "title": "F2: Fun and Frustration",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F2:_Fun_and_Frustration",
+          "reference": "F2: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "f3-fun-and-frustration-2022",
+      "title": "F3: Fun and Frustration",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration",
+          "reference": "F3: Fun and Frustration - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sankranthiki-vasthunam-2025",
+      "title": "Sankranthiki Vasthunam",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sankranthiki_Vasthunam",
+          "reference": "Sankranthiki Vasthunam (2025) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarileru-neekevvaru-2020",
+      "title": "Sarileru Neekevvaru",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "director"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru",
+          "reference": "Sarileru Neekevvaru (2020) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 5,
+    "inWikidataNotCanonicalCount": 3,
+    "inCanonicalNotWikidataCount": 0,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 16
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "anil-ravipudi",
+      "displayName": "Anil Ravipudi",
+      "title": "Pataas",
+      "releaseYear": 2015,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18386955",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "anil-ravipudi",
+      "displayName": "Anil Ravipudi",
+      "title": "Supreme",
+      "releaseYear": 2016,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21647070",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "anil-ravipudi",
+      "displayName": "Anil Ravipudi",
+      "title": "Mana Shankara Vara Prasad Garu",
+      "releaseYear": 2026,
+      "wikidataProperty": "P57",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135647565",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

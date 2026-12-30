@@ -1,0 +1,169 @@
+{
+  "cardId": "ram-charan",
+  "displayName": "Ram Charan",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3765047",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 9,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 9,
+    "verifiedMovies": 9,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "magadheera-2009:ram-charan:acting_lead:ram-charan",
+      "title": "Magadheera",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kaala Bhairava / Harsha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "magadheera-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Magadheera"
+      ]
+    },
+    {
+      "candidateId": "yevadu-2014:ram-charan:acting_lead:ram-charan",
+      "title": "Yevadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Charan / Satya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yevadu-2014",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Yevadu"
+      ]
+    },
+    {
+      "candidateId": "khaidi-no-150-2017:ram-charan:acting_cameo:ram-charan",
+      "title": "Khaidi No. 150",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Cameo appearance in song",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaidi-no-150-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Khaidi_No._150"
+      ]
+    },
+    {
+      "candidateId": "khaidi-no-150-2017:ram-charan:producer_individual:ram-charan",
+      "title": "Khaidi No. 150",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer (Konidela Production Company)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaidi-no-150-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Khaidi_No._150"
+      ],
+      "notes": "Non-acting producer credit; cameo separately qualifies acting."
+    },
+    {
+      "candidateId": "rangasthalam-2018:ram-charan:acting_lead:ram-charan",
+      "title": "Rangasthalam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chittibabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rangasthalam-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Rangasthalam"
+      ]
+    },
+    {
+      "candidateId": "sye-raa-narasimha-reddy-2019:ram-charan:producer_individual:ram-charan",
+      "title": "Sye Raa Narasimha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer (Konidela Production Company)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sye-raa-narasimha-reddy-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy"
+      ],
+      "notes": "Non-acting producer credit; does not create an acting connection for the hero card."
+    },
+    {
+      "candidateId": "acharya-2022:ram-charan:acting_lead:ram-charan",
+      "title": "Acharya",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Siddha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "acharya-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Acharya_(2022_film)"
+      ]
+    },
+    {
+      "candidateId": "godfather-2022:ram-charan:producer_individual:ram-charan",
+      "title": "Godfather",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Co-producer (Konidela Production Company)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "godfather-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Godfather_(2022_film)"
+      ],
+      "notes": "Non-acting producer credit; does not qualify as an acting connection for the hero card."
+    },
+    {
+      "candidateId": "rrr-2022:ram-charan:acting_lead:ram-charan",
+      "title": "RRR",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Alluri Sitarama Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rrr-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/RRR"
+      ]
+    },
+    {
+      "candidateId": "game-changer-2025:ram-charan:acting_lead:ram-charan",
+      "title": "Game Changer",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dual roles",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "game-changer-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Game_Changer_(film)"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

@@ -1,0 +1,1422 @@
+{
+  "schemaVersion": 1,
+  "researchCutoff": "2026-12-30",
+  "totals": {
+    "totalCards": 52,
+    "totalUniqueMovies": 117,
+    "verifiedMovies": 117,
+    "partiallyVerifiedMovies": 0,
+    "unresolvedMovies": 0,
+    "totalCredits": 603,
+    "confirmedCredits": 599,
+    "partiallyVerifiedCredits": 4,
+    "unresolvedCredits": 0,
+    "totalRejectedFilmographyEntries": 0,
+    "totalPendingFilmographyEntries": 4,
+    "totalUndirectedCardPairs": 623,
+    "cardsWithNoConnections": [],
+    "moviesByEra": {
+      "y2015_2026": 68,
+      "y2010_2014": 22,
+      "y2000_2009": 18,
+      "pre2000": 9
+    },
+    "filmographyStatusCounts": {
+      "partially_verified": 52
+    }
+  },
+  "cards": [
+    {
+      "cardId": "chiranjeevi",
+      "displayName": "Chiranjeevi",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 10,
+      "totalVerifiedMovies": 10,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 41,
+      "distinctConnectingMovies": 10,
+      "uniqueConnectedCards": 27,
+      "weightedConnectionScore": 22,
+      "moviesByEra": {
+        "y2015_2026": 6,
+        "y2010_2014": 0,
+        "y2000_2009": 2,
+        "pre2000": 2
+      },
+      "connectionsByEra": {
+        "y2015_2026": 28,
+        "y2010_2014": 0,
+        "y2000_2009": 8,
+        "pre2000": 5
+      }
+    },
+    {
+      "cardId": "nagarjuna",
+      "displayName": "Nagarjuna",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 11,
+      "totalVerifiedMovies": 11,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 25,
+      "distinctConnectingMovies": 9,
+      "uniqueConnectedCards": 18,
+      "weightedConnectionScore": 22,
+      "moviesByEra": {
+        "y2015_2026": 5,
+        "y2010_2014": 1,
+        "y2000_2009": 2,
+        "pre2000": 3
+      },
+      "connectionsByEra": {
+        "y2015_2026": 18,
+        "y2010_2014": 2,
+        "y2000_2009": 4,
+        "pre2000": 1
+      }
+    },
+    {
+      "cardId": "pawan-kalyan",
+      "displayName": "Pawan Kalyan",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 31,
+      "distinctConnectingMovies": 7,
+      "uniqueConnectedCards": 18,
+      "weightedConnectionScore": 15,
+      "moviesByEra": {
+        "y2015_2026": 3,
+        "y2010_2014": 2,
+        "y2000_2009": 1,
+        "pre2000": 1
+      },
+      "connectionsByEra": {
+        "y2015_2026": 12,
+        "y2010_2014": 9,
+        "y2000_2009": 8,
+        "pre2000": 2
+      }
+    },
+    {
+      "cardId": "mahesh-babu",
+      "displayName": "Mahesh Babu",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 14,
+      "totalVerifiedMovies": 14,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 69,
+      "distinctConnectingMovies": 14,
+      "uniqueConnectedCards": 31,
+      "weightedConnectionScore": 31,
+      "moviesByEra": {
+        "y2015_2026": 6,
+        "y2010_2014": 5,
+        "y2000_2009": 2,
+        "pre2000": 1
+      },
+      "connectionsByEra": {
+        "y2015_2026": 41,
+        "y2010_2014": 20,
+        "y2000_2009": 5,
+        "pre2000": 3
+      }
+    },
+    {
+      "cardId": "prabhas",
+      "displayName": "Prabhas",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 6,
+      "totalVerifiedMovies": 6,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 26,
+      "distinctConnectingMovies": 6,
+      "uniqueConnectedCards": 15,
+      "weightedConnectionScore": 14,
+      "moviesByEra": {
+        "y2015_2026": 3,
+        "y2010_2014": 2,
+        "y2000_2009": 1,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 15,
+        "y2010_2014": 9,
+        "y2000_2009": 2,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "allu-arjun",
+      "displayName": "Allu Arjun",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 11,
+      "totalVerifiedMovies": 11,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 61,
+      "distinctConnectingMovies": 11,
+      "uniqueConnectedCards": 27,
+      "weightedConnectionScore": 25,
+      "moviesByEra": {
+        "y2015_2026": 5,
+        "y2010_2014": 4,
+        "y2000_2009": 2,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 35,
+        "y2010_2014": 16,
+        "y2000_2009": 10,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "jr-ntr",
+      "displayName": "Jr. NTR",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 9,
+      "totalVerifiedMovies": 9,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 36,
+      "distinctConnectingMovies": 9,
+      "uniqueConnectedCards": 26,
+      "weightedConnectionScore": 22,
+      "moviesByEra": {
+        "y2015_2026": 6,
+        "y2010_2014": 1,
+        "y2000_2009": 2,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 26,
+        "y2010_2014": 3,
+        "y2000_2009": 7,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "ram-charan",
+      "displayName": "Ram Charan",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 9,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 33,
+      "distinctConnectingMovies": 7,
+      "uniqueConnectedCards": 22,
+      "weightedConnectionScore": 18,
+      "moviesByEra": {
+        "y2015_2026": 5,
+        "y2010_2014": 1,
+        "y2000_2009": 1,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 23,
+        "y2010_2014": 5,
+        "y2000_2009": 5,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "nandamuri-balakrishna",
+      "displayName": "Nandamuri Balakrishna",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 13,
+      "distinctConnectingMovies": 6,
+      "uniqueConnectedCards": 9,
+      "weightedConnectionScore": 17,
+      "moviesByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 2,
+        "y2000_2009": 0,
+        "pre2000": 1
+      },
+      "connectionsByEra": {
+        "y2015_2026": 11,
+        "y2010_2014": 2,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "venkatesh",
+      "displayName": "Venkatesh",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 10,
+      "totalVerifiedMovies": 10,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 39,
+      "distinctConnectingMovies": 10,
+      "uniqueConnectedCards": 20,
+      "weightedConnectionScore": 23,
+      "moviesByEra": {
+        "y2015_2026": 6,
+        "y2010_2014": 1,
+        "y2000_2009": 2,
+        "pre2000": 1
+      },
+      "connectionsByEra": {
+        "y2015_2026": 29,
+        "y2010_2014": 5,
+        "y2000_2009": 4,
+        "pre2000": 1
+      }
+    },
+    {
+      "cardId": "ravi-teja",
+      "displayName": "Ravi Teja",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 8,
+      "totalVerifiedMovies": 8,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 30,
+      "distinctConnectingMovies": 8,
+      "uniqueConnectedCards": 19,
+      "weightedConnectionScore": 17,
+      "moviesByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 1,
+        "y2000_2009": 3,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 15,
+        "y2010_2014": 3,
+        "y2000_2009": 12,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "nani",
+      "displayName": "Nani",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 8,
+      "totalVerifiedMovies": 8,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 22,
+      "distinctConnectingMovies": 8,
+      "uniqueConnectedCards": 16,
+      "weightedConnectionScore": 23,
+      "moviesByEra": {
+        "y2015_2026": 7,
+        "y2010_2014": 1,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 19,
+        "y2010_2014": 3,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "rana-daggubati",
+      "displayName": "Rana Daggubati",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 20,
+      "distinctConnectingMovies": 6,
+      "uniqueConnectedCards": 14,
+      "weightedConnectionScore": 19,
+      "moviesByEra": {
+        "y2015_2026": 5,
+        "y2010_2014": 2,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 17,
+        "y2010_2014": 3,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "naga-chaitanya",
+      "displayName": "Naga Chaitanya",
+      "category": "hero",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 26,
+      "distinctConnectingMovies": 7,
+      "uniqueConnectedCards": 17,
+      "weightedConnectionScore": 19,
+      "moviesByEra": {
+        "y2015_2026": 5,
+        "y2010_2014": 2,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 20,
+        "y2010_2014": 6,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "samantha-ruth-prabhu",
+      "displayName": "Samantha Ruth Prabhu",
+      "category": "heroine",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 11,
+      "totalVerifiedMovies": 11,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 57,
+      "distinctConnectingMovies": 11,
+      "uniqueConnectedCards": 33,
+      "weightedConnectionScore": 28,
+      "moviesByEra": {
+        "y2015_2026": 6,
+        "y2010_2014": 5,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 37,
+        "y2010_2014": 20,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "rashmika-mandanna",
+      "displayName": "Rashmika Mandanna",
+      "category": "heroine",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 38,
+      "distinctConnectingMovies": 7,
+      "uniqueConnectedCards": 23,
+      "weightedConnectionScore": 21,
+      "moviesByEra": {
+        "y2015_2026": 7,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 38,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "nayanthara",
+      "displayName": "Nayanthara",
+      "category": "heroine",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 10,
+      "totalVerifiedMovies": 10,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 27,
+      "distinctConnectingMovies": 10,
+      "uniqueConnectedCards": 17,
+      "weightedConnectionScore": 22,
+      "moviesByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 4,
+        "y2000_2009": 2,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 16,
+        "y2010_2014": 7,
+        "y2000_2009": 4,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "anushka-shetty",
+      "displayName": "Anushka Shetty",
+      "category": "heroine",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 34,
+      "distinctConnectingMovies": 7,
+      "uniqueConnectedCards": 20,
+      "weightedConnectionScore": 17,
+      "moviesByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 2,
+        "y2000_2009": 1,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 19,
+        "y2010_2014": 10,
+        "y2000_2009": 5,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "kajal-aggarwal",
+      "displayName": "Kajal Aggarwal",
+      "category": "heroine",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 9,
+      "totalVerifiedMovies": 9,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 37,
+      "distinctConnectingMovies": 9,
+      "uniqueConnectedCards": 23,
+      "weightedConnectionScore": 20,
+      "moviesByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 3,
+        "y2000_2009": 2,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 14,
+        "y2010_2014": 13,
+        "y2000_2009": 10,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "tamannaah-bhatia",
+      "displayName": "Tamannaah Bhatia",
+      "category": "heroine",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 9,
+      "totalVerifiedMovies": 9,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 50,
+      "distinctConnectingMovies": 9,
+      "uniqueConnectedCards": 28,
+      "weightedConnectionScore": 26,
+      "moviesByEra": {
+        "y2015_2026": 8,
+        "y2010_2014": 1,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 46,
+        "y2010_2014": 4,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "pooja-hegde",
+      "displayName": "Pooja Hegde",
+      "category": "heroine",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 6,
+      "totalVerifiedMovies": 6,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 34,
+      "distinctConnectingMovies": 6,
+      "uniqueConnectedCards": 24,
+      "weightedConnectionScore": 18,
+      "moviesByEra": {
+        "y2015_2026": 6,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 34,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "sreeleela",
+      "displayName": "Sreeleela",
+      "category": "heroine",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 28,
+      "distinctConnectingMovies": 7,
+      "uniqueConnectedCards": 19,
+      "weightedConnectionScore": 21,
+      "moviesByEra": {
+        "y2015_2026": 7,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 28,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "shruti-haasan",
+      "displayName": "Shruti Haasan",
+      "category": "heroine",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 9,
+      "totalVerifiedMovies": 9,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 41,
+      "distinctConnectingMovies": 9,
+      "uniqueConnectedCards": 26,
+      "weightedConnectionScore": 24,
+      "moviesByEra": {
+        "y2015_2026": 6,
+        "y2010_2014": 3,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 30,
+        "y2010_2014": 11,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "keerthy-suresh",
+      "displayName": "Keerthy Suresh",
+      "category": "heroine",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 8,
+      "totalVerifiedMovies": 8,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 28,
+      "distinctConnectingMovies": 8,
+      "uniqueConnectedCards": 22,
+      "weightedConnectionScore": 24,
+      "moviesByEra": {
+        "y2015_2026": 8,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 28,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "rao-ramesh",
+      "displayName": "Rao Ramesh",
+      "category": "character_comedian",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 17,
+      "totalVerifiedMovies": 17,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 91,
+      "distinctConnectingMovies": 17,
+      "uniqueConnectedCards": 36,
+      "weightedConnectionScore": 48,
+      "moviesByEra": {
+        "y2015_2026": 14,
+        "y2010_2014": 3,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 76,
+        "y2010_2014": 15,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "vennela-kishore",
+      "displayName": "Vennela Kishore",
+      "category": "character_comedian",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 19,
+      "totalVerifiedMovies": 19,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 100,
+      "distinctConnectingMovies": 19,
+      "uniqueConnectedCards": 39,
+      "weightedConnectionScore": 57,
+      "moviesByEra": {
+        "y2015_2026": 19,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 100,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "brahmaji",
+      "displayName": "Brahmaji",
+      "category": "character_comedian",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 5,
+      "totalVerifiedMovies": 5,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 27,
+      "distinctConnectingMovies": 5,
+      "uniqueConnectedCards": 21,
+      "weightedConnectionScore": 15,
+      "moviesByEra": {
+        "y2015_2026": 5,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 27,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "sunil",
+      "displayName": "Sunil",
+      "category": "character_comedian",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 13,
+      "totalVerifiedMovies": 13,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 77,
+      "distinctConnectingMovies": 13,
+      "uniqueConnectedCards": 34,
+      "weightedConnectionScore": 31,
+      "moviesByEra": {
+        "y2015_2026": 8,
+        "y2010_2014": 2,
+        "y2000_2009": 3,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 54,
+        "y2010_2014": 8,
+        "y2000_2009": 15,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "brahmanandam",
+      "displayName": "Brahmanandam",
+      "category": "character_comedian",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 28,
+      "totalVerifiedMovies": 28,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 108,
+      "distinctConnectingMovies": 28,
+      "uniqueConnectedCards": 36,
+      "weightedConnectionScore": 49,
+      "moviesByEra": {
+        "y2015_2026": 6,
+        "y2010_2014": 9,
+        "y2000_2009": 8,
+        "pre2000": 5
+      },
+      "connectionsByEra": {
+        "y2015_2026": 27,
+        "y2010_2014": 36,
+        "y2000_2009": 34,
+        "pre2000": 11
+      }
+    },
+    {
+      "cardId": "subbaraju",
+      "displayName": "Subbaraju",
+      "category": "character_comedian",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 31,
+      "distinctConnectingMovies": 7,
+      "uniqueConnectedCards": 24,
+      "weightedConnectionScore": 17,
+      "moviesByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 2,
+        "y2000_2009": 1,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 20,
+        "y2010_2014": 6,
+        "y2000_2009": 5,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "ali",
+      "displayName": "Ali",
+      "category": "character_comedian",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 13,
+      "totalVerifiedMovies": 13,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 63,
+      "distinctConnectingMovies": 13,
+      "uniqueConnectedCards": 29,
+      "weightedConnectionScore": 27,
+      "moviesByEra": {
+        "y2015_2026": 5,
+        "y2010_2014": 4,
+        "y2000_2009": 3,
+        "pre2000": 1
+      },
+      "connectionsByEra": {
+        "y2015_2026": 28,
+        "y2010_2014": 18,
+        "y2000_2009": 15,
+        "pre2000": 2
+      }
+    },
+    {
+      "cardId": "rajendra-prasad",
+      "displayName": "Rajendra Prasad",
+      "category": "character_comedian",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 13,
+      "totalVerifiedMovies": 13,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 79,
+      "distinctConnectingMovies": 13,
+      "uniqueConnectedCards": 36,
+      "weightedConnectionScore": 38,
+      "moviesByEra": {
+        "y2015_2026": 12,
+        "y2010_2014": 1,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 75,
+        "y2010_2014": 4,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "jagapathi-babu",
+      "displayName": "Jagapathi Babu",
+      "category": "villain",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 8,
+      "totalVerifiedMovies": 8,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 53,
+      "distinctConnectingMovies": 8,
+      "uniqueConnectedCards": 28,
+      "weightedConnectionScore": 24,
+      "moviesByEra": {
+        "y2015_2026": 8,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 53,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "samuthirakani",
+      "displayName": "Samuthirakani",
+      "category": "villain",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 8,
+      "totalVerifiedMovies": 8,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 38,
+      "distinctConnectingMovies": 8,
+      "uniqueConnectedCards": 27,
+      "weightedConnectionScore": 24,
+      "moviesByEra": {
+        "y2015_2026": 8,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 38,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "mukesh-rishi",
+      "displayName": "Mukesh Rishi",
+      "category": "villain",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 6,
+      "totalVerifiedMovies": 6,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 31,
+      "distinctConnectingMovies": 6,
+      "uniqueConnectedCards": 22,
+      "weightedConnectionScore": 8,
+      "moviesByEra": {
+        "y2015_2026": 1,
+        "y2010_2014": 0,
+        "y2000_2009": 5,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 8,
+        "y2010_2014": 0,
+        "y2000_2009": 23,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "prakash-raj",
+      "displayName": "Prakash Raj",
+      "category": "villain",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 36,
+      "totalVerifiedMovies": 36,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 159,
+      "distinctConnectingMovies": 36,
+      "uniqueConnectedCards": 45,
+      "weightedConnectionScore": 78,
+      "moviesByEra": {
+        "y2015_2026": 18,
+        "y2010_2014": 6,
+        "y2000_2009": 10,
+        "pre2000": 2
+      },
+      "connectionsByEra": {
+        "y2015_2026": 92,
+        "y2010_2014": 25,
+        "y2000_2009": 36,
+        "pre2000": 6
+      }
+    },
+    {
+      "cardId": "ss-rajamouli",
+      "displayName": "S. S. Rajamouli",
+      "category": "director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 30,
+      "distinctConnectingMovies": 7,
+      "uniqueConnectedCards": 17,
+      "weightedConnectionScore": 14,
+      "moviesByEra": {
+        "y2015_2026": 3,
+        "y2010_2014": 1,
+        "y2000_2009": 3,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 15,
+        "y2010_2014": 3,
+        "y2000_2009": 12,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "sukumar",
+      "displayName": "Sukumar",
+      "category": "director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 9,
+      "totalVerifiedMovies": 9,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 44,
+      "distinctConnectingMovies": 9,
+      "uniqueConnectedCards": 23,
+      "weightedConnectionScore": 19,
+      "moviesByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 2,
+        "y2000_2009": 3,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 26,
+        "y2010_2014": 6,
+        "y2000_2009": 12,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "trivikram-srinivas",
+      "displayName": "Trivikram Srinivas",
+      "category": "director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 43,
+      "distinctConnectingMovies": 7,
+      "uniqueConnectedCards": 23,
+      "weightedConnectionScore": 16,
+      "moviesByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 1,
+        "y2000_2009": 2,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 26,
+        "y2010_2014": 6,
+        "y2000_2009": 11,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "puri-jagannadh",
+      "displayName": "Puri Jagannadh",
+      "category": "director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 6,
+      "totalVerifiedMovies": 5,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 17,
+      "distinctConnectingMovies": 5,
+      "uniqueConnectedCards": 10,
+      "weightedConnectionScore": 9,
+      "moviesByEra": {
+        "y2015_2026": 1,
+        "y2010_2014": 2,
+        "y2000_2009": 2,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 8,
+        "y2000_2009": 5,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "koratala-siva",
+      "displayName": "Koratala Siva",
+      "category": "director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 6,
+      "totalVerifiedMovies": 6,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 27,
+      "distinctConnectingMovies": 6,
+      "uniqueConnectedCards": 20,
+      "weightedConnectionScore": 17,
+      "moviesByEra": {
+        "y2015_2026": 5,
+        "y2010_2014": 1,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 22,
+        "y2010_2014": 5,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "anil-ravipudi",
+      "displayName": "Anil Ravipudi",
+      "category": "director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 5,
+      "totalVerifiedMovies": 5,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 29,
+      "distinctConnectingMovies": 5,
+      "uniqueConnectedCards": 16,
+      "weightedConnectionScore": 15,
+      "moviesByEra": {
+        "y2015_2026": 5,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 29,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "sri-venkateswara-creations",
+      "displayName": "Sri Venkateswara Creations",
+      "category": "producer",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 13,
+      "totalVerifiedMovies": 13,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 66,
+      "distinctConnectingMovies": 13,
+      "uniqueConnectedCards": 29,
+      "weightedConnectionScore": 34,
+      "moviesByEra": {
+        "y2015_2026": 9,
+        "y2010_2014": 3,
+        "y2000_2009": 1,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 47,
+        "y2010_2014": 14,
+        "y2000_2009": 5,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "sithara-entertainments",
+      "displayName": "Sithara Entertainments",
+      "category": "producer",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 9,
+      "totalVerifiedMovies": 8,
+      "pendingVerificationMovies": 1,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 21,
+      "distinctConnectingMovies": 6,
+      "uniqueConnectedCards": 18,
+      "weightedConnectionScore": 24,
+      "moviesByEra": {
+        "y2015_2026": 8,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 21,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "geetha-arts",
+      "displayName": "Geetha Arts",
+      "category": "producer",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 8,
+      "totalVerifiedMovies": 5,
+      "pendingVerificationMovies": 3,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 29,
+      "distinctConnectingMovies": 5,
+      "uniqueConnectedCards": 23,
+      "weightedConnectionScore": 10,
+      "moviesByEra": {
+        "y2015_2026": 2,
+        "y2010_2014": 1,
+        "y2000_2009": 2,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 12,
+        "y2010_2014": 4,
+        "y2000_2009": 13,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "mythri-movie-makers",
+      "displayName": "Mythri Movie Makers",
+      "category": "producer",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 9,
+      "totalVerifiedMovies": 9,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 54,
+      "distinctConnectingMovies": 9,
+      "uniqueConnectedCards": 29,
+      "weightedConnectionScore": 27,
+      "moviesByEra": {
+        "y2015_2026": 9,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 54,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "vyjayanthi-movies",
+      "displayName": "Vyjayanthi Movies",
+      "category": "producer",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 9,
+      "totalVerifiedMovies": 9,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 37,
+      "distinctConnectingMovies": 9,
+      "uniqueConnectedCards": 20,
+      "weightedConnectionScore": 19,
+      "moviesByEra": {
+        "y2015_2026": 5,
+        "y2010_2014": 0,
+        "y2000_2009": 2,
+        "pre2000": 2
+      },
+      "connectionsByEra": {
+        "y2015_2026": 24,
+        "y2010_2014": 0,
+        "y2000_2009": 7,
+        "pre2000": 6
+      }
+    },
+    {
+      "cardId": "mm-keeravani",
+      "displayName": "M. M. Keeravani",
+      "category": "music_director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 11,
+      "totalVerifiedMovies": 11,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 40,
+      "distinctConnectingMovies": 11,
+      "uniqueConnectedCards": 22,
+      "weightedConnectionScore": 20,
+      "moviesByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 1,
+        "y2000_2009": 4,
+        "pre2000": 2
+      },
+      "connectionsByEra": {
+        "y2015_2026": 19,
+        "y2010_2014": 3,
+        "y2000_2009": 15,
+        "pre2000": 3
+      }
+    },
+    {
+      "cardId": "devi-sri-prasad",
+      "displayName": "Devi Sri Prasad",
+      "category": "music_director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 33,
+      "totalVerifiedMovies": 33,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 163,
+      "distinctConnectingMovies": 33,
+      "uniqueConnectedCards": 42,
+      "weightedConnectionScore": 75,
+      "moviesByEra": {
+        "y2015_2026": 16,
+        "y2010_2014": 10,
+        "y2000_2009": 7,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 97,
+        "y2010_2014": 40,
+        "y2000_2009": 26,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "category": "music_director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 21,
+      "totalVerifiedMovies": 21,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 90,
+      "distinctConnectingMovies": 21,
+      "uniqueConnectedCards": 37,
+      "weightedConnectionScore": 57,
+      "moviesByEra": {
+        "y2015_2026": 16,
+        "y2010_2014": 4,
+        "y2000_2009": 1,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 72,
+        "y2010_2014": 14,
+        "y2000_2009": 4,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "anirudh-ravichander",
+      "displayName": "Anirudh Ravichander",
+      "category": "music_director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 4,
+      "totalVerifiedMovies": 4,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 11,
+      "distinctConnectingMovies": 4,
+      "uniqueConnectedCards": 10,
+      "weightedConnectionScore": 12,
+      "moviesByEra": {
+        "y2015_2026": 4,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 11,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    },
+    {
+      "cardId": "gopi-sundar",
+      "displayName": "Gopi Sundar",
+      "category": "music_director",
+      "filmographyStatus": "partially_verified",
+      "totalDistinctMoviesDiscovered": 7,
+      "totalVerifiedMovies": 7,
+      "pendingVerificationMovies": 0,
+      "rejectedEntries": 0,
+      "totalConnectionsToOtherCards": 22,
+      "distinctConnectingMovies": 7,
+      "uniqueConnectedCards": 16,
+      "weightedConnectionScore": 21,
+      "moviesByEra": {
+        "y2015_2026": 7,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      },
+      "connectionsByEra": {
+        "y2015_2026": 22,
+        "y2010_2014": 0,
+        "y2000_2009": 0,
+        "pre2000": 0
+      }
+    }
+  ],
+  "unresolvedOrPartialCredits": [
+    {
+      "creditId": "bhale-bhale-magadivoy-2015:geetha-arts:producer_banner:ga2-pictures",
+      "movieId": "bhale-bhale-magadivoy-2015",
+      "cardId": "geetha-arts",
+      "creditType": "producer_banner",
+      "creditedName": "GA2 Pictures",
+      "verificationStatus": "partially_verified",
+      "notes": "GA2 Pictures is associated with Geetha Arts; not auto-promoted to a confirmed main Geetha Arts banner credit."
+    },
+    {
+      "creditId": "geetha-govindam-2018:geetha-arts:producer_individual:allu-aravind",
+      "movieId": "geetha-govindam-2018",
+      "cardId": "geetha-arts",
+      "creditType": "producer_individual",
+      "creditedName": "Allu Aravind",
+      "verificationStatus": "partially_verified",
+      "notes": "Produced by Bunny Vasu under GA2 Pictures and presented by Allu Aravind; kept partially verified pending presenter vs producer policy."
+    },
+    {
+      "creditId": "guntur-kaaram-2024:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "movieId": "guntur-kaaram-2024",
+      "cardId": "sithara-entertainments",
+      "creditType": "producer_individual",
+      "creditedName": "Suryadevara Naga Vamsi",
+      "verificationStatus": "partially_verified",
+      "notes": "Main production banner is Haarika & Hassine Creations; not promoted to confirmed Sithara Entertainments credit."
+    },
+    {
+      "creditId": "most-eligible-bachelor-2021:geetha-arts:producer_banner:ga2-pictures",
+      "movieId": "most-eligible-bachelor-2021",
+      "cardId": "geetha-arts",
+      "creditType": "producer_banner",
+      "creditedName": "GA2 Pictures",
+      "verificationStatus": "partially_verified",
+      "notes": "Kept partially_verified pending GA2 Pictures / Geetha Arts banner policy decision."
+    }
+  ],
+  "duplicateResolutionsCount": 9,
+  "needsReviewDuplicatesCount": 2
+}

@@ -1,0 +1,180 @@
+{
+  "cardId": "mm-keeravani",
+  "displayName": "M. M. Keeravani",
+  "category": "music_director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3765059",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 11,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 11,
+    "verifiedMovies": 11,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "gharana-mogudu-1992:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Gharana Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gharana-mogudu-1992",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gharana_Mogudu"
+      ]
+    },
+    {
+      "candidateId": "annamayya-1997:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Annamayya",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annamayya-1997",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Annamayya_(film)"
+      ]
+    },
+    {
+      "candidateId": "simhadri-2003:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Simhadri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simhadri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Simhadri_(2003_film)"
+      ]
+    },
+    {
+      "candidateId": "chatrapathi-2005:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Chatrapathi",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chatrapathi-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Chatrapathi_(2005_film)"
+      ]
+    },
+    {
+      "candidateId": "vikramarkudu-2006:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Vikramarkudu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vikramarkudu-2006",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Vikramarkudu"
+      ]
+    },
+    {
+      "candidateId": "magadheera-2009:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Magadheera",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Songs composer (background score by Kalyani Malik)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "magadheera-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Magadheera"
+      ]
+    },
+    {
+      "candidateId": "eega-2012:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Eega",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eega-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Eega"
+      ]
+    },
+    {
+      "candidateId": "baahubali-the-beginning-2015:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Baahubali: The Beginning",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music composer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-the-beginning-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning"
+      ]
+    },
+    {
+      "candidateId": "baahubali-2-the-conclusion-2017:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Baahubali 2: The Conclusion",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music composer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-2-the-conclusion-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+      ]
+    },
+    {
+      "candidateId": "pelli-sandad-2021:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Pelli SandaD",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-sandad-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pelli_SandaD"
+      ]
+    },
+    {
+      "candidateId": "rrr-2022:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "RRR",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rrr-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/RRR"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

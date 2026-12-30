@@ -1,0 +1,124 @@
+{
+  "cardId": "trivikram-srinivas",
+  "displayName": "Trivikram Srinivas",
+  "category": "director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7844679",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 7,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 7,
+    "verifiedMovies": 7,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "athadu-2005:trivikram-srinivas:director:trivikram-srinivas",
+      "title": "Athadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Athadu"
+      ]
+    },
+    {
+      "candidateId": "jalsa-2008:trivikram-srinivas:director:trivikram-srinivas",
+      "title": "Jalsa",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jalsa-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jalsa"
+      ]
+    },
+    {
+      "candidateId": "attarintiki-daredi-2013:trivikram-srinivas:director:trivikram-srinivas",
+      "title": "Attarintiki Daredi",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "attarintiki-daredi-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
+      ]
+    },
+    {
+      "candidateId": "agnyaathavaasi-2018:trivikram-srinivas:director:trivikram-srinivas",
+      "title": "Agnyaathavaasi",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "agnyaathavaasi-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Agnyaathavaasi"
+      ]
+    },
+    {
+      "candidateId": "aravinda-sametha-veera-raghava-2018:trivikram-srinivas:director:trivikram-srinivas",
+      "title": "Aravinda Sametha Veera Raghava",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aravinda-sametha-veera-raghava-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Aravinda_Sametha_Veera_Raghava"
+      ]
+    },
+    {
+      "candidateId": "ala-vaikunthapurramuloo-2020:trivikram-srinivas:director:trivikram-srinivas",
+      "title": "Ala Vaikunthapurramuloo",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-vaikunthapurramuloo-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+      ]
+    },
+    {
+      "candidateId": "guntur-kaaram-2024:trivikram-srinivas:director:trivikram-srinivas",
+      "title": "Guntur Kaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "director",
+      "roleOrContribution": "Director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "guntur-kaaram-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

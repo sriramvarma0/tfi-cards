@@ -1,0 +1,86 @@
+[
+  {
+    "auditId": "audit-0001-baseline-classic-52",
+    "timestamp": "2026-12-30T17:14:52+05:30",
+    "actor": "pipeline-bootstrap",
+    "targetType": "filmography",
+    "targetId": "all-52-cards",
+    "field": "filmographyStatus",
+    "previousValue": null,
+    "newValue": "partially_verified",
+    "reason": "Seeded all 52 per-card filmography records from the 54-movie / 337-credit verified baseline; kept partially_verified because full multi-source historical filmography audits remain open.",
+    "sourceRef": "packages/movie-data/data/movies.json"
+  },
+  {
+    "auditId": "audit-0002-majili-music-split",
+    "timestamp": "2026-12-30T17:14:52+05:30",
+    "actor": "credit-policy-audit",
+    "targetType": "credit",
+    "targetId": "majili-2019:s-thaman:music_background_score:s-thaman",
+    "field": "creditType",
+    "previousValue": null,
+    "newValue": "music_background_score",
+    "reason": "Distinguished S. Thaman's background score credit from Gopi Sundar's principal soundtrack composition on Majili (2019).",
+    "sourceRef": "https://en.wikipedia.org/wiki/Majili"
+  },
+  {
+    "auditId": "audit-0003-godfather-puri-cameo",
+    "timestamp": "2026-12-30T17:14:52+05:30",
+    "actor": "credit-policy-audit",
+    "targetType": "credit",
+    "targetId": "godfather-2022:puri-jagannadh:acting_cameo:puri-jagannadh",
+    "field": "creditType",
+    "previousValue": null,
+    "newValue": "acting_cameo",
+    "reason": "Recorded Puri Jagannadh's acting cameo in Godfather (2022) separately so it never creates a director-card connection.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Godfather_(2022_film)"
+  },
+  {
+    "auditId": "audit-0004-m2-priority-expansion",
+    "timestamp": "2026-12-30T17:22:00+05:30",
+    "actor": "m2-expansion",
+    "targetType": "movie",
+    "targetId": "batch-23-priority-films",
+    "field": "dataset",
+    "previousValue": "54 movies",
+    "newValue": "77 movies (+23 movies, +94 credits)",
+    "reason": "Corroborated expansion prioritizing lowest-coverage cards (Nagarjuna, Keerthy Suresh, Nayanthara) plus Sithara Entertainments, Anirudh Ravichander, and Gopi Sundar using multiple independent sources.",
+    "sourceRef": "packages/movie-data/data/movies.json"
+  },
+  {
+    "auditId": "audit-0005-m3-multi-era-expansion",
+    "timestamp": "2026-12-30T17:30:00+05:30",
+    "actor": "m3-verification",
+    "targetType": "movie",
+    "targetId": "batch-21-multi-era-films-plus-kalki-voice",
+    "field": "dataset",
+    "previousValue": "77 movies",
+    "newValue": "98 movies (+21 movies, +112 credits)",
+    "reason": "Verified highest-overlap pending multi-card films across 2015–2026, 2010–2014, 2000–2009, and pre-2000 eras, plus Keerthy Suresh voice credit (Bujji) and Brahmanandam in Kalki 2898 AD.",
+    "sourceRef": "packages/movie-data/data/movies.json"
+  },
+  {
+    "auditId": "audit-0006-m4-reconciliation-expansion",
+    "timestamp": "2026-12-30T17:36:00+05:30",
+    "actor": "m4-verification",
+    "targetType": "movie",
+    "targetId": "batch-19-m4-priority-and-classics",
+    "field": "dataset",
+    "previousValue": "98 movies",
+    "newValue": "117 movies (+19 movies, +59 credits)",
+    "reason": "Resolved all 17 fuzzy matches (Ala Vaikunthapurramloo & F3), expanded 6 lowest-coverage cards (Rana, Ravi Teja, Sreeleela, Sukumar complete 9/9 directed, Koratala Siva complete 6/6 directed), and added 5 pre-2000 Telugu classics.",
+    "sourceRef": "packages/movie-data/data/movies.json"
+  },
+  {
+    "auditId": "audit-0007-m4-final-corrections",
+    "timestamp": "2026-12-30T17:39:00+05:30",
+    "actor": "m4-final-checkpoint",
+    "targetType": "credit",
+    "targetId": "idiot-2002 / shiva-1989",
+    "field": "director_credit_and_alternate_titles",
+    "previousValue": "idiot-2002 producer_individual only; shiva-1989 missing alternateTitles",
+    "newValue": "idiot-2002 has separate confirmed director + producer_individual credits; shiva-1989 carries alternateTitles [\"Siva\", \"శివ\"] + merged duplicate resolution",
+    "reason": "Final M4 checkpoint corrections prior to freeze commit.",
+    "sourceRef": "https://en.wikipedia.org/wiki/Idiot_(2002_film); https://en.wikipedia.org/wiki/Shiva_(1989_film)"
+  }
+]

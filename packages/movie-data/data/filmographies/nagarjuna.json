@@ -1,0 +1,225 @@
+{
+  "cardId": "nagarjuna",
+  "displayName": "Nagarjuna",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q3345031",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 11,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 11,
+    "verifiedMovies": 11,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "geetanjali-1989:nagarjuna:acting_lead:nagarjuna",
+      "title": "Geetanjali",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geetanjali-1989",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Geetanjali_(1989_film)"
+      ]
+    },
+    {
+      "candidateId": "shiva-1989:nagarjuna:acting_lead:nagarjuna",
+      "title": "Shiva",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Shiva",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shiva-1989",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Shiva_(1989_film)"
+      ]
+    },
+    {
+      "candidateId": "annamayya-1997:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Annamayya",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Annamacharya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annamayya-1997",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Annamayya_(film)"
+      ]
+    },
+    {
+      "candidateId": "mass-2004:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Mass",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mass / Ganesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mass-2004",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mass_(2004_film)"
+      ]
+    },
+    {
+      "candidateId": "mass-2004:nagarjuna:producer_individual:nagarjuna-akkineni",
+      "title": "Mass",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer (Annapurna Studios)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mass-2004",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mass_(2004_film)"
+      ],
+      "notes": "Non-acting producer credit."
+    },
+    {
+      "candidateId": "king-2008:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "King",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "King / Bottu Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "king-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/King_(2008_film)"
+      ]
+    },
+    {
+      "candidateId": "manam-2014:nagarjuna:acting_lead:nagarjuna",
+      "title": "Manam",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nageswara Rao / Seetharamudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manam-2014",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Manam_(film)"
+      ]
+    },
+    {
+      "candidateId": "oopiri-2016:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Oopiri",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vikramaditya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oopiri-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Oopiri"
+      ]
+    },
+    {
+      "candidateId": "premam-2016:nagarjuna:acting_cameo:nagarjuna-akkineni",
+      "title": "Premam",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Cameo appearance",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premam-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Premam_(2016_film)"
+      ]
+    },
+    {
+      "candidateId": "soggade-chinni-nayana-2016:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Soggade Chinni Nayana",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bangarraju / Dr. Ram Mohan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "soggade-chinni-nayana-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Soggade_Chinni_Nayana"
+      ]
+    },
+    {
+      "candidateId": "soggade-chinni-nayana-2016:nagarjuna:producer_individual:nagarjuna-akkineni",
+      "title": "Soggade Chinni Nayana",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer (Annapurna Studios)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "soggade-chinni-nayana-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Soggade_Chinni_Nayana"
+      ],
+      "notes": "Non-acting producer credit."
+    },
+    {
+      "candidateId": "devadas-2018:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Devadas",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Deva",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devadas-2018",
+      "sourceRefs": [
+        "Devadas (2018) cast corroborated via search results"
+      ]
+    },
+    {
+      "candidateId": "bangarraju-2022:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Bangarraju",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bangarraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bangarraju-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bangarraju"
+      ]
+    },
+    {
+      "candidateId": "bangarraju-2022:nagarjuna:producer_individual:nagarjuna-akkineni",
+      "title": "Bangarraju",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer (Annapurna Studios)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bangarraju-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bangarraju"
+      ],
+      "notes": "Non-acting producer credit."
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

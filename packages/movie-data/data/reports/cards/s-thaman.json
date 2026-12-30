@@ -1,0 +1,1074 @@
+{
+  "cardId": "s-thaman",
+  "displayName": "S. Thaman",
+  "category": "music_director",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q7387939",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 21
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q7387939",
+      "fetchedAt": "2026-12-30T11:53:05.998Z",
+      "rawCandidateCount": 69,
+      "deduplicatedCandidateCount": 69
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "ala-vaikunthapurramuloo-2020",
+      "title": "Ala Vaikunthapurramuloo",
+      "releaseYear": 2020,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo",
+          "reference": "Ala Vaikunthapurramuloo (2020) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "aravinda-sametha-veera-raghava-2018",
+      "title": "Aravinda Sametha Veera Raghava",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aravinda_Sametha_Veera_Raghava",
+          "reference": "Aravinda Sametha Veera Raghava - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bhagavanth-kesari-2023",
+      "title": "Bhagavanth Kesari",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bhagavanth_Kesari",
+          "reference": "Bhagavanth Kesari (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bheemla-nayak-2022",
+      "title": "Bheemla Nayak",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bheemla_Nayak",
+          "reference": "Bheemla Nayak (2022) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "businessman-2012",
+      "title": "Businessman",
+      "releaseYear": 2012,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Businessman_(2012_film)",
+          "reference": "Businessman (2012 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "daaku-maharaaj-2025",
+      "title": "Daaku Maharaaj",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daaku_Maharaaj",
+          "reference": "Daaku Maharaaj (2025) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "dookudu-2011",
+      "title": "Dookudu",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dookudu",
+          "reference": "Dookudu (2011) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "game-changer-2025",
+      "title": "Game Changer",
+      "releaseYear": 2025,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Game_Changer_(film)",
+          "reference": "Game Changer (film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "godfather-2022",
+      "title": "Godfather",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Godfather_(2022_film)",
+          "reference": "Godfather (2022 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guntur_Kaaram",
+          "reference": "Guntur Kaaram (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "kick-2009",
+      "title": "Kick",
+      "releaseYear": 2009,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kick_(2009_film)",
+          "reference": "Kick (2009 film) - Wikipedia"
+        },
+        {
+          "sourceName": "Prime Video",
+          "reference": "Kick (2009) cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "krack-2021",
+      "title": "Krack",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Krack_(2021_film)",
+          "reference": "Krack (2021 film) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "majili-2019",
+      "title": "Majili",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "music_background_score"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Majili",
+          "reference": "Majili (2019) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "mirapakay-2011",
+      "title": "Mirapakay",
+      "releaseYear": 2011,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mirapakay",
+          "reference": "Mirapakay (2011) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide",
+          "reference": "Mirapakay cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "race-gurram-2014",
+      "title": "Race Gurram",
+      "releaseYear": 2014,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Race_Gurram",
+          "reference": "Race Gurram (2014) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "sarkaru-vaari-paata-2022",
+      "title": "Sarkaru Vaari Paata",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata",
+          "reference": "Sarkaru Vaari Paata (2022) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Sarkaru Vaari Paata cast, Mythri & Thaman corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sarrainodu-2016",
+      "title": "Sarrainodu",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarrainodu",
+          "reference": "Sarrainodu (2016) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "skanda-2023",
+      "title": "Skanda",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skanda_(film)",
+          "reference": "Skanda (2023) - Wikipedia"
+        },
+        {
+          "sourceName": "Ragalahari / Rotten Tomatoes",
+          "reference": "Skanda cast & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "vakeel-saab-2021",
+      "title": "Vakeel Saab",
+      "releaseYear": 2021,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vakeel_Saab",
+          "reference": "Vakeel Saab (2021) - Wikipedia"
+        },
+        {
+          "sourceName": "Wikidata / MovieMeter",
+          "reference": "Vakeel Saab cast & SVC producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "veera-simha-reddy-2023",
+      "title": "Veera Simha Reddy",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Veera_Simha_Reddy",
+          "reference": "Veera Simha Reddy (2023) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "venky-mama-2019",
+      "title": "Venky Mama",
+      "releaseYear": 2019,
+      "creditTypes": [
+        "music_soundtrack"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Venky_Mama",
+          "reference": "Venky Mama (2019) - Wikipedia"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 11,
+    "inWikidataNotCanonicalCount": 58,
+    "inCanonicalNotWikidataCount": 10,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 37
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "bheemla-nayak-2022",
+      "title": "Bheemla Nayak",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "daaku-maharaaj-2025",
+      "title": "Daaku Maharaaj",
+      "releaseYear": 2025,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "game-changer-2025",
+      "title": "Game Changer",
+      "releaseYear": 2025,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "godfather-2022",
+      "title": "Godfather",
+      "releaseYear": 2022,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "guntur-kaaram-2024",
+      "title": "Guntur Kaaram",
+      "releaseYear": 2024,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "krack-2021",
+      "title": "Krack",
+      "releaseYear": 2021,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "majili-2019",
+      "title": "Majili",
+      "releaseYear": 2019,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "sarrainodu-2016",
+      "title": "Sarrainodu",
+      "releaseYear": 2016,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "veera-simha-reddy-2023",
+      "title": "Veera Simha Reddy",
+      "releaseYear": 2023,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "venky-mama-2019",
+      "title": "Venky Mama",
+      "releaseYear": 2019,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Disco Raja",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q77905394",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Guntur Kaaram",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q109701344",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Krack",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85774973",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Solo Brathuke So Better",
+      "releaseYear": null,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96405976",
+      "eligibilityStatus": "uncertain",
+      "note": "Missing release year in Wikidata"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Anjaneyulu",
+      "releaseYear": 2009,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4765779",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Jayeebhava",
+      "releaseYear": 2009,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6167775",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Sankham",
+      "releaseYear": 2009,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7418710",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Brindavanam",
+      "releaseYear": 2010,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4968198",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Ragada",
+      "releaseYear": 2010,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7282796",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Kandireega",
+      "releaseYear": 2011,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q6361536",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Veera",
+      "releaseYear": 2011,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7918124",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Bodyguard",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4937001",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Kadhalil Sodhappuvadhu Yeppadi",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q3473373",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Nippu",
+      "releaseYear": 2012,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17072583",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Baadshah",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166243",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Balupu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4279468",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Gouravam",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5588391",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Greeku Veerudu",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4166240",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Jabardasth",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17058423",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Masala",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16251470",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Naayak",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q2808683",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Ramayya Vasthavayya",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q5657915",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Shadow",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q4242547",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Thadaka",
+      "releaseYear": 2013,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q7708955",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Aagadu",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16057846",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Power",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q17073246",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Rabhasa",
+      "releaseYear": 2014,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q16254989",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Beeruva",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21065431",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Bruce Lee - The Fighter",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q19899081",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Kick 2",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18126814",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Pandaga Chesko",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18129165",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Sher",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18378313",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Tiger",
+      "releaseYear": 2015,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20538760",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Chuttalabbai",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26720694",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Dictator",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q20538696",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Jaguar",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q27230233",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Sarainodu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21095448",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Srirastu Subhamastu",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q23013815",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Thikka",
+      "releaseYear": 2016,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25302972",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Goutham Nanda",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q29832047",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Jawaan",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q30612076",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Mahanubhavudu",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39056070",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Raju Gari Gadhi 2",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28127562",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Winner",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q26720698",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Yaar Ivan",
+      "releaseYear": 2017,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q28797336",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Achari America Yatra",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q62024471",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Amar Akbar Anthony",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55603764",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Bhagmati",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q25302841",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Chal Mohan Ranga",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q55606929",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Gayatri",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q56475833",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Inttelligent",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48179271",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Kavacham",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60737847",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Tholi Prema",
+      "releaseYear": 2018,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q48527656",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Mr. Majnu",
+      "releaseYear": 2019,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q60738449",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Bro",
+      "releaseYear": 2023,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q119133686",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Akhanda 2",
+      "releaseYear": 2025,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q136514093",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "Telusu Kada",
+      "releaseYear": 2025,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q128474263",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "s-thaman",
+      "displayName": "S. Thaman",
+      "title": "The RajaSaab",
+      "releaseYear": 2026,
+      "wikidataProperty": "P86",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q124301053",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

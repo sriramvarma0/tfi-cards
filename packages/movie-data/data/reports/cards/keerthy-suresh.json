@@ -1,0 +1,252 @@
+{
+  "cardId": "keerthy-suresh",
+  "displayName": "Keerthy Suresh",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q17403476",
+  "sources": [
+    {
+      "sourceName": "Canonical verified dataset (Wikipedia film pages + corroborated sources)",
+      "movieCount": 8
+    },
+    {
+      "sourceName": "Wikidata SPARQL (Telugu films P364=Q8097)",
+      "url": "https://www.wikidata.org/wiki/Q17403476",
+      "fetchedAt": "2026-12-30T11:51:39.632Z",
+      "rawCandidateCount": 10,
+      "deduplicatedCandidateCount": 10
+    }
+  ],
+  "canonicalMovies": [
+    {
+      "movieId": "agnyaathavaasi-2018",
+      "title": "Agnyaathavaasi",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Agnyaathavaasi",
+          "reference": "Agnyaathavaasi (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "bholaa-shankar-2023",
+      "title": "Bholaa Shankar",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bholaa_Shankar",
+          "reference": "Bholaa Shankar (2023) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Fandango / Ragalahari",
+          "reference": "Bholaa Shankar cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "dasara-2023",
+      "title": "Dasara",
+      "releaseYear": 2023,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dasara_(2023_film)",
+          "reference": "Dasara (2023 film) - Wikipedia"
+        },
+        {
+          "sourceName": "FridayGrid / Fandango",
+          "reference": "Dasara cast corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "kalki-2898-ad-2024",
+      "title": "Kalki 2898 AD",
+      "releaseYear": 2024,
+      "creditTypes": [
+        "acting_voice"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+          "reference": "Kalki 2898 AD (2024) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "mahanati-2018",
+      "title": "Mahanati",
+      "releaseYear": 2018,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mahanati",
+          "reference": "Mahanati (2018) - Wikipedia"
+        }
+      ]
+    },
+    {
+      "movieId": "nenu-local-2017",
+      "title": "Nenu Local",
+      "releaseYear": 2017,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nenu_Local",
+          "reference": "Nenu Local (2017) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Prime Video",
+          "reference": "Nenu Local cast & producer corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "nenu-sailaja-2016",
+      "title": "Nenu Sailaja",
+      "releaseYear": 2016,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nenu_Sailaja",
+          "reference": "Nenu Sailaja (2016) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Nenu Sailaja cast & music corroborated via search results"
+        }
+      ]
+    },
+    {
+      "movieId": "sarkaru-vaari-paata-2022",
+      "title": "Sarkaru Vaari Paata",
+      "releaseYear": 2022,
+      "creditTypes": [
+        "acting_lead"
+      ],
+      "verificationStatuses": [
+        "confirmed"
+      ],
+      "sources": [
+        {
+          "sourceName": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata",
+          "reference": "Sarkaru Vaari Paata (2022) - Wikipedia"
+        },
+        {
+          "sourceName": "TV Guide / Ragalahari",
+          "reference": "Sarkaru Vaari Paata cast, Mythri & Thaman corroborated via search results"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "matchedAcrossSources": 6,
+    "inWikidataNotCanonicalCount": 4,
+    "inCanonicalNotWikidataCount": 2,
+    "fuzzyAlternateMatchesCount": 0,
+    "uniqueConnectedCards": 22
+  },
+  "fuzzyAlternateMatches": [],
+  "inCanonicalNotWikidata": [
+    {
+      "movieId": "bholaa-shankar-2023",
+      "title": "Bholaa Shankar",
+      "releaseYear": 2023,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    },
+    {
+      "movieId": "nenu-local-2017",
+      "title": "Nenu Local",
+      "releaseYear": 2017,
+      "reason": "Present in canonical Wikipedia-verified dataset, not returned by Wikidata Telugu SPARQL (check language tag P364 or producer property)."
+    }
+  ],
+  "inWikidataNotCanonical": [
+    {
+      "cardId": "keerthy-suresh",
+      "displayName": "Keerthy Suresh",
+      "title": "Remo",
+      "releaseYear": 2005,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21869688",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "keerthy-suresh",
+      "displayName": "Keerthy Suresh",
+      "title": "Remo",
+      "releaseYear": 2016,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21869688",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "keerthy-suresh",
+      "displayName": "Keerthy Suresh",
+      "title": "Jathi Ratnalu",
+      "releaseYear": 2020,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q85770972",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    },
+    {
+      "cardId": "keerthy-suresh",
+      "displayName": "Keerthy Suresh",
+      "title": "Miss India",
+      "releaseYear": 2020,
+      "wikidataProperty": "P161",
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96393472",
+      "eligibilityStatus": "pending_corroboration",
+      "note": "Needs corroboration from official credits or second independent source"
+    }
+  ],
+  "notes": "Never auto-promotes Wikidata rows to confirmed. Use official credits/trailers or established filmography databases to corroborate before adding to movies.json/credits.json."
+}

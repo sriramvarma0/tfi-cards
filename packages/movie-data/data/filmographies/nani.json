@@ -1,0 +1,138 @@
+{
+  "cardId": "nani",
+  "displayName": "Nani",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q6963590",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 8,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 8,
+    "verifiedMovies": 8,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "eega-2012:nani:acting_lead:nani",
+      "title": "Eega",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nani",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eega-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Eega"
+      ]
+    },
+    {
+      "candidateId": "bhale-bhale-magadivoy-2015:nani:acting_lead:nani",
+      "title": "Bhale Bhale Magadivoy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lucky",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-bhale-magadivoy-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bhale_Bhale_Magadivoy"
+      ]
+    },
+    {
+      "candidateId": "nenu-local-2017:nani:acting_lead:nani",
+      "title": "Nenu Local",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-local-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nenu_Local"
+      ]
+    },
+    {
+      "candidateId": "ninnu-kori-2017:nani:acting_lead:nani",
+      "title": "Ninnu Kori",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Uma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninnu-kori-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ninnu_Kori"
+      ]
+    },
+    {
+      "candidateId": "devadas-2018:nani:acting_lead:nani",
+      "title": "Devadas",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Das",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devadas-2018",
+      "sourceRefs": [
+        "Devadas (2018) cast corroborated via search results"
+      ]
+    },
+    {
+      "candidateId": "gang-leader-2019:nani:acting_lead:nani",
+      "title": "Gang Leader",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pencil Parthasarathy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gang-leader-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gang_Leader_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "jersey-2019:nani:acting_lead:nani",
+      "title": "Jersey",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Arjun",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jersey-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "dasara-2023:nani:acting_lead:nani",
+      "title": "Dasara",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dharani",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dasara-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Dasara_(2023_film)"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

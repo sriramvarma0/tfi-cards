@@ -1,0 +1,101 @@
+{
+  "cardId": "mythri-movie-makers",
+  "displayName": "Mythri Movie Makers",
+  "wikidataQid": "Q21190867",
+  "queriedQids": [
+    "Q21190867"
+  ],
+  "fetchedAt": "2026-12-30T11:52:45.998Z",
+  "source": "Wikidata SPARQL (discovery candidate list — requires corroboration)",
+  "count": 11,
+  "candidates": [
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q18395078",
+      "title": "Srimanthudu",
+      "releaseYear": 2015,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q21647252",
+      "title": "Janatha Garage",
+      "releaseYear": 2016,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q29832413",
+      "title": "Rangasthalam",
+      "releaseYear": 2018,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q39074090",
+      "title": "Savyasachi",
+      "releaseYear": 2018,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q63981881",
+      "title": "Chitralahari",
+      "releaseYear": 2019,
+      "wikidataProperty": "P162",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q86751411",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q96419311",
+      "title": "Sarkaru Vaari Paata",
+      "releaseYear": 2022,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112182731",
+      "title": "Kushi",
+      "releaseYear": 2023,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q112083510",
+      "title": "Pushpa 2: The Rule",
+      "releaseYear": 2024,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135293772",
+      "title": "8 Vasanthalu",
+      "releaseYear": 2025,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    },
+    {
+      "wikidataFilmUri": "http://www.wikidata.org/entity/Q135336675",
+      "title": "Andhra King Taluka",
+      "releaseYear": 2025,
+      "wikidataProperty": "P272",
+      "matchedEntityQid": "Q21190867",
+      "verificationStatus": "unresolved"
+    }
+  ]
+}

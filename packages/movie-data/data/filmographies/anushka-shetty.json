@@ -1,0 +1,124 @@
+{
+  "cardId": "anushka-shetty",
+  "displayName": "Anushka Shetty",
+  "category": "heroine",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q330970",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 7,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 7,
+    "verifiedMovies": 7,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "vikramarkudu-2006:anushka-shetty:acting_lead:anushka-shetty",
+      "title": "Vikramarkudu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Neeraja Goswami",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vikramarkudu-2006",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Vikramarkudu"
+      ]
+    },
+    {
+      "candidateId": "khaleja-2010:anushka-shetty:acting_lead:anushka-shetty",
+      "title": "Khaleja",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Subhashini",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaleja-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Khaleja"
+      ]
+    },
+    {
+      "candidateId": "mirchi-2013:anushka-shetty:acting_lead:anushka-shetty",
+      "title": "Mirchi",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vennela",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirchi-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mirchi_(2013_film)"
+      ]
+    },
+    {
+      "candidateId": "baahubali-the-beginning-2015:anushka-shetty:acting_lead:anushka-shetty",
+      "title": "Baahubali: The Beginning",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Devasena",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-the-beginning-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning"
+      ]
+    },
+    {
+      "candidateId": "soggade-chinni-nayana-2016:anushka-shetty:acting_cameo:anushka-shetty",
+      "title": "Soggade Chinni Nayana",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Cameo appearance",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "soggade-chinni-nayana-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Soggade_Chinni_Nayana"
+      ]
+    },
+    {
+      "candidateId": "baahubali-2-the-conclusion-2017:anushka-shetty:acting_lead:anushka-shetty",
+      "title": "Baahubali 2: The Conclusion",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Devasena",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-2-the-conclusion-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baahubali_2:_The_Conclusion"
+      ]
+    },
+    {
+      "candidateId": "sye-raa-narasimha-reddy-2019:anushka-shetty:acting_cameo:anushka-shetty",
+      "title": "Sye Raa Narasimha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Jhansi Lakshmibai (guest appearance)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sye-raa-narasimha-reddy-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

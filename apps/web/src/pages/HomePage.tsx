@@ -1,5 +1,5 @@
 import { normalizeRoomCode, parseRoomCode } from "@tfi-cards/game-engine";
-import { STARTER_MOVIES, STARTER_PERSONALITIES } from "@tfi-cards/movie-data";
+import { CLASSIC_52_CARDS, MOVIES } from "@tfi-cards/movie-data";
 import { EchoPongSchema, NicknameSchema, type HealthResponse } from "@tfi-cards/shared-types";
 import { motion } from "framer-motion";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -152,7 +152,7 @@ export function HomePage() {
             Foundation Milestone
           </span>
           <span className="text-xs text-stone-400">
-            Starter data loaded: {STARTER_PERSONALITIES.length} personalities · {STARTER_MOVIES.length} movies
+            Classic {CLASSIC_52_CARDS.length} deck · {MOVIES.length} verified movies
           </span>
         </div>
         <h1 className="mt-4 text-3xl font-bold tracking-tight text-stone-50 sm:text-4xl">

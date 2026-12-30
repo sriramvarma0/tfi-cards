@@ -1,0 +1,180 @@
+{
+  "cardId": "allu-arjun",
+  "displayName": "Allu Arjun",
+  "category": "hero",
+  "researchCutoff": "2026-12-30",
+  "filmographyStatus": "partially_verified",
+  "wikidataQid": "Q642827",
+  "reconciliation": {
+    "sources": [
+      {
+        "sourceName": "English Wikipedia film pages (verified subset)",
+        "discoveredCount": 11,
+        "auditedOn": "2026-12-30",
+        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+      }
+    ],
+    "uniqueCandidates": 11,
+    "verifiedMovies": 11,
+    "pendingVerification": 0,
+    "rejectedEntries": 0,
+    "missingAfterReconciliation": null
+  },
+  "entries": [
+    {
+      "candidateId": "arya-2004:allu-arjun:acting_lead:allu-arjun",
+      "title": "Arya",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Arya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arya-2004",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Arya_(2004_film)"
+      ]
+    },
+    {
+      "candidateId": "arya-2-2009:allu-arjun:acting_lead:allu-arjun",
+      "title": "Arya 2",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Arya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arya-2-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Arya_2"
+      ]
+    },
+    {
+      "candidateId": "julayi-2012:allu-arjun:acting_lead:allu-arjun",
+      "title": "Julayi",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravindra Narayan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "julayi-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Julayi"
+      ]
+    },
+    {
+      "candidateId": "iddarammayilatho-2013:allu-arjun:acting_lead:allu-arjun",
+      "title": "Iddarammayilatho",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sanju Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "iddarammayilatho-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Iddarammayilatho"
+      ]
+    },
+    {
+      "candidateId": "race-gurram-2014:allu-arjun:acting_lead:allu-arjun",
+      "title": "Race Gurram",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lakshman Prasad / Lucky",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "race-gurram-2014",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Race_Gurram"
+      ]
+    },
+    {
+      "candidateId": "yevadu-2014:allu-arjun:acting_cameo:allu-arjun",
+      "title": "Yevadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Satya (extended cameo)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yevadu-2014",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Yevadu"
+      ]
+    },
+    {
+      "candidateId": "so-satyamurthy-2015:allu-arjun:acting_lead:allu-arjun",
+      "title": "S/O Satyamurthy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Viraj Anand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "so-satyamurthy-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
+      ]
+    },
+    {
+      "candidateId": "sarrainodu-2016:allu-arjun:acting_lead:allu-arjun",
+      "title": "Sarrainodu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarrainodu-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarrainodu"
+      ]
+    },
+    {
+      "candidateId": "ala-vaikunthapurramuloo-2020:allu-arjun:acting_lead:allu-arjun",
+      "title": "Ala Vaikunthapurramuloo",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bantu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-vaikunthapurramuloo-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
+      ]
+    },
+    {
+      "candidateId": "pushpa-the-rise-2021:allu-arjun:acting_lead:allu-arjun",
+      "title": "Pushpa: The Rise",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pushpa Raj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-the-rise-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa:_The_Rise"
+      ]
+    },
+    {
+      "candidateId": "pushpa-2-the-rule-2024:allu-arjun:acting_lead:allu-arjun",
+      "title": "Pushpa 2: The Rule",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pushpa Raj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-2-the-rule-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+      ]
+    }
+  ],
+  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+}

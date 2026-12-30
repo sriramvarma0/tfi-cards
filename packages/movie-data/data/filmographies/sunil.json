@@ -2,20 +2,25 @@
   "cardId": "sunil",
   "displayName": "Sunil",
   "category": "character_comedian",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q3536811",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 15,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sunil_filmography",
+        "discoveredCount": 251,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 63,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 15,
-    "verifiedMovies": 15,
+    "uniqueCandidates": 257,
+    "verifiedMovies": 256,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -36,34 +41,6 @@
       ]
     },
     {
-      "candidateId": "andarivaadu-2005:sunil:acting_supporting:sunil",
-      "title": "Andarivaadu",
-      "alternateTitles": [],
-      "releaseYear": 2005,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "andarivaadu-2005",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Andarivaadu"
-      ]
-    },
-    {
-      "candidateId": "lakshmi-2006:sunil:acting_supporting:sunil",
-      "title": "Lakshmi",
-      "alternateTitles": [],
-      "releaseYear": 2006,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "lakshmi-2006",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Lakshmi_(2006_film)"
-      ]
-    },
-    {
       "candidateId": "jalsa-2008:sunil:acting_supporting:sunil",
       "title": "Jalsa",
       "alternateTitles": [],
@@ -75,34 +52,6 @@
       "mappedMovieId": "jalsa-2008",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Jalsa"
-      ]
-    },
-    {
-      "candidateId": "khaleja-2010:sunil:acting_supporting:sunil",
-      "title": "Khaleja",
-      "alternateTitles": [],
-      "releaseYear": 2010,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "khaleja-2010",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Khaleja"
-      ]
-    },
-    {
-      "candidateId": "mirapakay-2011:sunil:acting_supporting:sunil",
-      "title": "Mirapakay",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mirapakay-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mirapakay"
       ]
     },
     {
@@ -122,7 +71,9 @@
     {
       "candidateId": "ala-vaikunthapurramuloo-2020:sunil:acting_supporting:sunil",
       "title": "Ala Vaikunthapurramuloo",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Ala Vaikunthapurramloo"
+      ],
       "releaseYear": 2020,
       "language": "Telugu",
       "creditType": "acting_supporting",
@@ -150,7 +101,9 @@
     {
       "candidateId": "f3-fun-and-frustration-2022:sunil:acting_supporting:sunil",
       "title": "F3: Fun and Frustration",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "F3"
+      ],
       "releaseYear": 2022,
       "language": "Telugu",
       "creditType": "acting_supporting",
@@ -218,9 +171,67 @@
       ]
     },
     {
+      "candidateId": "lakshmi-2006:sunil:acting_supporting:sunil",
+      "title": "Lakshmi",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshmi-2006",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Lakshmi_(2006_film)"
+      ]
+    },
+    {
+      "candidateId": "khaleja-2010:sunil:acting_supporting:sunil",
+      "title": "Khaleja",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaleja-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Khaleja"
+      ]
+    },
+    {
+      "candidateId": "mirapakay-2011:sunil:acting_supporting:sunil",
+      "title": "Mirapakay",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirapakay-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mirapakay"
+      ]
+    },
+    {
+      "candidateId": "andarivaadu-2005:sunil:acting_supporting:sunil",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
+      ]
+    },
+    {
       "candidateId": "hari-hara-veera-mallu-2025:sunil:acting_supporting:sunil",
       "title": "Hari Hara Veera Mallu",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Hari Hara Veera Mallu: Part 1 – Sword vs Spirit"
+      ],
       "releaseYear": 2025,
       "language": "Telugu",
       "creditType": "acting_supporting",
@@ -230,7 +241,3385 @@
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1"
       ]
+    },
+    {
+      "candidateId": "pape-naa-pranam-1998__sunil__acting_character",
+      "title": "Pape Naa Pranam",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Waiter",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pape-naa-pranam-1998",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvve-kavali-2000__sunil__acting_character",
+      "title": "Nuvve Kavali",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvve-kavali-2000",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chirunavvutho-2000__sunil__acting_character",
+      "title": "Chirunavvutho",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chiru-navvuto-2000",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "family-circus-2001__sunil__acting_character",
+      "title": "Family Circus",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gang Member",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "family-circus-2001",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naa-manasistha-raa-2001__sunil__acting_character",
+      "title": "Naa Manasistha Raa",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Cab driver",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-manasistha-raa-2001",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tholi-valapu-2001__sunil__acting_character",
+      "title": "Tholi Valapu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Giri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tholi-valapu-2001",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvvu-nenu-2001__sunil__acting_character",
+      "title": "Nuvvu Nenu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Venkatesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvvu-nenu-2001",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvvu-naaku-nachav-2001__sunil__acting_character",
+      "title": "Nuvvu Naaku Nachav",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Banthi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvvu-naaku-nachav-2001",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manasantha-nuvve-2001__sunil__acting_character",
+      "title": "Manasantha Nuvve",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manasantha-nuvve-2001",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvvu-leka-nenu-lenu-2002__sunil__acting_character",
+      "title": "Nuvvu Leka Nenu Lenu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Karri Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvvu-leka-nenu-lenu-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "premaku-swagatam-2002__sunil__acting_character",
+      "title": "Premaku Swagatam",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Tenali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premaku-swagatam-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kalusukovalani-2002__sunil__acting_character",
+      "title": "Kalusukovalani",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Achi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalusukovalani-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aaduthu-paaduthu-2002__sunil__acting_character",
+      "title": "Aaduthu Paaduthu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Papi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aaduthu-paaduthu-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vasu-2002__sunil__acting_character",
+      "title": "Vasu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Balu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vasu-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "santosham-2002__sunil__acting_character",
+      "title": "Santosham",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kranthi Kumar a. k. a. Seetayya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "santosham-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sreeram-2002__sunil__acting_character",
+      "title": "Sreeram",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Megaserial Mahadeva",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sreeram-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "neetho-2002__sunil__acting_character",
+      "title": "Neetho",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Johnny",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "neetho-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "indra-2002__sunil__acting_character",
+      "title": "Indra",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Balu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "indra-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sontham-2002__sunil__acting_character",
+      "title": "Sontham",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Seshagiri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sontham-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "holi-2002__sunil__acting_character",
+      "title": "Holi",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "holi-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "okato-number-kurraadu-2002__sunil__acting_character",
+      "title": "Okato Number Kurraadu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "okato-number-kurraadu-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvve-nuvve-2002__sunil__acting_character",
+      "title": "Nuvve Nuvve",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvve-nuvve-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pilisthe-palukutha-2002__sunil__acting_character",
+      "title": "Pilisthe Palukutha",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ajay's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pilisthe-palukutha-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bobby-2002__sunil__acting_character",
+      "title": "Bobby",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Hotel Manager",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bobby-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yuva-rathna-2002__sunil__acting_character",
+      "title": "Yuva Rathna",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yuva-rathna-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "thotti-gang-2002__sunil__acting_character",
+      "title": "Thotti Gang",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sathi Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thotti-gang-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "premalo-pavani-kalyan-2002__sunil__acting_character",
+      "title": "Premalo Pavani Kalyan",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Arjun",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premalo-pavani-kalyan-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manmadhudu-2002__sunil__acting_character",
+      "title": "Manmadhudu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bunk Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manmadhudu-2002",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naaga-2003__sunil__acting_character",
+      "title": "Naaga",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naaga-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pellam-oorelithe-2003__sunil__acting_character",
+      "title": "Pellam Oorelithe",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Samba",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pellam-oorelithe-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gangotri-2003__sunil__acting_character",
+      "title": "Gangotri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Exam Supervisor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gangotri-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "run-2003__sunil__acting_character",
+      "title": "Run",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mohan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "run-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ottesi-cheputunna-2003__sunil__acting_character",
+      "title": "Ottesi Cheputunna",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nela Baludu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ottesi-cheputunna-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vijayam-2003__sunil__acting_character",
+      "title": "Vijayam",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Srinivas",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vijayam-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ninne-istapaddanu-2003__sunil__acting_character",
+      "title": "Ninne Istapaddanu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bangaru Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninne-istapaddanu-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oka-raju-oka-rani-2003__sunil__acting_character",
+      "title": "Oka Raju Oka Rani",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mahesh's sidekick",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oka-raju-oka-rani-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vasantham-2003__sunil__acting_character",
+      "title": "Vasantham",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vasantham-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kalyana-ramudu-2003__sunil__acting_character",
+      "title": "Kalyana Ramudu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalyana-ramudu-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongodu-2003__sunil__acting_character",
+      "title": "Dongodu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Justice Chowdhary",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongodu-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "simhachalam-2003__sunil__acting_character",
+      "title": "Simhachalam",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simhachalam-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oka-radha-iddaru-krishnula-pelli-2003__sunil__acting_character",
+      "title": "Oka Radha Iddaru Krishnula Pelli",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bala Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oka-radha-iddaru-krishnula-pelli-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tagore-2003__sunil__acting_character",
+      "title": "Tagore",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Boost",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tagore-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ela-cheppanu-2003__sunil__acting_character",
+      "title": "Ela Cheppanu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ela-cheppanu-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "toli-choopulone-2003__sunil__acting_character",
+      "title": "Toli Choopulone",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "White and White Simhachalam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "toli-choopulone-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ori-nee-prema-bangaram-kaanu-2003__sunil__acting_character",
+      "title": "Ori Nee Prema Bangaram Kaanu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ganesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ori-nee-prema-bangaram-kaanu-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nenu-pelliki-ready-2003__sunil__acting_character",
+      "title": "Nenu Pelliki Ready",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rajesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-pelliki-ready-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nee-manasu-naaku-telusu-2003__sunil__acting_character",
+      "title": "Nee Manasu Naaku Telusu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kapali a. k. a. Kapil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nee-manasu-naaku-telusu-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "neeke-manasichaanu-2003__sunil__acting_character",
+      "title": "Neeke Manasichaanu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sattibabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "neeke-manasichaanu-2003",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lakshmi-narasimha-2004__sunil__acting_character",
+      "title": "Lakshmi Narasimha",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshmi-narasimha-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "varsham-2004__sunil__acting_character",
+      "title": "Varsham",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Jagan \"The Gun\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varsham-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "athade-oka-sainyam-2004__sunil__acting_character",
+      "title": "Athade Oka Sainyam",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Thief",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athade-oka-sainyam-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "love-today-2004__sunil__acting_character",
+      "title": "Love Today",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dharma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "love-today-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anandamanandamaye-2004__sunil__acting_character",
+      "title": "Anandamanandamaye",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "\"Panchatantram\" Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anandamanandamaye-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "malliswari-2004__sunil__acting_character",
+      "title": "Malliswari",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Padmanabham a. k. a. Paddu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "malliswari-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mee-intikoste-em-istaaru-maa-intikoste-em-testaru-2004__sunil__acting_character",
+      "title": "Mee Intikoste Em Istaaru Maa Intikoste Em Testaru",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Teja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mee-intikoste-em-istaaru-maa-intikoste-em-testaru-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seenu-vasanthi-lakshmi-2004__sunil__acting_character",
+      "title": "Seenu Vasanthi Lakshmi",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seenu-vasanthi-lakshmi-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nenunnanu-2004__sunil__acting_character",
+      "title": "Nenunnanu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Tip Sundaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenunnanu-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kushi-kushiga-2004__sunil__acting_character",
+      "title": "Kushi Kushiga",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Server Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kushi-kushiga-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oka-pellam-muddu-rendo-pellam-vaddu-2004__sunil__acting_character",
+      "title": "Oka Pellam Muddu Rendo Pellam Vaddu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Satish",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oka-pellam-muddu-rendo-pellam-vaddu-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pedababu-2004__sunil__acting_character",
+      "title": "Pedababu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bapineedu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pedababu-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aarya-2004__sunil__acting_character",
+      "title": "Aarya",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ticket Collector \"Punch\" Falaknama",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arya-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naani-2004__sunil__acting_character",
+      "title": "Naani",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vishwanath a. k. a. X",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naani-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "koduku-2004__sunil__acting_character",
+      "title": "Koduku",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Balasubramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "koduku-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pallakilo-pellikoothuru-2004__sunil__acting_character",
+      "title": "Pallakilo Pellikoothuru",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chef",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pallakilo-pellikoothuru-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "donga-dongadi-2004__sunil__acting_character",
+      "title": "Donga Dongadi",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rockfort Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "donga-dongadi-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naa-autograph-2004__sunil__acting_character",
+      "title": "Naa Autograph",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sathyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-autograph-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gudumba-shankar-2004__sunil__acting_character",
+      "title": "Gudumba Shankar",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Prabhu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gudumba-shankar-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "cheppave-chirugali-2004__sunil__acting_character",
+      "title": "Cheppave Chirugali",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gopi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "cheppave-chirugali-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aaptudu-2004__sunil__acting_character",
+      "title": "Aaptudu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Venkat",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aaptudu-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "suryam-2004__sunil__acting_character",
+      "title": "Suryam",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gaali Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "suryam-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mass-2004__sunil__acting_character",
+      "title": "Mass",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Aditya a. k. a. Adi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mass-2004",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "balu-abcdefg-2005__sunil__acting_character",
+      "title": "Balu ABCDEFG",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shankar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balu-abcdefg-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvvostanante-nenoddantana-2005__sunil__acting_character",
+      "title": "Nuvvostanante Nenoddantana",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Banda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvvostanante-nenoddantana-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "radha-gopalam-2005__sunil__acting_character",
+      "title": "Radha Gopalam",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lakshmana Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "radha-gopalam-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sravanamasam-2005__sunil__acting_character",
+      "title": "Sravanamasam",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kanchu Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sravanamasam-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sada-mee-sevalo-2005__sunil__acting_character",
+      "title": "Sada Mee Sevalo",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bunty",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sada-mee-sevalo-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "soggadu-2005__sunil__acting_character",
+      "title": "Soggadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Venkat",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "soggadu-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "subash-chandra-bose-2005__sunil__acting_character",
+      "title": "Subash Chandra Bose",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chandram's sidekick",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "subash-chandra-bose-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mr-errababu-2005__sunil__acting_character",
+      "title": "Mr. Errababu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Erra Babu's sidekick",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-errababu-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hungama-2005__sunil__acting_character",
+      "title": "Hungama",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Balaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hungama-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhadra-2005__sunil__acting_character",
+      "title": "Bhadra",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bullabbayi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhadra-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oka-oorilo-2005__sunil__acting_character",
+      "title": "Oka Oorilo",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Seenu's servant",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oka-oorilo-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kanchanamala-cable-tv-2005__sunil__acting_character",
+      "title": "Kanchanamala Cable TV",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sudarshan's assistant",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kanchanamala-cable-tv-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "super-2005__sunil__acting_character",
+      "title": "Super",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Journalist",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "super-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "athadu-2005__sunil__acting_character",
+      "title": "Athadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athadu-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "andhrudu-2005__sunil__acting_character",
+      "title": "Andhrudu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Thief",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andhrudu-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "allari-bullodu-2005__sunil__acting_character",
+      "title": "Allari Bullodu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bobby",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-bullodu-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "political-rowdy-2005__sunil__acting_character",
+      "title": "Political Rowdy",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rohit",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "political-rowdy-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhageeratha-2005__sunil__acting_character",
+      "title": "Bhageeratha",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nanda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhageeratha-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "modati-cinema-2005__sunil__acting_character",
+      "title": "Modati Cinema",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "modati-cinema-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sri-2005__sunil__acting_character",
+      "title": "Sri",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Subbarao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jai-chiranjeeva-2005__sunil__acting_character",
+      "title": "Jai Chiranjeeva",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dhanushkoti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jai-chiranjeeva-2005",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chukkallo-chandrudu-2006__sunil__acting_character",
+      "title": "Chukkallo Chandrudu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Puppy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chukkallo-chandrudu-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sarada-saradaga-2006__sunil__acting_character",
+      "title": "Sarada Saradaga",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarada-saradaga-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sivakasi-2006__sunil__acting_character",
+      "title": "Sivakasi",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kiran Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sivakasi-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sri-ramadasu-2006__sunil__acting_character",
+      "title": "Sri Ramadasu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramana Sastry",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-ramadasu-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pournami-2006__sunil__acting_character",
+      "title": "Pournami",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pournami's elder brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pournami-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kithakithalu-2006__sunil__acting_character",
+      "title": "Kithakithalu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kithakithalu-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "amrutha-varsham-2006__sunil__acting_character",
+      "title": "Amrutha Varsham",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amrutha-varsham-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "game-2006__sunil__acting_character",
+      "title": "Game",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kulkarni",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "game-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bommarillu-2006__sunil__acting_character",
+      "title": "Bommarillu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bommarillu-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "andala-ramudu-2006__sunil__acting_character",
+      "title": "Andala Ramudu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andala-ramudu-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "stalin-2006__sunil__acting_character",
+      "title": "Stalin",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Stalin's younger brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "stalin-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "boss-2006__sunil__acting_character",
+      "title": "Boss",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "boss-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gopi-goda-meeda-pilli-2006__sunil__acting_character",
+      "title": "Gopi - Goda Meeda Pilli",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Resort Manager Karunanidhi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gopi-goda-meeda-pilli-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pellaina-kothalo-2006__sunil__acting_character",
+      "title": "Pellaina Kothalo",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chalapathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pellaina-kothalo-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rakhi-2006__sunil__acting_character",
+      "title": "Rakhi",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mohan Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rakhi-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "annavaram-2006__sunil__acting_character",
+      "title": "Annavaram",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annavaram-2006",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yogi-2007__sunil__acting_character",
+      "title": "Yogi",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yogi-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pagale-vennela-2007__sunil__acting_character",
+      "title": "Pagale Vennela",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Waiter",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pagale-vennela-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "athili-sattibabu-lkg-2007__sunil__acting_character",
+      "title": "Athili Sattibabu LKG",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Athili Sathibabu's brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athili-sattibabu-lkg-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dhee-2007__sunil__acting_character",
+      "title": "Dhee",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhee-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "classmates-2007__sunil__acting_character",
+      "title": "Classmates",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Baddu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "classmates-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aadavari-matalaku-arthale-verule-2007__sunil__acting_character",
+      "title": "Aadavari Matalaku Arthale Verule",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Srinu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadavari-matalaku-arthale-verule-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aata-2007__sunil__acting_character",
+      "title": "Aata",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vicky's brother-in-law",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aata-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raju-bhai-2007__sunil__acting_character",
+      "title": "Raju Bhai",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Singer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raju-bhai-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhookailas-2007__sunil__acting_character",
+      "title": "Bhookailas",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Police Inspector",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhookailas-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dubai-seenu-2007__sunil__acting_character",
+      "title": "Dubai Seenu",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dubai Seenu's cousin",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dubai-seenu-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bahumati-2007__sunil__acting_character",
+      "title": "Bahumati",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lawyer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bahumati-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "satyabhama-2007__sunil__acting_character",
+      "title": "Satyabhama",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "satyabhama-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shankar-dada-zindabad-2007__sunil__acting_character",
+      "title": "Shankar Dada Zindabad",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shankar-dada-zindabad-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hello-premistara-2007__sunil__acting_character",
+      "title": "Hello Premistara",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-premistara-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "julayi-2007__sunil__acting_character",
+      "title": "Julayi",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "julayi-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pellaindi-kaani-2007__sunil__acting_character",
+      "title": "Pellaindi Kaani",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Subramaniam a. k. a. Subbu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pellaindi-kaani-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "athidhi-2007__sunil__acting_character",
+      "title": "Athidhi",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Amrita's fiancé",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athidhi-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhajantrilu-2007__sunil__acting_character",
+      "title": "Bhajantrilu",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhajantrilu-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nava-vasantham-2007__sunil__acting_character",
+      "title": "Nava Vasantham",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vijay",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nava-vasantham-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "godava-2007__sunil__acting_character",
+      "title": "Godava",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Train Ticket Collector",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "godava-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "navvule-navvulu-2007__sunil__acting_character",
+      "title": "Navvule Navvulu",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Police officer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "navvule-navvulu-2007",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "krishna-2008__sunil__acting_character",
+      "title": "Krishna",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishna-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pourudu-2008__sunil__acting_character",
+      "title": "Pourudu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Samyukta's prospective groom",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pourudu-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vaana-2008__sunil__acting_special_appearance",
+      "title": "Vaana",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vaana-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "swagatam-2008__sunil__acting_character",
+      "title": "Swagatam",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil Honda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swagatam-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "krishnarjuna-2008__sunil__acting_character",
+      "title": "Krishnarjuna",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Arjun's sidekick",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishnarjuna-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "andamaina-manasulo-2008__sunil__acting_character",
+      "title": "Andamaina Manasulo",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Tushar's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andamaina-manasulo-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ontari-2008__sunil__acting_character",
+      "title": "Ontari",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Subbu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ontari-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "idi-sangathi-2008__sunil__acting_character",
+      "title": "Idi Sangathi",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Neeladri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "idi-sangathi-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "premabhishekam-2008__sunil__acting_character",
+      "title": "Premabhishekam",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premabhishekam-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhale-dongalu-2008__sunil__acting_character",
+      "title": "Bhale Dongalu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Taxi Driver",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-dongalu-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kalidasu-2008__sunil__acting_character",
+      "title": "Kalidasu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Basha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalidasu-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "michael-madana-kamaraju-2008__sunil__acting_character",
+      "title": "Michael Madana Kamaraju",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kamaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "michael-madana-kamaraju-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "parugu-2008__sunil__acting_character",
+      "title": "Parugu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishna's sidekick",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "parugu-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kantri-2008__sunil__acting_character",
+      "title": "Kantri",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rajni Haasan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kantri-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bujjigadu-2008__sunil__acting_character",
+      "title": "Bujjigadu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sathi a. k. a. Tokyo Johnny",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bujjigadu-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pandurangadu-2008__sunil__acting_character",
+      "title": "Pandurangadu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Narasimha Sastry",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandurangadu-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ready-2008__sunil__acting_character",
+      "title": "Ready",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Janaki",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ready-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ullasamga-utsahamga-2008__sunil__acting_character",
+      "title": "Ullasamga Utsahamga",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Instant Investor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ullasamga-utsahamga-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kathanayakudu-2008__sunil__acting_character",
+      "title": "Kathanayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shanmugam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kathanayakudu-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "baladoor-2008__sunil__acting_character",
+      "title": "Baladoor",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baladur-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adivishnu-2008__sunil__acting_character",
+      "title": "Adivishnu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Subbarao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adivishnu-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chintakayala-ravi-2008__sunil__acting_character",
+      "title": "Chintakayala Ravi",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pendurthi Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chintakayala-ravi-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rainbow-2008__sunil__acting_character",
+      "title": "Rainbow",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunil Bachchan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rainbow-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nenu-meeku-telusa-2008__sunil__acting_character",
+      "title": "Nenu Meeku Telusa?",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-meeku-telusa-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "king-2008__sunil__acting_character",
+      "title": "King",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sarath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "king-2008",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maska-2009__sunil__acting_character",
+      "title": "Maska",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krish's sidekick",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maska-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rechipo-2009__sunil__acting_character",
+      "title": "Rechipo",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Siva's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rechipo-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aa-okkadu-2009__sunil__acting_character",
+      "title": "Aa Okkadu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chandra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aa-okkadu-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raju-maharaju-2009__sunil__acting_character",
+      "title": "Raju Maharaju",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Arjun",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raju-maharaju-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rajavari-chepala-cheruvu-2009__sunil__acting_character",
+      "title": "Rajavari Chepala Cheruvu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "News TV Ghajinikanth",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajavari-chepala-cheruvu-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "neramu-siksha-2009__sunil__acting_character",
+      "title": "Neramu Siksha",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Advocate",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "neramu-siksha-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oy-2009__sunil__acting_character",
+      "title": "Oy!",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Abhishek",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oy-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "magadheera-2009__sunil__acting_character",
+      "title": "Magadheera",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Harsha's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "magadheera-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "neelo-naalo-2009__sunil__acting_character",
+      "title": "Neelo Naalo",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lover",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "neelo-naalo-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "josh-2009__sunil__acting_character",
+      "title": "Josh",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bujji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "josh-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "drona-2009__sunil__acting_character",
+      "title": "Drona",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Indu's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "drona-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ek-niranjan-2009__sunil__acting_character",
+      "title": "Ek Niranjan",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chanti Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ek-niranjan-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pravarakhyudu-2009__sunil__acting_character",
+      "title": "Pravarakhyudu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pravarakhyudu-2009",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "om-shanti-2010__sunil__acting_character",
+      "title": "Om Shanti",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ranadhir",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-shanti-2010",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shambo-shiva-shambo-2010__sunil__acting_character",
+      "title": "Shambo Shiva Shambo",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shambo-shiva-shambo-2010",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bindaas-2010__sunil__acting_character",
+      "title": "Bindaas",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sarath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bindaas-2010",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "varudu-2010__sunil__acting_special_appearance",
+      "title": "Varudu",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varudu-2010",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maryada-ramanna-2010__sunil__acting_character",
+      "title": "Maryada Ramanna",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kovelamudi Ramu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maryada-ramanna-2010",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "katha-screenplay-darsakatvam-appalaraju-2011__sunil__acting_character",
+      "title": "Katha Screenplay Darsakatvam Appalaraju",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Appalaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "katha-screenplay-darsakatvam-appalaraju-2011",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongala-mutha-2011__sunil__acting_character",
+      "title": "Dongala Mutha",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Richard",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongala-mutha-2011",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "poola-rangadu-2012__sunil__acting_character",
+      "title": "Poola Rangadu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ranga",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "poola-rangadu-2012",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mr-pellikoduku-2013__sunil__acting_character",
+      "title": "Mr. Pellikoduku",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Buchi Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-pellikoduku-2013",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tadakha-2013__sunil__acting_character",
+      "title": "Tadakha",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sivarama Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tadakha-2013",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhimavaram-bullodu-2014__sunil__acting_character",
+      "title": "Bhimavaram Bullodu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rambabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhimavaram-bullodu-2014",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "krishnashtami-2016__sunil__acting_character",
+      "title": "Krishnashtami",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishnashtami-2016",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "eedu-gold-ehe-2016__sunil__acting_character",
+      "title": "Eedu Gold Ehe",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bangarraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eedu-gold-ehe-2016",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jakkanna-2016__sunil__acting_character",
+      "title": "Jakkanna",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Jakkana / Ganesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jakkanna-2016",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ungarala-rambabu-2017__sunil__acting_character",
+      "title": "Ungarala Rambabu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ram Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ungarala-rambabu-2017",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "2-countries-2017__sunil__acting_character",
+      "title": "2 Countries",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ullaas Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "2-countries-2017",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "silly-fellows-2018__sunil__acting_character",
+      "title": "Silly Fellows",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Soori",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "silly-fellows-2018",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "amar-akbar-anthony-2018__sunil__acting_character",
+      "title": "Amar Akbar Anthony",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bobby",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amar-akbar-anthony-2018",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "padi-padi-leche-manasu-2018__sunil__acting_character",
+      "title": "Padi Padi Leche Manasu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chatur Ramalingam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "padi-padi-leche-manasu-2018",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "operation-2019-2018__sunil__acting_special_appearance",
+      "title": "Operation 2019",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "operation-2019-2018",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chitralahari-2019__sunil__acting_character",
+      "title": "Chitralahari",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Michael \"Mike\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chitralahari-2019",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chanakya-2019__sunil__acting_character",
+      "title": "Chanakya",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chanakya-2019",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "disco-raja-2020__sunil__acting_character",
+      "title": "Disco Raja",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Utham Kumar / Antony Das",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "disco-raja-2020",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "colour-photo-2020__sunil__acting_character",
+      "title": "Colour Photo",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Inspector Rama Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "colour-photo-2020",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jai-sena-2021__sunil__acting_character",
+      "title": "Jai Sena",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Devadas",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jai-sena-2021",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kanabadutaledu-2021__sunil__acting_character",
+      "title": "Kanabadutaledu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Detective Rama Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kanabadutaledu-2021",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ichata-vahanamulu-niluparadu-2021__sunil__acting_cameo",
+      "title": "Ichata Vahanamulu Niluparadu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Actor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ichata-vahanamulu-niluparadu-2021",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "heads-and-tales-2021__sunil__acting_cameo",
+      "title": "Heads and Tales",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "God",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "heads-and-tales-2021",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pushpaka-vimanam-2021__sunil__acting_character",
+      "title": "Pushpaka Vimanam",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rangam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpaka-vimanam-2021",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bheemla-nayak-2022__sunil__acting_special_appearance",
+      "title": "Bheemla Nayak",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Prisoner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheemla-nayak-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "son-of-india-2022__sunil__acting_character",
+      "title": "Son of India",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "News reporter",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "son-of-india-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chor-bazaar-2022__sunil__acting_character",
+      "title": "Chor Bazaar",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Home Mister of Telangana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chor-bazaar-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "darja-2022__sunil__acting_character",
+      "title": "Darja",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "ACP Paidipati Shiva Shankar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "darja-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "thank-you-2022__sunil__acting_special_appearance",
+      "title": "Thank You",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thank-you-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tees-maar-khan-2022__sunil__acting_character",
+      "title": "Tees Maar Khan",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chakri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tees-maar-khan-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "wanted-pandugod-2022__sunil__acting_character",
+      "title": "Wanted Pandugod",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pandugadu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "wanted-pandugod-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "geetha-2022__sunil__acting_character",
+      "title": "Geetha",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Saradhi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geetha-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sita-ramam-2022__sunil__acting_character",
+      "title": "Sita Ramam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "TC Varadhi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sita-ramam-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bujji-ila-raa-2022__sunil__acting_character",
+      "title": "Bujji Ila Raa",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "CI Mohammad Khayyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bujji-ila-raa-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ginna-2022__sunil__acting_special_appearance",
+      "title": "Ginna",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "NRI groom",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ginna-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mukhachitram-2022__sunil__acting_character",
+      "title": "Mukhachitram",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Neeladri Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mukhachitram-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "cheppalani-undhi-2022__sunil__acting_character",
+      "title": "Cheppalani Undhi",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "cheppalani-undhi-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "urvasivo-rakshasivo-2022__sunil__acting_character",
+      "title": "Urvasivo Rakshasivo",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sree's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "urvasivo-rakshasivo-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sivudu-2022__sunil__acting_character",
+      "title": "Sivudu",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sivudu-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "s5-no-exit-2022__sunil__acting_character",
+      "title": "S5 No Exit",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Suleman Khan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "s5-no-exit-2022",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "valentines-night-2023__sunil__acting_character",
+      "title": "Valentines Night",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishnamohan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "valentines-night-2023",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mr-king-2023__sunil__acting_character",
+      "title": "Mr. King",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Driver",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-king-2023",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "organic-mama-hybrid-alludu-2023__sunil__acting_character",
+      "title": "Organic Mama Hybrid Alludu",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Monikonda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "organic-mama-hybrid-alludu-2023",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "virupaksha-2023__sunil__acting_character",
+      "title": "Virupaksha",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Abbai Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "virupaksha-2023",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhuvana-vijayam-2023__sunil__acting_character",
+      "title": "Bhuvana Vijayam",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "‘Feelings Star’ Preetham Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhuvana-vijayam-2023",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "katha-venuka-katha-2023__sunil__acting_character",
+      "title": "Katha Venuka Katha",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Satya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "katha-venuka-katha-2023",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nenu-student-sir-2023__sunil__acting_character",
+      "title": "Nenu Student Sir",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Techie",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-student-sir-2023",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maya-petika-2023__sunil__acting_character",
+      "title": "Maya Petika",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Narayana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maya-petika-2023",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "slum-dog-husband-2023__sunil__acting_cameo",
+      "title": "Slum Dog Husband",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "slum-dog-husband-2023",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bootcut-balaraju-2024__sunil__acting_character",
+      "title": "Bootcut Balaraju",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "P. K.",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bootcut-balaraju-2024",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vey-dharuvey-2024__sunil__acting_character",
+      "title": "Vey Dharuvey",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Banu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vey-dharuvey-2024",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "geethanjali-malli-vachindi-2024__sunil__acting_character",
+      "title": "Geethanjali Malli Vachindi",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Killer Nani",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geethanjali-malli-vachindi-2024",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "paarijatha-parvam-2024__sunil__acting_character",
+      "title": "Paarijatha Parvam",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bar Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "paarijatha-parvam-2024",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "harom-hara-2024__sunil__acting_character",
+      "title": "Harom Hara",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Palani Swamy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "harom-hara-2024",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mathu-vadalara-2-2024__sunil__acting_character",
+      "title": "Mathu Vadalara 2",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Michael",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mathu-vadalara-2-2024",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "swag-2024__sunil__acting_character",
+      "title": "Swag",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vasudeva",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swag-2024",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mechanic-rocky-2024__sunil__acting_character",
+      "title": "Mechanic Rocky",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ranki Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mechanic-rocky-2024",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "zebra-2024__sunil__acting_character",
+      "title": "Zebra",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Madhan Gupta",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "zebra-2024",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramam-raghavam-2025__sunil__acting_character",
+      "title": "Ramam Raghavam",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramam-raghavam-2025",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mad-square-2025__sunil__acting_character",
+      "title": "Mad Square",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Maxx",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mad-square-2025",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "divya-drusthi-2025__sunil__acting_character",
+      "title": "Divya Drusthi",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ajay",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "divya-drusthi-2025",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhartha-mahasayulaku-wignyapthi-2026__sunil__acting_character",
+      "title": "Bhartha Mahasayulaku Wignyapthi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sudharshan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhartha-mahasayulaku-wignyapthi-2026",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nari-nari-naduma-murari-2026__sunil__acting_character",
+      "title": "Nari Nari Naduma Murari",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Satyamurthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nari-nari-naduma-murari-2026",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dacoit-a-love-story-2026__sunil__acting_character",
+      "title": "Dacoit: A Love Story",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dacoit-a-love-story-2026",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lenin-2026__sunil__acting_character",
+      "title": "Lenin",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Parthasaradhi IPS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lenin-2026",
+      "sourceRefs": [
+        "Sunil filmography (https://en.wikipedia.org/wiki/Sunil_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sambarala-rambabu-1970__sunil__acting_character",
+      "title": "Sambarala Rambabu",
+      "alternateTitles": [],
+      "releaseYear": 1970,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sambarala-rambabu-1970",
+      "sourceRefs": [
+        "Sambarala Rambabu (http://www.wikidata.org/entity/Q7409007)"
+      ]
+    },
+    {
+      "candidateId": "swayamvaram-1999__sunil__acting_character",
+      "title": "Swayamvaram",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swayamvaram-1999",
+      "sourceRefs": [
+        "Swayamvaram (http://www.wikidata.org/entity/Q7654084)"
+      ]
+    },
+    {
+      "candidateId": "a-aa-e-ee-2009__sunil__acting_character",
+      "title": "A Aa E Ee",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "a-aa-e-ee-2009",
+      "sourceRefs": [
+        "A Aa E Ee (http://www.wikidata.org/entity/Q4655293)"
+      ]
+    },
+    {
+      "candidateId": "oye-2009__sunil__acting_character",
+      "title": "Oye!",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oye-2009",
+      "sourceRefs": [
+        "Oye! (http://www.wikidata.org/entity/Q7116246)"
+      ]
+    },
+    {
+      "candidateId": "jabardasth-2013__sunil__acting_character",
+      "title": "Jabardasth",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jabardasth-2013",
+      "sourceRefs": [
+        "Jabardasth (http://www.wikidata.org/entity/Q17058423)"
+      ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

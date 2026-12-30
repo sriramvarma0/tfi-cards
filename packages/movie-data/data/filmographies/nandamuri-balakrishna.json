@@ -2,37 +2,70 @@
   "cardId": "nandamuri-balakrishna",
   "displayName": "Nandamuri Balakrishna",
   "category": "hero",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q6963169",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 8,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography",
+        "discoveredCount": 113,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 95,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 8,
-    "verifiedMovies": 8,
+    "uniqueCandidates": 120,
+    "verifiedMovies": 120,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
     {
-      "candidateId": "samarasimha-reddy-1999:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
-      "title": "Samarasimha Reddy",
+      "candidateId": "veera-simha-reddy-2023:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Veera Simha Reddy",
       "alternateTitles": [],
-      "releaseYear": 1999,
+      "releaseYear": 2023,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "Samarasimha Reddy",
+      "roleOrContribution": "Veera Simha Reddy / Jai Simha Reddy",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "samarasimha-reddy-1999",
+      "mappedMovieId": "veera-simha-reddy-2023",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Samarasimha_Reddy"
+        "https://en.wikipedia.org/wiki/Veera_Simha_Reddy"
+      ]
+    },
+    {
+      "candidateId": "bhagavanth-kesari-2023:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Bhagavanth Kesari",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nelakonda Bhagavanth Kesari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhagavanth-kesari-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bhagavanth_Kesari"
+      ]
+    },
+    {
+      "candidateId": "daaku-maharaaj-2025:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Daaku Maharaaj",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lead role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daaku-maharaaj-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Daaku_Maharaaj"
       ]
     },
     {
@@ -64,20 +97,6 @@
       ]
     },
     {
-      "candidateId": "paisa-vasool-2017:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
-      "title": "Paisa Vasool",
-      "alternateTitles": [],
-      "releaseYear": 2017,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Theda Singh",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "paisa-vasool-2017",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Paisa_Vasool_(2017_film)"
-      ]
-    },
-    {
       "candidateId": "jai-simha-2018:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
       "title": "Jai Simha",
       "alternateTitles": [],
@@ -92,47 +111,1593 @@
       ]
     },
     {
-      "candidateId": "bhagavanth-kesari-2023:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
-      "title": "Bhagavanth Kesari",
+      "candidateId": "samarasimha-reddy-1999:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Samarasimha Reddy",
       "alternateTitles": [],
-      "releaseYear": 2023,
+      "releaseYear": 1999,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "Nelakonda Bhagavanth Kesari",
+      "roleOrContribution": "Samarasimha Reddy",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "bhagavanth-kesari-2023",
+      "mappedMovieId": "samarasimha-reddy-1999",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bhagavanth_Kesari"
+        "https://en.wikipedia.org/wiki/Samarasimha_Reddy"
       ]
     },
     {
-      "candidateId": "veera-simha-reddy-2023:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
-      "title": "Veera Simha Reddy",
+      "candidateId": "paisa-vasool-2017:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
+      "title": "Paisa Vasool",
       "alternateTitles": [],
-      "releaseYear": 2023,
+      "releaseYear": 2017,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "Veera Simha Reddy / Jai Simha Reddy",
+      "roleOrContribution": "Theda Singh",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "veera-simha-reddy-2023",
+      "mappedMovieId": "paisa-vasool-2017",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Veera_Simha_Reddy"
+        "https://en.wikipedia.org/wiki/Paisa_Vasool_(2017_film)"
       ]
     },
     {
-      "candidateId": "daaku-maharaaj-2025:nandamuri-balakrishna:acting_lead:nandamuri-balakrishna",
-      "title": "Daaku Maharaaj",
+      "candidateId": "tatamma-kala-1974__nandamuri-balakrishna__acting_lead",
+      "title": "Tatamma Kala",
+      "alternateTitles": [],
+      "releaseYear": 1974,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balakrishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tatamma-kala-1974",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ram-raheem-1974__nandamuri-balakrishna__acting_lead",
+      "title": "Ram Raheem",
+      "alternateTitles": [],
+      "releaseYear": 1974,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ram-raheem-1974",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "annadammula-anubandham-1975__nandamuri-balakrishna__acting_lead",
+      "title": "Annadammula Anubandham",
+      "alternateTitles": [],
+      "releaseYear": 1975,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Naveen",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annadammula-anubandham-1975",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vemulawada-bheemakavi-1975__nandamuri-balakrishna__acting_lead",
+      "title": "Vemulawada Bheemakavi",
+      "alternateTitles": [],
+      "releaseYear": 1975,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vemulawada Bheemakavi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vemulawada-bheemakavi-1975",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "daana-veera-soora-karna-1977__nandamuri-balakrishna__acting_lead",
+      "title": "Daana Veera Soora Karna",
+      "alternateTitles": [],
+      "releaseYear": 1977,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Abhimanyudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daana-veera-soora-karna-1977",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "akbar-salim-anarkali-1979__nandamuri-balakrishna__acting_lead",
+      "title": "Akbar Salim Anarkali",
+      "alternateTitles": [],
+      "releaseYear": 1979,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Salim",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akbar-salim-anarkali-1979",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sri-madvirata-parvam-1979__nandamuri-balakrishna__acting_lead",
+      "title": "Sri Madvirata Parvam",
+      "alternateTitles": [],
+      "releaseYear": 1979,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Abhimanyudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-madvirata-parvam-1979",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sri-tirupati-venkateswara-kalyanam-1979__nandamuri-balakrishna__acting_lead",
+      "title": "Sri Tirupati Venkateswara Kalyanam",
+      "alternateTitles": [],
+      "releaseYear": 1979,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Narada Maharshi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-tirupati-venkateswara-kalyanam-1979",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rowdy-ramudu-konte-krishnudu-1980__nandamuri-balakrishna__acting_lead",
+      "title": "Rowdy Ramudu Konte Krishnudu",
+      "alternateTitles": [],
+      "releaseYear": 1980,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balakrishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rowdy-ramudu-konte-krishnudu-1980",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anuraga-devatha-1982__nandamuri-balakrishna__acting_lead",
+      "title": "Anuraga Devatha",
+      "alternateTitles": [],
+      "releaseYear": 1982,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anuraga-devatha-1982",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "simham-navvindi-1983__nandamuri-balakrishna__acting_lead",
+      "title": "Simham Navvindi",
+      "alternateTitles": [],
+      "releaseYear": 1983,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balakrishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simham-navvindi-1983",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sahasame-jeevitham-1984__nandamuri-balakrishna__acting_lead",
+      "title": "Sahasame Jeevitham",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sahasame-jeevitham-1984",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "disco-king-1984__nandamuri-balakrishna__acting_lead",
+      "title": "Disco King",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balakrishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "disco-king-1984",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "janani-janmabhoomi-1984__nandamuri-balakrishna__acting_lead",
+      "title": "Janani Janmabhoomi",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janani-janmabhoomi-1984",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mangammagari-manavadu-1984__nandamuri-balakrishna__acting_lead",
+      "title": "Mangammagari Manavadu",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veeranna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mangammagari-manavadu-1984",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "palnati-puli-1984__nandamuri-balakrishna__acting_lead",
+      "title": "Palnati Puli",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "palnati-puli-1984",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "srimadvirat-veerabrahmendra-swami-charitra-1984__nandamuri-balakrishna__acting_lead",
+      "title": "Srimadvirat Veerabrahmendra Swami Charitra",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sayyad / Sidda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimadvirat-veerabrahmendra-swami-charitra-1984",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kathanayakudu-1984__nandamuri-balakrishna__acting_lead",
+      "title": "Kathanayakudu",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kathanayakudu-1984",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "atmabhalam-1985__nandamuri-balakrishna__acting_lead",
+      "title": "Atmabhalam",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anand Kumar Bhupathi / Durga Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aatmabalam-1985",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "babai-abbai-1985__nandamuri-balakrishna__acting_lead",
+      "title": "Babai – Abbai",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bala / Balasubramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "babai-abbai-1985",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bharyabhartala-bhandam-1985__nandamuri-balakrishna__acting_lead",
+      "title": "Bharyabhartala Bhandam",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Radha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bharyabhartala-bhandam-1985",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhale-thammudu-1985__nandamuri-balakrishna__acting_lead",
+      "title": "Bhale Thammudu",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rajendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-thammudu-1985",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kattula-kondayya-1985__nandamuri-balakrishna__acting_lead",
+      "title": "Kattula Kondayya",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kiran",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kattula-kondayya-1985",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pattabhishekam-1985__nandamuri-balakrishna__acting_lead",
+      "title": "Pattabhishekam",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pattabhishekam-1985",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nippulanti-manishi-1986__nandamuri-balakrishna__acting_lead",
+      "title": "Nippulanti Manishi",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Parasuram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nippulanti-manishi-1986",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "muddula-krishnayya-1986__nandamuri-balakrishna__acting_lead",
+      "title": "Muddula Krishnayya",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishnayya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muddula-krishnayya-1986",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seetarama-kalyanam-1986__nandamuri-balakrishna__acting_lead",
+      "title": "Seetarama Kalyanam",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetarama-kalyanam-1986",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anasuyamma-gari-alludu-1986__nandamuri-balakrishna__acting_lead",
+      "title": "Anasuyamma Gari Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Hari Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anasuyamma-gari-alludu-1986",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "desoddarakudu-1986__nandamuri-balakrishna__acting_lead",
+      "title": "Desoddarakudu",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gopi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "desoddarakudu-1986",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kaliyuga-krishnudu-1986__nandamuri-balakrishna__acting_lead",
+      "title": "Kaliyuga Krishnudu",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mohana Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kaliyuga-krishnudu-1986",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "apoorva-sahodarulu-1986__nandamuri-balakrishna__acting_lead",
+      "title": "Apoorva Sahodarulu",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Arun Kumar & Ramudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "apoorva-sahodarulu-1986",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhargava-ramudu-1987__nandamuri-balakrishna__acting_lead",
+      "title": "Bhargava Ramudu",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhargav",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhargava-ramudu-1987",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramu-1987__nandamuri-balakrishna__acting_lead",
+      "title": "Ramu",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramu-1987",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "allari-krishnayya-1987__nandamuri-balakrishna__acting_lead",
+      "title": "Allari Krishnayya",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gopala Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-krishnayya-1987",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sahasa-samrat-1987__nandamuri-balakrishna__acting_lead",
+      "title": "Sahasa Samrat",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sahasa-samrat-1987",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "president-gari-abbai-1987__nandamuri-balakrishna__acting_lead",
+      "title": "President Gari Abbai",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rama Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "president-gari-abbai-1987",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "muvva-gopaludu-1987__nandamuri-balakrishna__acting_lead",
+      "title": "Muvva Gopaludu",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gopi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muvva-gopaludu-1987",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "trimurtulu-1987__nandamuri-balakrishna__acting_cameo",
+      "title": "Trimurtulu",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "trimurtulu-1987",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhanumati-gari-mogudu-1987__nandamuri-balakrishna__acting_lead",
+      "title": "Bhanumati Gari Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jaya Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhanumati-gari-mogudu-1987",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "inspector-pratap-1988__nandamuri-balakrishna__acting_lead",
+      "title": "Inspector Pratap",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pratap",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "inspector-pratap-1988",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "donga-ramudu-1988__nandamuri-balakrishna__acting_lead",
+      "title": "Donga Ramudu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rama Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "donga-ramudu-1988",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tiragabadda-telugubidda-1988__nandamuri-balakrishna__acting_lead",
+      "title": "Tiragabadda Telugubidda",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi Teja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tiragabadda-telugubidda-1988",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bharatamlo-bala-chandrudu-1988__nandamuri-balakrishna__acting_lead",
+      "title": "Bharatamlo Bala Chandrudu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balachandra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bharatamlo-bala-chandrudu-1988",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramudu-bheemudu-1988__nandamuri-balakrishna__acting_lead",
+      "title": "Ramudu Bheemudu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramudu & Bheemudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramudu-bheemudu-1988",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raktabhishekam-1988__nandamuri-balakrishna__acting_lead",
+      "title": "Raktabhishekam",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pardhasaradhi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raktabhishekam-1988",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhale-donga-1989__nandamuri-balakrishna__acting_lead",
+      "title": "Bhale Donga",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Surendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-donga-1989",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "muddula-mavayya-1989__nandamuri-balakrishna__acting_lead",
+      "title": "Muddula Mavayya",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muddula-mavayya-1989",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ashoka-chakravarthy-1989__nandamuri-balakrishna__acting_lead",
+      "title": "Ashoka Chakravarthy",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ashok",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ashoka-chakravarthy-1989",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bala-gopaludu-1989__nandamuri-balakrishna__acting_lead",
+      "title": "Bala Gopaludu",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bangaru Muvva Bala Gopalam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bala-gopaludu-1989",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "prananiki-pranam-1990__nandamuri-balakrishna__acting_lead",
+      "title": "Prananiki Pranam",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prananiki-pranam-1990",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nari-nari-naduma-murari-1990__nandamuri-balakrishna__acting_lead",
+      "title": "Nari Nari Naduma Murari",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Venkateswara Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nari-nari-naduma-murari-1990",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "muddula-menalludu-1990__nandamuri-balakrishna__acting_lead",
+      "title": "Muddula Menalludu",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muddula-menalludu-1990",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lorry-driver-1990__nandamuri-balakrishna__acting_lead",
+      "title": "Lorry Driver",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bala Murali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lorry-driver-1990",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "talli-tandrulu-1991__nandamuri-balakrishna__acting_lead",
+      "title": "Talli Tandrulu",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "talli-tandrulu-1991",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "brahmarshi-viswamitra-1991__nandamuri-balakrishna__acting_lead",
+      "title": "Brahmarshi Viswamitra",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Satya Harischandra & Dushyanta",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brahmarshi-viswamitra-1991",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aditya-369-1991__nandamuri-balakrishna__acting_lead",
+      "title": "Aditya 369",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sri Krishnadeva Rayalu & Krishna Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aditya-369-1991",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dharmakshetram-1992__nandamuri-balakrishna__acting_lead",
+      "title": "Dharmakshetram",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Beneerji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dharma-kshetram-1992",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rowdy-inspector-1992__nandamuri-balakrishna__acting_lead",
+      "title": "Rowdy Inspector",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rowdy-inspector-1992",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aswamedham-1992__nandamuri-balakrishna__acting_lead",
+      "title": "Aswamedham",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kireeti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aswamedham-1992",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nippu-ravva-1993__nandamuri-balakrishna__acting_lead",
+      "title": "Nippu Ravva",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suryam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nippu-ravva-1993",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bangaru-bullodu-1993__nandamuri-balakrishna__acting_lead",
+      "title": "Bangaru Bullodu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balakrishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bangaru-bullodu-1993",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhairava-dweepam-1994__nandamuri-balakrishna__acting_lead",
+      "title": "Bhairava Dweepam",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vijaya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhairava-dweepam-1994",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gandeevam-1994__nandamuri-balakrishna__acting_lead",
+      "title": "Gandeevam",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gandeevam-1994",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bobbili-simham-1994__nandamuri-balakrishna__acting_lead",
+      "title": "Bobbili Simham",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vijaya Raghava Bhupathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bobbili-simham-1994",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "top-hero-1994__nandamuri-balakrishna__acting_lead",
+      "title": "Top Hero",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "top-hero-1994",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maatho-pettukoku-1995__nandamuri-balakrishna__acting_lead",
+      "title": "Maatho Pettukoku",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Arjun & Kishtayya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maato-pettukoku-1995",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vamsanikokkadu-1996__nandamuri-balakrishna__acting_lead",
+      "title": "Vamsanikokkadu",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vamsanikokkadu-1996",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sri-krishnarjuna-vijayam-1996__nandamuri-balakrishna__acting_lead",
+      "title": "Sri Krishnarjuna Vijayam",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lord Krishna & Arjuna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-krishnarjuna-vijayam-1996",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "muddula-mogudu-1997__nandamuri-balakrishna__acting_lead",
+      "title": "Muddula Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vamsi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muddula-mogudu-1997",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "peddannayya-1997__nandamuri-balakrishna__acting_lead",
+      "title": "Peddannayya",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramakrishna Prasad & Bhavani Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "peddannayya-1997",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "devudu-1997__nandamuri-balakrishna__acting_lead",
+      "title": "Devudu",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Devudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devudu-1997",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yuvaratna-raana-1998__nandamuri-balakrishna__acting_lead",
+      "title": "Yuvaratna Raana",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raana / Ramu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yuvarathna-rana-1998",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pavitra-prema-1998__nandamuri-balakrishna__acting_lead",
+      "title": "Pavitra Prema",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Manikyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pavitra-prema-1998",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sultan-1999__nandamuri-balakrishna__acting_lead",
+      "title": "Sultan",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sultan & Pruthvi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sultan-1999",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "krishna-babu-1999__nandamuri-balakrishna__acting_lead",
+      "title": "Krishna Babu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishna-babu-1999",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vamsoddharakudu-2000__nandamuri-balakrishna__acting_lead",
+      "title": "Vamsoddharakudu",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suryam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vamsoddarakudu-2000",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "goppinti-alludu-2000__nandamuri-balakrishna__acting_lead",
+      "title": "Goppinti Alludu",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Murali Manohar / Bheemudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "goppinti-alludu-2000",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "narasimha-naidu-2001__nandamuri-balakrishna__acting_lead",
+      "title": "Narasimha Naidu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Narasimha Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "narasimha-naidu-2001",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhalevadivi-basu-2001__nandamuri-balakrishna__acting_lead",
+      "title": "Bhalevadivi Basu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sagar / Prabhu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhalevadivi-basu-2001",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seema-simham-2002__nandamuri-balakrishna__acting_lead",
+      "title": "Seema Simham",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Durga Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seema-simham-2002",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chennakesava-reddy-2002__nandamuri-balakrishna__acting_lead",
+      "title": "Chennakesava Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chennakesava Reddy & Bharat",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chennakesava-reddy-2002",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yuva-rathna-2002__nandamuri-balakrishna__acting_lead",
+      "title": "Yuva Rathna",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yuva-rathna-2002",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "palanati-brahmanaidu-2003__nandamuri-balakrishna__acting_lead",
+      "title": "Palanati Brahmanaidu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Siva Sankara Satya Bhavani Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "palanati-brahmanaidu-2003",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lakshmi-narasimha-2004__nandamuri-balakrishna__acting_lead",
+      "title": "Lakshmi Narasimha",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lakshmi Narasimha Swamy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshmi-narasimha-2004",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vijayendra-varma-2004__nandamuri-balakrishna__acting_lead",
+      "title": "Vijayendra Varma",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vijayendra Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vijayendra-varma-2004",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "allari-pidugu-2005__nandamuri-balakrishna__acting_lead",
+      "title": "Allari Pidugu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rajith Kumar & Giri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-pidugu-2005",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veerabhadra-2006__nandamuri-balakrishna__acting_lead",
+      "title": "Veerabhadra",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Murali Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veerabhadra-2006",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maharadhi-2007__nandamuri-balakrishna__acting_lead",
+      "title": "Maharadhi",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bala/Krishna/Krish/Balayya/Balakrishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharadhi-2007",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "okka-magadu-2008__nandamuri-balakrishna__acting_lead",
+      "title": "Okka Magadu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghupathi Raghava Rajaram & Veera Venkata Satyanarayana Swamy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "okka-magaadu-2008",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pandurangadu-2008__nandamuri-balakrishna__acting_lead",
+      "title": "Pandurangadu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lord Krishna & Pundarika Ranganathudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandurangadu-2008",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mitrudu-2009__nandamuri-balakrishna__acting_lead",
+      "title": "Mitrudu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aditya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mitrudu-2009",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "parama-veera-chakra-2011__nandamuri-balakrishna__acting_lead",
+      "title": "Parama Veera Chakra",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jai Simha & Chakradhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "parama-veera-chakra-2011",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adhinayakudu-2012__nandamuri-balakrishna__acting_lead",
+      "title": "Adhinayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Harish Chandra Prasad, Rama Krishna Prasad & Bobby",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adhinayakudu-2012",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "uu-kodathara-ulikki-padathara-2012__nandamuri-balakrishna__acting_lead",
+      "title": "Uu Kodathara? Ulikki Padathara?",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rudramaneni Narasimha Rayudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "uu-kodathara-ulikki-padathara-2012",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "srimannarayana-2012__nandamuri-balakrishna__acting_lead",
+      "title": "Srimannarayana",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Srimannarayana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimannarayana-2012",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "legend-2014__nandamuri-balakrishna__acting_lead",
+      "title": "Legend",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jaidev alias Legend & Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "legend-2014",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lion-2015__nandamuri-balakrishna__acting_lead",
+      "title": "Lion",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Godse / Bose",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lion-2015",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dictator-2016__nandamuri-balakrishna__acting_lead",
+      "title": "Dictator",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandra Sekhar Dharma / Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dictator-2016",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gautamiputra-satakarni-2017__nandamuri-balakrishna__acting_lead",
+      "title": "Gautamiputra Satakarni",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gautamiputra Satakarni",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gautamiputra-satakarni-2017",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "n-t-r-kathanayakudu-2019__nandamuri-balakrishna__acting_lead",
+      "title": "N.T.R: Kathanayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "N. T. Rama Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "n-t-r-kathanayakudu-2019",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "n-t-r-mahanayakudu-2019__nandamuri-balakrishna__acting_lead",
+      "title": "N.T.R: Mahanayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "N. T. Rama Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "n-t-r-mahanayakudu-2019",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ruler-2019__nandamuri-balakrishna__acting_lead",
+      "title": "Ruler",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dharma / Arjun Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ruler-2019",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "akhanda-2021__nandamuri-balakrishna__acting_lead",
+      "title": "Akhanda",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Akhanda & Murali Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akhanda-2021",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "akhanda-2-thaandavam-2025__nandamuri-balakrishna__acting_lead",
+      "title": "Akhanda 2: Thaandavam",
       "alternateTitles": [],
       "releaseYear": 2025,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "Lead role",
+      "roleOrContribution": "Akhanda & Murali Krishna",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "daaku-maharaaj-2025",
+      "mappedMovieId": "akhanda-2-thaandavam-2025",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Daaku_Maharaaj"
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dada-2026__nandamuri-balakrishna__acting_lead",
+      "title": "”Dada”",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Deva \"Dada\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dada-2026-2",
+      "sourceRefs": [
+        "Nandamuri Balakrishna filmography (https://en.wikipedia.org/wiki/Nandamuri_Balakrishna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kattula-kondaiah-1985__nandamuri-balakrishna__acting_lead",
+      "title": "Kattula Kondaiah",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kattula-kondaiah-1985",
+      "sourceRefs": [
+        "Kattula Kondaiah (http://www.wikidata.org/entity/Q19572415)"
+      ]
+    },
+    {
+      "candidateId": "muddula-krishnaiah-1986__nandamuri-balakrishna__acting_lead",
+      "title": "Muddula Krishnaiah",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muddula-krishnaiah-1986",
+      "sourceRefs": [
+        "Muddula Krishnaiah (http://www.wikidata.org/entity/Q19573102)"
+      ]
+    },
+    {
+      "candidateId": "allari-krishnaiah-1987__nandamuri-balakrishna__acting_lead",
+      "title": "Allari Krishnaiah",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-krishnaiah-1987",
+      "sourceRefs": [
+        "Allari Krishnaiah (http://www.wikidata.org/entity/Q19570787)"
+      ]
+    },
+    {
+      "candidateId": "rana-1998__nandamuri-balakrishna__acting_lead",
+      "title": "Rana",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rana-1998",
+      "sourceRefs": [
+        "Rana (http://www.wikidata.org/entity/Q19581371)"
+      ]
+    },
+    {
+      "candidateId": "palnati-brahmanayudu-2003__nandamuri-balakrishna__acting_lead",
+      "title": "Palnati Brahmanayudu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "palnati-brahmanayudu-2003",
+      "sourceRefs": [
+        "Palnati Brahmanayudu (http://www.wikidata.org/entity/Q7128481)"
+      ]
+    },
+    {
+      "candidateId": "panduranga-2008__nandamuri-balakrishna__acting_lead",
+      "title": "Panduranga",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "panduranga-2008",
+      "sourceRefs": [
+        "Panduranga (http://www.wikidata.org/entity/Q7130776)"
+      ]
+    },
+    {
+      "candidateId": "n-t-r-kathanayukudu-2019__nandamuri-balakrishna__acting_lead",
+      "title": "N.T.R: Kathanayukudu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "n-t-r-kathanayukudu-2019",
+      "sourceRefs": [
+        "N.T.R: Kathanayukudu (http://www.wikidata.org/entity/Q55641180)"
       ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

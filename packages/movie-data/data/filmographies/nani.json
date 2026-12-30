@@ -2,20 +2,25 @@
   "cardId": "nani",
   "displayName": "Nani",
   "category": "hero",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q6963590",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 8,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nani_filmography",
+        "discoveredCount": 39,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 23,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 8,
-    "verifiedMovies": 8,
+    "uniqueCandidates": 43,
+    "verifiedMovies": 43,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -50,20 +55,6 @@
       ]
     },
     {
-      "candidateId": "nenu-local-2017:nani:acting_lead:nani",
-      "title": "Nenu Local",
-      "alternateTitles": [],
-      "releaseYear": 2017,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Babu",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "nenu-local-2017",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Nenu_Local"
-      ]
-    },
-    {
       "candidateId": "ninnu-kori-2017:nani:acting_lead:nani",
       "title": "Ninnu Kori",
       "alternateTitles": [],
@@ -75,6 +66,34 @@
       "mappedMovieId": "ninnu-kori-2017",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Ninnu_Kori"
+      ]
+    },
+    {
+      "candidateId": "jersey-2019:nani:acting_lead:nani",
+      "title": "Jersey",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Arjun",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jersey-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "nenu-local-2017:nani:acting_lead:nani",
+      "title": "Nenu Local",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-local-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nenu_Local"
       ]
     },
     {
@@ -106,20 +125,6 @@
       ]
     },
     {
-      "candidateId": "jersey-2019:nani:acting_lead:nani",
-      "title": "Jersey",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Arjun",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "jersey-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
-      ]
-    },
-    {
       "candidateId": "dasara-2023:nani:acting_lead:nani",
       "title": "Dasara",
       "alternateTitles": [],
@@ -132,7 +137,494 @@
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Dasara_(2023_film)"
       ]
+    },
+    {
+      "candidateId": "ashta-chamma-2008__nani__acting_lead",
+      "title": "Ashta Chamma",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rambabu / Mahesh Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ashta-chamma-2008",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ride-2009__nani__acting_lead",
+      "title": "Ride",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Arjun",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ride-2009",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "snehituda-2009__nani__acting_lead",
+      "title": "Snehituda",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "snehituda-2009",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bheemili-kabaddi-jattu-2010__nani__acting_lead",
+      "title": "Bheemili Kabaddi Jattu",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suribabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheemili-kabaddi-jattu-2010",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ala-modalaindi-2011__nani__acting_lead",
+      "title": "Ala Modalaindi",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gautham",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-modalaindi-2011",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veppam-2011__nani__acting_lead",
+      "title": "Veppam",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Karthik",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veppam-2011",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pilla-zamindar-2011__nani__acting_lead",
+      "title": "Pilla Zamindar",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Praveen Jayaramaraju \"PJ\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pilla-zamindar-2011",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yeto-vellipoyindhi-manasu-2012__nani__acting_lead",
+      "title": "Yeto Vellipoyindhi Manasu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Varun Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yeto-vellipoyindhi-manasu-2012",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "neethaane-en-ponvasantham-2012__nani__acting_cameo",
+      "title": "Neethaane En Ponvasantham",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Train passenger",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "neethaane-en-ponvasantham-2012",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "paisa-2014__nani__acting_lead",
+      "title": "Paisa",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "paisa-2014",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aaha-kalyanam-2014__nani__acting_lead",
+      "title": "Aaha Kalyanam",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Shakthivel",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aaha-kalyanam-2014",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nimirndhu-nil-2014__nani__acting_cameo",
+      "title": "Nimirndhu Nil",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Narasimha Reddy's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nimirndhu-nil-2014",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "janda-pai-kapiraju-2015__nani__acting_lead",
+      "title": "Janda Pai Kapiraju",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aravind Shivashankar / Maya Kannan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janda-pai-kapiraju-2015",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yevade-subramanyam-2015__nani__acting_lead",
+      "title": "Yevade Subramanyam",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Subramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yevade-subramanyam-2015",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongaata-2015__nani__acting_cameo",
+      "title": "Dongaata",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongaata-2015",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "superstar-kidnap-2015__nani__acting_cameo",
+      "title": "Superstar Kidnap",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "superstar-kidnap-2015",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "krishna-gaadi-veera-prema-gaadha-2016__nani__acting_lead",
+      "title": "Krishna Gaadi Veera Prema Gaadha",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishna-gaadi-veera-prema-gaadha-2016",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gentleman-2016__nani__acting_lead",
+      "title": "Gentleman",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gautham / Jai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gentleman-2016",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "majnu-2016__nani__acting_lead",
+      "title": "Majnu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aditya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "majnu-2016",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jyo-achyutananda-2016__nani__acting_cameo",
+      "title": "Jyo Achyutananda",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Jyo's boyfriend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jyo-achyutananda-2016",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "middle-class-abbayi-2017__nani__acting_lead",
+      "title": "Middle Class Abbayi",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nani",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "middle-class-abbayi-2017",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "krishnarjuna-yudham-2018__nani__acting_lead",
+      "title": "Krishnarjuna Yudham",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna / Arjun Jayaprakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishnarjuna-yudham-2018",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "neevevaro-2018__nani__acting_cameo",
+      "title": "Neevevaro",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Customer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "neevevaro-2018",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nani-s-gang-leader-2019__nani__acting_lead",
+      "title": "Nani's Gang Leader",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "\"Pencil\" Parthasarathy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nani-s-gang-leader-2019",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tuck-jagadish-2021__nani__acting_lead",
+      "title": "Tuck Jagadish",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "MRO Jagadish Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tuck-jagadish-2021",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shyam-singha-roy-2021__nani__acting_lead",
+      "title": "Shyam Singha Roy",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Shyam Singha Roy / Vasudev Ghanta",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shyam-singha-roy-2021",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ante-sundaraniki-2022__nani__acting_lead",
+      "title": "Ante Sundaraniki",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kasthuri Poorna Venkata Sesha Sai Pavana Rama Sundara Prasad \"Sundar\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ante-sundaraniki-2022",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hit-the-second-case-2022__nani__acting_cameo",
+      "title": "HIT: The Second Case",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Arjun Sarkaar IPS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hit-the-second-case-2022",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hi-nanna-2023__nani__acting_lead",
+      "title": "Hi Nanna",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Viraj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hi-nanna-2023",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "saripodhaa-sanivaaram-2024__nani__acting_lead",
+      "title": "Saripodhaa Sanivaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Surya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "saripodhaa-sanivaaram-2024",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hit-the-third-case-2025__nani__acting_lead",
+      "title": "HIT: The Third Case",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Arjun Sarkaar IPS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hit-the-third-case-2025",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "the-paradise-2026__nani__acting_lead",
+      "title": "The Paradise",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jadal alias \"Sarakka\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "the-paradise-2026",
+      "sourceRefs": [
+        "Nani filmography (https://en.wikipedia.org/wiki/Nani_filmography)"
+      ]
+    },
+    {
+      "candidateId": "my-heart-s-gone-somewhere-2012__nani__acting_lead",
+      "title": "My heart's gone somewhere",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "my-heart-s-gone-somewhere-2012",
+      "sourceRefs": [
+        "My heart's gone somewhere (http://www.wikidata.org/entity/Q260038)"
+      ]
+    },
+    {
+      "candidateId": "paisa-2013__nani__acting_lead",
+      "title": "Paisa",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "paisa-2013",
+      "sourceRefs": [
+        "Paisa (http://www.wikidata.org/entity/Q14623735)"
+      ]
+    },
+    {
+      "candidateId": "mca-2017__nani__acting_lead",
+      "title": "MCA",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mca-2017",
+      "sourceRefs": [
+        "MCA (http://www.wikidata.org/entity/Q39071910)"
+      ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

@@ -2,20 +2,25 @@
   "cardId": "jagapathi-babu",
   "displayName": "Jagapathi Babu",
   "category": "villain",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q6122194",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 11,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography",
+        "discoveredCount": 150,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 117,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 11,
-    "verifiedMovies": 11,
+    "uniqueCandidates": 159,
+    "verifiedMovies": 159,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -36,45 +41,17 @@
       ]
     },
     {
-      "candidateId": "ism-2016:jagapathi-babu:acting_supporting:jagapati-babu",
-      "title": "Ism",
+      "candidateId": "rangasthalam-2018:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Rangasthalam",
       "alternateTitles": [],
-      "releaseYear": 2016,
+      "releaseYear": 2018,
       "language": "Telugu",
       "creditType": "acting_supporting",
-      "roleOrContribution": "Javed Bhai",
+      "roleOrContribution": "Phanindra Bhupathi",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "ism-2016",
+      "mappedMovieId": "rangasthalam-2018",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Ism_(film)"
-      ]
-    },
-    {
-      "candidateId": "nannaku-prematho-2016:jagapathi-babu:acting_supporting:jagapathi-babu",
-      "title": "Nannaku Prematho",
-      "alternateTitles": [],
-      "releaseYear": 2016,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Krishnamurthy Kautilya",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "nannaku-prematho-2016",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Nannaku_Prematho"
-      ]
-    },
-    {
-      "candidateId": "om-namo-venkatesaya-2017:jagapathi-babu:acting_supporting:jagapathi-babu",
-      "title": "Om Namo Venkatesaya",
-      "alternateTitles": [],
-      "releaseYear": 2017,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "om-namo-venkatesaya-2017",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+        "https://en.wikipedia.org/wiki/Rangasthalam"
       ]
     },
     {
@@ -92,34 +69,6 @@
       ]
     },
     {
-      "candidateId": "rangasthalam-2018:jagapathi-babu:acting_supporting:jagapathi-babu",
-      "title": "Rangasthalam",
-      "alternateTitles": [],
-      "releaseYear": 2018,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Phanindra Bhupathi",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "rangasthalam-2018",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Rangasthalam"
-      ]
-    },
-    {
-      "candidateId": "maharshi-2019:jagapathi-babu:acting_supporting:jagapathi-babu",
-      "title": "Maharshi",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Vivek Mittal",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "maharshi-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
-      ]
-    },
-    {
       "candidateId": "sye-raa-narasimha-reddy-2019:jagapathi-babu:acting_supporting:jagapathi-babu",
       "title": "Sye Raa Narasimha Reddy",
       "alternateTitles": [],
@@ -131,20 +80,6 @@
       "mappedMovieId": "sye-raa-narasimha-reddy-2019",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Sye_Raa_Narasimha_Reddy"
-      ]
-    },
-    {
-      "candidateId": "salaar-part-1-ceasefire-2023:jagapathi-babu:acting_supporting:jagapathi-babu",
-      "title": "Salaar: Part 1 – Ceasefire",
-      "alternateTitles": [],
-      "releaseYear": 2023,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Raja Mannar",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "salaar-part-1-ceasefire-2023",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire"
       ]
     },
     {
@@ -174,7 +109,2142 @@
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
       ]
+    },
+    {
+      "candidateId": "nannaku-prematho-2016:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Nannaku Prematho",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Krishnamurthy Kautilya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nannaku-prematho-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nannaku_Prematho"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Vivek Mittal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "ism-2016:jagapathi-babu:acting_supporting:jagapati-babu",
+      "title": "Ism",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Javed Bhai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ism-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Ism_(film)"
+      ]
+    },
+    {
+      "candidateId": "om-namo-venkatesaya-2017:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Om Namo Venkatesaya",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+      ]
+    },
+    {
+      "candidateId": "salaar-part-1-ceasefire-2023:jagapathi-babu:acting_supporting:jagapathi-babu",
+      "title": "Salaar: Part 1 – Ceasefire",
+      "alternateTitles": [
+        "Salaar"
+      ],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Raja Mannar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "salaar-part-1-ceasefire-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Salaar:_Part_1_%E2%80%93_Ceasefire"
+      ]
+    },
+    {
+      "candidateId": "simha-swapnam-1989__jagapathi-babu__acting_lead",
+      "title": "Simha Swapnam",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rajesh & Harish",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simha-swapnam-1989",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adavilo-abhimanyudu-1989__jagapathi-babu__acting_lead",
+      "title": "Adavilo Abhimanyudu",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Captain Abhimanyu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adavilo-abhimanyudu-1989",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chinnari-muddula-papa-1990__jagapathi-babu__acting_lead",
+      "title": "Chinnari Muddula Papa",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chinnari-muddula-papa-1990",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pandirimancham-1991__jagapathi-babu__acting_lead",
+      "title": "Pandirimancham",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rowdygaru",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandirimancham-1991",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "parishkaram-1991__jagapathi-babu__acting_lead",
+      "title": "Parishkaram",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "ACP Chandrashekhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "parishkaram-1991",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jagannatakam-1991__jagapathi-babu__acting_lead",
+      "title": "Jagannatakam",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jagam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jagannatakam-1991",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sahasam-1992__jagapathi-babu__acting_lead",
+      "title": "Sahasam",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Inspector Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sahasam-1992",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "asadhyulu-1992__jagapathi-babu__acting_lead",
+      "title": "Asadhyulu",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sridhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "asadhyulu-1992",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "peddarikam-1992__jagapathi-babu__acting_lead",
+      "title": "Peddarikam",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna Mohan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "peddarikam-1992",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raguluthunna-bharatham-1992__jagapathi-babu__acting_lead",
+      "title": "Raguluthunna Bharatham",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Inspector Pratap",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raguluthunna-bharatham-1992",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mother-india-1992__jagapathi-babu__acting_lead",
+      "title": "Mother India",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sivaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mother-india-1992",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "balaramakrishnulu-1992__jagapathi-babu__acting_lead",
+      "title": "Balaramakrishnulu",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sivaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balaramakrishnulu-1992",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aasayam-1993__jagapathi-babu__acting_lead",
+      "title": "Aasayam",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suribabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aasayam-1993",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pillalu-diddina-kapuram-1993__jagapathi-babu__acting_lead",
+      "title": "Pillalu Diddina Kapuram",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pillalu-diddina-kapuram-1993",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aadarsam-1993__jagapathi-babu__acting_lead",
+      "title": "Aadarsam",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sivaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadarsham-1993",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gaayam-1993__jagapathi-babu__acting_lead",
+      "title": "Gaayam",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Durga",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gaayam-1993",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhale-pellam-1994__jagapathi-babu__acting_lead",
+      "title": "Bhale Pellam",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nanda Gopal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-pellam-1994",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "allari-premikudu-1994__jagapathi-babu__acting_lead",
+      "title": "Allari Premikudu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna Murthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-premikudu-1994",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jailor-gari-abbai-1994__jagapathi-babu__acting_lead",
+      "title": "Jailor Gari Abbai",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jailor-gari-abbai-1994",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "subhalagnam-1994__jagapathi-babu__acting_lead",
+      "title": "Subhalagnam",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Madhu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "subhalagnam-1994",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "money-money-1994__jagapathi-babu__acting_cameo",
+      "title": "Money Money",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Durga",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "money-money-1994",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "theerpu-1994__jagapathi-babu__acting_lead",
+      "title": "Theerpu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "theerpu-1994",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chilakapachcha-kaapuram-1995__jagapathi-babu__acting_lead",
+      "title": "Chilakapachcha Kaapuram",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gopala Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chilakapachcha-kaapuram-1995",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhale-bullodu-1995__jagapathi-babu__acting_lead",
+      "title": "Bhale Bullodu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-bullodu-1995",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sankalpam-1995__jagapathi-babu__acting_lead",
+      "title": "Sankalpam",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna Murthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sankalpam-1995",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aayanaki-iddaru-1995__jagapathi-babu__acting_lead",
+      "title": "Aayanaki Iddaru",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Surya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aayanaki-iddaru-1995",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "subhamastu-1995__jagapathi-babu__acting_lead",
+      "title": "Subhamastu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prem Chand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "subhamasthu-1995",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "srikaram-1996__jagapathi-babu__acting_lead",
+      "title": "Srikaram",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srikaram-1996",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maa-aavida-collector-1996__jagapathi-babu__acting_lead",
+      "title": "Maa Aavida Collector",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maa-avida-collector-1996",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maavi-chiguru-1996__jagapathi-babu__acting_lead",
+      "title": "Maavi Chiguru",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Madhu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maavichiguru-1996",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jabilamma-pelli-1996__jagapathi-babu__acting_lead",
+      "title": "Jabilamma Pelli",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jabilamma-pelli-1996",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "subhakankshalu-1997__jagapathi-babu__acting_lead",
+      "title": "Subhakankshalu",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "subhakankshalu-1997",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chilakkottudu-1997__jagapathi-babu__acting_lead",
+      "title": "Chilakkottudu",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jagapathi Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chilakkottudu-1997",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pelli-pandiri-1997__jagapathi-babu__acting_lead",
+      "title": "Pelli Pandiri",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Govind",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-pandiri-1997",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "priyaragalu-1997__jagapathi-babu__acting_lead",
+      "title": "Priyaragalu",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Madhu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "priyaragalu-1997",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oka-chinna-maata-1997__jagapathi-babu__acting_lead",
+      "title": "Oka Chinna Maata",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oka-chinna-maata-1997",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongata-1997__jagapathi-babu__acting_lead",
+      "title": "Dongata",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongaata-1997",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maavidaakulu-1998__jagapathi-babu__acting_lead",
+      "title": "Maavidaakulu",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pratap",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maavidaakulu-1998",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pelli-kanuka-1998__jagapathi-babu__acting_lead",
+      "title": "Pelli Kanuka",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sagar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-kanuka-1998",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pelli-peetalu-1998__jagapathi-babu__acting_lead",
+      "title": "Pelli Peetalu",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gopi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-peetalu-1998",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "antahpuram-1998__jagapathi-babu__acting_lead",
+      "title": "Antahpuram",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sarai Veeraraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "antahpuram-1998",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "srimathi-vellostha-1998__jagapathi-babu__acting_lead",
+      "title": "Srimathi Vellostha",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimathi-vellostha-1998",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aahaa-1998__jagapathi-babu__acting_lead",
+      "title": "Aahaa..!",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sriram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aaha-1998",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "swapnalokam-1999__jagapathi-babu__acting_lead",
+      "title": "Swapnalokam",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kaasi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swapnalokam-1999",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manasulo-maata-1999__jagapathi-babu__acting_lead",
+      "title": "Manasulo Maata",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Shankar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manasulo-maata-1999",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "alludugaaru-vachcharu-1999__jagapathi-babu__acting_lead",
+      "title": "Alludugaaru Vachcharu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Murali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alludugaaru-vachcharu-1999",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ravoyi-chandamama-1999__jagapathi-babu__acting_lead",
+      "title": "Ravoyi Chandamama",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sujit",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ravoyi-chandamama-1999",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "samudram-1999__jagapathi-babu__acting_lead",
+      "title": "Samudram",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sagar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "samudram-1999",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manoharam-2000__jagapathi-babu__acting_lead",
+      "title": "Manoharam",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manoharam-2000",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sardukupodaam-randi-2000__jagapathi-babu__acting_lead",
+      "title": "Sardukupodaam Randi",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sardukupodaam-randi-2000",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "choosoddaam-randi-2000__jagapathi-babu__acting_lead",
+      "title": "Choosoddaam Randi",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aravind",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "choosoddaam-randi-2000",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "moodu-mukkalata-2000__jagapathi-babu__acting_lead",
+      "title": "Moodu Mukkalata",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Shanthi Swaroop",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "moodu-mukkalaata-2000",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bachi-2000__jagapathi-babu__acting_lead",
+      "title": "Bachi",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhaskar Chinmay \"Bachi\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bachi-2000",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "budget-padmanabham-2001__jagapathi-babu__acting_lead",
+      "title": "Budget Padmanabham",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Budget Padmanabham",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "budget-padmanabham-2001",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "family-circus-2001__jagapathi-babu__acting_lead",
+      "title": "Family Circus",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Subramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "family-circus-2001",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naalo-unna-prema-2001__jagapathi-babu__acting_lead",
+      "title": "Naalo Unna Prema",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sai Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naalo-unna-prema-2001",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hanuman-junction-2001__jagapathi-babu__acting_lead",
+      "title": "Hanuman Junction",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dasu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hanuman-junction-2001",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "siva-rama-raju-2002__jagapathi-babu__acting_lead",
+      "title": "Siva Rama Raju",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sivaramaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "siva-rama-raju-2002",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sandade-sandadi-2002__jagapathi-babu__acting_lead",
+      "title": "Sandade Sandadi",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandu / Chandra Shekar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sandade-sandadi-2002",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kabadi-kabadi-2003__jagapathi-babu__acting_lead",
+      "title": "Kabadi Kabadi",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rambabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kabadi-kabadi-2003",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dham-2003__jagapathi-babu__acting_lead",
+      "title": "Dham",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rushi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dham-2003",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "athade-oka-sainyam-2004__jagapathi-babu__acting_lead",
+      "title": "Athade Oka Sainyam",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sridhar / Chanti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athade-oka-sainyam-2004",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kushi-kushiga-2004__jagapathi-babu__acting_lead",
+      "title": "Kushi Kushiga",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Surya Prakash / S.P.",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kushi-kushiga-2004",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pedababu-2004__jagapathi-babu__acting_lead",
+      "title": "Pedababu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pedababu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pedababu-2004",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anukokunda-oka-roju-2005__jagapathi-babu__acting_lead",
+      "title": "Anukokunda Oka Roju",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Inspector Suresh Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anukokunda-oka-roju-2005",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pandem-2005__jagapathi-babu__acting_lead",
+      "title": "Pandem",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandem-2005",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jagapati-2005__jagapathi-babu__acting_lead",
+      "title": "Jagapati",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jagapathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jagapati-2005",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "that-is-pandu-2005__jagapathi-babu__acting_lead",
+      "title": "That Is Pandu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Paandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "that-is-pandu-2005",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "samanyudu-2006__jagapathi-babu__acting_lead",
+      "title": "Samanyudu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "samanyudu-2006",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "brahmastram-2006__jagapathi-babu__acting_lead",
+      "title": "Brahmastram",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Guru",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brahmastram-2006",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gopi-goda-meedha-pilli-2006__jagapathi-babu__acting_lead",
+      "title": "Gopi – Goda Meedha Pilli",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balavindar Cheda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gopi-goda-meeda-pilli-2006",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pellaina-kothalo-2006__jagapathi-babu__acting_lead",
+      "title": "Pellaina Kothalo",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Hari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pellaina-kothalo-2006",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lakshyam-2007__jagapathi-babu__acting_lead",
+      "title": "Lakshyam",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "ACP Subash Chandra Bose",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshyam-2007",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "swagatam-2008__jagapathi-babu__acting_lead",
+      "title": "Swagatam",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "K.K. / Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swagatam-2008",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nagaram-2008__jagapathi-babu__acting_lead",
+      "title": "Nagaram",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "ACP Chowdary",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nagaram-2008",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhale-dongalu-2008__jagapathi-babu__acting_lead",
+      "title": "Bhale Dongalu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "DCP Yugandhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-dongalu-2008",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kathanayakudu-2008__jagapathi-babu__acting_lead",
+      "title": "Kathanayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bala Krishna / Barber Balu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kathanayakudu-2008",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "homam-2008__jagapathi-babu__acting_lead",
+      "title": "Homam",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Malli",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "homam-2008",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raksha-2008__jagapathi-babu__acting_lead",
+      "title": "Raksha",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rajeev",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raksha-2008",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "siddham-2009__jagapathi-babu__acting_lead",
+      "title": "Siddham",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dayanand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "siddham-2009",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aakasamantha-2009__jagapathi-babu__acting_lead",
+      "title": "Aakasamantha",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sudhakar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akasamantha-2009",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adhineta-2009__jagapathi-babu__acting_lead",
+      "title": "Adhineta",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suribabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adhineta-2009",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bangaru-babu-2009__jagapathi-babu__acting_lead",
+      "title": "Bangaru Babu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chinnababu Ravindra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bangaru-babu-2009",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ninnu-kalisaka-2009__jagapathi-babu__acting_cameo",
+      "title": "Ninnu Kalisaka",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninnu-kalisaka-2009",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pravarakhyudu-2009__jagapathi-babu__acting_lead",
+      "title": "Pravarakhyudu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sasi Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pravarakhyudu-2009",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maa-nanna-chiranjeevi-2010__jagapathi-babu__acting_lead",
+      "title": "Maa Nanna Chiranjeevi",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chiranjeevulu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maa-nanna-chiranjeevi-2010",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sadhyam-2010__jagapathi-babu__acting_lead",
+      "title": "Sadhyam",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sandeep",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sadhyam-2010",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gaayam-2-2010__jagapathi-babu__acting_lead",
+      "title": "Gaayam 2",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ram / Durga",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gaayam-2-2010",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jai-bolo-telangana-2011__jagapathi-babu__acting_lead",
+      "title": "Jai Bolo Telangana",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gopanna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jai-bolo-telangana-2011",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chattam-2011__jagapathi-babu__acting_lead",
+      "title": "Chattam",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gowri Shankar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chattam-2011",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nagaram-nidrapotunna-vela-2011__jagapathi-babu__acting_lead",
+      "title": "Nagaram Nidrapotunna Vela",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Siva Rama Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nagaram-nidrapotunna-vela-2011",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "key-2011__jagapathi-babu__acting_lead",
+      "title": "Key",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Invigilator",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "key-2011",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kshetram-2011__jagapathi-babu__acting_lead",
+      "title": "Kshetram",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veera Narasimha Rayalu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kshetram-2011",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nandeeswarudu-2012__jagapathi-babu__acting_lead",
+      "title": "Nandeeswarudu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Eeswar Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nandeeswarudu-2012",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "six-2012__jagapathi-babu__acting_lead",
+      "title": "Six",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vijay",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "six-2012",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "operation-duryodhana-2-2013__jagapathi-babu__acting_lead",
+      "title": "Operation Duryodhana 2",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ashok",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "operation-duryodhana-2-2013",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "legend-2014__jagapathi-babu__acting_lead",
+      "title": "Legend",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jeetendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "legend-2014",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "april-fool-2014__jagapathi-babu__acting_cameo",
+      "title": "April Fool",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "april-fool-2014",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ra-ra-krishnayya-2014__jagapathi-babu__acting_lead",
+      "title": "Ra Ra... Krishnayya",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jaggu Bhai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ra-ra-krishnayya-2014",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "current-theega-2014__jagapathi-babu__acting_lead",
+      "title": "Current Theega",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sivaramaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "current-theega-2014",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pilla-nuvvu-leni-jeevitam-2014__jagapathi-babu__acting_lead",
+      "title": "Pilla Nuvvu Leni Jeevitam",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Maisamma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pilla-nuvvu-leni-jeevitham-2014",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "o-manishi-katha-2014__jagapathi-babu__acting_lead",
+      "title": "O Manishi Katha",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "o-manishi-katha-2014",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hitudu-2015__jagapathi-babu__acting_lead",
+      "title": "Hitudu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sitaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hitudu-2015",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "attack-2016__jagapathi-babu__acting_lead",
+      "title": "Attack",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kaali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "attack-2016",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "winner-2017__jagapathi-babu__acting_lead",
+      "title": "Winner",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mahendra Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "winner-2017",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rarandoi-veduka-chudham-2017__jagapathi-babu__acting_lead",
+      "title": "Rarandoi Veduka Chudham",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rarandoi-veduka-chudham-2017",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "patel-s-i-r-2017__jagapathi-babu__acting_lead",
+      "title": "Patel S. I. R.",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Subhash Patel & Vallabh Patel",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "patel-s-i-r-2017",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jaya-janaki-nayaka-2017__jagapathi-babu__acting_lead",
+      "title": "Jaya Janaki Nayaka",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aswith Narayana Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaya-janaki-nayaka-2017",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oxygen-2017__jagapathi-babu__acting_lead",
+      "title": "Oxygen",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghupathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oxygen-2017",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hello-2017__jagapathi-babu__acting_lead",
+      "title": "Hello",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-2017",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nela-ticket-2018__jagapathi-babu__acting_lead",
+      "title": "Nela Ticket",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aditya Bhupati",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nela-ticket-2018",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "saakshyam-2018__jagapathi-babu__acting_lead",
+      "title": "Saakshyam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Munu Swamy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "saakshyam-2018",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "goodachari-2018__jagapathi-babu__acting_lead",
+      "title": "Goodachari",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghuveer / Raana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "goodachari-2018",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aatagallu-2018__jagapathi-babu__acting_lead",
+      "title": "Aatagallu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Public Prosecutor Veerendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aatagallu-2018",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yatra-2019__jagapathi-babu__acting_lead",
+      "title": "Yatra",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Y. S. Raja Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yatra-2019",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oh-baby-2019__jagapathi-babu__acting_lead",
+      "title": "Oh! Baby",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "God",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oh-baby-2019",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "miss-india-2020__jagapathi-babu__acting_lead",
+      "title": "Miss India",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kailash Siva Kumar / KSK",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "miss-india-2020",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "fcuk-father-chitti-umaa-kaarthik-2021__jagapathi-babu__acting_lead",
+      "title": "FCUK: Father Chitti Umaa Kaarthik",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Phani Bhupal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "fcuk-father-chitti-umaa-kaarthik-2021",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pitta-kathalu-2021__jagapathi-babu__acting_lead",
+      "title": "Pitta Kathalu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Viswa Mohan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pitta-kathalu-2021",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tuck-jagadish-2021__jagapathi-babu__acting_lead",
+      "title": "Tuck Jagadish",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bosu Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tuck-jagadish-2021",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "republic-2021__jagapathi-babu__acting_lead",
+      "title": "Republic",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dasaradh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "republic-2021",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maha-samudram-2021__jagapathi-babu__acting_lead",
+      "title": "Maha Samudram",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chunchu Mama",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mahasamudram-2021",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "akhanda-2021__jagapathi-babu__acting_lead",
+      "title": "Akhanda",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aghora Baba",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akhanda-2021",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lakshya-2021__jagapathi-babu__acting_lead",
+      "title": "Lakshya",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Parthasaradhi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshya-2021",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hero-2022__jagapathi-babu__acting_lead",
+      "title": "Hero",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sripati",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hero-2022",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "good-luck-sakhi-2022__jagapathi-babu__acting_lead",
+      "title": "Good Luck Sakhi",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Coach",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "good-luck-sakhi-2022",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "radhe-shyam-2022__jagapathi-babu__acting_lead",
+      "title": "Radhe Shyam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anand Rajput",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "radhe-shyam-2022",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ghani-2022__jagapathi-babu__acting_lead",
+      "title": "Ghani",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Eswarnath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ghani-2022",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramabanam-2023__jagapathi-babu__acting_lead",
+      "title": "Ramabanam",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rajaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramabanam-2023",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rudrangi-2023__jagapathi-babu__acting_lead",
+      "title": "Rudrangi",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bheem Rao Deshmukh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rudrangi-2023",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "the-family-star-2024__jagapathi-babu__acting_lead",
+      "title": "The Family Star",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jagadish Chandra Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "the-family-star-2024",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "simbaa-2024__jagapathi-babu__acting_lead",
+      "title": "Simbaa",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "T. Purushottam Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simbaa-2024",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mr-bachchan-2024__jagapathi-babu__acting_lead",
+      "title": "Mr. Bachchan",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mutyam Jaggayya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-bachchan-2024",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ghaati-2025__jagapathi-babu__acting_lead",
+      "title": "Ghaati",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vishwadeep Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ghaati-2025",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mirai-2025__jagapathi-babu__acting_lead",
+      "title": "Mirai",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Angama Bali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirai-2025",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "godari-gattupaina-2026__jagapathi-babu__acting_lead",
+      "title": "Godari Gattupaina",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sambabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "godari-gattupaina-2026",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "peddi-2026__jagapathi-babu__acting_lead",
+      "title": "Peddi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Appalasoori",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "peddi-2026",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nagabandham-the-secret-treasure-2026__jagapathi-babu__acting_lead",
+      "title": "Nagabandham: The Secret Treasure",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prabhakar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nagabandham-the-secret-treasure-2026",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "newton-s-3rd-law-2026__jagapathi-babu__acting_lead",
+      "title": "Newton's 3rd Law",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Stephen Mercury",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "newton-s-3rd-law-2026",
+      "sourceRefs": [
+        "Jagapathi Babu filmography (https://en.wikipedia.org/wiki/Jagapathi_Babu_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lakshyam-1993__jagapathi-babu__acting_lead",
+      "title": "Lakshyam",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshyam-1993",
+      "sourceRefs": [
+        "Lakshyam (http://www.wikidata.org/entity/Q13008704)"
+      ]
+    },
+    {
+      "candidateId": "manasulo-maata-1996__jagapathi-babu__acting_lead",
+      "title": "Manasulo Maata",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manasulo-maata-1996",
+      "sourceRefs": [
+        "Manasulo Maata (http://www.wikidata.org/entity/Q16343072)"
+      ]
+    },
+    {
+      "candidateId": "anthapuram-1998__jagapathi-babu__acting_lead",
+      "title": "Anthapuram",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anthapuram-1998",
+      "sourceRefs": [
+        "Anthapuram (http://www.wikidata.org/entity/Q4771463)"
+      ]
+    },
+    {
+      "candidateId": "film-2006-2__jagapathi-babu__acting_lead",
+      "title": "శివకాశి",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "film-2006-2",
+      "sourceRefs": [
+        "శివకాశి (http://www.wikidata.org/entity/Q126093299)"
+      ]
+    },
+    {
+      "candidateId": "six-arabic-2012__jagapathi-babu__acting_lead",
+      "title": "Six Arabic",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "six-arabic-2012",
+      "sourceRefs": [
+        "Six Arabic (http://www.wikidata.org/entity/Q18788537)"
+      ]
+    },
+    {
+      "candidateId": "jaguar-2016__jagapathi-babu__acting_lead",
+      "title": "Jaguar",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaguar-2016",
+      "sourceRefs": [
+        "Jaguar (http://www.wikidata.org/entity/Q27230233)"
+      ]
+    },
+    {
+      "candidateId": "akhanda-2-2025__jagapathi-babu__acting_lead",
+      "title": "Akhanda 2",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akhanda-2-thaandavam-2025",
+      "sourceRefs": [
+        "Akhanda 2 (http://www.wikidata.org/entity/Q136514093)"
+      ]
+    },
+    {
+      "candidateId": "mirai-2025-film-2025__jagapathi-babu__acting_lead",
+      "title": "Mirai (2025 film)",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirai-2025-film-2025",
+      "sourceRefs": [
+        "Mirai (2025 film) (http://www.wikidata.org/entity/Q132794955)"
+      ]
+    },
+    {
+      "candidateId": "the-secret-treasure-2026__jagapathi-babu__acting_lead",
+      "title": "The Secret Treasure",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "the-secret-treasure-2026",
+      "sourceRefs": [
+        "The Secret Treasure (http://www.wikidata.org/entity/Q140602760)"
+      ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

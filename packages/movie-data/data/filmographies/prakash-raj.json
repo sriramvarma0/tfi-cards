@@ -2,67 +2,30 @@
   "cardId": "prakash-raj",
   "displayName": "Prakash Raj",
   "category": "villain",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q1322453",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 42,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prakash_Raj_filmography",
+        "discoveredCount": 198,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 97,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 42,
-    "verifiedMovies": 42,
+    "uniqueCandidates": 206,
+    "verifiedMovies": 205,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "choodalani-vundi-1998:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Choodalani Vundi",
-      "alternateTitles": [],
-      "releaseYear": 1998,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "choodalani-vundi-1998",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Choodalani_Vundi"
-      ]
-    },
-    {
-      "candidateId": "rajakumarudu-1999:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Rajakumarudu",
-      "alternateTitles": [],
-      "releaseYear": 1999,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "rajakumarudu-1999",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Rajakumarudu"
-      ]
-    },
-    {
-      "candidateId": "idiot-2002:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Idiot",
-      "alternateTitles": [],
-      "releaseYear": 2002,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "idiot-2002",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Idiot_(2002_film)"
-      ]
-    },
     {
       "candidateId": "indra-2002:prakash-raj:acting_supporting:prakash-raj",
       "title": "Indra",
@@ -75,48 +38,6 @@
       "mappedMovieId": "indra-2002",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Indra_(2002_film)"
-      ]
-    },
-    {
-      "candidateId": "gangotri-2003:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Gangotri",
-      "alternateTitles": [],
-      "releaseYear": 2003,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Neelakantham Naidu",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "gangotri-2003",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Gangotri_(film)"
-      ]
-    },
-    {
-      "candidateId": "mass-2004:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Mass",
-      "alternateTitles": [],
-      "releaseYear": 2004,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mass-2004",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mass_(2004_film)"
-      ]
-    },
-    {
-      "candidateId": "andarivaadu-2005:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Andarivaadu",
-      "alternateTitles": [],
-      "releaseYear": 2005,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "andarivaadu-2005",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Andarivaadu"
       ]
     },
     {
@@ -162,34 +83,6 @@
       ]
     },
     {
-      "candidateId": "chirutha-2007:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Chirutha",
-      "alternateTitles": [],
-      "releaseYear": 2007,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "chirutha-2007",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Chirutha"
-      ]
-    },
-    {
-      "candidateId": "jagadam-2007:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Jagadam",
-      "alternateTitles": [],
-      "releaseYear": 2007,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "jagadam-2007",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Jagadam"
-      ]
-    },
-    {
       "candidateId": "jalsa-2008:prakash-raj:acting_supporting:prakash-raj",
       "title": "Jalsa",
       "alternateTitles": [],
@@ -201,62 +94,6 @@
       "mappedMovieId": "jalsa-2008",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Jalsa"
-      ]
-    },
-    {
-      "candidateId": "kantri-2008:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Kantri",
-      "alternateTitles": [],
-      "releaseYear": 2008,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "PR / Pothuraju",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "kantri-2008",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Kantri"
-      ]
-    },
-    {
-      "candidateId": "kick-2009:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Kick",
-      "alternateTitles": [],
-      "releaseYear": 2009,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "kick-2009",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Kick_(2009_film)"
-      ]
-    },
-    {
-      "candidateId": "khaleja-2010:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Khaleja",
-      "alternateTitles": [],
-      "releaseYear": 2010,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "khaleja-2010",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Khaleja"
-      ]
-    },
-    {
-      "candidateId": "badrinath-2011:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Badrinath",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "badrinath-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
       ]
     },
     {
@@ -274,34 +111,6 @@
       ]
     },
     {
-      "candidateId": "mirapakay-2011:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Mirapakay",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mirapakay-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mirapakay"
-      ]
-    },
-    {
-      "candidateId": "mr-perfect-2011:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Mr. Perfect",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mr-perfect-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mr._Perfect_(film)"
-      ]
-    },
-    {
       "candidateId": "businessman-2012:prakash-raj:acting_supporting:prakash-raj",
       "title": "Businessman",
       "alternateTitles": [],
@@ -313,62 +122,6 @@
       "mappedMovieId": "businessman-2012",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Businessman_(2012_film)"
-      ]
-    },
-    {
-      "candidateId": "cameraman-gangatho-rambabu-2012:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Cameraman Gangatho Rambabu",
-      "alternateTitles": [],
-      "releaseYear": 2012,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "cameraman-gangatho-rambabu-2012",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
-      ]
-    },
-    {
-      "candidateId": "damarukam-2012:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Damarukam",
-      "alternateTitles": [],
-      "releaseYear": 2012,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "damarukam-2012",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Damarukam"
-      ]
-    },
-    {
-      "candidateId": "seethamma-vakitlo-sirimalle-chettu-2013:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Seethamma Vakitlo Sirimalle Chettu",
-      "alternateTitles": [],
-      "releaseYear": 2013,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Relangi Mavayya",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "seethamma-vakitlo-sirimalle-chettu-2013",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Seethamma_Vakitlo_Sirimalle_Chettu"
-      ]
-    },
-    {
-      "candidateId": "so-satyamurthy-2015:prakash-raj:acting_supporting:prakash-raj",
-      "title": "S/O Satyamurthy",
-      "alternateTitles": [],
-      "releaseYear": 2015,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Satyamurthy",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "so-satyamurthy-2015",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
       ]
     },
     {
@@ -400,45 +153,17 @@
       ]
     },
     {
-      "candidateId": "raja-the-great-2017:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Raja the Great",
-      "alternateTitles": [],
-      "releaseYear": 2017,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "raja-the-great-2017",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Raja_the_Great"
-      ]
-    },
-    {
-      "candidateId": "bharat-ane-nenu-2018:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Bharat Ane Nenu",
+      "candidateId": "rangasthalam-2018:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Rangasthalam",
       "alternateTitles": [],
       "releaseYear": 2018,
       "language": "Telugu",
       "creditType": "acting_supporting",
-      "roleOrContribution": "Varadarajulu",
+      "roleOrContribution": "Dakshina Murthy",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "bharat-ane-nenu-2018",
+      "mappedMovieId": "rangasthalam-2018",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu"
-      ]
-    },
-    {
-      "candidateId": "jai-simha-2018:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Jai Simha",
-      "alternateTitles": [],
-      "releaseYear": 2018,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "jai-simha-2018",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Jai_Simha"
+        "https://en.wikipedia.org/wiki/Rangasthalam"
       ]
     },
     {
@@ -456,20 +181,6 @@
       ]
     },
     {
-      "candidateId": "rangasthalam-2018:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Rangasthalam",
-      "alternateTitles": [],
-      "releaseYear": 2018,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Dakshina Murthy",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "rangasthalam-2018",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Rangasthalam"
-      ]
-    },
-    {
       "candidateId": "f2-fun-and-frustration-2019:prakash-raj:acting_supporting:prakash-raj",
       "title": "F2: Fun and Frustration",
       "alternateTitles": [],
@@ -484,34 +195,6 @@
       ]
     },
     {
-      "candidateId": "maharshi-2019:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Maharshi",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "K. Satyanarayana",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "maharshi-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
-      ]
-    },
-    {
-      "candidateId": "venky-mama-2019:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Venky Mama",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "venky-mama-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Venky_Mama"
-      ]
-    },
-    {
       "candidateId": "sarileru-neekevvaru-2020:prakash-raj:acting_supporting:prakash-raj",
       "title": "Sarileru Neekevvaru",
       "alternateTitles": [],
@@ -523,34 +206,6 @@
       "mappedMovieId": "sarileru-neekevvaru-2020",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru"
-      ]
-    },
-    {
-      "candidateId": "pelli-sandad-2021:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Pelli SandaD",
-      "alternateTitles": [],
-      "releaseYear": 2021,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "pelli-sandad-2021",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Pelli_SandaD"
-      ]
-    },
-    {
-      "candidateId": "vakeel-saab-2021:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Vakeel Saab",
-      "alternateTitles": [],
-      "releaseYear": 2021,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Advocate Nanda Gopal",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "vakeel-saab-2021",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Vakeel_Saab"
       ]
     },
     {
@@ -582,6 +237,20 @@
       ]
     },
     {
+      "candidateId": "guntur-kaaram-2024:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Guntur Kaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Venkata Swamy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "guntur-kaaram-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+      ]
+    },
+    {
       "candidateId": "devara-part-1-2024:prakash-raj:acting_supporting:prakash-raj",
       "title": "Devara: Part 1",
       "alternateTitles": [],
@@ -596,19 +265,2644 @@
       ]
     },
     {
-      "candidateId": "guntur-kaaram-2024:prakash-raj:acting_supporting:prakash-raj",
-      "title": "Guntur Kaaram",
+      "candidateId": "mass-2004:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Mass",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mass-2004",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mass_(2004_film)"
+      ]
+    },
+    {
+      "candidateId": "jai-simha-2018:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Jai Simha",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jai-simha-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jai_Simha"
+      ]
+    },
+    {
+      "candidateId": "choodalani-vundi-1998:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Choodalani Vundi",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "choodalani-vundi-1998",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Choodalani_Vundi"
+      ]
+    },
+    {
+      "candidateId": "rajakumarudu-1999:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Rajakumarudu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajakumarudu-1999",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Rajakumarudu"
+      ]
+    },
+    {
+      "candidateId": "kantri-2008:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Kantri",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "PR / Pothuraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kantri-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kantri"
+      ]
+    },
+    {
+      "candidateId": "khaleja-2010:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Khaleja",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaleja-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Khaleja"
+      ]
+    },
+    {
+      "candidateId": "mr-perfect-2011:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Mr. Perfect",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-perfect-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mr._Perfect_(film)"
+      ]
+    },
+    {
+      "candidateId": "seethamma-vakitlo-sirimalle-chettu-2013:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Relangi Mavayya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seethamma-vakitlo-sirimalle-chettu-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Seethamma_Vakitlo_Sirimalle_Chettu"
+      ]
+    },
+    {
+      "candidateId": "so-satyamurthy-2015:prakash-raj:acting_supporting:prakash-raj",
+      "title": "S/O Satyamurthy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Satyamurthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "so-satyamurthy-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
+      ]
+    },
+    {
+      "candidateId": "bharat-ane-nenu-2018:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Bharat Ane Nenu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Varadarajulu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bharat-ane-nenu-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "K. Satyanarayana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "venky-mama-2019:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Venky Mama",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "venky-mama-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Venky_Mama"
+      ]
+    },
+    {
+      "candidateId": "vakeel-saab-2021:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Vakeel Saab",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Advocate Nanda Gopal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vakeel-saab-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Vakeel_Saab"
+      ]
+    },
+    {
+      "candidateId": "idiot-2002:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Idiot",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "idiot-2002",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Idiot_(2002_film)"
+      ]
+    },
+    {
+      "candidateId": "kick-2009:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Kick",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kick-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kick_(2009_film)"
+      ]
+    },
+    {
+      "candidateId": "mirapakay-2011:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Mirapakay",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirapakay-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mirapakay"
+      ]
+    },
+    {
+      "candidateId": "raja-the-great-2017:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Raja the Great",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raja-the-great-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Raja_the_Great"
+      ]
+    },
+    {
+      "candidateId": "jagadam-2007:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Jagadam",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jagadam-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jagadam"
+      ]
+    },
+    {
+      "candidateId": "pelli-sandad-2021:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Pelli SandaD",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-sandad-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pelli_SandaD"
+      ]
+    },
+    {
+      "candidateId": "gangotri-2003:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Gangotri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Neelakantham Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gangotri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gangotri_(film)"
+      ]
+    },
+    {
+      "candidateId": "andarivaadu-2005:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
+      ]
+    },
+    {
+      "candidateId": "chirutha-2007:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Chirutha",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chirutha-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Chirutha"
+      ]
+    },
+    {
+      "candidateId": "badrinath-2011:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Badrinath",
+      "alternateTitles": [
+        "Badrinadh"
+      ],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "cameraman-gangatho-rambabu-2012:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Cameraman Gangatho Rambabu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "cameraman-gangatho-rambabu-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+      ]
+    },
+    {
+      "candidateId": "damarukam-2012:prakash-raj:acting_supporting:prakash-raj",
+      "title": "Damarukam",
+      "alternateTitles": [
+        "Dhamarukam"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "damarukam-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Damarukam"
+      ]
+    },
+    {
+      "candidateId": "sankalpam-1995__prakash-raj__acting_lead",
+      "title": "Sankalpam",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gaddapalugu Chenchu Ramaiah",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sankalpam-1995",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sahanam-1996__prakash-raj__acting_lead",
+      "title": "Sahanam",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "K.N.Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sahanam-1996",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gunshot-1996__prakash-raj__acting_lead",
+      "title": "Gunshot",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ali Zaffar Khan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gunshot-1996",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vinodam-1996__prakash-raj__acting_lead",
+      "title": "Vinodam",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vinodam-1996",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pavithra-bandham-1996__prakash-raj__acting_lead",
+      "title": "Pavithra Bandham",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suriya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pavithra-bandham-1996",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "suswagatham-1998__prakash-raj__acting_lead",
+      "title": "Suswagatham",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vasudeva Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "suswagatham-1998",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hitler-1997__prakash-raj__acting_lead",
+      "title": "Hitler",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash Raj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hitler-1997",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anthapuram-1998__prakash-raj__acting_lead",
+      "title": "Anthapuram",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Narasimha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anthapuram-1998",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manasichi-choodu-1998__prakash-raj__acting_lead",
+      "title": "Manasichi Choodu",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Politician",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manasichi-choodu-1998",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sneham-kosam-1999__prakash-raj__acting_lead",
+      "title": "Sneham Kosam",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Peddabbayi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sneham-kosam-1999",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veedu-samanyudu-kaadu-1999__prakash-raj__acting_lead",
+      "title": "Veedu Samanyudu Kaadu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sivaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veedu-samanyudu-kaadu-1999",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seenu-1999__prakash-raj__acting_lead",
+      "title": "Seenu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dr. Surya Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seenu-1999",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "preminchedi-endukamma-1999__prakash-raj__acting_lead",
+      "title": "Preminchedi Endukamma",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jagan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "preminchedi-endukamma-1999",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "samudram-1999__prakash-raj__acting_lead",
+      "title": "Samudram",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nooka Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "samudram-1999",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aavide-syamala-1999__prakash-raj__acting_lead",
+      "title": "Aavide Syamala",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aavide-syamala-1999",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sammakka-sarakka-2000__prakash-raj__acting_lead",
+      "title": "Sammakka Sarakka",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bose",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sammakka-sarakka-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kshemamga-velli-labhamga-randi-2000__prakash-raj__acting_lead",
+      "title": "Kshemamga Velli Labhamga Randi",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Master",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kshemamga-velli-labhamga-randi-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sanchalanam-2000__prakash-raj__acting_lead",
+      "title": "Sanchalanam",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sanchalanam-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "badri-2000__prakash-raj__acting_lead",
+      "title": "Badri",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nanda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badri-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manoharam-2000__prakash-raj__acting_lead",
+      "title": "Manoharam",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Srinivasa Murthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manoharam-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "real-story-2000__prakash-raj__acting_lead",
+      "title": "Real Story",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veeraiya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "real-story-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sardukupodaam-randi-2000__prakash-raj__acting_lead",
+      "title": "Sardukupodaam Randi",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Problem Paramkusam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sardukupodaam-randi-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adavi-chukka-2000__prakash-raj__acting_lead",
+      "title": "Adavi Chukka",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adavi-chukka-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "moodu-mukkalaata-2000__prakash-raj__acting_lead",
+      "title": "Moodu Mukkalaata",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Paramahamsa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "moodu-mukkalaata-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "azad-2000__prakash-raj__acting_lead",
+      "title": "Azad",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Salim",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "azad-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "thank-you-subba-rao-2001__prakash-raj__acting_lead",
+      "title": "Thank You Subba Rao",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "GK",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thank-you-subba-rao-2001",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bachi-2000__prakash-raj__acting_lead",
+      "title": "Bachi",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Tatineni Koteswara Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bachi-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chiru-navvutho-2000__prakash-raj__acting_lead",
+      "title": "Chiru Navvutho",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pratap",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chiru-navvuto-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tirumala-tirupati-venkatesa-2000__prakash-raj__acting_cameo",
+      "title": "Tirumala Tirupati Venkatesa",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tirumala-tirupati-venkatesa-2000",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mrugaraju-2001__prakash-raj__acting_lead",
+      "title": "Mrugaraju",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Valmiki Dora",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mrugaraju-2001",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maa-aavida-meeda-ottu-mee-aavida-chala-manchidi-2001__prakash-raj__acting_lead",
+      "title": "Maa Aavida Meeda Ottu Mee Aavida Chala Manchidi",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "GV",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maa-aavida-meeda-ottu-mee-aavida-chala-manchidi-2001",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "murari-2001__prakash-raj__acting_cameo",
+      "title": "Murari",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Zamindar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "murari-2001",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ammai-kosam-2001__prakash-raj__acting_lead",
+      "title": "Ammai Kosam",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anjali's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ammayi-kosam-2001",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhalevadivi-basu-2001__prakash-raj__acting_lead",
+      "title": "Bhalevadivi Basu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Benerjee",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhalevadivi-basu-2001",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvvu-naaku-nachav-2001__prakash-raj__acting_lead",
+      "title": "Nuvvu Naaku Nachav",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Murthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvvu-naaku-nachav-2001",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "premaku-swagatam-2002__prakash-raj__acting_lead",
+      "title": "Premaku Swagatam",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mahendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premaku-swagatam-2002",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hai-2002__prakash-raj__acting_lead",
+      "title": "Hai",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Priya's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hai-2002",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adrustam-2002__prakash-raj__acting_lead",
+      "title": "Adrustam",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Police Officer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adrustam-2002",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvve-nuvve-2002__prakash-raj__acting_lead",
+      "title": "Nuvve Nuvve",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vishwanath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvve-nuvve-2002",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bobby-2002__prakash-raj__acting_lead",
+      "title": "Bobby",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Yadagiri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bobby-2002",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "khadgam-2002__prakash-raj__acting_lead",
+      "title": "Khadgam",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Amjad Khan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khadgam-2002",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rifles-2002__prakash-raj__acting_lead",
+      "title": "Rifles",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Narasimha Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rifles-2002",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "okkadu-2003__prakash-raj__acting_lead",
+      "title": "Okkadu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Obul Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "okkadu-2003",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "juniors-2003__prakash-raj__acting_lead",
+      "title": "Juniors",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Principal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "juniors-2003",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dil-2003__prakash-raj__acting_lead",
+      "title": "Dil",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gowri Shankar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dil-2003",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sanchalanam-2003__prakash-raj__acting_lead",
+      "title": "Sanchalanam",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sanchalanam-2003",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "amma-nanna-o-tamila-ammayi-2003__prakash-raj__acting_lead",
+      "title": "Amma Nanna O Tamila Ammayi",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghuveer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amma-nanna-o-tamila-ammayi-2003",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nijam-2003__prakash-raj__acting_lead",
+      "title": "Nijam",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "A.C.P Raja Narendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nijam-2003",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "simhachalam-2003__prakash-raj__acting_lead",
+      "title": "Simhachalam",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dora Swamy Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simhachalam-2003",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "charminar-2003__prakash-raj__acting_lead",
+      "title": "Charminar",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Surendra Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "charminar-2003",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tagore-2003__prakash-raj__acting_lead",
+      "title": "Tagore",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suryam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tagore-2003",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sivamani-2003__prakash-raj__acting_lead",
+      "title": "Sivamani",
+      "alternateTitles": [
+        "Shivamani"
+      ],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dattu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sivamani-2003",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "varsham-2004__prakash-raj__acting_lead",
+      "title": "Varsham",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ranga Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varsham-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lakshmi-narasimha-2004__prakash-raj__acting_lead",
+      "title": "Lakshmi Narasimha",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dharma Bhiksham",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshmi-narasimha-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "athade-oka-sainyam-2004__prakash-raj__acting_lead",
+      "title": "Athade Oka Sainyam",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athade-oka-sainyam-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seenu-vasanthi-lakshmi-2004__prakash-raj__acting_lead",
+      "title": "Seenu Vasanthi Lakshmi",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Appala Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seenu-vasanthi-lakshmi-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "samba-2004__prakash-raj__acting_lead",
+      "title": "Samba",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pasupathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "samba-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "koduku-2004__prakash-raj__acting_lead",
+      "title": "Koduku",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Narayanan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "koduku-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yagnam-2004__prakash-raj__acting_lead",
+      "title": "Yagnam",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Inspector Pratap Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yagnam-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sri-anjaneyam-2004__prakash-raj__acting_lead",
+      "title": "Sri Anjaneyam",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anji's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-anjaneyam-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naa-autograph-2004__prakash-raj__acting_lead",
+      "title": "Naa Autograph",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-autograph-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "intlo-srimathi-veedhilo-kumari-2004__prakash-raj__acting_lead",
+      "title": "Intlo Srimathi Veedhilo Kumari",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sundara Murthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "intlo-srimathi-veedhilo-kumari-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "arjun-2004__prakash-raj__acting_lead",
+      "title": "Arjun",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bala",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arjun-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "konchem-touchlo-vunte-cheputanu-2004__prakash-raj__acting_lead",
+      "title": "Konchem Touchlo Vunte Cheputanu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "JK",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "konchem-touchlo-vunte-cheputanu-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vidyarthi-2004__prakash-raj__acting_lead",
+      "title": "Vidyarthi",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vidyarthi-2004",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvvostanante-nenoddantana-2005__prakash-raj__acting_lead",
+      "title": "Nuvvostanante Nenoddantana",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvvostanante-nenoddantana-2005",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dhana-51-2005__prakash-raj__acting_lead",
+      "title": "Dhana 51",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhana-51-2005",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sankranthi-2005__prakash-raj__acting_lead",
+      "title": "Sankranthi",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Govardhan Choudary",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sankranthi-2005",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chakram-2005__prakash-raj__acting_lead",
+      "title": "Chakram",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chakram's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chakram-2005",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bunny-2005__prakash-raj__acting_lead",
+      "title": "Bunny",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Somaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bunny-2005",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "subhash-chandra-bose-2005__prakash-raj__acting_lead",
+      "title": "Subhash Chandra Bose",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Venkatratnam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "subash-chandra-bose-2005",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "athanokkade-2005__prakash-raj__acting_lead",
+      "title": "Athanokkade",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ram's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athanokkade-2005",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhadra-2005__prakash-raj__acting_lead",
+      "title": "Bhadra",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Surendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhadra-2005",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "political-rowdy-2005__prakash-raj__acting_lead",
+      "title": "Political Rowdy",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "political-rowdy-2005",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhageeratha-2005__prakash-raj__acting_lead",
+      "title": "Bhageeratha",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Venkata Ratnam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhageeratha-2005",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "illalu-priyurala-2006__prakash-raj__acting_lead",
+      "title": "Illalu Priyurala",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veer Singh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "illalu-priyurala-2006",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veerabhadra-2006__prakash-raj__acting_lead",
+      "title": "Veerabhadra",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pothuraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veerabhadra-2006",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ashok-2006__prakash-raj__acting_lead",
+      "title": "Ashok",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ashok's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ashok-2006",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bommarillu-2006__prakash-raj__acting_lead",
+      "title": "Bommarillu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aravind",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bommarillu-2006",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "stalin-2006__prakash-raj__acting_lead",
+      "title": "Stalin",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Muddu Krishnayya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "stalin-2006",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sainikudu-2006__prakash-raj__acting_lead",
+      "title": "Sainikudu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mondi Naani",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sainikudu-2006",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "khatarnak-2006__prakash-raj__acting_lead",
+      "title": "Khatarnak",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Commissioner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khatarnak-2006",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rakhi-2006__prakash-raj__acting_cameo",
+      "title": "Rakhi",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Judge",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rakhi-2006",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aadivaram-adavallaku-selavu-2007__prakash-raj__acting_cameo",
+      "title": "Aadivaram Adavallaku Selavu",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadivaram-adavallaku-selavu-2007",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "munna-2007__prakash-raj__acting_lead",
+      "title": "Munna",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kakha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "munna-2007",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "parugu-2008__prakash-raj__acting_lead",
+      "title": "Parugu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Neelakanta",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "parugu-2008",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rainbow-2008__prakash-raj__acting_lead",
+      "title": "Rainbow",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Doctor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rainbow-2008",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kotha-bangaru-lokam-2008__prakash-raj__acting_lead",
+      "title": "Kotha Bangaru Lokam",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balu's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kotha-bangaru-lokam-2008",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "konchem-ishtam-konchem-kashtam-2009__prakash-raj__acting_lead",
+      "title": "Konchem Ishtam Konchem Kashtam",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "konchem-ishtam-konchem-kashtam-2009",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pistha-2009__prakash-raj__acting_lead",
+      "title": "Pistha",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suryaprakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pistha-2009",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anjaneyulu-2009__prakash-raj__acting_cameo",
+      "title": "Anjaneyulu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Jai Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anjaneyulu-2009",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "josh-2009__prakash-raj__acting_lead",
+      "title": "Josh",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Principal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "josh-2009",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "katha-2009__prakash-raj__acting_lead",
+      "title": "Katha",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Viren",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "katha-2009",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "golimaar-2010__prakash-raj__acting_lead",
+      "title": "Golimaar",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "DGP",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "golimaar-2010",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "brindaavanam-2010__prakash-raj__acting_lead",
+      "title": "Brindaavanam",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhanu Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brindavanam-2010",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "collector-gari-bharya-2010__prakash-raj__acting_lead",
+      "title": "Collector Gari Bharya",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gautham",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "collector-gari-bharya-2010",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "orange-2010__prakash-raj__acting_lead",
+      "title": "Orange",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Abhishek Verma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "orange-2010",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mirapakaay-2011__prakash-raj__acting_lead",
+      "title": "Mirapakaay",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kittu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirapakay-2011",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gaganam-2011__prakash-raj__acting_lead",
+      "title": "Gaganam",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vishwanath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gaganam-2011",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vastadu-naa-raju-2011__prakash-raj__acting_lead",
+      "title": "Vastadu Naa Raju",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Narasimha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vastadu-naa-raju-2011",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "wanted-2011__prakash-raj__acting_lead",
+      "title": "Wanted",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Basava Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "wanted-2011",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongala-mutha-2011__prakash-raj__acting_lead",
+      "title": "Dongala Mutha",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Munna Bhai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongala-mutha-2011",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "badrinaadh-2011__prakash-raj__acting_lead",
+      "title": "Badrinaadh",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bheeshmanarayana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinaadh-2011",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mr-rascal-2011__prakash-raj__acting_lead",
+      "title": "Mr. Rascal",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-rascal-2011",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oosaravelli-2011__prakash-raj__acting_lead",
+      "title": "Oosaravelli",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ajju Bhai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oosaravelli-2011",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "solo-2011__prakash-raj__acting_lead",
+      "title": "Solo",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghupathi Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "solo-2011",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bodyguard-2012__prakash-raj__acting_lead",
+      "title": "Bodyguard",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Varadarajula Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bodyguard-2012",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dhoni-2012__prakash-raj__acting_lead",
+      "title": "Dhoni",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Subramaniam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhoni-2012",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "devudu-chesina-manushulu-2012__prakash-raj__acting_lead",
+      "title": "Devudu Chesina Manushulu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash Raj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devudu-chesina-manushulu-2012",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "julayi-2012__prakash-raj__acting_lead",
+      "title": "Julayi",
+      "alternateTitles": [
+        "Julai"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "julayi-2012",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ongole-githa-2013__prakash-raj__acting_lead",
+      "title": "Ongole Githa",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Adikeshavulu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ongole-gittha-2013",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gouravam-2013__prakash-raj__acting_lead",
+      "title": "Gouravam",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pasupathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gouravam-2013",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "balupu-2013__prakash-raj__acting_lead",
+      "title": "Balupu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nanaji / Mohan Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balupu-2013",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "thoofan-2013__prakash-raj__acting_lead",
+      "title": "Thoofan",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rudra Pratap Teja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thoofan-2013",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "heart-attack-2014__prakash-raj__acting_cameo",
+      "title": "Heart Attack",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Cameo",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "heart-attack-2014",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "race-gurram-2014__prakash-raj__acting_lead",
+      "title": "Race Gurram",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bheem Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "race-gurram-2014",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ulavacharu-biriyani-2014__prakash-raj__acting_lead",
+      "title": "Ulavacharu Biriyani",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kalidasu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ulavacharu-biriyani-2014",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "alludu-seenu-2014__prakash-raj__acting_lead",
+      "title": "Alludu Seenu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhai & Narasimha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alludu-seenu-2014",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pilla-nuvvu-leni-jeevitham-2014__prakash-raj__acting_lead",
+      "title": "Pilla Nuvvu Leni Jeevitham",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prabhakar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pilla-nuvvu-leni-jeevitham-2014",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "govindudu-andarivadele-2014__prakash-raj__acting_lead",
+      "title": "Govindudu Andarivadele",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Balaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "govindudu-andarivadele-2014",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "power-2014__prakash-raj__acting_lead",
+      "title": "Power",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "A. K. Mishra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "power-2014",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mukunda-2014__prakash-raj__acting_lead",
+      "title": "Mukunda",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jaya Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mukunda-2014",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lion-2015__prakash-raj__acting_lead",
+      "title": "Lion",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "CM Bharadwaja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lion-2015",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vinavayya-ramayya-2015__prakash-raj__acting_lead",
+      "title": "Vinavayya Ramayya",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vinavayya-ramayya-2015",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rudhramadevi-2015__prakash-raj__acting_lead",
+      "title": "Rudhramadevi",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Shiva Devaiah",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rudhramadevi-2015",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "cheekati-rajyam-2015__prakash-raj__acting_lead",
+      "title": "Cheekati Rajyam",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vittal Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "cheekati-rajyam-2015",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "size-zero-2015__prakash-raj__acting_lead",
+      "title": "Size Zero",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Satyanand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "size-zero-2015",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "speedunnodu-2016__prakash-raj__acting_lead",
+      "title": "Speedunnodu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veerabhadrappa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "speedunnodu-2016",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shourya-2016__prakash-raj__acting_lead",
+      "title": "Shourya",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shourya-2016",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "attack-2016__prakash-raj__acting_lead",
+      "title": "Attack",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Guru Raj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "attack-2016",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rajadhi-raja-2016__prakash-raj__acting_lead",
+      "title": "Rajadhi Raja",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rudhraksha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajadhi-raja-2016",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "srirastu-subhamastu-2016__prakash-raj__acting_lead",
+      "title": "Srirastu Subhamastu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna Mohan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srirastu-subhamastu-2016",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mana-oori-ramayanam-2016__prakash-raj__acting_lead",
+      "title": "Mana Oori Ramayanam",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhujangaiah",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mana-oori-ramayanam-2016",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shatamanam-bhavati-2017__prakash-raj__acting_lead",
+      "title": "Shatamanam Bhavati",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghavaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shatamanam-bhavati-2017",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dwarka-2017__prakash-raj__acting_lead",
+      "title": "Dwarka",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chief Minister",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dwarka-2017",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aaradugula-bullet-2017__prakash-raj__acting_lead",
+      "title": "Aaradugula Bullet",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nithyanand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aaradugula-bullet-2017",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nakshatram-2017__prakash-raj__acting_lead",
+      "title": "Nakshatram",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Parasuramaiah IPS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nakshatram-2017",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ungarala-rambabu-2017__prakash-raj__acting_lead",
+      "title": "Ungarala Rambabu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ranga Nayar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ungarala-rambabu-2017",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "goodachari-2018__prakash-raj__acting_lead",
+      "title": "Goodachari",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Satya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "goodachari-2018",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "srinivasa-kalyanam-2018__prakash-raj__acting_lead",
+      "title": "Srinivasa Kalyanam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "R.K.",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srinivasa-kalyanam-2018",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hello-guru-prema-kosame-2018__prakash-raj__acting_lead",
+      "title": "Hello Guru Prema Kosame",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Viswanath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-guru-prema-kosame-2018",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "n-t-r-2019__prakash-raj__acting_lead",
+      "title": "N. T. R.",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nagi Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "n-t-r-2019",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "1st-rank-raju-2019__prakash-raj__acting_lead",
+      "title": "1st Rank Raju",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "CEO Parthasarathy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "1st-rank-raju-2019",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ruler-2019__prakash-raj__acting_lead",
+      "title": "Ruler",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veerandranath Tagore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ruler-2019",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "alludu-adhurs-2021__prakash-raj__acting_lead",
+      "title": "Alludu Adhurs",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jaypal Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alludu-adhurs-2021",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "clap-2022__prakash-raj__acting_lead",
+      "title": "Clap",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kathir's / Vishnu's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "clap-2022",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shekar-2022__prakash-raj__acting_cameo",
+      "title": "Shekar",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Advocate",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shekar-2022",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "major-2022__prakash-raj__acting_lead",
+      "title": "Major",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Unnikrishnan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "major-2022",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bimbisara-2022__prakash-raj__acting_lead",
+      "title": "Bimbisara",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vishwanandan Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bimbisara-2022",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rangamarthanda-2023__prakash-raj__acting_lead",
+      "title": "Rangamarthanda",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghava Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rangamarthanda-2023",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shaakuntalam-2023__prakash-raj__acting_lead",
+      "title": "Shaakuntalam",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sarangi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shaakuntalam-2023",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "satyabhama-2024__prakash-raj__acting_lead",
+      "title": "Satyabhama",
       "alternateTitles": [],
       "releaseYear": 2024,
       "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Venkata Swamy",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Joseph Raj IPS",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "guntur-kaaram-2024",
+      "mappedMovieId": "satyabhama-2024",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "purushothamudu-2024__prakash-raj__acting_lead",
+      "title": "Purushothamudu",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghu Ram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "purushothamudu-2024",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "utsavam-2024__prakash-raj__acting_lead",
+      "title": "Utsavam",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Abhimanyu Narayana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "utsavam-2024",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jack-2025__prakash-raj__acting_lead",
+      "title": "Jack",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Manoj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jack-2025",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "they-call-him-og-2025__prakash-raj__acting_lead",
+      "title": "They Call Him OG",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Satyanarayana Roy Nandan \"Satya Dada\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "they-call-him-og-2025",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "champion-2025__prakash-raj__acting_lead",
+      "title": "Champion",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sardar Vallabhbhai Patel",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "champion-2025",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seetha-payanam-2026__prakash-raj__acting_lead",
+      "title": "Seetha Payanam",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anjaneyulu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetha-payanam-2026",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "s-saraswathi-2026__prakash-raj__acting_lead",
+      "title": "S Saraswathi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramanujam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "s-saraswathi-2026",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dacoit-a-love-story-2026__prakash-raj__acting_lead",
+      "title": "Dacoit: A Love Story",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Solomon",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dacoit-a-love-story-2026",
+      "sourceRefs": [
+        "Prakash Raj filmography (https://en.wikipedia.org/wiki/Prakash_Raj_filmography)"
+      ]
+    },
+    {
+      "candidateId": "premaku-velayara-1999__prakash-raj__acting_lead",
+      "title": "Premaku Velayara",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premaku-velayara-1999",
+      "sourceRefs": [
+        "Premaku Velayara (http://www.wikidata.org/entity/Q16341387)"
+      ]
+    },
+    {
+      "candidateId": "film-2001__prakash-raj__acting_lead",
+      "title": "అందాల ఓ చిలకా",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "film-2001",
+      "sourceRefs": [
+        "అందాల ఓ చిలకా (http://www.wikidata.org/entity/Q126126735)"
+      ]
+    },
+    {
+      "candidateId": "idolle-ramayana-2016__prakash-raj__acting_lead",
+      "title": "Idolle Ramayana",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "idolle-ramayana-2016",
+      "sourceRefs": [
+        "Idolle Ramayana (http://www.wikidata.org/entity/Q26963051)"
+      ]
+    },
+    {
+      "candidateId": "major-2021__prakash-raj__acting_lead",
+      "title": "Major",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "major-2021",
+      "sourceRefs": [
+        "Major (http://www.wikidata.org/entity/Q104608137)"
       ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

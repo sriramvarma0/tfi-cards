@@ -2,39 +2,30 @@
   "cardId": "brahmaji",
   "displayName": "Brahmaji",
   "category": "character_comedian",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q13551326",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 11,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brahmaji",
+        "discoveredCount": 194,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 29,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 11,
-    "verifiedMovies": 11,
+    "uniqueCandidates": 194,
+    "verifiedMovies": 194,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "attarintiki-daredi-2013:brahmaji:acting_supporting:brahmaji",
-      "title": "Attarintiki Daredi",
-      "alternateTitles": [],
-      "releaseYear": 2013,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "attarintiki-daredi-2013",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
-      ]
-    },
     {
       "candidateId": "janatha-garage-2016:brahmaji:acting_supporting:brahmaji",
       "title": "Janatha Garage",
@@ -47,48 +38,6 @@
       "mappedMovieId": "janatha-garage-2016",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Janatha_Garage"
-      ]
-    },
-    {
-      "candidateId": "bharat-ane-nenu-2018:brahmaji:acting_supporting:brahmaji",
-      "title": "Bharat Ane Nenu",
-      "alternateTitles": [],
-      "releaseYear": 2018,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "bharat-ane-nenu-2018",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu"
-      ]
-    },
-    {
-      "candidateId": "jersey-2019:brahmaji:acting_supporting:brahmaji",
-      "title": "Jersey",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "jersey-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
-      ]
-    },
-    {
-      "candidateId": "maharshi-2019:brahmaji:acting_supporting:brahmaji",
-      "title": "Maharshi",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "maharshi-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
       ]
     },
     {
@@ -108,7 +57,9 @@
     {
       "candidateId": "ala-vaikunthapurramuloo-2020:brahmaji:acting_supporting:brahmaji",
       "title": "Ala Vaikunthapurramuloo",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Ala Vaikunthapurramloo"
+      ],
       "releaseYear": 2020,
       "language": "Telugu",
       "creditType": "acting_supporting",
@@ -117,34 +68,6 @@
       "mappedMovieId": "ala-vaikunthapurramuloo-2020",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
-      ]
-    },
-    {
-      "candidateId": "bheeshma-2020:brahmaji:acting_supporting:brahmaji",
-      "title": "Bheeshma",
-      "alternateTitles": [],
-      "releaseYear": 2020,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "bheeshma-2020",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bheeshma_(film)"
-      ]
-    },
-    {
-      "candidateId": "sarileru-neekevvaru-2020:brahmaji:acting_supporting:brahmaji",
-      "title": "Sarileru Neekevvaru",
-      "alternateTitles": [],
-      "releaseYear": 2020,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "sarileru-neekevvaru-2020",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru"
       ]
     },
     {
@@ -162,6 +85,90 @@
       ]
     },
     {
+      "candidateId": "bheeshma-2020:brahmaji:acting_supporting:brahmaji",
+      "title": "Bheeshma",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheeshma-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheeshma_(film)"
+      ]
+    },
+    {
+      "candidateId": "attarintiki-daredi-2013:brahmaji:acting_supporting:brahmaji",
+      "title": "Attarintiki Daredi",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "attarintiki-daredi-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
+      ]
+    },
+    {
+      "candidateId": "bharat-ane-nenu-2018:brahmaji:acting_supporting:brahmaji",
+      "title": "Bharat Ane Nenu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bharat-ane-nenu-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:brahmaji:acting_supporting:brahmaji",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "jersey-2019:brahmaji:acting_supporting:brahmaji",
+      "title": "Jersey",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jersey-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "sarileru-neekevvaru-2020:brahmaji:acting_supporting:brahmaji",
+      "title": "Sarileru Neekevvaru",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarileru-neekevvaru-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru"
+      ]
+    },
+    {
       "candidateId": "bhagavanth-kesari-2023:brahmaji:acting_supporting:brahmaji",
       "title": "Bhagavanth Kesari",
       "alternateTitles": [],
@@ -174,7 +181,2554 @@
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Bhagavanth_Kesari"
       ]
+    },
+    {
+      "candidateId": "mannemlo-monagadu-1986__brahmaji__acting_character",
+      "title": "Mannemlo Monagadu",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mannemlo-monagadu-1986",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "muvva-gopaludu-1987__brahmaji__acting_character",
+      "title": "Muvva Gopaludu",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muvva-gopaludu-1987",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "muddula-mavayya-1989__brahmaji__acting_character",
+      "title": "Muddula Mavayya",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Drunkard",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muddula-mavayya-1989",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "shiva-1989__brahmaji__acting_character",
+      "title": "Shiva",
+      "alternateTitles": [
+        "Siva",
+        "శివ"
+      ],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bhavani's henchman",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shiva-1989",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "magaadu-1990__brahmaji__acting_character",
+      "title": "Magaadu",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramana Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "magaadu-1990",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "doctor-bhavani-1990__brahmaji__acting_character",
+      "title": "Doctor Bhavani",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "doctor-bhavani-1990",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "muddula-menalludu-1990__brahmaji__acting_character",
+      "title": "Muddula Menalludu",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muddula-menalludu-1990",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "jaitra-yatra-1991__brahmaji__acting_character",
+      "title": "Jaitra Yatra",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaitra-yatra-1991",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "sarpayagam-1991__brahmaji__acting_character",
+      "title": "Sarpayagam",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarpayagam-1991",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "lathi-1992__brahmaji__acting_character",
+      "title": "Lathi",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Brahmaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "laati-1992",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "dharma-kshetram-1992__brahmaji__acting_character",
+      "title": "Dharma Kshetram",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sambhu Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dharma-kshetram-1992",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "mother-india-1992__brahmaji__acting_character",
+      "title": "Mother India",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Suribabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mother-india-1992",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "rakshana-1993__brahmaji__acting_character",
+      "title": "Rakshana",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rakshana-1993",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "theerpu-1994__brahmaji__acting_character",
+      "title": "Theerpu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "theerpu-1994",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "jailor-gari-abbayi-1994__brahmaji__acting_character",
+      "title": "Jailor Gari Abbayi",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jailor-gari-abbai-1994",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "raithu-bharatam-1994__brahmaji__acting_character",
+      "title": "Raithu Bharatam",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raithu-bharatam-1994",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "money-money-1994__brahmaji__acting_character",
+      "title": "Money Money",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "money-money-1994",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "gulabi-1995__brahmaji__acting_character",
+      "title": "Gulabi",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rambabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gulabi-1995",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "sankalpam-1995__brahmaji__acting_character",
+      "title": "Sankalpam",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sankalpam-1995",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "ninne-pelladata-1996__brahmaji__acting_character",
+      "title": "Ninne Pelladata",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sivaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninne-pelladata-1996",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "sindhooram-1997__brahmaji__acting_character",
+      "title": "Sindhooram",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bulliraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sindhooram-1997",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "chandralekha-1998__brahmaji__acting_character",
+      "title": "Chandralekha",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Tirupathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chandralekha-1998",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "sri-ramulayya-1998__brahmaji__acting_character",
+      "title": "Sri Ramulayya",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-ramulayya-1998",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "pelli-peetalu-1998__brahmaji__acting_character",
+      "title": "Pelli Peetalu",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-peetalu-1998",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "choodalani-vundi-1998__brahmaji__acting_character",
+      "title": "Choodalani Vundi",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Surya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "choodalani-vundi-1998",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "english-pellam-east-godavari-mogudu-1999__brahmaji__acting_character",
+      "title": "English Pellam East Godavari Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Venkat",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "english-pellam-east-godavari-mogudu-1999",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "swayamvaram-1999__brahmaji__acting_character",
+      "title": "Swayamvaram",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bose",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swayamvaram-1999",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "nee-kosam-1999__brahmaji__acting_character",
+      "title": "Nee Kosam",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nee-kosam-1999",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "sambayya-1999__brahmaji__acting_character",
+      "title": "Sambayya",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sambayya-1999",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "seenu-1999__brahmaji__acting_character",
+      "title": "Seenu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vikram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seenu-1999",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "seetharama-raju-1999__brahmaji__acting_character",
+      "title": "Seetharama Raju",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetharama-raju-1999",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "sammakka-sarakka-2000__brahmaji__acting_character",
+      "title": "Sammakka Sarakka",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sammakka-sarakka-2000",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "vamsoddarakudu-2000__brahmaji__acting_character",
+      "title": "Vamsoddarakudu",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Anand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vamsoddarakudu-2000",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "thilaadanam-2000__brahmaji__acting_character",
+      "title": "Thilaadanam",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thilaadanam-2000",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "maa-annayya-2000__brahmaji__acting_character",
+      "title": "Maa Annayya",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maa-annayya-2000",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "pelli-sambandham-2000__brahmaji__acting_character",
+      "title": "Pelli Sambandham",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-sambandham-2000",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "ide-naa-modati-prema-lekha-2001__brahmaji__acting_character",
+      "title": "Ide Naa Modati Prema Lekha",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Anjali's brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ide-naa-modati-prema-lekha-2001",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "adhipathi-2001__brahmaji__acting_character",
+      "title": "Adhipathi",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Yogi's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adhipathi-2001",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "chiranjeevulu-2001__brahmaji__acting_character",
+      "title": "Chiranjeevulu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Giri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chiranjeevulu-2001",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "tiladaanam-2002__brahmaji__acting_character",
+      "title": "Tiladaanam",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raghuram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tiladaanam-2002",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "khadgam-2002__brahmaji__acting_character",
+      "title": "Khadgam",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Captain",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khadgam-2002",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "vasu-2002__brahmaji__acting_character",
+      "title": "Vasu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "ACP Subramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vasu-2002",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "tappu-chesi-pappu-koodu-2002__brahmaji__acting_character",
+      "title": "Tappu Chesi Pappu Koodu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tappu-chesi-pappu-koodu-2002",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "joruga-husharuga-2002__brahmaji__acting_character",
+      "title": "Joruga Husharuga",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kanchana's brother-in-law",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "joruga-husharuga-2002",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "nijam-2003__brahmaji__acting_character",
+      "title": "Nijam",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "C.I.",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nijam-2003",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "sivamani-2003__brahmaji__acting_character",
+      "title": "Sivamani",
+      "alternateTitles": [
+        "Shivamani"
+      ],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dattu's henchman",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sivamani-2003",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "inspector-2003__brahmaji__acting_character",
+      "title": "Inspector",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "inspector-2003",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "samba-2004__brahmaji__acting_character",
+      "title": "Samba",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pasupathi's brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "samba-2004",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "bhadra-2005__brahmaji__acting_character",
+      "title": "Bhadra",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Basava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhadra-2005",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "athadu-2005__brahmaji__acting_character",
+      "title": "Athadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nagasamudram Bujji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athadu-2005",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "annavaram-2006__brahmaji__acting_character",
+      "title": "Annavaram",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sairam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annavaram-2006",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "pournami-2006__brahmaji__acting_character",
+      "title": "Pournami",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nagendra's son",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pournami-2006",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "munna-2007__brahmaji__acting_character",
+      "title": "Munna",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Purushottam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "munna-2007",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "dhee-2007__brahmaji__acting_character",
+      "title": "Dhee",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shankar's right hand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhee-2007",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "andariki-vandanalu-2008__brahmaji__acting_character",
+      "title": "Andariki Vandanalu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andariki-vandanalu-2008",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "idi-sangathi-2008__brahmaji__acting_character",
+      "title": "Idi Sangathi",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "idi-sangathi-2008",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "kantri-2008__brahmaji__acting_character",
+      "title": "Kantri",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Paidthalli",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kantri-2008",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "bujjigadu-2008__brahmaji__acting_character",
+      "title": "Bujjigadu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Brahmaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bujjigadu-2008",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "homam-2008__brahmaji__acting_character",
+      "title": "Homam",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "S.P. Nayak",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "homam-2008",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "deepavali-2008__brahmaji__acting_character",
+      "title": "Deepavali",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Encounter Specialist",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "deepavali-2008",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "ek-niranjan-2009__brahmaji__acting_character",
+      "title": "Ek Niranjan",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Brahmaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ek-niranjan-2009",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "sweet-heart-2009__brahmaji__acting_character",
+      "title": "Sweet Heart",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ishwar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sweet-heart-2009",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "anjaneyulu-2009__brahmaji__acting_character",
+      "title": "Anjaneyulu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Deva",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anjaneyulu-2009",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "maryada-ramanna-2010__brahmaji__acting_character",
+      "title": "Maryada Ramanna",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Srikanth",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maryada-ramanna-2010",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "don-seenu-2010__brahmaji__acting_character",
+      "title": "Don Seenu",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bobby",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "don-seenu-2010",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "brindavanam-2010__brahmaji__acting_character",
+      "title": "Brindavanam",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bhoomi's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brindavanam-2010",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "komaram-puli-2010__brahmaji__acting_character",
+      "title": "Komaram Puli",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raj Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "komaram-puli-2010",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "mirapakaya-2011__brahmaji__acting_character",
+      "title": "Mirapakaya",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gupta",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirapakaya-2011",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "dookudu-2011__brahmaji__acting_character",
+      "title": "Dookudu",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Prakasam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dookudu-2011",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "kandireega-2011__brahmaji__acting_character",
+      "title": "Kandireega",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kandireega-2011",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "kshetram-2011__brahmaji__acting_character",
+      "title": "Kshetram",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "S.P.",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kshetram-2011",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "businessman-2012__brahmaji__acting_character",
+      "title": "Businessman",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bujji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "businessman-2012",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "julayi-2012__brahmaji__acting_character",
+      "title": "Julayi",
+      "alternateTitles": [
+        "Julai"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Travel Murthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "julayi-2012",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "all-the-best-2012__brahmaji__acting_character",
+      "title": "All the Best",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Machiraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "all-the-best-2012",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "daruvu-2012__brahmaji__acting_character",
+      "title": "Daruvu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daruvu-2012",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "nippu-2012__brahmaji__acting_character",
+      "title": "Nippu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raja Goud's henchman",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nippu-2012",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "damarukam-2012__brahmaji__acting_character",
+      "title": "Damarukam",
+      "alternateTitles": [
+        "Dhamarukam"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vishwanadham's brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "damarukam-2012",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "gouravam-2013__brahmaji__acting_character",
+      "title": "Gouravam",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rambabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gouravam-2013",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "baadshah-2013__brahmaji__acting_character",
+      "title": "Baadshah",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rama Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baadshah-2013",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "balupu-2013__brahmaji__acting_character",
+      "title": "Balupu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Suri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balupu-2013",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "kamina-2013__brahmaji__acting_character",
+      "title": "Kamina",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kailash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kamina-2013",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "venkatadri-express-2013__brahmaji__acting_character",
+      "title": "Venkatadri Express",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Brahmaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "venkatadri-express-2013",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "legend-2014__brahmaji__acting_character",
+      "title": "Legend",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Yadhav",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "legend-2014",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "ulavucharu-biriyani-2014__brahmaji__acting_character",
+      "title": "Ulavucharu Biriyani",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ulavucharu-biriyani-2014",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "rabhasa-2014__brahmaji__acting_character",
+      "title": "Rabhasa",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Damodar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rabhasa-2014",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "aagadu-2014__brahmaji__acting_character",
+      "title": "Aagadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Constable Chandra Sekhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aagadu-2014",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "power-2014__brahmaji__acting_character",
+      "title": "Power",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Venkat",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "power-2014",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "dikkulu-choodaku-ramayya-2014__brahmaji__acting_character",
+      "title": "Dikkulu Choodaku Ramayya",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sathyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dikkulu-choodaku-ramayya-2014",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "jil-2015__brahmaji__acting_character",
+      "title": "Jil",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ranganath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jil-2015",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "pandaga-chesko-2015__brahmaji__acting_character",
+      "title": "Pandaga Chesko",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bhupathi's brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandaga-chesko-2015",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "rudhramadevi-2015__brahmaji__acting_character",
+      "title": "Rudhramadevi",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rudhramadevi-2015",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "bruce-lee-the-fighter-2015__brahmaji__acting_character",
+      "title": "Bruce Lee: The Fighter",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "'Blockbuster' Brahmaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bruce-lee-the-fighter-2015",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "bengal-tiger-2015__brahmaji__acting_character",
+      "title": "Bengal Tiger",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Samba's assistant",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bengal-tiger-2015",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "express-raja-2016__brahmaji__acting_character",
+      "title": "Express Raja",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bill Gates",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "express-raja-2016",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "run-2016__brahmaji__acting_character",
+      "title": "Run",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "SI Padmavathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "run-2016",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "soggade-chinni-nayana-2016__brahmaji__acting_character",
+      "title": "Soggade Chinni Nayana",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramu's cousin",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "soggade-chinni-nayana-2016",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "krishna-gaadi-veera-prema-gaadha-2016__brahmaji__acting_character",
+      "title": "Krishna Gaadi Veera Prema Gaadha",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Veerendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishna-gaadi-veera-prema-gaadha-2016",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "sardaar-gabbar-singh-2016__brahmaji__acting_character",
+      "title": "Sardaar Gabbar Singh",
+      "alternateTitles": [
+        "Sardar Gabbar Singh"
+      ],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raja Manikyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sardaar-gabbar-singh-2016",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "babu-bangaram-2016__brahmaji__acting_character",
+      "title": "Babu Bangaram",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "C.I.",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "babu-bangaram-2016",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "manamantha-2016__brahmaji__acting_character",
+      "title": "Manamantha",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Police Inspector in Kacheguda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manamantha-2016",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "hyper-2016__brahmaji__acting_character",
+      "title": "Hyper",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bhanumathi's Boss",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hyper-2016",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "premam-2016__brahmaji__acting_character",
+      "title": "Premam",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Coach",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premam-2016",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "traap-2016__brahmaji__acting_character",
+      "title": "Traap",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Radha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "traap-2016",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "keshava-2017__brahmaji__acting_character",
+      "title": "Keshava",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bheemeshwar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "keshava-2017",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "radha-2017__brahmaji__acting_character",
+      "title": "Radha",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rahim",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "radha-2017",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "lie-2017__brahmaji__acting_character",
+      "title": "LIE",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Narada",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lie-2017",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "nakshatram-2017__brahmaji__acting_character",
+      "title": "Nakshatram",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gopaldas",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nakshatram-2017",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "jai-lava-kusa-2017__brahmaji__acting_character",
+      "title": "Jai Lava Kusa",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rambabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jai-lava-kusa-2017",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "next-nuvve-2017__brahmaji__acting_character",
+      "title": "Next Nuvve",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sarath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "next-nuvve-2017",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "oxygen-2017__brahmaji__acting_character",
+      "title": "Oxygen",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ganapathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oxygen-2017",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "rangasthalam-2018__brahmaji__acting_character",
+      "title": "Rangasthalam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Tehsildar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rangasthalam-2018",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "kirrak-party-2018__brahmaji__acting_character",
+      "title": "Kirrak Party",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pandu / Mechanic",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kirrak-party-2018",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "krishnarjuna-yuddham-2018__brahmaji__acting_character",
+      "title": "Krishnarjuna Yuddham",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Brahmaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishnarjuna-yudham-2018",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "nela-ticket-2018__brahmaji__acting_character",
+      "title": "Nela Ticket",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Home Secretary",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nela-ticket-2018",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "saakshyam-2018__brahmaji__acting_character",
+      "title": "Saakshyam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Soundarya's brother-in-law",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "saakshyam-2018",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "aravinda-sametha-veera-raghava-2018__brahmaji__acting_character",
+      "title": "Aravinda Sametha Veera Raghava",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Marappa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aravinda-sametha-veera-raghava-2018",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "savyasachi-2018__brahmaji__acting_character",
+      "title": "Savyasachi",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Police Chief",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "savyasachi-2018",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "bluff-master-2018__brahmaji__acting_character",
+      "title": "Bluff Master",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Guru Bhai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bluff-master-2018",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "f2-fun-and-frustration-2019__brahmaji__acting_character",
+      "title": "F2: Fun and Frustration",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Albert Narayan Das",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "f2-fun-and-frustration-2019",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "where-is-the-venkatalakshmi-2019__brahmaji__acting_character",
+      "title": "Where Is the Venkatalakshmi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Suryam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "where-is-the-venkatalakshmi-2019",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "chitralahari-2019__brahmaji__acting_character",
+      "title": "Chitralahari",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Janardhan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chitralahari-2019",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "voter-2019__brahmaji__acting_character",
+      "title": "Voter",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Madhava Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "voter-2019",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "ranarangam-2019__brahmaji__acting_character",
+      "title": "Ranarangam",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Home Minister",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ranarangam-2019",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "gaddalakonda-ganesh-2019__brahmaji__acting_character",
+      "title": "Gaddalakonda Ganesh",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Muni Manikyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gaddalakonda-ganesh-2019",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "raju-gari-gadhi-3-2019__brahmaji__acting_character",
+      "title": "Raju Gari Gadhi 3",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Doctor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raju-gari-gadhi-3-2019",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "mathu-vadalara-2019__brahmaji__acting_character",
+      "title": "Mathu Vadalara",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Banerjee",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mathu-vadalara-2019",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "hit-the-first-case-2020__brahmaji__acting_character",
+      "title": "HIT: The First Case",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shinde",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hit-the-first-case-2020",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "o-pitta-katha-2020__brahmaji__acting_character",
+      "title": "O Pitta Katha",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ajay Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "o-pitta-katha-2020",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "eureka-2020__brahmaji__acting_character",
+      "title": "Eureka",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Professor Adi Narayana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eureka-2020",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "alludu-adhurs-2021__brahmaji__acting_character",
+      "title": "Alludu Adhurs",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Brahmaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alludu-adhurs-2021",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "fcuk-father-chitti-umaa-kaarthik-2021__brahmaji__acting_character",
+      "title": "FCUK: Father Chitti Umaa Kaarthik",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Fhani's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "fcuk-father-chitti-umaa-kaarthik-2021",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "ninnila-ninnila-2021__brahmaji__acting_character",
+      "title": "Ninnila Ninnila",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Doctor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninnila-ninnila-2021",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "rang-de-2021__brahmaji__acting_character",
+      "title": "Rang De",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Travel Agent Sarvesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rang-de-2021",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "narappa-2021__brahmaji__acting_character",
+      "title": "Narappa",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Munappa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "narappa-2021",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "jathi-ratnalu-2021__brahmaji__acting_character",
+      "title": "Jathi Ratnalu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Minister Ramachandra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jathi-ratnalu-2021",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "ek-mini-katha-2021__brahmaji__acting_character",
+      "title": "Ek Mini Katha",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ram Mohan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ek-mini-katha-2021",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "thimmarusu-assignment-vali-2021__brahmaji__acting_character",
+      "title": "Thimmarusu: Assignment Vali",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sudhakar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thimmarusu-assignment-vali-2021",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "pushpa-the-rise-2021__brahmaji__acting_character",
+      "title": "Pushpa: The Rise",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sub-Inspector Kupparaj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-the-rise-2021",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "hero-2022__brahmaji__acting_character",
+      "title": "Hero",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Actor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hero-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "dj-tillu-2022__brahmaji__acting_character",
+      "title": "DJ Tillu",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Inspector Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dj-tillu-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "clap-2022__brahmaji__acting_character",
+      "title": "Clap",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "District Sports Officer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "clap-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "blood-mary-2022__brahmaji__acting_character",
+      "title": "Blood Mary",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shekar Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "blood-mary-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "ghani-2022__brahmaji__acting_character",
+      "title": "Ghani",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sports federation member",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ghani-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "sarkaru-vaari-paata-2022__brahmaji__acting_character",
+      "title": "Sarkaru Vaari Paata",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bank Employee Brahmaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarkaru-vaari-paata-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "godse-2022__brahmaji__acting_character",
+      "title": "Godse",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Special Officer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "godse-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "the-warriorr-2022__brahmaji__acting_character",
+      "title": "The Warriorr",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Devaraj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "the-warrior-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "krishna-vrinda-vihari-2022__brahmaji__acting_character",
+      "title": "Krishna Vrinda Vihari",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishna's brother-in-law",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishna-vrinda-vihari-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "kerosene-2022__brahmaji__acting_character",
+      "title": "Kerosene",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kerosene-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "bimbisara-2022__brahmaji__acting_character",
+      "title": "Bimbisara",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Brahmakamalam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bimbisara-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "like-share-subscribe-2022__brahmaji__acting_character",
+      "title": "Like, Share & Subscribe",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Brahmanna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "like-share-subscribe-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "macherla-niyojakavargam-2022__brahmaji__acting_character",
+      "title": "Macherla Niyojakavargam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "MRO Narayana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "macherla-niyojakavargam-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "top-gear-2022__brahmaji__acting_character",
+      "title": "Top Gear",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Brahmaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "top-gear-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "18-pages-2022__brahmaji__acting_character",
+      "title": "18 Pages",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mojo",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "18-pages-2022",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "virupaksha-2023__brahmaji__acting_character",
+      "title": "Virupaksha",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "RMP Doctor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "virupaksha-2023",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "amigos-2023__brahmaji__acting_character",
+      "title": "Amigos",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Siddharth's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amigos-2023",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "rangabali-2023__brahmaji__acting_character",
+      "title": "Rangabali",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pukaar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rangabali-2023",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "slum-dog-husband-2023__brahmaji__acting_character",
+      "title": "Slum Dog Husband",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lawyer Salman Khan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "slum-dog-husband-2023",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "nireekshana-2023__brahmaji__acting_character",
+      "title": "Nireekshana",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Police Officer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nireekshana-2023",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "mr-pregnant-2023__brahmaji__acting_character",
+      "title": "Mr. Pregnant",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Buttabomma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-pregnant-2023",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "spark-life-2023__brahmaji__acting_character",
+      "title": "Spark Life",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Cop",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "spark-life-2023",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "jorugaa-husharugaa-2023__brahmaji__acting_character",
+      "title": "Jorugaa Husharugaa",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Church father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jorugaa-husharugaa-2023",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "salaar-part-1-ceasefire-2023__brahmaji__acting_character",
+      "title": "Salaar: Part 1 – Ceasefire",
+      "alternateTitles": [
+        "Salaar"
+      ],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vaali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "salaar-part-1-ceasefire-2023",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "guntur-kaaram-2024__brahmaji__acting_character",
+      "title": "Guntur Kaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "CI Aadhinarayana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "guntur-kaaram-2024",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "chaari-111-2024__brahmaji__acting_character",
+      "title": "Chaari 111",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Srinivas",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chaari-111-2024",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "tillu-square-2024__brahmaji__acting_character",
+      "title": "Tillu Square",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Inspector Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tillu-square-2024",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "purushothamudu-2024__brahmaji__acting_character",
+      "title": "Purushothamudu",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lawyer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "purushothamudu-2024",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "shivam-bhaje-2024__brahmaji__acting_character",
+      "title": "Shivam Bhaje",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Doctor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shivam-bhaje-2024",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "alanaati-ramchandrudu-2024__brahmaji__acting_character",
+      "title": "Alanaati Ramchandrudu",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Major Subhash Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alanaati-ramchandrudu-2024",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "pushpa-2-the-rule-2024__brahmaji__acting_character",
+      "title": "Pushpa 2: The Rule",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sub-Inspector Kupparaj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-2-the-rule-2024",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "baapu-2025__brahmaji__acting_character",
+      "title": "Baapu",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mallanna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baapu-2025",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "jack-2025__brahmaji__acting_character",
+      "title": "Jack",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Afshan's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jack-2025",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "akkada-ammayi-ikkada-abbayi-2025__brahmaji__acting_character",
+      "title": "Akkada Ammayi Ikkada Abbayi",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pan India Prabhakar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akkada-ammayi-ikkada-abbayi-2025",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "kannappa-2025__brahmaji__acting_character",
+      "title": "Kannappa",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gavvaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kannappa-2025",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "karmanye-vadhikaraste-2025__brahmaji__acting_character",
+      "title": "Karmanye Vadhikaraste",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kireeti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "karmanye-vadhikaraste-2025",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "paanch-minar-2025__brahmaji__acting_character",
+      "title": "Paanch Minar",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Koteswara Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "paanch-minar-2025",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "om-shanti-shanti-shantihi-2026__brahmaji__acting_character",
+      "title": "Om Shanti Shanti Shantihi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pulasa Ramarao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-shanti-shanti-shantihi-2026",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "vishnu-vinyasam-2026__brahmaji__acting_character",
+      "title": "Vishnu Vinyasam",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pankaj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vishnu-vinyasam-2026",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "raakaasa-2026__brahmaji__acting_character",
+      "title": "Raakaasa",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Parasuram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raakaasa-2026",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "biker-2026__brahmaji__acting_character",
+      "title": "Biker",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mahesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "biker-2026",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "bad-boy-karthik-2026__brahmaji__acting_character",
+      "title": "Bad Boy Karthik",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Arilova Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bad-boy-karthik-2026",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "lenin-2026__brahmaji__acting_character",
+      "title": "Lenin",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Damodaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lenin-2026",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "srinivasa-mangapuram-2026__brahmaji__acting_character",
+      "title": "Srinivasa Mangapuram",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srinivasa-mangapuram-2026",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
+    },
+    {
+      "candidateId": "aadarsha-kutumbam-house-no-47-2026__brahmaji__acting_character",
+      "title": "Aadarsha Kutumbam House No: 47",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "D. Balasubramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadarsha-kutumbam-house-no-47-2026",
+      "sourceRefs": [
+        "Brahmaji (https://en.wikipedia.org/wiki/Brahmaji)"
+      ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

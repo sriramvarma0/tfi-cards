@@ -2,153 +2,30 @@
   "cardId": "nagarjuna",
   "displayName": "Nagarjuna",
   "category": "hero",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q3345031",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 14,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagarjuna_filmography",
+        "discoveredCount": 96,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 75,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 14,
-    "verifiedMovies": 14,
+    "uniqueCandidates": 102,
+    "verifiedMovies": 98,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "geetanjali-1989:nagarjuna:acting_lead:nagarjuna",
-      "title": "Geetanjali",
-      "alternateTitles": [],
-      "releaseYear": 1989,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Prakash",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "geetanjali-1989",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Geetanjali_(1989_film)"
-      ]
-    },
-    {
-      "candidateId": "shiva-1989:nagarjuna:acting_lead:nagarjuna",
-      "title": "Shiva",
-      "alternateTitles": [],
-      "releaseYear": 1989,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Shiva",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "shiva-1989",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Shiva_(1989_film)"
-      ]
-    },
-    {
-      "candidateId": "annamayya-1997:nagarjuna:acting_lead:nagarjuna-akkineni",
-      "title": "Annamayya",
-      "alternateTitles": [],
-      "releaseYear": 1997,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Annamacharya",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "annamayya-1997",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Annamayya_(film)"
-      ]
-    },
-    {
-      "candidateId": "mass-2004:nagarjuna:acting_lead:nagarjuna-akkineni",
-      "title": "Mass",
-      "alternateTitles": [],
-      "releaseYear": 2004,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Mass / Ganesh",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mass-2004",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mass_(2004_film)"
-      ]
-    },
-    {
-      "candidateId": "mass-2004:nagarjuna:producer_individual:nagarjuna-akkineni",
-      "title": "Mass",
-      "alternateTitles": [],
-      "releaseYear": 2004,
-      "language": "Telugu",
-      "creditType": "producer_individual",
-      "roleOrContribution": "Producer (Annapurna Studios)",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mass-2004",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mass_(2004_film)"
-      ],
-      "notes": "Non-acting producer credit."
-    },
-    {
-      "candidateId": "super-2005:nagarjuna:acting_lead:nagarjuna-akkineni",
-      "title": "Super",
-      "alternateTitles": [],
-      "releaseYear": 2005,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Akhil",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "super-2005",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
-      ]
-    },
-    {
-      "candidateId": "super-2005:nagarjuna:producer_individual:nagarjuna-akkineni",
-      "title": "Super",
-      "alternateTitles": [],
-      "releaseYear": 2005,
-      "language": "Telugu",
-      "creditType": "producer_individual",
-      "roleOrContribution": "Producer (Annapurna Studios)",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "super-2005",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
-      ],
-      "notes": "Non-acting producer credit."
-    },
-    {
-      "candidateId": "king-2008:nagarjuna:acting_lead:nagarjuna-akkineni",
-      "title": "King",
-      "alternateTitles": [],
-      "releaseYear": 2008,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "King / Bottu Seenu",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "king-2008",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/King_(2008_film)"
-      ]
-    },
-    {
-      "candidateId": "damarukam-2012:nagarjuna:acting_lead:nagarjuna-akkineni",
-      "title": "Damarukam",
-      "alternateTitles": [],
-      "releaseYear": 2012,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Mallikarjuna",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "damarukam-2012",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Damarukam"
-      ]
-    },
     {
       "candidateId": "manam-2014:nagarjuna:acting_lead:nagarjuna",
       "title": "Manam",
@@ -178,17 +55,45 @@
       ]
     },
     {
-      "candidateId": "premam-2016:nagarjuna:acting_cameo:nagarjuna-akkineni",
-      "title": "Premam",
+      "candidateId": "mass-2004:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Mass",
       "alternateTitles": [],
-      "releaseYear": 2016,
+      "releaseYear": 2004,
       "language": "Telugu",
-      "creditType": "acting_cameo",
-      "roleOrContribution": "Cameo appearance",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mass / Ganesh",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "premam-2016",
+      "mappedMovieId": "mass-2004",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Premam_(2016_film)"
+        "https://en.wikipedia.org/wiki/Mass_(2004_film)"
+      ]
+    },
+    {
+      "candidateId": "mass-2004:nagarjuna:producer_individual:nagarjuna-akkineni",
+      "title": "Mass",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer (Annapurna Studios)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mass-2004",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mass_(2004_film)"
+      ]
+    },
+    {
+      "candidateId": "king-2008:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "King",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "King / Bottu Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "king-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/King_(2008_film)"
       ]
     },
     {
@@ -217,21 +122,20 @@
       "mappedMovieId": "soggade-chinni-nayana-2016",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Soggade_Chinni_Nayana"
-      ],
-      "notes": "Non-acting producer credit."
+      ]
     },
     {
-      "candidateId": "om-namo-venkatesaya-2017:nagarjuna:acting_lead:nagarjuna-akkineni",
-      "title": "Om Namo Venkatesaya",
+      "candidateId": "premam-2016:nagarjuna:acting_cameo:nagarjuna-akkineni",
+      "title": "Premam",
       "alternateTitles": [],
-      "releaseYear": 2017,
+      "releaseYear": 2016,
       "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Hathiram Bhavaji",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Cameo appearance",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "mappedMovieId": "premam-2016",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+        "https://en.wikipedia.org/wiki/Premam_(2016_film)"
       ]
     },
     {
@@ -274,9 +178,1285 @@
       "mappedMovieId": "bangarraju-2022",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Bangarraju"
+      ]
+    },
+    {
+      "candidateId": "annamayya-1997:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Annamayya",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Annamacharya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annamayya-1997",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Annamayya_(film)"
+      ]
+    },
+    {
+      "candidateId": "shiva-1989:nagarjuna:acting_lead:nagarjuna",
+      "title": "Shiva",
+      "alternateTitles": [
+        "Siva",
+        "శివ"
       ],
-      "notes": "Non-acting producer credit."
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Shiva",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shiva-1989",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Shiva_(1989_film)"
+      ]
+    },
+    {
+      "candidateId": "geetanjali-1989:nagarjuna:acting_lead:nagarjuna",
+      "title": "Geetanjali",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geetanjali-1989",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Geetanjali_(1989_film)"
+      ]
+    },
+    {
+      "candidateId": "super-2005:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Super",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Akhil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "super-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+      ]
+    },
+    {
+      "candidateId": "super-2005:nagarjuna:producer_individual:nagarjuna-akkineni",
+      "title": "Super",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer (Annapurna Studios)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "super-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+      ]
+    },
+    {
+      "candidateId": "damarukam-2012:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Damarukam",
+      "alternateTitles": [
+        "Dhamarukam"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mallikarjuna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "damarukam-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Damarukam"
+      ]
+    },
+    {
+      "candidateId": "om-namo-venkatesaya-2017:nagarjuna:acting_lead:nagarjuna-akkineni",
+      "title": "Om Namo Venkatesaya",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Hathiram Bhavaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+      ]
+    },
+    {
+      "candidateId": "velugu-needalu-1961__nagarjuna__acting_lead",
+      "title": "Velugu Needalu",
+      "alternateTitles": [],
+      "releaseYear": 1961,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "velugu-needalu-1961",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sudigundalu-1968__nagarjuna__acting_lead",
+      "title": "Sudigundalu",
+      "alternateTitles": [],
+      "releaseYear": 1968,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sudigundalu-1968",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vikram-1986__nagarjuna__acting_lead",
+      "title": "Vikram",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vikram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vikram-1986",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "captain-nagarjun-1986__nagarjuna__acting_lead",
+      "title": "Captain Nagarjun",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nagarjuna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "captain-nagarjun-1986",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aranyakanda-1986__nagarjuna__acting_lead",
+      "title": "Aranyakanda",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chaitanya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aranyakanda-1986",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "majnu-1987__nagarjuna__acting_lead",
+      "title": "Majnu",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rajesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "majnu-1987",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sankeertana-1987__nagarjuna__acting_lead",
+      "title": "Sankeertana",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kaasi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sankeertana-1987",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "trimurtulu-1987__nagarjuna__acting_cameo",
+      "title": "Trimurtulu",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "trimurtulu-1987",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "collector-gari-abbai-1987__nagarjuna__acting_lead",
+      "title": "Collector Gari Abbai",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "collector-gari-abbai-1987",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "agni-putrudu-1987__nagarjuna__acting_lead",
+      "title": "Agni Putrudu",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kalidaasu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "agni-putrudu-1987",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kirai-dada-1987__nagarjuna__acting_lead",
+      "title": "Kirai Dada",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vijay",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kirai-dada-1987",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aakhari-poratam-1988__nagarjuna__acting_lead",
+      "title": "Aakhari Poratam",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vihari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aakhari-poratam-1988",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chinababu-1988__nagarjuna__acting_lead",
+      "title": "Chinababu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Venu Gopal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chinababu-1988",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "murali-krishnudu-1988__nagarjuna__acting_lead",
+      "title": "Murali Krishnudu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Murali Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "murali-krishnudu-1988",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rao-gari-illu-1988__nagarjuna__acting_cameo",
+      "title": "Rao Gari Illu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rao-gari-illu-1988",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "janaki-ramudu-1988__nagarjuna__acting_lead",
+      "title": "Janaki Ramudu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ranga (Ramu)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janaki-ramudu-1988",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vijay-1989__nagarjuna__acting_lead",
+      "title": "Vijay",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vijay",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vijay-1989",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vicky-daada-1989__nagarjuna__acting_lead",
+      "title": "Vicky Daada",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vikram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vicky-daada-1989",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "agni-1989__nagarjuna__acting_lead",
+      "title": "Agni",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Pavan Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "agni-1989",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "prema-yuddham-1990__nagarjuna__acting_lead",
+      "title": "Prema Yuddham",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kalyan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prema-yuddham-1990",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "neti-siddhartha-1990__nagarjuna__acting_lead",
+      "title": "Neti Siddhartha",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Siddhartha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "neti-siddhartha-1990",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "iddaru-iddare-1990__nagarjuna__acting_lead",
+      "title": "Iddaru Iddare",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "iddaru-iddare-1990",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nirnayam-1991__nagarjuna__acting_lead",
+      "title": "Nirnayam",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vamsi Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nirnayam-1991",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chaitanya-1991__nagarjuna__acting_lead",
+      "title": "Chaitanya",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chaitanya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chaitanya-1991",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shanti-kranti-1991__nagarjuna__acting_lead",
+      "title": "Shanti Kranti",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Inspector Subash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shanti-kranti-1991",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jaitra-yatra-1991__nagarjuna__acting_lead",
+      "title": "Jaitra Yatra",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Teja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaitra-yatra-1991",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "killer-1992__nagarjuna__acting_lead",
+      "title": "Killer",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Eeswar Prasad (Prem Krishna)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "killer-1992",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "antham-1992__nagarjuna__acting_lead",
+      "title": "Antham",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghav (Shekar)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "antham-1992",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "president-gari-pellam-1992__nagarjuna__acting_lead",
+      "title": "President Gari Pellam",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "president-gari-pellam-1992",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rakshana-1993__nagarjuna__acting_lead",
+      "title": "Rakshana",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bose",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rakshana-1993",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "varasudu-1993__nagarjuna__acting_lead",
+      "title": "Varasudu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vinay",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varasudu-1993",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "allari-alludu-1993__nagarjuna__acting_lead",
+      "title": "Allari Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kalyan (Rajesh)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-alludu-1993",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "govinda-govinda-1994__nagarjuna__acting_lead",
+      "title": "Govinda Govinda",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "govinda-govinda-1994",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hello-brother-1994__nagarjuna__acting_lead",
+      "title": "Hello Brother",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Deva, Ravi Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-brother-1994",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "criminal-1994__nagarjuna__acting_lead",
+      "title": "Criminal",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dr. Ajay Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "criminal-1994",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ghatothkachudu-1995__nagarjuna__acting_cameo",
+      "title": "Ghatothkachudu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Chitha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ghatotkachudu-1995",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gharana-bullodu-1995__nagarjuna__acting_lead",
+      "title": "Gharana Bullodu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gharana-bullodu-1995",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sisindri-1995__nagarjuna__acting_lead",
+      "title": "Sisindri",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sisindri-1995",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vajram-1995__nagarjuna__acting_lead",
+      "title": "Vajram",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chakri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vajram-1995",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramudochadu-1996__nagarjuna__acting_lead",
+      "title": "Ramudochadu",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramudochadu-1996",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ninne-pelladata-1996__nagarjuna__acting_lead",
+      "title": "Ninne Pelladata",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninne-pelladata-1996",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aavida-maa-aavide-1998__nagarjuna__acting_lead",
+      "title": "Aavida Maa Aavide",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vikranth",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aavida-maa-aavide-1998",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "auto-driver-1998__nagarjuna__acting_lead",
+      "title": "Auto Driver",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jagan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "auto-driver-1998",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chandralekha-1998__nagarjuna__acting_lead",
+      "title": "Chandralekha",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raj Kapoor (Seeta Rama Rao)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chandralekha-1998",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seetharama-raju-1999__nagarjuna__acting_lead",
+      "title": "Seetharama Raju",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetharama-raju-1999",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ravoyi-chandamama-1999__nagarjuna__acting_lead",
+      "title": "Ravoyi Chandamama",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sashi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ravoyi-chandamama-1999",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvvu-vasthavani-2000__nagarjuna__acting_lead",
+      "title": "Nuvvu Vasthavani",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chinni Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvvu-vastavani-2000",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ninne-premistha-2000__nagarjuna__acting_lead",
+      "title": "Ninne Premistha",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Srinivas",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninne-premistha-2000",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "azad-2000__nagarjuna__acting_lead",
+      "title": "Azad",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandra Shekar Azad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "azad-2000",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "eduruleni-manishi-2001__nagarjuna__acting_lead",
+      "title": "Eduruleni Manishi",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Surya Murthy, Satya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eduruleni-manishi-2001",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bava-nachadu-2001__nagarjuna__acting_lead",
+      "title": "Bava Nachadu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ajay",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bava-nachadu-2001",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adhipathi-2001__nagarjuna__acting_lead",
+      "title": "Adhipathi",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Jagan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adhipathi-2001",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "akasa-veedhilo-2001__nagarjuna__acting_lead",
+      "title": "Akasa Veedhilo",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandra Sekhar (Chandu)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akasa-veedhilo-2001",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "snehamante-idera-2001__nagarjuna__acting_lead",
+      "title": "Snehamante Idera",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Aravind",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "snehamante-idera-2001",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "santosham-2002__nagarjuna__acting_lead",
+      "title": "Santosham",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Karthikeya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "santosham-2002",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manmadhudu-2002__nagarjuna__acting_lead",
+      "title": "Manmadhudu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Abhiram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manmadhudu-2002",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sivamani-2003__nagarjuna__acting_lead",
+      "title": "Sivamani",
+      "alternateTitles": [
+        "Shivamani"
+      ],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "CI Sivamani",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sivamani-2003",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nenunnanu-2004__nagarjuna__acting_lead",
+      "title": "Nenunnanu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Venu Madhav",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenunnanu-2004",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "style-2006__nagarjuna__acting_cameo",
+      "title": "Style",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Mass",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "style-2006",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sri-ramadasu-2006__nagarjuna__acting_lead",
+      "title": "Sri Ramadasu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kancherla Gopanna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-ramadasu-2006",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "boss-2006__nagarjuna__acting_lead",
+      "title": "Boss",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Gopal Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "boss-2006",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "don-2007__nagarjuna__acting_lead",
+      "title": "Don",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "don-2007",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "krishnarjuna-2008__nagarjuna__acting_lead",
+      "title": "Krishnarjuna",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lord Krishna / Bangaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishnarjuna-2008",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kedi-2010__nagarjuna__acting_lead",
+      "title": "Kedi",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramesh \"Rummy\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kedi-2010",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "thakita-thakita-2010__nagarjuna__acting_cameo",
+      "title": "Thakita Thakita",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Nag",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thakita-thakita-2010",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ragada-2010__nagarjuna__acting_lead",
+      "title": "Ragada",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Satya Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ragada-2010",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gaganam-2011__nagarjuna__acting_lead",
+      "title": "Gaganam",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Major N. Raveendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gaganam-2011",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rajanna-2011__nagarjuna__acting_lead",
+      "title": "Rajanna",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rajanna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajanna-2011",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shirdi-sai-2012__nagarjuna__acting_lead",
+      "title": "Shirdi Sai",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Shirdi Sai Baba",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shirdi-sai-2012",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "greeku-veerudu-2013__nagarjuna__acting_lead",
+      "title": "Greeku Veerudu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "greeku-veerudu-2013",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jagadguru-adi-shankara-2013__nagarjuna__acting_lead",
+      "title": "Jagadguru Adi Shankara",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandaludu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jagadguru-adi-shankara-2013",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhai-2013__nagarjuna__acting_lead",
+      "title": "Bhai",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vijay",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhai-2013",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongaata-2015__nagarjuna__acting_special_appearance",
+      "title": "Dongaata",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongaata-2015",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "akhil-2015__nagarjuna__acting_special_appearance",
+      "title": "Akhil",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akhil-2015",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nirmala-convent-2016__nagarjuna__acting_cameo",
+      "title": "Nirmala Convent",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nirmala-convent-2016",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raju-gari-gadhi-2-2017__nagarjuna__acting_lead",
+      "title": "Raju Gari Gadhi 2",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rudra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raju-gari-gadhi-2-2017",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "officer-2018__nagarjuna__acting_lead",
+      "title": "Officer",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sivaji Rao IPS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "officer-2018",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manmadhudu-2-2019__nagarjuna__acting_lead",
+      "title": "Manmadhudu 2",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sambasiva Rao / Sam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manmadhudu-2-2019",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "wild-dog-2021__nagarjuna__acting_lead",
+      "title": "Wild Dog",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vijay Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "wild-dog-2021",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "the-ghost-2022__nagarjuna__acting_lead",
+      "title": "The Ghost",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vikram Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "the-ghost-2022",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naa-saami-ranga-2024__nagarjuna__acting_lead",
+      "title": "Naa Saami Ranga",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kishtayya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-saami-ranga-2024",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kuberaa-2025__nagarjuna__acting_lead",
+      "title": "Kuberaa",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Deepak Tej",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kuberaa-2025",
+      "sourceRefs": [
+        "Nagarjuna filmography (https://en.wikipedia.org/wiki/Nagarjuna_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vikram-2005__nagarjuna__acting_lead",
+      "title": "Vikram",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vikram-2005",
+      "sourceRefs": [
+        "Vikram (http://www.wikidata.org/entity/Q7929543)"
+      ]
+    },
+    {
+      "candidateId": "payanam-2011__nagarjuna__acting_lead",
+      "title": "Payanam",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "payanam-2011",
+      "sourceRefs": [
+        "Payanam (http://www.wikidata.org/entity/Q7156673)"
+      ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

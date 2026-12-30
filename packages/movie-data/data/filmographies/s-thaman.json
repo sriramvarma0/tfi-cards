@@ -2,39 +2,30 @@
   "cardId": "s-thaman",
   "displayName": "S. Thaman",
   "category": "music_director",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q7387939",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 24,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thaman_S_discography",
+        "discoveredCount": 95,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 65,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 24,
-    "verifiedMovies": 24,
+    "uniqueCandidates": 102,
+    "verifiedMovies": 102,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "kick-2009:s-thaman:music_soundtrack:s-thaman",
-      "title": "Kick",
-      "alternateTitles": [],
-      "releaseYear": 2009,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "kick-2009",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Kick_(2009_film)"
-      ]
-    },
     {
       "candidateId": "dookudu-2011:s-thaman:music_soundtrack:s-thaman",
       "title": "Dookudu",
@@ -50,20 +41,6 @@
       ]
     },
     {
-      "candidateId": "mirapakay-2011:s-thaman:music_soundtrack:s-thaman",
-      "title": "Mirapakay",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mirapakay-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mirapakay"
-      ]
-    },
-    {
       "candidateId": "businessman-2012:s-thaman:music_soundtrack:s-thaman",
       "title": "Businessman",
       "alternateTitles": [],
@@ -75,20 +52,6 @@
       "mappedMovieId": "businessman-2012",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Businessman_(2012_film)"
-      ]
-    },
-    {
-      "candidateId": "baadshah-2013:s-thaman:music_soundtrack:s-thaman",
-      "title": "Baadshah",
-      "alternateTitles": [],
-      "releaseYear": 2013,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "baadshah-2013",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
       ]
     },
     {
@@ -148,23 +111,11 @@
       ]
     },
     {
-      "candidateId": "venky-mama-2019:s-thaman:music_soundtrack:s-thaman",
-      "title": "Venky Mama",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "venky-mama-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Venky_Mama"
-      ]
-    },
-    {
       "candidateId": "ala-vaikunthapurramuloo-2020:s-thaman:music_soundtrack:s-thaman",
       "title": "Ala Vaikunthapurramuloo",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Ala Vaikunthapurramloo"
+      ],
       "releaseYear": 2020,
       "language": "Telugu",
       "creditType": "music_soundtrack",
@@ -187,20 +138,6 @@
       "mappedMovieId": "krack-2021",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Krack_(2021_film)"
-      ]
-    },
-    {
-      "candidateId": "vakeel-saab-2021:s-thaman:music_soundtrack:s-thaman",
-      "title": "Vakeel Saab",
-      "alternateTitles": [],
-      "releaseYear": 2021,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "vakeel-saab-2021",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Vakeel_Saab"
       ]
     },
     {
@@ -232,32 +169,17 @@
       ]
     },
     {
-      "candidateId": "radhe-shyam-2022:s-thaman:music_background_score:thaman-s",
-      "title": "Radhe Shyam",
+      "candidateId": "veera-simha-reddy-2023:s-thaman:music_soundtrack:s-thaman",
+      "title": "Veera Simha Reddy",
       "alternateTitles": [],
-      "releaseYear": 2022,
-      "language": "Telugu",
-      "creditType": "music_background_score",
-      "roleOrContribution": "Background score (Telugu version)",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "radhe-shyam-2022",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Radhe_Shyam"
-      ],
-      "notes": "Telugu songs were composed by Justin Prabhakaran; S. Thaman composed Telugu background score only."
-    },
-    {
-      "candidateId": "sarkaru-vaari-paata-2022:s-thaman:music_soundtrack:s-thaman",
-      "title": "Sarkaru Vaari Paata",
-      "alternateTitles": [],
-      "releaseYear": 2022,
+      "releaseYear": 2023,
       "language": "Telugu",
       "creditType": "music_soundtrack",
       "roleOrContribution": "Music director",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "sarkaru-vaari-paata-2022",
+      "mappedMovieId": "veera-simha-reddy-2023",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+        "https://en.wikipedia.org/wiki/Veera_Simha_Reddy"
       ]
     },
     {
@@ -275,48 +197,6 @@
       ]
     },
     {
-      "candidateId": "bro-2023:s-thaman:music_soundtrack:thaman-s",
-      "title": "Bro",
-      "alternateTitles": [],
-      "releaseYear": 2023,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "bro-2023",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bro_(2023_film)"
-      ]
-    },
-    {
-      "candidateId": "skanda-2023:s-thaman:music_soundtrack:thaman-s",
-      "title": "Skanda",
-      "alternateTitles": [],
-      "releaseYear": 2023,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "skanda-2023",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Skanda_(film)"
-      ]
-    },
-    {
-      "candidateId": "veera-simha-reddy-2023:s-thaman:music_soundtrack:s-thaman",
-      "title": "Veera Simha Reddy",
-      "alternateTitles": [],
-      "releaseYear": 2023,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "veera-simha-reddy-2023",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Veera_Simha_Reddy"
-      ]
-    },
-    {
       "candidateId": "guntur-kaaram-2024:s-thaman:music_soundtrack:thaman-s",
       "title": "Guntur Kaaram",
       "alternateTitles": [],
@@ -328,6 +208,20 @@
       "mappedMovieId": "guntur-kaaram-2024",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+      ]
+    },
+    {
+      "candidateId": "game-changer-2025:s-thaman:music_soundtrack:thaman-s",
+      "title": "Game Changer",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "game-changer-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Game_Changer_(film)"
       ]
     },
     {
@@ -345,19 +239,1145 @@
       ]
     },
     {
-      "candidateId": "game-changer-2025:s-thaman:music_soundtrack:thaman-s",
-      "title": "Game Changer",
+      "candidateId": "sarkaru-vaari-paata-2022:s-thaman:music_soundtrack:s-thaman",
+      "title": "Sarkaru Vaari Paata",
       "alternateTitles": [],
-      "releaseYear": 2025,
+      "releaseYear": 2022,
       "language": "Telugu",
       "creditType": "music_soundtrack",
       "roleOrContribution": "Music director",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "game-changer-2025",
+      "mappedMovieId": "sarkaru-vaari-paata-2022",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Game_Changer_(film)"
+        "https://en.wikipedia.org/wiki/Sarkaru_Vaari_Paata"
+      ]
+    },
+    {
+      "candidateId": "venky-mama-2019:s-thaman:music_soundtrack:s-thaman",
+      "title": "Venky Mama",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "venky-mama-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Venky_Mama"
+      ]
+    },
+    {
+      "candidateId": "vakeel-saab-2021:s-thaman:music_soundtrack:s-thaman",
+      "title": "Vakeel Saab",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vakeel-saab-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Vakeel_Saab"
+      ]
+    },
+    {
+      "candidateId": "kick-2009:s-thaman:music_soundtrack:s-thaman",
+      "title": "Kick",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kick-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kick_(2009_film)"
+      ]
+    },
+    {
+      "candidateId": "mirapakay-2011:s-thaman:music_soundtrack:s-thaman",
+      "title": "Mirapakay",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirapakay-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mirapakay"
+      ]
+    },
+    {
+      "candidateId": "skanda-2023:s-thaman:music_soundtrack:thaman-s",
+      "title": "Skanda",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "skanda-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Skanda_(film)"
+      ]
+    },
+    {
+      "candidateId": "baadshah-2013:s-thaman:music_soundtrack:s-thaman",
+      "title": "Baadshah",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baadshah-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
+      ]
+    },
+    {
+      "candidateId": "radhe-shyam-2022:s-thaman:music_background_score:thaman-s",
+      "title": "Radhe Shyam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_background_score",
+      "roleOrContribution": "Background score (Telugu version)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "radhe-shyam-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Radhe_Shyam"
+      ]
+    },
+    {
+      "candidateId": "bro-2023:s-thaman:music_soundtrack:thaman-s",
+      "title": "Bro",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bro-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bro_(2023_film)"
+      ]
+    },
+    {
+      "candidateId": "malli-malli-2009__s-thaman__music_soundtrack",
+      "title": "Malli Malli",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "malli-malli-2009",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "anjaneyulu-2009__s-thaman__music_soundtrack",
+      "title": "Anjaneyulu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anjaneyulu-2009",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "sankham-2009__s-thaman__music_soundtrack",
+      "title": "Sankham",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sankham-2009",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "jayeebhava-2009__s-thaman__music_soundtrack",
+      "title": "Jayeebhava",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jayeebhava-2009",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "brindavanam-2010__s-thaman__music_soundtrack",
+      "title": "Brindavanam",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brindavanam-2010",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "ragada-2010__s-thaman__music_soundtrack",
+      "title": "Ragada",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ragada-2010",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "veera-2011__s-thaman__music_soundtrack",
+      "title": "Veera",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veera-2011",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "kandireega-2011__s-thaman__music_soundtrack",
+      "title": "Kandireega",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kandireega-2011",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "bodyguard-2012__s-thaman__music_soundtrack",
+      "title": "Bodyguard",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bodyguard-2012",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "nippu-2012__s-thaman__music_soundtrack",
+      "title": "Nippu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nippu-2012",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "naayak-2013__s-thaman__music_soundtrack",
+      "title": "Naayak",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naayak-2013",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "jabardasth-2013__s-thaman__music_soundtrack",
+      "title": "Jabardasth",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jabardasth-2013",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "shadow-2013__s-thaman__music_soundtrack",
+      "title": "Shadow",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shadow-2013",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "greeku-veerudu-2013__s-thaman__music_soundtrack",
+      "title": "Greeku Veerudu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "greeku-veerudu-2013",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "gouravam-2013__s-thaman__music_soundtrack",
+      "title": "Gouravam",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gouravam-2013",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "tadakha-2013__s-thaman__music_soundtrack",
+      "title": "Tadakha",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tadakha-2013",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "balupu-2013__s-thaman__music_soundtrack",
+      "title": "Balupu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balupu-2013",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "ramayya-vasthavayya-2013__s-thaman__music_soundtrack",
+      "title": "Ramayya Vasthavayya",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramayya-vasthavayya-2013",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "masala-2013__s-thaman__music_soundtrack",
+      "title": "Masala",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "masala-2013",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "rabhasa-2014__s-thaman__music_soundtrack",
+      "title": "Rabhasa",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rabhasa-2014",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "power-2014__s-thaman__music_soundtrack",
+      "title": "Power",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "power-2014",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "aagadu-2014__s-thaman__music_soundtrack",
+      "title": "Aagadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aagadu-2014",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "beeruva-2015__s-thaman__music_soundtrack",
+      "title": "Beeruva",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "beeruva-2015",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "tiger-2015__s-thaman__music_soundtrack",
+      "title": "Tiger",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tiger-2015",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "kick-2-2015__s-thaman__music_soundtrack",
+      "title": "Kick 2",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kick-2-2015",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "bruce-lee-the-fighter-2015__s-thaman__music_soundtrack",
+      "title": "Bruce Lee: The Fighter",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bruce-lee-the-fighter-2015",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "sher-2015__s-thaman__music_soundtrack",
+      "title": "Sher",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sher-2015",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "dictator-2016__s-thaman__music_soundtrack",
+      "title": "Dictator",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dictator-2016",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "chuttalabbai-2016__s-thaman__music_soundtrack",
+      "title": "Chuttalabbai",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chuttalabbai-2016",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "thikka-2016__s-thaman__music_soundtrack",
+      "title": "Thikka",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thikka-2016",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "jaguar-2016__s-thaman__music_soundtrack",
+      "title": "Jaguar",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaguar-2016",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "winner-2017__s-thaman__music_soundtrack",
+      "title": "Winner",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "winner-2017",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "veedevadu-2017__s-thaman__music_soundtrack",
+      "title": "Veedevadu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veedevadu-2017",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "goutham-nanda-2017__s-thaman__music_soundtrack",
+      "title": "Goutham Nanda",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "goutham-nanda-2017",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "mahanubhavudu-2017__s-thaman__music_soundtrack",
+      "title": "Mahanubhavudu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mahanubhavudu-2017",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "raju-gari-gadhi-2-2017__s-thaman__music_soundtrack",
+      "title": "Raju Gari Gadhi 2",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raju-gari-gadhi-2-2017",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "jawaan-2017__s-thaman__music_soundtrack",
+      "title": "Jawaan",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jawaan-2017",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "gayatri-2018__s-thaman__music_soundtrack",
+      "title": "Gayatri",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gayatri-2018",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "achari-america-yatra-2018__s-thaman__music_soundtrack",
+      "title": "Achari America Yatra",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "achari-america-yatra-2018",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "bhaagamathie-2018__s-thaman__music_soundtrack",
+      "title": "Bhaagamathie",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhaagamathie-2018",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "tholi-prema-2018__s-thaman__music_soundtrack",
+      "title": "Tholi Prema",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tholi-prema-2018",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "inttelligent-2018__s-thaman__music_soundtrack",
+      "title": "Inttelligent",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "inttelligent-2018",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "chal-mohan-ranga-2018__s-thaman__music_soundtrack",
+      "title": "Chal Mohan Ranga",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chal-mohan-ranga-2018",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "amar-akbar-anthony-2018__s-thaman__music_soundtrack",
+      "title": "Amar Akbar Anthony",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amar-akbar-anthony-2018",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "happy-wedding-2018__s-thaman__music_background_score",
+      "title": "Happy Wedding",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_background_score",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "happy-wedding-2018",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "kavacham-2018__s-thaman__music_soundtrack",
+      "title": "Kavacham",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kavacham-2018",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "mr-majnu-2019__s-thaman__music_soundtrack",
+      "title": "Mr. Majnu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-majnu-2019",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "ninu-veedani-needanu-nene-2019__s-thaman__music_soundtrack",
+      "title": "Ninu Veedani Needanu Nene",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninu-veedani-needanu-nene-2019",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "voter-2019__s-thaman__music_soundtrack",
+      "title": "Voter",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "voter-2019",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "prati-roju-pandage-2019__s-thaman__music_soundtrack",
+      "title": "Prati Roju Pandage",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prati-roju-pandage-2019",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "disco-raja-2020__s-thaman__music_soundtrack",
+      "title": "Disco Raja",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "disco-raja-2020",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "miss-india-2020__s-thaman__music_soundtrack",
+      "title": "Miss India",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "miss-india-2020",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "solo-brathuke-so-better-2020__s-thaman__music_soundtrack",
+      "title": "Solo Brathuke So Better",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "solo-brathuke-so-better-2020",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "wild-dog-2021__s-thaman__music_soundtrack",
+      "title": "Wild Dog",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "wild-dog-2021",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "tuck-jagadish-2021__s-thaman__music_soundtrack",
+      "title": "Tuck Jagadish",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tuck-jagadish-2021",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "varudu-kaavalenu-2021__s-thaman__music_soundtrack",
+      "title": "Varudu Kaavalenu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varudu-kaavalenu-2021",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "akhanda-2021__s-thaman__music_soundtrack",
+      "title": "Akhanda",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akhanda-2021",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "super-machi-2022__s-thaman__music_soundtrack",
+      "title": "Super Machi",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "super-machi-2022",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "dj-tillu-2022__s-thaman__music_background_score",
+      "title": "DJ Tillu",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_background_score",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dj-tillu-2022",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "ghani-2022__s-thaman__music_soundtrack",
+      "title": "Ghani",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ghani-2022",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "thank-you-2022__s-thaman__music_soundtrack",
+      "title": "Thank You",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thank-you-2022",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "mad-square-2025__s-thaman__music_background_score",
+      "title": "Mad Square",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "music_background_score",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mad-square-2025",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "they-call-him-og-2025__s-thaman__music_soundtrack",
+      "title": "They Call Him OG",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "they-call-him-og-2025",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "telusu-kada-2025__s-thaman__music_soundtrack",
+      "title": "Telusu Kada",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "telusu-kada-2025",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "akhanda-2-thaandavam-2025__s-thaman__music_soundtrack",
+      "title": "Akhanda 2: Thaandavam",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akhanda-2-thaandavam-2025",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "the-rajasaab-2026__s-thaman__music_soundtrack",
+      "title": "The RajaSaab",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "the-rajasaab-2026",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "s-saraswathi-2026__s-thaman__music_soundtrack",
+      "title": "S Saraswathi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "s-saraswathi-2026",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "ustaad-bhagat-singh-2026__s-thaman__music_background_score",
+      "title": "Ustaad Bhagat Singh",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "music_background_score",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ustaad-bhagat-singh-2026",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "lenin-2026__s-thaman__music_soundtrack",
+      "title": "Lenin",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lenin-2026",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "korean-kanakaraju-2026__s-thaman__music_soundtrack",
+      "title": "Korean Kanakaraju",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "korean-kanakaraju-2026",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "aadarsha-kutumbam-house-no-47-2026__s-thaman__music_soundtrack",
+      "title": "Aadarsha Kutumbam House No: 47",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadarsha-kutumbam-house-no-47-2026",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "itllu-arjuna-2026__s-thaman__music_soundtrack",
+      "title": "Itllu Arjuna",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "itllu-arjuna-2026",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "dada-2026-2__s-thaman__music_soundtrack",
+      "title": "Dada",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dada-2026-2",
+      "sourceRefs": [
+        "Thaman S discography (https://en.wikipedia.org/wiki/Thaman_S_discography)"
+      ]
+    },
+    {
+      "candidateId": "kadhalil-sodhappuvadhu-yeppadi-2012__s-thaman__music_soundtrack",
+      "title": "Kadhalil Sodhappuvadhu Yeppadi",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kadhalil-sodhappuvadhu-yeppadi-2012",
+      "sourceRefs": [
+        "Kadhalil Sodhappuvadhu Yeppadi (http://www.wikidata.org/entity/Q3473373)"
+      ]
+    },
+    {
+      "candidateId": "pandaga-chesko-2015__s-thaman__music_soundtrack",
+      "title": "Pandaga Chesko",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandaga-chesko-2015",
+      "sourceRefs": [
+        "Pandaga Chesko (http://www.wikidata.org/entity/Q18129165)"
+      ]
+    },
+    {
+      "candidateId": "srirastu-subhamastu-2016__s-thaman__music_soundtrack",
+      "title": "Srirastu Subhamastu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srirastu-subhamastu-2016",
+      "sourceRefs": [
+        "Srirastu Subhamastu (http://www.wikidata.org/entity/Q23013815)"
+      ]
+    },
+    {
+      "candidateId": "yaar-ivan-2017__s-thaman__music_soundtrack",
+      "title": "Yaar Ivan",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yaar-ivan-2017",
+      "sourceRefs": [
+        "Yaar Ivan (http://www.wikidata.org/entity/Q28797336)"
+      ]
+    },
+    {
+      "candidateId": "bhagmati-2018__s-thaman__music_soundtrack",
+      "title": "Bhagmati",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhagmati-2018",
+      "sourceRefs": [
+        "Bhagmati (http://www.wikidata.org/entity/Q25302841)"
       ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

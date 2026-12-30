@@ -2,85 +2,36 @@
   "cardId": "mm-keeravani",
   "displayName": "M. M. Keeravani",
   "category": "music_director",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q3765059",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 16,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/M._M._Keeravani_discography",
+        "discoveredCount": 160,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 113,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 16,
-    "verifiedMovies": 16,
+    "uniqueCandidates": 171,
+    "verifiedMovies": 171,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
     {
-      "candidateId": "gharana-mogudu-1992:mm-keeravani:music_soundtrack:m-m-keeravani",
-      "title": "Gharana Mogudu",
-      "alternateTitles": [],
-      "releaseYear": 1992,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "gharana-mogudu-1992",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Gharana_Mogudu"
-      ]
-    },
-    {
-      "candidateId": "annamayya-1997:mm-keeravani:music_soundtrack:m-m-keeravani",
-      "title": "Annamayya",
-      "alternateTitles": [],
-      "releaseYear": 1997,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "annamayya-1997",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Annamayya_(film)"
-      ]
-    },
-    {
-      "candidateId": "gangotri-2003:mm-keeravani:music_soundtrack:m-m-keeravani",
-      "title": "Gangotri",
-      "alternateTitles": [],
-      "releaseYear": 2003,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "gangotri-2003",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Gangotri_(film)"
-      ]
-    },
-    {
-      "candidateId": "simhadri-2003:mm-keeravani:music_soundtrack:m-m-keeravani",
-      "title": "Simhadri",
-      "alternateTitles": [],
-      "releaseYear": 2003,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "simhadri-2003",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Simhadri_(2003_film)"
-      ]
-    },
-    {
       "candidateId": "chatrapathi-2005:mm-keeravani:music_soundtrack:m-m-keeravani",
       "title": "Chatrapathi",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Chhatrapati"
+      ],
       "releaseYear": 2005,
       "language": "Telugu",
       "creditType": "music_soundtrack",
@@ -106,20 +57,6 @@
       ]
     },
     {
-      "candidateId": "yamadonga-2007:mm-keeravani:music_soundtrack:m-m-keeravani",
-      "title": "Yamadonga",
-      "alternateTitles": [],
-      "releaseYear": 2007,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "yamadonga-2007",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Yamadonga"
-      ]
-    },
-    {
       "candidateId": "magadheera-2009:mm-keeravani:music_soundtrack:m-m-keeravani",
       "title": "Magadheera",
       "alternateTitles": [],
@@ -131,20 +68,6 @@
       "mappedMovieId": "magadheera-2009",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Magadheera"
-      ]
-    },
-    {
-      "candidateId": "badrinath-2011:mm-keeravani:music_soundtrack:m-m-keeravani",
-      "title": "Badrinath",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "badrinath-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
       ]
     },
     {
@@ -190,17 +113,59 @@
       ]
     },
     {
-      "candidateId": "om-namo-venkatesaya-2017:mm-keeravani:music_soundtrack:m-m-keeravani",
-      "title": "Om Namo Venkatesaya",
+      "candidateId": "rrr-2022:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "RRR",
       "alternateTitles": [],
-      "releaseYear": 2017,
+      "releaseYear": 2022,
       "language": "Telugu",
       "creditType": "music_soundtrack",
       "roleOrContribution": "Music director",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "mappedMovieId": "rrr-2022",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+        "https://en.wikipedia.org/wiki/RRR"
+      ]
+    },
+    {
+      "candidateId": "annamayya-1997:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Annamayya",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annamayya-1997",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Annamayya_(film)"
+      ]
+    },
+    {
+      "candidateId": "simhadri-2003:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Simhadri",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simhadri-2003",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Simhadri_(2003_film)"
+      ]
+    },
+    {
+      "candidateId": "gharana-mogudu-1992:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Gharana Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gharana-mogudu-1992",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gharana_Mogudu"
       ]
     },
     {
@@ -218,23 +183,69 @@
       ]
     },
     {
-      "candidateId": "rrr-2022:mm-keeravani:music_soundtrack:m-m-keeravani",
-      "title": "RRR",
+      "candidateId": "gangotri-2003:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Gangotri",
       "alternateTitles": [],
-      "releaseYear": 2022,
+      "releaseYear": 2003,
       "language": "Telugu",
       "creditType": "music_soundtrack",
       "roleOrContribution": "Music director",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "rrr-2022",
+      "mappedMovieId": "gangotri-2003",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/RRR"
+        "https://en.wikipedia.org/wiki/Gangotri_(film)"
+      ]
+    },
+    {
+      "candidateId": "yamadonga-2007:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Yamadonga",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yamadonga-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Yamadonga"
+      ]
+    },
+    {
+      "candidateId": "badrinath-2011:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Badrinath",
+      "alternateTitles": [
+        "Badrinadh"
+      ],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "om-namo-venkatesaya-2017:mm-keeravani:music_soundtrack:m-m-keeravani",
+      "title": "Om Namo Venkatesaya",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
       ]
     },
     {
       "candidateId": "hari-hara-veera-mallu-2025:mm-keeravani:music_soundtrack:m-m-keeravani",
       "title": "Hari Hara Veera Mallu",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Hari Hara Veera Mallu: Part 1 – Sword vs Spirit"
+      ],
       "releaseYear": 2025,
       "language": "Telugu",
       "creditType": "music_soundtrack",
@@ -244,7 +255,2022 @@
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Hari_Hara_Veera_Mallu:_Part_1"
       ]
+    },
+    {
+      "candidateId": "manasu-mamatha-1990__mm-keeravani__music_soundtrack",
+      "title": "Manasu Mamatha",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manasu-mamatha-1990",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "dagudumuthala-dampathyam-1990__mm-keeravani__music_soundtrack",
+      "title": "Dagudumuthala Dampathyam",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dagudumuthala-dampathyam-1990",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "seetharamayya-gari-manavaralu-1991__mm-keeravani__music_soundtrack",
+      "title": "Seetharamayya Gari Manavaralu",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetharamayya-gari-manavaralu-1991",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "jeevana-chadarangam-1991__mm-keeravani__music_soundtrack",
+      "title": "Jeevana Chadarangam",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jeevana-chadarangam-1991",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "attintlo-adde-mogudu-1991__mm-keeravani__music_soundtrack",
+      "title": "Attintlo Adde Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "attintlo-adde-mogudu-1991",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "amma-1991__mm-keeravani__music_soundtrack",
+      "title": "Amma",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amma-1991",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "people-s-encounter-1991__mm-keeravani__music_soundtrack",
+      "title": "People's Encounter",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "people-s-encounter-1991",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "mondi-mogudu-penki-pellam-1991__mm-keeravani__music_soundtrack",
+      "title": "Mondi Mogudu Penki Pellam",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mondi-mogudu-penki-pellam-1991",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "ashwini-1991__mm-keeravani__music_soundtrack",
+      "title": "Ashwini",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ashwini-1991",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "kshana-kshanam-1991__mm-keeravani__music_soundtrack",
+      "title": "Kshana Kshanam",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kshana-kshanam-1991",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "laati-1992__mm-keeravani__music_soundtrack",
+      "title": "Laati",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "laati-1992",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "sahasam-1992__mm-keeravani__music_soundtrack",
+      "title": "Sahasam",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sahasam-1992",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "hello-darling-1992__mm-keeravani__music_soundtrack",
+      "title": "Hello Darling",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-darling-1992",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "sundarakanda-1992__mm-keeravani__music_soundtrack",
+      "title": "Sundarakanda",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sundarakanda-1992",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "president-gari-pellam-1992__mm-keeravani__music_soundtrack",
+      "title": "President Gari Pellam",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "president-gari-pellam-1992",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "agreement-1992__mm-keeravani__music_soundtrack",
+      "title": "Agreement",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "agreement-1992",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "allari-mogudu-1992__mm-keeravani__music_soundtrack",
+      "title": "Allari Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-mogudu-1992",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "aapadbandhavudu-1992__mm-keeravani__music_soundtrack",
+      "title": "Aapadbandhavudu",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aapadbandhavudu-1992",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "mr-pellam-1993__mm-keeravani__music_soundtrack",
+      "title": "Mr. Pellam",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-pellam-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "matru-devo-bhava-1993__mm-keeravani__music_soundtrack",
+      "title": "Matru Devo Bhava",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "matru-devo-bhava-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "rendilla-poojari-1993__mm-keeravani__music_soundtrack",
+      "title": "Rendilla Poojari",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rendilla-poojari-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "chinna-alludu-1993__mm-keeravani__music_soundtrack",
+      "title": "Chinna Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chinna-alludu-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "rowdy-mogudu-1993__mm-keeravani__music_soundtrack",
+      "title": "Rowdy Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rowdy-mogudu-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "puttinilla-mattinilla-1993__mm-keeravani__music_soundtrack",
+      "title": "Puttinilla Mattinilla",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "puttinilla-mattinilla-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "aadarsham-1993__mm-keeravani__music_soundtrack",
+      "title": "Aadarsham",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadarsham-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "rajeswari-kalyanam-1993__mm-keeravani__music_soundtrack",
+      "title": "Rajeswari Kalyanam",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajeswari-kalyanam-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "allari-priyudu-1993__mm-keeravani__music_soundtrack",
+      "title": "Allari Priyudu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-priyudu-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "kondapalli-raja-1993__mm-keeravani__music_soundtrack",
+      "title": "Kondapalli Raja",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kondapalli-raja-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "abbayigaru-1993__mm-keeravani__music_soundtrack",
+      "title": "Abbayigaru",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "abbaigaru-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "rakshana-1993__mm-keeravani__music_soundtrack",
+      "title": "Rakshana",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rakshana-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "allari-alludu-1993__mm-keeravani__music_soundtrack",
+      "title": "Allari Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-alludu-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "varasudu-1993__mm-keeravani__music_soundtrack",
+      "title": "Varasudu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varasudu-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "major-chandrakanth-1993__mm-keeravani__music_soundtrack",
+      "title": "Major Chandrakanth",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "major-chandrakanth-1993",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "criminal-1994__mm-keeravani__music_soundtrack",
+      "title": "Criminal",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "criminal-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "allari-premikudu-1994__mm-keeravani__music_soundtrack",
+      "title": "Allari Premikudu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-premikudu-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "theerpu-1994__mm-keeravani__music_soundtrack",
+      "title": "Theerpu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "theerpu-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "anna-1994__mm-keeravani__music_soundtrack",
+      "title": "Anna",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anna-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "khaidi-no-1-1994__mm-keeravani__music_soundtrack",
+      "title": "Khaidi No. 1",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaidi-no-1-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "angarakshakudu-1994__mm-keeravani__music_soundtrack",
+      "title": "Angarakshakudu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "angarakshakudu-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "aavesam-1994__mm-keeravani__music_soundtrack",
+      "title": "Aavesam",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aavesam-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "boy-friend-1994__mm-keeravani__music_soundtrack",
+      "title": "Boy Friend",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "boy-friend-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "kishkindha-kanda-1994__mm-keeravani__music_soundtrack",
+      "title": "Kishkindha Kanda",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kishkindha-kanda-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "yes-nenante-nene-1994__mm-keeravani__music_soundtrack",
+      "title": "Yes Nenante Nene",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yes-nenante-nene-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "s-p-parasuram-1994__mm-keeravani__music_soundtrack",
+      "title": "S. P. Parasuram",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "s-p-parasuram-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "pelli-koduku-1994__mm-keeravani__music_soundtrack",
+      "title": "Pelli Koduku",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-koduku-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "gandeevam-1994__mm-keeravani__music_soundtrack",
+      "title": "Gandeevam",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gandeevam-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "muddula-priyudu-1994__mm-keeravani__music_soundtrack",
+      "title": "Muddula Priyudu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muddula-priyudu-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "bobbili-simham-1994__mm-keeravani__music_soundtrack",
+      "title": "Bobbili Simham",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bobbili-simham-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "subha-muhurtham-1994__mm-keeravani__music_soundtrack",
+      "title": "Subha Muhurtham",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "subha-muhurtham-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "subha-sankalpam-1995__mm-keeravani__music_soundtrack",
+      "title": "Subha Sankalpam",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "subha-sankalpam-1995",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "gharana-bullodu-1995__mm-keeravani__music_soundtrack",
+      "title": "Gharana Bullodu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gharana-bullodu-1995",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "gharana-alludu-1994__mm-keeravani__music_soundtrack",
+      "title": "Gharana Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gharana-alludu-1994",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "balaraju-bangaru-pellam-1995__mm-keeravani__music_soundtrack",
+      "title": "Balaraju Bangaru Pellam",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balaraju-bangaru-pellam-1995",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "aalu-magalu-1995__mm-keeravani__music_soundtrack",
+      "title": "Aalu Magalu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aalu-magalu-1995",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "lady-boss-1995__mm-keeravani__music_soundtrack",
+      "title": "Lady Boss",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lady-boss-1995",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "rambantu-1995__mm-keeravani__music_soundtrack",
+      "title": "Rambantu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rambantu-1995",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "mounam-1995__mm-keeravani__music_soundtrack",
+      "title": "Mounam",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mounam-1995",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "real-hero-1995__mm-keeravani__music_soundtrack",
+      "title": "Real Hero",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "real-hero-1995",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "dear-brother-1995__mm-keeravani__music_soundtrack",
+      "title": "Dear Brother",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dear-brother-1995",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "pelli-sandadi-1996__mm-keeravani__music_soundtrack",
+      "title": "Pelli Sandadi",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-sandadi-1996",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "sahasa-veerudu-sagara-kanya-1996__mm-keeravani__music_soundtrack",
+      "title": "Sahasa Veerudu Sagara Kanya",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sahasa-veerudu-sagara-kanya-1996",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "rayudugaru-nayudugaru-1996__mm-keeravani__music_soundtrack",
+      "title": "Rayudugaru Nayudugaru",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rayudugaru-nayudugaru-1996",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "bombay-priyudu-1996__mm-keeravani__music_soundtrack",
+      "title": "Bombay Priyudu",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bombay-priyudu-1996",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "jabilamma-pelli-1996__mm-keeravani__music_soundtrack",
+      "title": "Jabilamma Pelli",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jabilamma-pelli-1996",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "pavithra-bandham-1996__mm-keeravani__music_soundtrack",
+      "title": "Pavithra Bandham",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pavithra-bandham-1996",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "priyaragalu-1997__mm-keeravani__music_soundtrack",
+      "title": "Priyaragalu",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "priyaragalu-1997",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "devaraagam-1996__mm-keeravani__music_soundtrack",
+      "title": "Devaraagam",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devaraagam-1996",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "ardhaangi-1996__mm-keeravani__music_soundtrack",
+      "title": "Ardhaangi",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ardhaangi-1996",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "maina-1996__mm-keeravani__music_soundtrack",
+      "title": "Maina",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maina-1996",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "surya-putrulu-1997__mm-keeravani__music_soundtrack",
+      "title": "Surya Putrulu",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "surya-putrulu-1997",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "osi-naa-maradala-1997__mm-keeravani__music_soundtrack",
+      "title": "Osi Naa Maradala",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "osi-naa-maradala-1997",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "arundhati-1997__mm-keeravani__music_soundtrack",
+      "title": "Arundhati",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arundhati-1997",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "w-o-v-vara-prasad-1998__mm-keeravani__music_soundtrack",
+      "title": "W/o V. Vara Prasad",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "w-o-v-vara-prasad-1998",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "raja-hamsa-1998__mm-keeravani__music_soundtrack",
+      "title": "Raja Hamsa",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajahamsa-1998",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "pandaga-1998__mm-keeravani__music_soundtrack",
+      "title": "Pandaga",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandaga-1998",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "paradesi-1998__mm-keeravani__music_soundtrack",
+      "title": "Paradesi",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "paradesi-1998",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "pelli-kanuka-1998__mm-keeravani__music_soundtrack",
+      "title": "Pelli Kanuka",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-kanuka-1998",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "sri-sita-ramula-kalyanam-chootamu-raarandi-1998__mm-keeravani__music_soundtrack",
+      "title": "Sri Sita Ramula Kalyanam Chootamu Raarandi",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-sita-ramula-kalyanam-chootamu-raarandi-1998",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "seetharama-raju-1999__mm-keeravani__music_soundtrack",
+      "title": "Seetharama Raju",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetharama-raju-1999",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "alludugaaru-vachcharu-1999__mm-keeravani__music_soundtrack",
+      "title": "Alludugaaru Vachcharu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alludugaaru-vachcharu-1999",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "raghavaiah-gari-abbai-1999__mm-keeravani__music_soundtrack",
+      "title": "Raghavaiah Gari Abbai",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raghavaiah-gari-abbai-1999",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "mechanic-mavayya-1999__mm-keeravani__music_soundtrack",
+      "title": "Mechanic Mavayya",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mechanic-mavayya-1999",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "choosoddaam-randi-2000__mm-keeravani__music_soundtrack",
+      "title": "Choosoddaam Randi",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "choosoddaam-randi-2000",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "bava-nachadu-2001__mm-keeravani__music_soundtrack",
+      "title": "Bava Nachadu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bava-nachadu-2001",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "student-no-1-2001__mm-keeravani__music_soundtrack",
+      "title": "Student No: 1",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "student-no-1-2001",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "akasa-veedhilo-2001__mm-keeravani__music_soundtrack",
+      "title": "Akasa Veedhilo",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akasa-veedhilo-2001",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "okato-number-kurraadu-2002__mm-keeravani__music_soundtrack",
+      "title": "Okato Number Kurraadu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "okato-number-kurraadu-2002",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "lahiri-lahiri-lahirilo-2002__mm-keeravani__music_soundtrack",
+      "title": "Lahiri Lahiri Lahirilo",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lahiri-lahiri-lahirilo-2002",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "evare-atagaadu-2002__mm-keeravani__music_soundtrack",
+      "title": "Evare Atagaadu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "evare-atagaadu-2002",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "tappu-chesi-pappu-koodu-2002__mm-keeravani__music_soundtrack",
+      "title": "Tappu Chesi Pappu Koodu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tappu-chesi-pappu-koodu-2002",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "yuva-rathna-2002__mm-keeravani__music_soundtrack",
+      "title": "Yuva Rathna",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yuva-rathna-2002",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "okariki-okaru-2003__mm-keeravani__music_soundtrack",
+      "title": "Okariki Okaru",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "okariki-okaru-2003",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "ee-abbai-chala-manchodu-2003__mm-keeravani__music_soundtrack",
+      "title": "Ee Abbai Chala Manchodu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ee-abbai-chala-manchodu-2003",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "maa-alludu-very-good-2003__mm-keeravani__music_soundtrack",
+      "title": "Maa Alludu Very Good",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maa-alludu-very-good-2003",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "pilisthe-palukutha-2002__mm-keeravani__music_soundtrack",
+      "title": "Pilisthe Palukutha",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pilisthe-palukutha-2002",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "seetayya-2003__mm-keeravani__music_soundtrack",
+      "title": "Seetayya",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetayya-2003",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "naa-autograph-2004__mm-keeravani__music_soundtrack",
+      "title": "Naa Autograph",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-autograph-2004",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "nenunnanu-2004__mm-keeravani__music_soundtrack",
+      "title": "Nenunnanu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenunnanu-2004",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "swamy-2004__mm-keeravani__music_soundtrack",
+      "title": "Swamy",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swamy-2004",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "sye-2004__mm-keeravani__music_soundtrack",
+      "title": "Sye",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sye-2004",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "letha-manasulu-2004__mm-keeravani__music_soundtrack",
+      "title": "Letha Manasulu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "letha-manasulu-2004",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "varam-2004__mm-keeravani__music_soundtrack",
+      "title": "Varam",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varam-2004",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "pallakilo-pellikoothuru-2004__mm-keeravani__music_soundtrack",
+      "title": "Pallakilo Pellikoothuru",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pallakilo-pellikoothuru-2004",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "jagapati-2005__mm-keeravani__music_soundtrack",
+      "title": "Jagapati",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jagapati-2005",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "anukokunda-oka-roju-2005__mm-keeravani__music_soundtrack",
+      "title": "Anukokunda Oka Roju",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anukokunda-oka-roju-2005",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "allari-bullodu-2005__mm-keeravani__music_soundtrack",
+      "title": "Allari Bullodu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-bullodu-2005",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "sri-ramadasu-2006__mm-keeravani__music_soundtrack",
+      "title": "Sri Ramadasu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-ramadasu-2006",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "amma-cheppindi-2006__mm-keeravani__music_soundtrack",
+      "title": "Amma Cheppindi",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amma-cheppindi-2006",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "khatarnak-2006__mm-keeravani__music_soundtrack",
+      "title": "Khatarnak",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khatarnak-2006",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "bhookailas-2007__mm-keeravani__music_soundtrack",
+      "title": "Bhookailas",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhookailas-2007",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "chandrahas-2007__mm-keeravani__music_soundtrack",
+      "title": "Chandrahas",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chandrahas-2007",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "okkadunnadu-2007__mm-keeravani__music_soundtrack",
+      "title": "Okkadunnadu",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "okkadunnadu-2007",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "sangamam-2008__mm-keeravani__music_soundtrack",
+      "title": "Sangamam",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sangamam-2008",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "pandurangadu-2008__mm-keeravani__music_soundtrack",
+      "title": "Pandurangadu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandurangadu-2008",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "krishnarjuna-2008__mm-keeravani__music_soundtrack",
+      "title": "Krishnarjuna",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishnarjuna-2008",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "gunde-jhallumandi-2008__mm-keeravani__music_soundtrack",
+      "title": "Gunde Jhallumandi",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gunde-jhallumandi-2008",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "vengamamba-2009__mm-keeravani__music_soundtrack",
+      "title": "Vengamamba",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vengamamba-2009",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "rama-rama-krishna-krishna-2010__mm-keeravani__music_soundtrack",
+      "title": "Rama Rama Krishna Krishna",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rama-rama-krishna-krishna-2010",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "young-india-2010__mm-keeravani__music_soundtrack",
+      "title": "Young India",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "young-india-2010",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "vedam-2010__mm-keeravani__music_soundtrack",
+      "title": "Vedam",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vedam-2010",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "jhummandi-naadam-2010__mm-keeravani__music_soundtrack",
+      "title": "Jhummandi Naadam",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jhummandi-naadam-2010",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "maryada-ramanna-2010__mm-keeravani__music_soundtrack",
+      "title": "Maryada Ramanna",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maryada-ramanna-2010",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "anaganaga-o-dheerudu-2011__mm-keeravani__music_soundtrack",
+      "title": "Anaganaga O Dheerudu",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anaganaga-o-dheerudu-2011",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "rajanna-2011__mm-keeravani__music_soundtrack",
+      "title": "Rajanna",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajanna-2011",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "dammu-2012__mm-keeravani__music_soundtrack",
+      "title": "Dammu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dammu-2012",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "shirdi-sai-2012__mm-keeravani__music_soundtrack",
+      "title": "Shirdi Sai",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shirdi-sai-2012",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "emo-gurram-egaravachu-2013__mm-keeravani__music_soundtrack",
+      "title": "Emo Gurram Egaravachu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "emo-gurram-egaravachu-2013",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "intinta-annamayya-2013__mm-keeravani__music_soundtrack",
+      "title": "Intinta Annamayya",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "intinta-annamayya-2013",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "anamika-2014__mm-keeravani__music_soundtrack",
+      "title": "Anamika",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anamika-2014",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "dikkulu-choodaku-ramayya-2014__mm-keeravani__music_soundtrack",
+      "title": "Dikkulu Choodaku Ramayya",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dikkulu-choodaku-ramayya-2014",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "size-zero-2015__mm-keeravani__music_soundtrack",
+      "title": "Size Zero",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "size-zero-2015",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "lacchimdeviki-o-lekkundi-2016__mm-keeravani__music_soundtrack",
+      "title": "Lacchimdeviki O Lekkundi",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lacchimdeviki-o-lekkundi-2016",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "god-sex-and-truth-2018__mm-keeravani__music_soundtrack",
+      "title": "God, Sex and Truth",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "god-sex-and-truth-2018",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "juvva-2018__mm-keeravani__music_soundtrack",
+      "title": "Juvva",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "juvva-2018",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "savyasachi-2018__mm-keeravani__music_soundtrack",
+      "title": "Savyasachi",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "savyasachi-2018",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "n-t-r-kathanayakudu-2019__mm-keeravani__music_soundtrack",
+      "title": "N.T.R: Kathanayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "n-t-r-kathanayakudu-2019",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "n-t-r-mahanayakudu-2019__mm-keeravani__music_soundtrack",
+      "title": "N.T.R: Mahanayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "n-t-r-mahanayakudu-2019",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "konda-polam-2021__mm-keeravani__music_soundtrack",
+      "title": "Konda Polam",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "konda-polam-2021",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "jayamma-panchayathi-2022__mm-keeravani__music_soundtrack",
+      "title": "Jayamma Panchayathi",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jayamma-panchayathi-2022",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "modern-love-hyderabad-1-song-2022__mm-keeravani__music_soundtrack",
+      "title": "Modern Love Hyderabad (1 song)",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "modern-love-hyderabad-1-song-2022",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "bimbisara-2022__mm-keeravani__music_soundtrack",
+      "title": "Bimbisara",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bimbisara-2022",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "naa-saami-ranga-2024__mm-keeravani__music_soundtrack",
+      "title": "Naa Saami Ranga",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-saami-ranga-2024",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "love-me-2024__mm-keeravani__music_soundtrack",
+      "title": "Love Me",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "love-me-2024",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "baahubali-the-epic-2025__mm-keeravani__music_soundtrack",
+      "title": "Baahubali: The Epic",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-the-epic-2025",
+      "sourceRefs": [
+        "M. M. Keeravani discography (https://en.wikipedia.org/wiki/M._M._Keeravani_discography)"
+      ]
+    },
+    {
+      "candidateId": "surya-putrulu-1990__mm-keeravani__music_soundtrack",
+      "title": "Surya Putrulu",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "surya-putrulu-1990",
+      "sourceRefs": [
+        "Surya Putrulu (http://www.wikidata.org/entity/Q16964543)"
+      ]
+    },
+    {
+      "candidateId": "aswani-1991__mm-keeravani__music_soundtrack",
+      "title": "Aswani",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aswani-1991",
+      "sourceRefs": [
+        "Aswani (http://www.wikidata.org/entity/Q12990871)"
+      ]
+    },
+    {
+      "candidateId": "seetharamaiah-gari-manavaralu-1991__mm-keeravani__music_soundtrack",
+      "title": "Seetharamaiah Gari Manavaralu",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetharamaiah-gari-manavaralu-1991",
+      "sourceRefs": [
+        "Seetharamaiah Gari Manavaralu (http://www.wikidata.org/entity/Q7445982)"
+      ]
+    },
+    {
+      "candidateId": "teja-1992__mm-keeravani__music_soundtrack",
+      "title": "Teja",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "teja-1992",
+      "sourceRefs": [
+        "Teja (http://www.wikidata.org/entity/Q20875851)"
+      ]
+    },
+    {
+      "candidateId": "maatra-devo-bhava-1993__mm-keeravani__music_soundtrack",
+      "title": "Maatra Devo Bhava",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maatra-devo-bhava-1993",
+      "sourceRefs": [
+        "Maatra Devo Bhava (http://www.wikidata.org/entity/Q6787934)"
+      ]
+    },
+    {
+      "candidateId": "mister-pellam-1993__mm-keeravani__music_soundtrack",
+      "title": "Mister Pellam",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mister-pellam-1993",
+      "sourceRefs": [
+        "Mister Pellam (http://www.wikidata.org/entity/Q6880201)"
+      ]
+    },
+    {
+      "candidateId": "wife-of-v-varaprasad-1998__mm-keeravani__music_soundtrack",
+      "title": "Wife of V. Varaprasad",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "wife-of-v-varaprasad-1998",
+      "sourceRefs": [
+        "Wife of V. Varaprasad (http://www.wikidata.org/entity/Q7999474)"
+      ]
+    },
+    {
+      "candidateId": "simhadri-2005__mm-keeravani__music_soundtrack",
+      "title": "Simhadri",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simhadri-2005",
+      "sourceRefs": [
+        "Simhadri (http://www.wikidata.org/entity/Q7517709)"
+      ]
+    },
+    {
+      "candidateId": "panduranga-2008__mm-keeravani__music_soundtrack",
+      "title": "Panduranga",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "panduranga-2008",
+      "sourceRefs": [
+        "Panduranga (http://www.wikidata.org/entity/Q7130776)"
+      ]
+    },
+    {
+      "candidateId": "pravarakhyudu-2009__mm-keeravani__music_soundtrack",
+      "title": "Pravarakhyudu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pravarakhyudu-2009",
+      "sourceRefs": [
+        "Pravarakhyudu (http://www.wikidata.org/entity/Q16341178)"
+      ]
+    },
+    {
+      "candidateId": "n-t-r-kathanayukudu-2019__mm-keeravani__music_soundtrack",
+      "title": "N.T.R: Kathanayukudu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "n-t-r-kathanayukudu-2019",
+      "sourceRefs": [
+        "N.T.R: Kathanayukudu (http://www.wikidata.org/entity/Q55641180)"
+      ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

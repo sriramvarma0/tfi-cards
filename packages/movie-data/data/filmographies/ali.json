@@ -2,81 +2,30 @@
   "cardId": "ali",
   "displayName": "Ali",
   "category": "character_comedian",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q4724516",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 19,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ali_filmography",
+        "discoveredCount": 377,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 107,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 19,
-    "verifiedMovies": 19,
+    "uniqueCandidates": 405,
+    "verifiedMovies": 404,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "thammudu-1999:ali:acting_supporting:ali",
-      "title": "Thammudu",
-      "alternateTitles": [],
-      "releaseYear": 1999,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "thammudu-1999",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Thammudu"
-      ]
-    },
-    {
-      "candidateId": "idiot-2002:ali:acting_supporting:ali",
-      "title": "Idiot",
-      "alternateTitles": [],
-      "releaseYear": 2002,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "idiot-2002",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Idiot_(2002_film)"
-      ]
-    },
-    {
-      "candidateId": "super-2005:ali:acting_supporting:ali",
-      "title": "Super",
-      "alternateTitles": [],
-      "releaseYear": 2005,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "super-2005",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
-      ]
-    },
-    {
-      "candidateId": "yamadonga-2007:ali:acting_supporting:ali",
-      "title": "Yamadonga",
-      "alternateTitles": [],
-      "releaseYear": 2007,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "yamadonga-2007",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Yamadonga"
-      ]
-    },
     {
       "candidateId": "jalsa-2008:ali:acting_supporting:ali",
       "title": "Jalsa",
@@ -89,76 +38,6 @@
       "mappedMovieId": "jalsa-2008",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Jalsa"
-      ]
-    },
-    {
-      "candidateId": "kick-2009:ali:acting_supporting:ali",
-      "title": "Kick",
-      "alternateTitles": [],
-      "releaseYear": 2009,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "kick-2009",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Kick_(2009_film)"
-      ]
-    },
-    {
-      "candidateId": "khaleja-2010:ali:acting_supporting:ali",
-      "title": "Khaleja",
-      "alternateTitles": [],
-      "releaseYear": 2010,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "khaleja-2010",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Khaleja"
-      ]
-    },
-    {
-      "candidateId": "cameraman-gangatho-rambabu-2012:ali:acting_supporting:ali",
-      "title": "Cameraman Gangatho Rambabu",
-      "alternateTitles": [],
-      "releaseYear": 2012,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "cameraman-gangatho-rambabu-2012",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
-      ]
-    },
-    {
-      "candidateId": "gabbar-singh-2012:ali:acting_supporting:ali",
-      "title": "Gabbar Singh",
-      "alternateTitles": [],
-      "releaseYear": 2012,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Samba",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "gabbar-singh-2012",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)"
-      ]
-    },
-    {
-      "candidateId": "attarintiki-daredi-2013:ali:acting_supporting:ali",
-      "title": "Attarintiki Daredi",
-      "alternateTitles": [],
-      "releaseYear": 2013,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Paddo / Nurse",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "attarintiki-daredi-2013",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
       ]
     },
     {
@@ -176,17 +55,17 @@
       ]
     },
     {
-      "candidateId": "so-satyamurthy-2015:ali:acting_supporting:ali",
-      "title": "S/O Satyamurthy",
+      "candidateId": "attarintiki-daredi-2013:ali:acting_supporting:ali",
+      "title": "Attarintiki Daredi",
       "alternateTitles": [],
-      "releaseYear": 2015,
+      "releaseYear": 2013,
       "language": "Telugu",
       "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
+      "roleOrContribution": "Paddo / Nurse",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "so-satyamurthy-2015",
+      "mappedMovieId": "attarintiki-daredi-2013",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
+        "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
       ]
     },
     {
@@ -218,17 +97,75 @@
       ]
     },
     {
-      "candidateId": "sardaar-gabbar-singh-2016:ali:acting_supporting:ali",
-      "title": "Sardaar Gabbar Singh",
+      "candidateId": "f3-fun-and-frustration-2022:ali:acting_supporting:ali",
+      "title": "F3: Fun and Frustration",
+      "alternateTitles": [
+        "F3"
+      ],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Pala Baby",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "f3-fun-and-frustration-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration"
+      ]
+    },
+    {
+      "candidateId": "thammudu-1999:ali:acting_supporting:ali",
+      "title": "Thammudu",
       "alternateTitles": [],
-      "releaseYear": 2016,
+      "releaseYear": 1999,
       "language": "Telugu",
       "creditType": "acting_supporting",
       "roleOrContribution": "Supporting role",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "sardaar-gabbar-singh-2016",
+      "mappedMovieId": "thammudu-1999",
       "sourceRefs": [
-        "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+        "https://en.wikipedia.org/wiki/Thammudu"
+      ]
+    },
+    {
+      "candidateId": "khaleja-2010:ali:acting_supporting:ali",
+      "title": "Khaleja",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaleja-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Khaleja"
+      ]
+    },
+    {
+      "candidateId": "gabbar-singh-2012:ali:acting_supporting:ali",
+      "title": "Gabbar Singh",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Samba",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gabbar-singh-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)"
+      ]
+    },
+    {
+      "candidateId": "so-satyamurthy-2015:ali:acting_supporting:ali",
+      "title": "S/O Satyamurthy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "so-satyamurthy-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
       ]
     },
     {
@@ -246,6 +183,92 @@
       ]
     },
     {
+      "candidateId": "idiot-2002:ali:acting_supporting:ali",
+      "title": "Idiot",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "idiot-2002",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Idiot_(2002_film)"
+      ]
+    },
+    {
+      "candidateId": "kick-2009:ali:acting_supporting:ali",
+      "title": "Kick",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kick-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kick_(2009_film)"
+      ]
+    },
+    {
+      "candidateId": "super-2005:ali:acting_supporting:ali",
+      "title": "Super",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "super-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Super_(2005_Telugu_film)"
+      ]
+    },
+    {
+      "candidateId": "yamadonga-2007:ali:acting_supporting:ali",
+      "title": "Yamadonga",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yamadonga-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Yamadonga"
+      ]
+    },
+    {
+      "candidateId": "cameraman-gangatho-rambabu-2012:ali:acting_supporting:ali",
+      "title": "Cameraman Gangatho Rambabu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "cameraman-gangatho-rambabu-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Cameraman_Gangatho_Rambabu"
+      ]
+    },
+    {
+      "candidateId": "sardaar-gabbar-singh-2016:ali:acting_supporting:ali",
+      "title": "Sardaar Gabbar Singh",
+      "alternateTitles": [
+        "Sardar Gabbar Singh"
+      ],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sardaar-gabbar-singh-2016",
+      "sourceRefs": [
+        "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+      ]
+    },
+    {
       "candidateId": "paisa-vasool-2017:ali:acting_supporting:ali",
       "title": "Paisa Vasool",
       "alternateTitles": [],
@@ -257,20 +280,6 @@
       "mappedMovieId": "paisa-vasool-2017",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Paisa_Vasool_(2017_film)"
-      ]
-    },
-    {
-      "candidateId": "f3-fun-and-frustration-2022:ali:acting_supporting:ali",
-      "title": "F3: Fun and Frustration",
-      "alternateTitles": [],
-      "releaseYear": 2022,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Pala Baby",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "f3-fun-and-frustration-2022",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/F3:_Fun_and_Frustration"
       ]
     },
     {
@@ -286,7 +295,5219 @@
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Kushi_(2023_film)"
       ]
+    },
+    {
+      "candidateId": "nindu-noorellu-1979__ali__acting_character",
+      "title": "Nindu Noorellu",
+      "alternateTitles": [],
+      "releaseYear": 1979,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nindu-noorellu-1979",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "punadhirallu-1979__ali__acting_character",
+      "title": "Punadhirallu",
+      "alternateTitles": [],
+      "releaseYear": 1979,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "punadhirallu-1979",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gharana-donga-1980__ali__acting_character",
+      "title": "Gharana Donga",
+      "alternateTitles": [],
+      "releaseYear": 1980,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gharana-donga-1980",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seethakoka-chiluka-1981__ali__acting_character",
+      "title": "Seethakoka Chiluka",
+      "alternateTitles": [],
+      "releaseYear": 1981,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seethakoka-chiluka-1981",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "malle-pandiri-1982__ali__acting_character",
+      "title": "Malle Pandiri",
+      "alternateTitles": [],
+      "releaseYear": 1982,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dumbu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "malle-pandiri-1982",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "devatha-1982__ali__acting_character",
+      "title": "Devatha",
+      "alternateTitles": [],
+      "releaseYear": 1982,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devatha-1982",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nalugu-stambalata-1982__ali__acting_character",
+      "title": "Nalugu Stambalata",
+      "alternateTitles": [],
+      "releaseYear": 1982,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nalugu-stambalata-1982",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nelavanka-1983__ali__acting_character",
+      "title": "Nelavanka",
+      "alternateTitles": [],
+      "releaseYear": 1983,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nelavanka-1983",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "puttadi-bomma-1983__ali__acting_character",
+      "title": "Puttadi Bomma",
+      "alternateTitles": [],
+      "releaseYear": 1983,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "puttadi-bomma-1983",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "moodu-mullu-1983__ali__acting_character",
+      "title": "Moodu Mullu",
+      "alternateTitles": [],
+      "releaseYear": 1983,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Student",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "moodu-mullu-1983",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kondaveeti-nagulu-1984__ali__acting_character",
+      "title": "Kondaveeti Nagulu",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Udatha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kondaveeti-nagulu-1984",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ooha-sundari-1984__ali__acting_character",
+      "title": "Ooha Sundari",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ooha-sundari-1984",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dandayatra-1984__ali__acting_character",
+      "title": "Dandayatra",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dandayatra-1984",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mukkopi-1984__ali__acting_character",
+      "title": "Mukkopi",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mukkopi-1984",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maa-pallelo-gopaludu-1985__ali__acting_character",
+      "title": "Maa Pallelo Gopaludu",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maa-pallelo-gopaludu-1985",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhale-thammudu-1985__ali__acting_character",
+      "title": "Bhale Thammudu",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-thammudu-1985",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "garjana-1985__ali__acting_character",
+      "title": "Garjana",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "garjana-1985",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "siksha-1985__ali__acting_character",
+      "title": "Siksha",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "siksha-1985",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chantabbai-1986__ali__acting_character",
+      "title": "Chantabbai",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chantabbai-1986",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "karu-diddina-kapuram-1986__ali__acting_character",
+      "title": "Karu Diddina Kapuram",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "karu-diddina-kapuram-1986",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "srimathi-kanuka-1986__ali__acting_character",
+      "title": "Srimathi Kanuka",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimathi-kanuka-1986",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "magadheerudu-1986__ali__acting_character",
+      "title": "Magadheerudu",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "magadheerudu-1986",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pasuputhadu-1986__ali__acting_character",
+      "title": "Pasuputhadu",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pasuputhadu-1986",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "swati-mutyam-1986__ali__acting_character",
+      "title": "Swati Mutyam",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swati-mutyam-1986",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "punyasthree-1986__ali__acting_character",
+      "title": "Punyasthree",
+      "alternateTitles": [],
+      "releaseYear": 1986,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Balu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "punyasthree-1986",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rowdy-babai-1987__ali__acting_character",
+      "title": "Rowdy Babai",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rowdy-babai-1987",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongodochadu-1987__ali__acting_character",
+      "title": "Dongodochadu",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongodochadu-1987",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anna-chellelu-1988__ali__acting_character",
+      "title": "Anna Chellelu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anna-chellelu-1988",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pelli-chesi-choodu-1988__ali__acting_character",
+      "title": "Pelli Chesi Choodu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-chesi-choodu-1988",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "menamama-1988__ali__acting_character",
+      "title": "Menamama",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Abbigadu aka Sankara Sastry",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "menamama-1988",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veguchukka-pagatichukka-1988__ali__acting_character",
+      "title": "Veguchukka Pagatichukka",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veguchukka-pagatichukka-1988",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramudu-bheemudu-1988__ali__acting_character",
+      "title": "Ramudu Bheemudu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramudu-bheemudu-1988",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yamudiki-mogudu-1988__ali__acting_character",
+      "title": "Yamudiki Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yamudiki-mogudu-1988",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mr-hero-1988__ali__acting_character",
+      "title": "Mr. Hero",
+      "alternateTitles": [],
+      "releaseYear": 1988,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-hero-1988",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "muthyamantha-muddu-1989__ali__acting_character",
+      "title": "Muthyamantha Muddu",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muthyamantha-muddu-1989",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chennapatnam-chinnollu-1989__ali__acting_character",
+      "title": "Chennapatnam Chinnollu",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Balu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chennapatnam-chinnollu-1989",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "zoo-lakataka-1989__ali__acting_character",
+      "title": "Zoo Lakataka",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "zoo-laka-taka-1989",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "preminchi-choodu-1989__ali__acting_character",
+      "title": "Preminchi Choodu",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "preminchi-choodu-1989",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "soggadi-kaapuram-1989__ali__acting_character",
+      "title": "Soggadi Kaapuram",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mastan Ali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "soggadi-kaapuram-1989",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chevilo-puvvu-1990__ali__acting_character",
+      "title": "Chevilo Puvvu",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chevilo-puvvu-1990",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sahasa-putrudu-1990__ali__acting_character",
+      "title": "Sahasa Putrudu",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sahasa-putrudu-1990",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "magaadu-1990__ali__acting_character",
+      "title": "Magaadu",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "magaadu-1990",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "athiradhudu-1991__ali__acting_character",
+      "title": "Athiradhudu",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athiradhudu-1991",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "talli-tandrulu-1991__ali__acting_character",
+      "title": "Talli Tandrulu",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Porter",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "talli-tandrulu-1991",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "appula-appa-rao-1992__ali__acting_character",
+      "title": "Appula Appa Rao",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lottery Ticketer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "appula-appa-rao-1992",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seetharatnam-gari-abbayi-1992__ali__acting_character",
+      "title": "Seetharatnam Gari Abbayi",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetharatnam-gari-abbayi-1992",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "president-gari-pellam-1992__ali__acting_character",
+      "title": "President Gari Pellam",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "president-gari-pellam-1992",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "thummeda-1992__ali__acting_character",
+      "title": "Thummeda",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thummeda-1992",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rowdy-inspector-1992__ali__acting_character",
+      "title": "Rowdy Inspector",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rowdy-inspector-1992",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "laati-1992__ali__acting_character",
+      "title": "Laati",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "laati-1992",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "prema-sikharam-1992__ali__acting_character",
+      "title": "Prema Sikharam",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prema-sikharam-1992",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rajendrudu-gajendrudu-1993__ali__acting_character",
+      "title": "Rajendrudu Gajendrudu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chata",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajendrudu-gajendrudu-1993",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tholi-muddhu-1993__ali__acting_character",
+      "title": "Tholi Muddhu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tholi-muddhu-1993",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kondapalli-raja-1993__ali__acting_character",
+      "title": "Kondapalli Raja",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kondapalli-raja-1993",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "donga-alludu-1993__ali__acting_character",
+      "title": "Donga Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "donga-alludu-1993",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "paruvu-prathishta-1993__ali__acting_character",
+      "title": "Paruvu Prathishta",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "paruvu-prathishta-1993",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ish-ghup-chup-1993__ali__acting_character",
+      "title": "Ish... Ghup Chup",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ish-gup-chup-1993",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "evandi-aavida-vachindi-1993__ali__acting_character",
+      "title": "Evandi Aavida Vachindi",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "evandi-aavida-vachindi-1993",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pekata-papa-rao-1993__ali__acting_character",
+      "title": "Pekata Papa Rao",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pekata-papa-rao-1993",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hello-brother-1994__ali__acting_character",
+      "title": "Hello Brother",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Higaral",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-brother-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gharana-alludu-1994__ali__acting_character",
+      "title": "Gharana Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gharana-alludu-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hello-alludu-1994__ali__acting_character",
+      "title": "Hello Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-alludu-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maga-rayudu-1994__ali__acting_character",
+      "title": "Maga Rayudu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maga-rayudu-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "namaste-anna-1994__ali__acting_character",
+      "title": "Namaste Anna",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "namaste-anna-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "prema-co-1994__ali__acting_character",
+      "title": "Prema & Co",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prema-co-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "number-one-1994__ali__acting_character",
+      "title": "Number One",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "number-one-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "atha-kodalu-1994__ali__acting_character",
+      "title": "Atha Kodalu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "atha-kodalu-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kishkindha-kanda-1994__ali__acting_character",
+      "title": "Kishkindha Kanda",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kishkindha-kanda-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "palleturi-mogudu-1994__ali__acting_character",
+      "title": "Palleturi Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "palleturi-mogudu-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "muddula-priyudu-1994__ali__acting_character",
+      "title": "Muddula Priyudu",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muddula-priyudu-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jailor-gaari-abbayi-1994__ali__acting_character",
+      "title": "Jailor Gaari Abbayi",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jailor-gari-abbai-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lingababu-love-story-1995__ali__acting_character",
+      "title": "Lingababu Love Story",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lingababu-love-story-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adavi-dora-1995__ali__acting_character",
+      "title": "Adavi Dora",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adavi-dora-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pokiri-raja-1995__ali__acting_character",
+      "title": "Pokiri Raja",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pokiri-raja-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ammaleni-puttillu-1996__ali__acting_character",
+      "title": "Ammaleni Puttillu",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ammaleni-puttillu-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raja-simham-1995__ali__acting_character",
+      "title": "Raja Simham",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raja-simham-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "desa-drohulu-1995__ali__acting_character",
+      "title": "Desa Drohulu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Alibaba and Chinababu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "desa-drohulu-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aadaalla-majaka-1995__ali__acting_character",
+      "title": "Aadaalla Majaka",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishnamurthy \"Kittu\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadaalla-majaka-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sisindri-1995__ali__acting_character",
+      "title": "Sisindri",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sisindri-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vinodam-1996__ali__acting_character",
+      "title": "Vinodam",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bangaram's car driver",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vinodam-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ooha-1996__ali__acting_character",
+      "title": "Ooha",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bosu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ooha-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hello-guru-1996__ali__acting_character",
+      "title": "Hello Guru",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-guru-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maavichiguru-1996__ali__acting_character",
+      "title": "Maavichiguru",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maavichiguru-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gokulamlo-seeta-1997__ali__acting_character",
+      "title": "Gokulamlo Seeta",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Babu Rao's brother-in-law",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gokulamlo-seeta-1997",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "thoka-leni-pitta-1997__ali__acting_character",
+      "title": "Thoka Leni Pitta",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thoka-leni-pitta-1997",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vammo-vatto-o-pellaamo-1997__ali__acting_character",
+      "title": "Vammo Vatto O Pellaamo",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vammo-vatto-o-pellaamo-1997",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "premante-idera-1998__ali__acting_character",
+      "title": "Premante Idera",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ram Pandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premante-idera-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "eshwar-alla-1998__ali__acting_character",
+      "title": "Eshwar Alla",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eshwar-alla-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pavitra-prema-1998__ali__acting_character",
+      "title": "Pavitra Prema",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Simhadri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pavitra-prema-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pape-naa-pranam-1998__ali__acting_character",
+      "title": "Pape Naa Pranam",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pape-naa-pranam-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tholi-prema-1998__ali__acting_character",
+      "title": "Tholi Prema",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Daamu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tholi-prema-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kante-koothurne-kanu-1998__ali__acting_character",
+      "title": "Kante Koothurne Kanu",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kante-koothurne-kanu-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "suprabhatam-1998__ali__acting_character",
+      "title": "Suprabhatam",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "suprabhatam-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "daddy-daddy-1998__ali__acting_character",
+      "title": "Daddy Daddy",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daddy-daddy-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "abhishekam-1998__ali__acting_character",
+      "title": "Abhishekam",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "abhishekam-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manasulo-maata-1999__ali__acting_character",
+      "title": "Manasulo Maata",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Guru Murthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manasulo-maata-1999",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "swapnalokam-1999__ali__acting_character",
+      "title": "Swapnalokam",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swapnalokam-1999",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "swayamvaram-1999__ali__acting_character",
+      "title": "Swayamvaram",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Thief",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swayamvaram-1999",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anaganaga-oka-ammai-1999__ali__acting_character",
+      "title": "Anaganaga Oka Ammai",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anaganaga-oka-ammai-1999",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rajasthan-1999__ali__acting_character",
+      "title": "Rajasthan",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rajasthan-1999",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "panchadara-chilaka-1999__ali__acting_character",
+      "title": "Panchadara Chilaka",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "panchadara-chilaka-1999",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "preminchedi-endukamma-1999__ali__acting_character",
+      "title": "Preminchedi Endukamma",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "preminchedi-endukamma-1999",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvvu-vastavani-2000__ali__acting_character",
+      "title": "Nuvvu Vastavani",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Madhava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvvu-vastavani-2000",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yuvaraju-2000__ali__acting_character",
+      "title": "Yuvaraju",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Baba Sehgal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yuvaraju-2000",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manasu-paddanu-kaani-2000__ali__acting_character",
+      "title": "Manasu Paddanu Kaani",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manasu-paddanu-kaani-2000",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ninne-premistha-2000__ali__acting_character",
+      "title": "Ninne Premistha",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninne-premistha-2000",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vamsi-2000__ali__acting_character",
+      "title": "Vamsi",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vamsi's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vamsi-2000",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kushi-2001__ali__acting_character",
+      "title": "Kushi",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Babu Moshai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kushi-2001",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chinna-2001__ali__acting_character",
+      "title": "Chinna",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chinna's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chinna-2001",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tholi-valapu-2001__ali__acting_character",
+      "title": "Tholi Valapu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tholi-valapu-2001",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "devi-putrudu-2001__ali__acting_character",
+      "title": "Devi Putrudu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devi-putrudu-2001",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ammayi-kosam-2001__ali__acting_character",
+      "title": "Ammayi Kosam",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bachelor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ammayi-kosam-2001",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "muthyam-2001__ali__acting_character",
+      "title": "Muthyam",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chanti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "muthyam-2001",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "snehamante-idera-2001__ali__acting_character",
+      "title": "Snehamante Idera",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gopal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "snehamante-idera-2001",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ishtam-2001__ali__acting_character",
+      "title": "Ishtam",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kaarthik's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ishtam-2001",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hanuman-junction-2001__ali__acting_character",
+      "title": "Hanuman Junction",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Janagama",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hanuman-junction-2001",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vasu-2002__ali__acting_character",
+      "title": "Vasu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bill Gates",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vasu-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maha-chandi-2002__ali__acting_character",
+      "title": "Maha Chandi",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maha-chandi-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raghava-2002__ali__acting_character",
+      "title": "Raghava",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raghava-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "malli-malli-choodali-2002__ali__acting_character",
+      "title": "Malli Malli Choodali",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pavan's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "malli-malli-chudali-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "friends-2002__ali__acting_character",
+      "title": "Friends",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chanti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "friends-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "o-chinadana-2002__ali__acting_character",
+      "title": "O Chinadana",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "o-chinadana-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nee-premakai-2002__ali__acting_character",
+      "title": "Nee Premakai",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nee-premakai-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aadi-2002__ali__acting_character",
+      "title": "Aadi",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadi-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mounamelanoyi-2002__ali__acting_character",
+      "title": "Mounamelanoyi",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mounamelanoyi-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tappu-chesi-pappu-koodu-2002__ali__acting_character",
+      "title": "Tappu Chesi Pappu Koodu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Koteswara Rao's brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tappu-chesi-pappu-koodu-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chennakesava-reddy-2002__ali__acting_character",
+      "title": "Chennakesava Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shahrukh Khan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chennakesava-reddy-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nee-sneham-2002__ali__acting_character",
+      "title": "Nee Sneham",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Appi Caterer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nee-sneham-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sandade-sandadi-2002__ali__acting_character",
+      "title": "Sandade Sandadi",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Divya's assistant",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sandade-sandadi-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "premalo-pavani-kalyan-2002__ali__acting_character",
+      "title": "Premalo Pavani Kalyan",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premalo-pavani-kalyan-2002",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pellam-oorelithe-2003__ali__acting_character",
+      "title": "Pellam Oorelithe",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pellam-oorelithe-2003",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ottesi-cheputunna-2003__ali__acting_character",
+      "title": "Ottesi Cheputunna",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ottesi-cheputunna-2003",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "amma-nanna-o-tamila-ammayi-2003__ali__acting_character",
+      "title": "Amma Nanna O Tamila Ammayi",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rambabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amma-nanna-o-tamila-ammayi-2003",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "johnny-2003__ali__acting_character",
+      "title": "Johnny",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pathan Babu Lal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "johnny-2003",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "janaki-weds-sriram-2003__ali__acting_character",
+      "title": "Janaki Weds Sriram",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janaki-weds-sriram-2003",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongodu-2003__ali__acting_character",
+      "title": "Dongodu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongodu-2003",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aadanthe-ado-type-2003__ali__acting_character",
+      "title": "Aadanthe Ado Type",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Surya and Krishna's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadanthe-ado-type-2003",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sivamani-2003__ali__acting_character",
+      "title": "Sivamani",
+      "alternateTitles": [
+        "Shivamani"
+      ],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rajinikanth",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sivamani-2003",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veede-2003__ali__acting_character",
+      "title": "Veede",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sunny",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veede-2003",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "enjoy-2004__ali__acting_character",
+      "title": "Enjoy",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Eunuch",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "enjoy-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ammayi-bagundi-2004__ali__acting_character",
+      "title": "Ammayi Bagundi",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Siva's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ammayi-bagundi-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anand-2004__ali__acting_character",
+      "title": "Anand",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anand-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "suryam-2004__ali__acting_character",
+      "title": "Suryam",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "suryam-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "satta-2004__ali__acting_character",
+      "title": "Satta",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "satta-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seshadri-naidu-2004__ali__acting_character",
+      "title": "Seshadri Naidu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seshadri-naidu-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seenu-vasanthi-lakshmi-2004__ali__acting_character",
+      "title": "Seenu Vasanthi Lakshmi",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seenu-vasanthi-lakshmi-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "intlo-srimathi-veedhilo-kumari-2004__ali__acting_character",
+      "title": "Intlo Srimathi Veedhilo Kumari",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "intlo-srimathi-veedhilo-kumari-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shiva-shankar-2004__ali__acting_character",
+      "title": "Shiva Shankar",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Hotel owner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shiva-shankar-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tapana-2004__ali__acting_character",
+      "title": "Tapana",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chiranjeevi's fan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tapana-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "athade-oka-sainyam-2004__ali__acting_character",
+      "title": "Athade Oka Sainyam",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Magician Ali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athade-oka-sainyam-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nenunnanu-2004__ali__acting_character",
+      "title": "Nenunnanu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kamal Hassan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenunnanu-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kushi-kushiga-2004__ali__acting_character",
+      "title": "Kushi Kushiga",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kushi-kushiga-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "preminchukunnam-pelliki-randi-2004__ali__acting_character",
+      "title": "Preminchukunnam Pelliki Randi",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "preminchukunnam-pelliki-randi-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naani-2004__ali__acting_character",
+      "title": "Naani",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Simham",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naani-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aithe-enti-2004__ali__acting_character",
+      "title": "Aithe Enti",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aithe-enti-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhadradri-ramudu-2004__ali__acting_character",
+      "title": "Bhadradri Ramudu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhadradri-ramudu-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "andaru-dongale-dorikite-2004__ali__acting_character",
+      "title": "Andaru Dongale Dorikite",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Drunkard",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andaru-dongale-dorikite-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sakhiya-2004__ali__acting_character",
+      "title": "Sakhiya",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sakhiya-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "konchem-touchlo-vunte-cheputanu-2004__ali__acting_character",
+      "title": "Konchem Touchlo Vunte Cheputanu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "konchem-touchlo-vunte-cheputanu-2004",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dhairyam-2005__ali__acting_character",
+      "title": "Dhairyam",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Makarana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhairyam-2005",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "relax-2005__ali__acting_character",
+      "title": "Relax",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ram Nepal Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "relax-2005",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hungama-2005__ali__acting_character",
+      "title": "Hungama",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Badri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hungama-2005",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "evadi-gola-vaadidhi-2005__ali__acting_character",
+      "title": "Evadi Gola Vaadidhi",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Story teller",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "evadi-gola-vaadidi-2005",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "subash-chandra-bose-2005__ali__acting_character",
+      "title": "Subash Chandra Bose",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kareem",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "subash-chandra-bose-2005",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "soggadu-2005__ali__acting_cameo",
+      "title": "Soggadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Cameo",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "soggadu-2005",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naa-alludu-2005__ali__acting_character",
+      "title": "Naa Alludu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Murugan's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-alludu-2005",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kanchanamala-cable-tv-2005__ali__acting_character",
+      "title": "Kanchanamala Cable TV",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kanchanamala-cable-tv-2005",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "meenakshi-2005__ali__acting_character",
+      "title": "Meenakshi",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "meenakshi-2005",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "khatarnak-2006__ali__acting_character",
+      "title": "Khatarnak",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Satti Pandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khatarnak-2006",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "boss-i-love-you-2006__ali__acting_character",
+      "title": "Boss - I Love You",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nagarjunasagar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "boss-2006",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maayajaalam-2006__ali__acting_character",
+      "title": "Maayajaalam",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ghost",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mayajalam-2006",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tata-birla-madhyalo-laila-2006__ali__acting_character",
+      "title": "Tata Birla Madhyalo Laila",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Laila / Mastan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tata-birla-madhyalo-laila-2006",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhagyalakshmi-bumper-draw-2007__ali__acting_character",
+      "title": "Bhagyalakshmi Bumper Draw",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Yesudas",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhagyalakshmi-bumper-draw-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kithakithalu-2006__ali__acting_character",
+      "title": "Kithakithalu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Room boy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kithakithalu-2006",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pokiri-2006__ali__acting_character",
+      "title": "Pokiri",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "President of Beggars Association",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pokiri-2006",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "annavaram-2006__ali__acting_character",
+      "title": "Annavaram",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Malayali Priest",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annavaram-2006",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pellaina-kothalo-2006__ali__acting_character",
+      "title": "Pellaina Kothalo",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "T.V Anchor Ali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pellaina-kothalo-2006",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "desamuduru-2007__ali__acting_character",
+      "title": "Desamuduru",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "desamuduru-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mee-sreyobhilashi-2007__ali__acting_character",
+      "title": "Mee Sreyobhilashi",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Watchman Ali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mee-sreyobhilashi-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "allare-allari-2007__ali__acting_character",
+      "title": "Allare Allari",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allare-allari-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seema-sastri-2007__ali__acting_character",
+      "title": "Seema Sastri",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seema-sastri-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tulasi-2007__ali__acting_character",
+      "title": "Tulasi",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bunty",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tulasi-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhajantrilu-2007__ali__acting_character",
+      "title": "Bhajantrilu",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhajantrilu-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "takkari-2007__ali__acting_character",
+      "title": "Takkari",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Roshan from HITEC City",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "takkari-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chirutha-2007__ali__acting_character",
+      "title": "Chirutha",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nachimi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chirutha-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "toss-2007__ali__acting_character",
+      "title": "Toss",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "toss-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bahumati-2007__ali__acting_character",
+      "title": "Bahumati",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bahumati-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yogi-2007__ali__acting_character",
+      "title": "Yogi",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ali Basha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yogi-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chintakayala-ravi-2008__ali__acting_character",
+      "title": "Chintakayala Ravi",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nachimi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chintakayala-ravi-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pandurangadu-2008__ali__acting_character",
+      "title": "Pandurangadu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandurangadu-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "salute-2008__ali__acting_character",
+      "title": "Salute",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Divya's assistant",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "salute-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kuberulu-2008__ali__acting_character",
+      "title": "Kuberulu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kuberulu-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "john-appa-rao-40-plus-2008__ali__acting_character",
+      "title": "John Appa Rao 40 Plus",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "john-appa-rao-40-plus-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "black-white-2008__ali__acting_character",
+      "title": "Black & White",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "black-white-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongala-bandi-2008__ali__acting_character",
+      "title": "Dongala Bandi",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongala-bandi-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hare-ram-2008__ali__acting_character",
+      "title": "Hare Ram",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hare-ram-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "konchem-koththaga-2008__ali__acting_character",
+      "title": "Konchem Koththaga",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "konchem-koththaga-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "somberi-2008__ali__acting_character",
+      "title": "Somberi",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sombabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "somberi-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bujjigadu-2008__ali__acting_character",
+      "title": "Bujjigadu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bujjigadu-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kantri-2008__ali__acting_character",
+      "title": "Kantri",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chang Lee",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kantri-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adivishnu-2008__ali__acting_character",
+      "title": "Adivishnu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adivishnu-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "deepavali-2008__ali__acting_character",
+      "title": "Deepavali",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ajay Devagan aka Cheta",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "deepavali-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "donga-sachinollu-2008__ali__acting_character",
+      "title": "Donga Sachinollu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "donga-sachinollu-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bommana-brothers-chandana-sisters-2008__ali__acting_character",
+      "title": "Bommana Brothers Chandana Sisters",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bommana-brothers-chandana-sisters-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nee-sukhame-ne-koruthunna-2008__ali__acting_character",
+      "title": "Nee Sukhame Ne Koruthunna",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nee-sukhame-ne-koruthunna-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "premabhishekam-2008__ali__acting_character",
+      "title": "Premabhishekam",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kanakamba Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premabhishekam-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nenu-meeku-telusa-2008__ali__acting_character",
+      "title": "Nenu Meeku Telusa?",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Scanny from Scotland",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-meeku-telusa-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ontari-2008__ali__acting_character",
+      "title": "Ontari",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "ATM",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ontari-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vishaka-express-2008__ali__acting_character",
+      "title": "Vishaka Express",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vishaka-express-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "doshi-2008__ali__acting_character",
+      "title": "Doshi",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "doshi-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veedu-mamoolodu-kadu-2008__ali__acting_character",
+      "title": "Veedu Mamoolodu Kadu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Anand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veedu-mamoolodu-kadu-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "billa-2009__ali__acting_character",
+      "title": "Billa",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shankaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "billa-2009",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naa-style-veru-2009__ali__acting_character",
+      "title": "Naa Style Veru",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Johnny",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-style-veru-2009",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "evaraina-epudaina-2009__ali__acting_character",
+      "title": "Evaraina Epudaina",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shivam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "evaraina-epudaina-2009",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oy-2009__ali__acting_character",
+      "title": "Oy!",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Layout Lingaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oy-2009",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bumper-offer-2009__ali__acting_character",
+      "title": "Bumper Offer",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bhairava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bumper-offer-2009",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ek-niranjan-2009__ali__acting_character",
+      "title": "Ek Niranjan",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mantra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ek-niranjan-2009",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pistha-2009__ali__acting_character",
+      "title": "Pistha",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chittibabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pistha-2009",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jaganmohini-2009__ali__acting_character",
+      "title": "Jaganmohini",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Jaganmohan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaganmohini-2009",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pravarakhyudu-2009__ali__acting_character",
+      "title": "Pravarakhyudu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pravarakhyudu-2009",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "puli-2010__ali__acting_character",
+      "title": "Puli",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Basha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "puli-2010",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "cara-majaka-2010__ali__acting_character",
+      "title": "Cara Majaka",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rambabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "cara-majaka-2010",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "don-seenu-2010__ali__acting_character",
+      "title": "Don Seenu",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rama Rao aka RAMS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "don-seenu-2010",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "golimaar-2010__ali__acting_character",
+      "title": "Golimaar",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gopi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "golimaar-2010",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jhummandi-naadam-2010__ali__acting_character",
+      "title": "Jhummandi Naadam",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ranjith Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jhummandi-naadam-2010",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "happy-happy-ga-2010__ali__acting_character",
+      "title": "Happy Happy Ga",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Varun Jet Li",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "happy-happy-ga-2010",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kathi-kantha-rao-2010__ali__acting_character",
+      "title": "Kathi Kantha Rao",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Blade Babji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kathi-kantha-rao-2010",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "super-2011__ali__acting_character",
+      "title": "Super",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chaddi brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "super-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veera-2011__ali__acting_character",
+      "title": "Veera",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pataas",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veera-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "madatha-kaja-2011__ali__acting_character",
+      "title": "Madatha Kaja",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Akuvakala Lingaraju / Ali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "madatha-kaja-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nenu-naa-rakshasi-2011__ali__acting_character",
+      "title": "Nenu Naa Rakshasi",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-naa-rakshasi-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "theenmaar-2011__ali__acting_character",
+      "title": "Theenmaar",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Taxi driver",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "teen-maar-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "brahmi-gadi-katha-2011__ali__acting_character",
+      "title": "Brahmi Gadi Katha",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brahmi-gadi-katha-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oh-my-friend-2011__ali__acting_character",
+      "title": "Oh My Friend",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "\"Clarity\" Kannayya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oh-my-friend-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "panjaa-2011__ali__acting_character",
+      "title": "Panjaa",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chotu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "panjaa-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shakti-2011__ali__acting_character",
+      "title": "Shakti",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Tommy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shakti-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "katha-screenplay-darsakatvam-appalaraju-2011__ali__acting_character",
+      "title": "Katha Screenplay Darsakatvam Appalaraju",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ringtone Rahman Sharma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "katha-screenplay-darsakatvam-appalaraju-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "wanted-2011__ali__acting_character",
+      "title": "Wanted",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "wanted-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anaganaga-o-dheerudu-2011__ali__acting_character",
+      "title": "Anaganaga O Dheerudu",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Jilebi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anaganaga-o-dheerudu-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mirapakay-2011__ali__acting_character",
+      "title": "Mirapakay",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Al Pacino",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirapakay-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "solo-2011__ali__acting_character",
+      "title": "Solo",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "James Cameron",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "solo-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "priyudu-2011__ali__acting_character",
+      "title": "Priyudu",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "priyudu-2011",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "devudu-chesina-manushulu-2012__ali__acting_character",
+      "title": "Devudu Chesina Manushulu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Goli",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devudu-chesina-manushulu-2012",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bodyguard-2012__ali__acting_character",
+      "title": "Bodyguard",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bapatla",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bodyguard-2012",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nuvva-nena-2012__ali__acting_character",
+      "title": "Nuvva Nena",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chanti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvva-nena-2012",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sudigadu-2012__ali__acting_character",
+      "title": "Sudigadu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Doctor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sudigadu-2012",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "racha-2012__ali__acting_character",
+      "title": "Racha",
+      "alternateTitles": [
+        "Rachcha"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Papa Rao Love Guru",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "racha-2012",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dhammu-2012__ali__acting_character",
+      "title": "Dhammu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rama Chandra's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dammu-2012",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "balupu-2013__ali__acting_character",
+      "title": "Balupu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Savitri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balupu-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chandee-2013__ali__acting_character",
+      "title": "Chandee",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Cherry",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chandee-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramachari-2013__ali__acting_character",
+      "title": "Ramachari",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ganguly",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramachari-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "greeku-veerudu-2013__ali__acting_character",
+      "title": "Greeku Veerudu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Jori",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "greeku-veerudu-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "atharintiki-daaredi-2013__ali__acting_character",
+      "title": "Atharintiki Daaredi",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Paddu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "attarintiki-daredi-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sahasam-2013__ali__acting_character",
+      "title": "Sahasam",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Qayamat Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sahasam-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gunde-jaari-gallanthayyinde-2013__ali__acting_character",
+      "title": "Gunde Jaari Gallanthayyinde",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gunde-jaari-gallanthayyinde-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ongole-gittha-2013__ali__acting_character",
+      "title": "Ongole Gittha",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Cheddodu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ongole-gittha-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kevvu-keka-2013__ali__acting_character",
+      "title": "Kevvu Keka",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Appala Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kevvu-keka-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "masala-2013__ali__acting_character",
+      "title": "Masala",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Suri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "masala-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "abbai-class-ammai-mass-2013__ali__acting_character",
+      "title": "Abbai Class Ammai Mass",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "abbai-class-ammai-mass-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "biskett-2013__ali__acting_character",
+      "title": "Biskett",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "biskett-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mukunda-2014__ali__acting_character",
+      "title": "Mukunda",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Veeraraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mukunda-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "galata-2014__ali__acting_character",
+      "title": "Galata",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "galata-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oka-laila-kosam-2014__ali__acting_character",
+      "title": "Oka Laila Kosam",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oka-laila-kosam-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dikkulu-choodaku-ramayya-2014__ali__acting_character",
+      "title": "Dikkulu Choodaku Ramayya",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Tom",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dikkulu-choodaku-ramayya-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "heart-attack-2014__ali__acting_character",
+      "title": "Heart Attack",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rajinikanth's fan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "heart-attack-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "laddu-babu-2014__ali__acting_character",
+      "title": "Laddu Babu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "laddu-babu-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manam-2014__ali__acting_character",
+      "title": "Manam",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Leonardo DiCaprio",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manam-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "run-raja-run-2014__ali__acting_character",
+      "title": "Run Raja Run",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Subramaniam, FRCS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "run-raja-run-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rabhasa-2014__ali__acting_character",
+      "title": "Rabhasa",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Karthik's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rabhasa-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "race-gurram-2014__ali__acting_character",
+      "title": "Race Gurram",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Bali MBBS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "race-gurram-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "erra-bus-2014__ali__acting_character",
+      "title": "Erra Bus",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Auto driver",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "erra-bus-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chinnadana-nee-kosam-2014__ali__acting_character",
+      "title": "Chinnadana Nee Kosam",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rahul",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chinnadana-nee-kosam-2014",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "moodu-mukkallo-cheppalante-2015__ali__acting_character",
+      "title": "Moodu Mukkallo Cheppalante",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "moodu-mukkallo-cheppalante-2015",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ram-leela-2015__ali__acting_character",
+      "title": "Ram Leela",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ram-leela-2015",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rey-2015__ali__acting_character",
+      "title": "Rey",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lungi Baba",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rey-2015",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "srimanthudu-2015__ali__acting_character",
+      "title": "Srimanthudu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rajaratnam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimanthudu-2015",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lion-2015__ali__acting_character",
+      "title": "Lion",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ambali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lion-2015",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bruce-lee-the-fighter-2015__ali__acting_character",
+      "title": "Bruce Lee: The Fighter",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "PK",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bruce-lee-the-fighter-2015",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sher-2015__ali__acting_character",
+      "title": "Sher",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Kanakarathnam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sher-2015",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "red-alert-2015__ali__acting_character",
+      "title": "Red Alert",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "red-alert-2015",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "size-zero-2015__ali__acting_character",
+      "title": "Size Zero",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bobby",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "size-zero-2015",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "loafer-2015__ali__acting_character",
+      "title": "Loafer",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Spider Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "loafer-2015",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rojulu-marayi-2016__ali__acting_character",
+      "title": "Rojulu Marayi",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rojulu-marayi-2016",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ism-2016__ali__acting_character",
+      "title": "Ism",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Don Bosco (Marriage Broker)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ism-2016",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "srirastu-subhamastu-2016__ali__acting_character",
+      "title": "Srirastu Subhamastu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shyam Sundar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srirastu-subhamastu-2016",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "thikka-2016__ali__acting_character",
+      "title": "Thikka",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kapoor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thikka-2016",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "speedunnodu-2016__ali__acting_character",
+      "title": "Speedunnodu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "WiFi Vaikuntam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "speedunnodu-2016",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "london-babulu-2017__ali__acting_character",
+      "title": "London Babulu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kutumba Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "london-babulu-2017",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "radha-2017__ali__acting_character",
+      "title": "Radha",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. DNA",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "radha-2017",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oxygen-2017__ali__acting_character",
+      "title": "Oxygen",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Savitri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oxygen-2017",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rogue-2017__ali__acting_character",
+      "title": "Rogue",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Beggar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rogue-2017",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "psv-garuda-vega-2017__ali__acting_character",
+      "title": "PSV Garuda Vega",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lawyer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "psv-garuda-vega-2017",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raja-the-great-2017__ali__acting_character",
+      "title": "Raja the Great",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kabbadi Team player",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raja-the-great-2017",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "katamarayudu-2017__ali__acting_character",
+      "title": "Katamarayudu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Linga \"Lingam\" Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "katamarayudu-2017",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "winner-2017__ali__acting_character",
+      "title": "Winner",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "winner-2017",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nela-ticket-2018__ali__acting_character",
+      "title": "Nela Ticket",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nela-ticket-2018",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raa-raa-2018__ali__acting_character",
+      "title": "Raa Raa",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raa-raa-2018",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "juvva-2018__ali__acting_character",
+      "title": "Juvva",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr Alia Bhatt",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "juvva-2018",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gayatri-2018__ali__acting_character",
+      "title": "Gayatri",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Salman Khan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gayatri-2018",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "howrah-bridge-2018__ali__acting_character",
+      "title": "Howrah Bridge",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "howrah-bridge-2018",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "amma-rajyam-lo-kadapa-biddalu-2019__ali__acting_character",
+      "title": "Amma Rajyam Lo Kadapa Biddalu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Tammineni Sitaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amma-rajyam-lo-kadapa-biddalu-2019",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "90ml-2019__ali__acting_character",
+      "title": "90ML",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Nadiridinna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "90ml-2019",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raju-gari-gadhi-3-2019__ali__acting_character",
+      "title": "Raju Gari Gadhi 3",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ashwin's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raju-gari-gadhi-3-2019",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chanakya-2019__ali__acting_character",
+      "title": "Chanakya",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pet Doctor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chanakya-2019",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "fcuk-father-chitti-umaa-kaarthik-2021__ali__acting_character",
+      "title": "FCUK: Father Chitti Umaa Kaarthik",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "fcuk-father-chitti-umaa-kaarthik-2021",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "krack-2021__ali__acting_character",
+      "title": "Krack",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shankar's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krack-2021",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "induvadana-2022__ali__acting_character",
+      "title": "Induvadana",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "induvadana-2022",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "son-of-india-2022__ali__acting_character",
+      "title": "Son of India",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "TV5 News reporter",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "son-of-india-2022",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ante-sundaraniki-2022__ali__acting_character",
+      "title": "Ante Sundaraniki",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Film director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ante-sundaraniki-2022",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sadha-nannu-nadipe-2022__ali__acting_character",
+      "title": "Sadha Nannu Nadipe",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "ABCD",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sadha-nannu-nadipe-2022",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "liger-2022__ali__acting_character",
+      "title": "Liger",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ali Bhai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "liger-2022",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ranga-ranga-vaibhavanga-2022__ali__acting_character",
+      "title": "Ranga Ranga Vaibhavanga",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lecturer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ranga-ranga-vaibhavanga-2022",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dhamaka-2022__ali__acting_character",
+      "title": "Dhamaka",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "JP’s assistant",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhamaka-2022",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "s5-no-exit-2022__ali__acting_character",
+      "title": "S5 No Exit",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sambasiva Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "s5-no-exit-2022",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veera-simha-reddy-2023__ali__acting_cameo",
+      "title": "Veera Simha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Darbar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veera-simha-reddy-2023",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "organic-mama-hybrid-alludu-2023__ali__acting_character",
+      "title": "Organic Mama Hybrid Alludu",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Reporter",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "organic-mama-hybrid-alludu-2023",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "katha-venuka-katha-2023__ali__acting_character",
+      "title": "Katha Venuka Katha",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "katha-venuka-katha-2023",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramabanam-2023__ali__acting_character",
+      "title": "Ramabanam",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Purushottam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramabanam-2023",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ala-ila-ela-2023__ali__acting_character",
+      "title": "Ala Ila Ela",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-ila-ela-2023",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mr-pregnant-2023__ali__acting_character",
+      "title": "Mr. Pregnant",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-pregnant-2023",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "slum-dog-husband-2023__ali__acting_character",
+      "title": "Slum Dog Husband",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "slum-dog-husband-2023",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sound-party-2023__ali__acting_character",
+      "title": "Sound Party",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Albert Pitchcock",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sound-party-2023",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "geethanjali-malli-vachindi-2024__ali__acting_character",
+      "title": "Geethanjali Malli Vachindi",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ventriloquist Venkat Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geethanjali-malli-vachindi-2024",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "honeymoon-express-2024__ali__acting_character",
+      "title": "Honeymoon Express",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Bhangima Bhaskar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "honeymoon-express-2024",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "buddy-2024__ali__acting_character",
+      "title": "Buddy",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "buddy-2024",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "usha-parinayam-2024__ali__acting_character",
+      "title": "Usha Parinayam",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Don Bosco",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "usha-parinayam-2024",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "double-ismart-2024__ali__acting_character",
+      "title": "Double iSmart",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Boka",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "double-ismart-2024",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "saripodhaa-sanivaaram-2024__ali__acting_character",
+      "title": "Saripodhaa Sanivaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Surya’s boss",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "saripodhaa-sanivaaram-2024",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oh-bhama-ayyo-rama-2025__ali__acting_character",
+      "title": "Oh Bhama Ayyo Rama",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ram’s uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oh-bhama-ayyo-rama-2025",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "k-ramp-2025__ali__acting_character",
+      "title": "K-Ramp",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Exam paper evaluator",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "k-ramp-2025",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vrusshabha-2025__ali__acting_character",
+      "title": "Vrusshabha",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Traveller",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vrusshabha-2025",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sampradayini-suppini-suddapoosani-2026__ali__acting_character",
+      "title": "Sampradayini Suppini Suddapoosani",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raghava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sampradayini-suppini-suddapoosani-2026",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "harudu-2026__ali__acting_character",
+      "title": "Harudu",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "harudu-2026",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ammayi-kapuram-1994__ali__acting_character",
+      "title": "Ammayi Kapuram",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ammayi-kapuram-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yamaleela-1994__ali__acting_character",
+      "title": "Yamaleela",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Suraj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yamaleela-1994",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "alibaba-adhbutha-deepam-1995__ali__acting_character",
+      "title": "Alibaba Adhbutha Deepam",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alibaba-adbhuta-deepam-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mister-mayagadu-1995__ali__acting_character",
+      "title": "Mister Mayagadu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mister-mayagadu-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chinnabbulu-1995__ali__acting_character",
+      "title": "Chinnabbulu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chinnabbulu-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ghatotkachudu-1995__ali__acting_character",
+      "title": "Ghatotkachudu",
+      "alternateTitles": [],
+      "releaseYear": 1995,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ranga",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ghatotkachudu-1995",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "akkum-bakkum-1996__ali__acting_character",
+      "title": "Akkum Bakkum",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akkum-bakkum-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pittala-dora-1996__ali__acting_character",
+      "title": "Pittala Dora",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pittala-dora-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hello-neeku-naaku-pellanta-1996__ali__acting_character",
+      "title": "Hello Neeku Naaku Pellanta",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-neeku-naaku-pellanta-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nalla-pusalu-1996__ali__acting_character",
+      "title": "Nalla Pusalu",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nalla-pusalu-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "college-student-1996__ali__acting_character",
+      "title": "College Student",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "college-student-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "family-1996__ali__acting_character",
+      "title": "Family",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "family-1996",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aashadam-pelli-koduku-1997__ali__acting_character",
+      "title": "Aashadam Pelli Koduku",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aashadam-pelli-koduku-1997",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "circus-sattipandu-1997__ali__acting_character",
+      "title": "Circus Sattipandu",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sattipandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "circus-sattipandu-1997",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ayyinda-leda-1997__ali__acting_character",
+      "title": "Ayyinda Leda",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Ramu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ayyinda-leda-1997",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kurralla-rajyam-1997__ali__acting_character",
+      "title": "Kurralla Rajyam",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kurralla-rajyam-1997",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kaliyugamlo-gandaragolam-1997__ali__acting_character",
+      "title": "Kaliyugamlo Gandaragolam",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chiranjeevi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kaliyugamlo-gandaragolam-1997",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "high-class-atha-low-class-alludu-1997__ali__acting_character",
+      "title": "High Class Atha Low Class Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "high-class-atha-low-class-alludu-1997",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhale-police-1998__ali__acting_character",
+      "title": "Bhale Police",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-police-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aavaaragaadu-1998__ali__acting_character",
+      "title": "Aavaaragaadu",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aavaaragaadu-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "asala-sandadi-1998__ali__acting_character",
+      "title": "Asala Sandadi",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "asala-sandadi-1998",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gundamma-gaari-manavadu-2007__ali__acting_character",
+      "title": "Gundamma Gaari Manavadu",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Yedukondalu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gundamma-gaari-manavadu-2007",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gajibiji-2008__ali__acting_character",
+      "title": "Gajibiji",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gajibiji-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tinnama-padukunnama-tellarinda-2008__ali__acting_character",
+      "title": "Tinnama Padukunnama, Tellarinda",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Somberi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tinnama-padukunnama-tellarinda-2008",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "alibaba-okkade-donga-2013__ali__acting_character",
+      "title": "Alibaba Okkade Donga",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alibaba-okkade-donga-2013",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lawyer-viswanath-2021__ali__acting_character",
+      "title": "Lawyer Viswanath",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Viswanath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lawyer-viswanath-2021",
+      "sourceRefs": [
+        "Ali filmography (https://en.wikipedia.org/wiki/Ali_filmography)"
+      ]
+    },
+    {
+      "candidateId": "prema-khaidi-1990__ali__acting_character",
+      "title": "Prema Khaidi",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prema-khaidi-1990",
+      "sourceRefs": [
+        "Prema Khaidi (http://www.wikidata.org/entity/Q13003422)"
+      ]
+    },
+    {
+      "candidateId": "jamba-lakidi-pamba-1993__ali__acting_character",
+      "title": "Jamba Lakidi Pamba",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jamba-lakidi-pamba-1993",
+      "sourceRefs": [
+        "Jamba Lakidi Pamba (http://www.wikidata.org/entity/Q18126196)"
+      ]
+    },
+    {
+      "candidateId": "mayalodu-1993__ali__acting_character",
+      "title": "Mayalodu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mayalodu-1993",
+      "sourceRefs": [
+        "Mayalodu (http://www.wikidata.org/entity/Q6796807)"
+      ]
+    },
+    {
+      "candidateId": "shubha-lagnam-1994__ali__acting_character",
+      "title": "Shubha Lagnam",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "subhalagnam-1994",
+      "sourceRefs": [
+        "Shubha Lagnam (http://www.wikidata.org/entity/Q7504556)"
+      ]
+    },
+    {
+      "candidateId": "gunshot-1996__ali__acting_character",
+      "title": "Gunshot",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gunshot-1996",
+      "sourceRefs": [
+        "Gunshot (http://www.wikidata.org/entity/Q15697706)"
+      ]
+    },
+    {
+      "candidateId": "manasulo-maata-1996__ali__acting_character",
+      "title": "Manasulo Maata",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manasulo-maata-1996",
+      "sourceRefs": [
+        "Manasulo Maata (http://www.wikidata.org/entity/Q16343072)"
+      ]
+    },
+    {
+      "candidateId": "chiru-navvuto-2000__ali__acting_character",
+      "title": "Chiru Navvuto",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chiru-navvuto-2000",
+      "sourceRefs": [
+        "Chiru Navvuto (http://www.wikidata.org/entity/Q5102017)"
+      ]
+    },
+    {
+      "candidateId": "devullu-2000__ali__acting_character",
+      "title": "Devullu",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devullu-2000",
+      "sourceRefs": [
+        "Devullu (http://www.wikidata.org/entity/Q13000063)"
+      ]
+    },
+    {
+      "candidateId": "jayam-manade-raa-2000__ali__acting_character",
+      "title": "Jayam Manade Raa",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jayam-manade-raa-2000",
+      "sourceRefs": [
+        "Jayam Manade Raa (http://www.wikidata.org/entity/Q6167508)"
+      ]
+    },
+    {
+      "candidateId": "kante-koothurne-kanu-2000__ali__acting_character",
+      "title": "Kante Koothurne Kanu",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kante-koothurne-kanu-2000",
+      "sourceRefs": [
+        "Kante Koothurne Kanu (http://www.wikidata.org/entity/Q10968568)"
+      ]
+    },
+    {
+      "candidateId": "kodanda-ramudu-2000__ali__acting_character",
+      "title": "Kodanda Ramudu",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kodanda-ramudu-2000",
+      "sourceRefs": [
+        "Kodanda Ramudu (http://www.wikidata.org/entity/Q6425206)"
+      ]
+    },
+    {
+      "candidateId": "film-2001__ali__acting_character",
+      "title": "అందాల ఓ చిలకా",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "film-2001",
+      "sourceRefs": [
+        "అందాల ఓ చిలకా (http://www.wikidata.org/entity/Q126126735)"
+      ]
+    },
+    {
+      "candidateId": "sontham-2002__ali__acting_character",
+      "title": "Sontham",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sontham-2002",
+      "sourceRefs": [
+        "Sontham (http://www.wikidata.org/entity/Q16962204)"
+      ]
+    },
+    {
+      "candidateId": "ninne-istapaddanu-2003__ali__acting_character",
+      "title": "Ninne Istapaddanu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninne-istapaddanu-2003",
+      "sourceRefs": [
+        "Ninne Istapaddanu (http://www.wikidata.org/entity/Q16252424)"
+      ]
+    },
+    {
+      "candidateId": "film-2004__ali__acting_character",
+      "title": "సోగ్గాడి సరదాలు",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "film-2004",
+      "sourceRefs": [
+        "సోగ్గాడి సరదాలు (http://www.wikidata.org/entity/Q115325721)"
+      ]
+    },
+    {
+      "candidateId": "ranam-2006__ali__acting_character",
+      "title": "Ranam",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ranam-2006",
+      "sourceRefs": [
+        "Ranam (http://www.wikidata.org/entity/Q13007513)"
+      ]
+    },
+    {
+      "candidateId": "sri-ramadasu-2006__ali__acting_character",
+      "title": "Sri Ramadasu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-ramadasu-2006",
+      "sourceRefs": [
+        "Sri Ramadasu (http://www.wikidata.org/entity/Q7586215)"
+      ]
+    },
+    {
+      "candidateId": "bhookailas-2007__ali__acting_character",
+      "title": "Bhookailas",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhookailas-2007",
+      "sourceRefs": [
+        "Bhookailas (http://www.wikidata.org/entity/Q4901964)"
+      ]
+    },
+    {
+      "candidateId": "kathanayakudu-2008__ali__acting_character",
+      "title": "Kathanayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kathanayakudu-2008",
+      "sourceRefs": [
+        "Kathanayakudu (http://www.wikidata.org/entity/Q16250236)"
+      ]
+    },
+    {
+      "candidateId": "a-aa-e-ee-2009__ali__acting_character",
+      "title": "A Aa E Ee",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "a-aa-e-ee-2009",
+      "sourceRefs": [
+        "A Aa E Ee (http://www.wikidata.org/entity/Q4655293)"
+      ]
+    },
+    {
+      "candidateId": "oye-2009__ali__acting_character",
+      "title": "Oye!",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oye-2009",
+      "sourceRefs": [
+        "Oye! (http://www.wikidata.org/entity/Q7116246)"
+      ]
+    },
+    {
+      "candidateId": "kalavar-king-2010__ali__acting_character",
+      "title": "Kalavar King",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalavar-king-2010",
+      "sourceRefs": [
+        "Kalavar King (http://www.wikidata.org/entity/Q6351656)"
+      ]
+    },
+    {
+      "candidateId": "namo-venkatesa-2010__ali__acting_character",
+      "title": "Namo Venkatesa",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "namo-venkatesa-2010",
+      "sourceRefs": [
+        "Namo Venkatesa (http://www.wikidata.org/entity/Q6961976)"
+      ]
+    },
+    {
+      "candidateId": "simha-2010__ali__acting_character",
+      "title": "Simha",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "simha-2010",
+      "sourceRefs": [
+        "Simha (http://www.wikidata.org/entity/Q1010058)"
+      ]
+    },
+    {
+      "candidateId": "veedu-theda-2011__ali__acting_character",
+      "title": "Veedu Theda",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veedu-theda-2011",
+      "sourceRefs": [
+        "Veedu Theda (http://www.wikidata.org/entity/Q7918058)"
+      ]
+    },
+    {
+      "candidateId": "jaffa-2013__ali__acting_character",
+      "title": "Jaffa",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaffa-2013",
+      "sourceRefs": [
+        "Jaffa (http://www.wikidata.org/entity/Q6121898)"
+      ]
+    },
+    {
+      "candidateId": "mr-pellikoduku-2013__ali__acting_character",
+      "title": "Mr. Pellikoduku",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-pellikoduku-2013",
+      "sourceRefs": [
+        "Mr. Pellikoduku (http://www.wikidata.org/entity/Q3986621)"
+      ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

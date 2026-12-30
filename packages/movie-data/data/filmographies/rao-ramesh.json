@@ -2,39 +2,30 @@
   "cardId": "rao-ramesh",
   "displayName": "Rao Ramesh",
   "category": "character_comedian",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q7293689",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 20,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Ramesh",
+        "discoveredCount": 170,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 33,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 20,
-    "verifiedMovies": 20,
+    "uniqueCandidates": 173,
+    "verifiedMovies": 173,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "julayi-2012:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "Julayi",
-      "alternateTitles": [],
-      "releaseYear": 2012,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "julayi-2012",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Julayi"
-      ]
-    },
     {
       "candidateId": "attarintiki-daredi-2013:rao-ramesh:acting_supporting:rao-ramesh",
       "title": "Attarintiki Daredi",
@@ -47,90 +38,6 @@
       "mappedMovieId": "attarintiki-daredi-2013",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
-      ]
-    },
-    {
-      "candidateId": "seethamma-vakitlo-sirimalle-chettu-2013:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "Seethamma Vakitlo Sirimalle Chettu",
-      "alternateTitles": [],
-      "releaseYear": 2013,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "seethamma-vakitlo-sirimalle-chettu-2013",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Seethamma_Vakitlo_Sirimalle_Chettu"
-      ]
-    },
-    {
-      "candidateId": "so-satyamurthy-2015:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "S/O Satyamurthy",
-      "alternateTitles": [],
-      "releaseYear": 2015,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "so-satyamurthy-2015",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
-      ]
-    },
-    {
-      "candidateId": "a-aa-2016:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "A Aa",
-      "alternateTitles": [],
-      "releaseYear": 2016,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Pallam Venkanna",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "a-aa-2016",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/A_Aa"
-      ]
-    },
-    {
-      "candidateId": "duvvada-jagannadham-2017:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "Duvvada Jagannadham",
-      "alternateTitles": [],
-      "releaseYear": 2017,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Royyala Naidu",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "duvvada-jagannadham-2017",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
-      ]
-    },
-    {
-      "candidateId": "nenu-local-2017:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "Nenu Local",
-      "alternateTitles": [],
-      "releaseYear": 2017,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "nenu-local-2017",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Nenu_Local"
-      ]
-    },
-    {
-      "candidateId": "om-namo-venkatesaya-2017:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "Om Namo Venkatesaya",
-      "alternateTitles": [],
-      "releaseYear": 2017,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "om-namo-venkatesaya-2017",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
       ]
     },
     {
@@ -148,20 +55,6 @@
       ]
     },
     {
-      "candidateId": "devadas-2018:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "Devadas",
-      "alternateTitles": [],
-      "releaseYear": 2018,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "devadas-2018",
-      "sourceRefs": [
-        "Devadas (2018) cast corroborated via search results"
-      ]
-    },
-    {
       "candidateId": "majili-2019:rao-ramesh:acting_supporting:rao-ramesh",
       "title": "Majili",
       "alternateTitles": [],
@@ -176,20 +69,6 @@
       ]
     },
     {
-      "candidateId": "venky-mama-2019:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "Venky Mama",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "venky-mama-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Venky_Mama"
-      ]
-    },
-    {
       "candidateId": "sarileru-neekevvaru-2020:rao-ramesh:acting_supporting:rao-ramesh",
       "title": "Sarileru Neekevvaru",
       "alternateTitles": [],
@@ -201,20 +80,6 @@
       "mappedMovieId": "sarileru-neekevvaru-2020",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru"
-      ]
-    },
-    {
-      "candidateId": "pelli-sandad-2021:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "Pelli SandaD",
-      "alternateTitles": [],
-      "releaseYear": 2021,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "pelli-sandad-2021",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Pelli_SandaD"
       ]
     },
     {
@@ -260,20 +125,6 @@
       ]
     },
     {
-      "candidateId": "extra-ordinary-man-2023:rao-ramesh:acting_supporting:rao-ramesh",
-      "title": "Extra Ordinary Man",
-      "alternateTitles": [],
-      "releaseYear": 2023,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "extra-ordinary-man-2023",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Extra_Ordinary_Man"
-      ]
-    },
-    {
       "candidateId": "guntur-kaaram-2024:rao-ramesh:acting_supporting:rao-ramesh",
       "title": "Guntur Kaaram",
       "alternateTitles": [],
@@ -300,7 +151,2300 @@
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
       ]
+    },
+    {
+      "candidateId": "nenu-local-2017:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "Nenu Local",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-local-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nenu_Local"
+      ]
+    },
+    {
+      "candidateId": "devadas-2018:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "Devadas",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devadas-2018",
+      "sourceRefs": [
+        "Devadas (2018) cast corroborated via search results"
+      ]
+    },
+    {
+      "candidateId": "julayi-2012:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "Julayi",
+      "alternateTitles": [
+        "Julai"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "julayi-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Julayi"
+      ]
+    },
+    {
+      "candidateId": "seethamma-vakitlo-sirimalle-chettu-2013:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "Seethamma Vakitlo Sirimalle Chettu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seethamma-vakitlo-sirimalle-chettu-2013",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Seethamma_Vakitlo_Sirimalle_Chettu"
+      ]
+    },
+    {
+      "candidateId": "so-satyamurthy-2015:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "S/O Satyamurthy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "so-satyamurthy-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
+      ]
+    },
+    {
+      "candidateId": "venky-mama-2019:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "Venky Mama",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "venky-mama-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Venky_Mama"
+      ]
+    },
+    {
+      "candidateId": "pelli-sandad-2021:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "Pelli SandaD",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-sandad-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Pelli_SandaD"
+      ]
+    },
+    {
+      "candidateId": "extra-ordinary-man-2023:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "Extra Ordinary Man",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "extra-ordinary-man-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Extra_Ordinary_Man"
+      ]
+    },
+    {
+      "candidateId": "a-aa-2016:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "A Aa",
+      "alternateTitles": [
+        "A Aa - Anasuya Ramalingam Vs Anand Vihari"
+      ],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Pallam Venkanna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "a-aa-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/A_Aa"
+      ]
+    },
+    {
+      "candidateId": "om-namo-venkatesaya-2017:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "Om Namo Venkatesaya",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Om_Namo_Venkatesaya"
+      ]
+    },
+    {
+      "candidateId": "duvvada-jagannadham-2017:rao-ramesh:acting_supporting:rao-ramesh",
+      "title": "Duvvada Jagannadham",
+      "alternateTitles": [
+        "DJ",
+        "DJ: Duvvada Jagannadham"
+      ],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Royyala Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "duvvada-jagannadham-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+      ]
+    },
+    {
+      "candidateId": "seema-simham-2002__rao-ramesh__acting_character",
+      "title": "Seema Simham",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Hema's brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seema-simham-2002",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "okkadunnadu-2007__rao-ramesh__acting_character",
+      "title": "Okkadunnadu",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Man searching for Bombay Blood Group",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "okkadunnadu-2007",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "gamyam-2008__rao-ramesh__acting_character",
+      "title": "Gamyam",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Naxalite",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gamyam-2008",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "kotha-bangaru-lokam-2008__rao-ramesh__acting_character",
+      "title": "Kotha Bangaru Lokam",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lecturer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kotha-bangaru-lokam-2008",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "avakai-biryani-2008__rao-ramesh__acting_character",
+      "title": "Avakai Biryani",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Masterji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "avakai-biryani-2008",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "dongala-bandi-2008__rao-ramesh__acting_character",
+      "title": "Dongala Bandi",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongala-bandi-2008",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "fitting-master-2009__rao-ramesh__acting_character",
+      "title": "Fitting Master",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Varun",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "fitting-master-2009",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "kick-2009__rao-ramesh__acting_character",
+      "title": "Kick",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Naina's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kick-2009",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "magadheera-2009__rao-ramesh__acting_character",
+      "title": "Magadheera",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ghora",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "magadheera-2009",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "villagelo-vinayakudu-2009__rao-ramesh__acting_character",
+      "title": "Villagelo Vinayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Colonel Lakshmipati",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "villagelo-vinayakudu-2009",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "inkosaari-2010__rao-ramesh__acting_character",
+      "title": "Inkosaari",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Revanth",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "inkosaari-2010",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "leader-2010__rao-ramesh__acting_character",
+      "title": "Leader",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mavayya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "leader-2010",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "aakasa-ramanna-2010__rao-ramesh__acting_character",
+      "title": "Aakasa Ramanna",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aakasa-ramanna-2010",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "varudu-2010__rao-ramesh__acting_character",
+      "title": "Varudu",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Umesh Gupta",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varudu-2010",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "maryada-ramanna-2010__rao-ramesh__acting_character",
+      "title": "Maryada Ramanna",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Broker",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maryada-ramanna-2010",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "shambo-shiva-shambo-2010__rao-ramesh__acting_character",
+      "title": "Shambo Shiva Shambo",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Karna's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shambo-shiva-shambo-2010",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "sye-aata-2010__rao-ramesh__acting_character",
+      "title": "Sye Aata",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sye-aata-2010",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "khaleja-2010__rao-ramesh__acting_character",
+      "title": "Khaleja",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Tantrik",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaleja-2010",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "mirapakay-2011__rao-ramesh__acting_character",
+      "title": "Mirapakay",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "College principal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirapakay-2011",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "seema-tapakai-2011__rao-ramesh__acting_character",
+      "title": "Seema Tapakai",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Narsimha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seema-tapakai-2011",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "chattam-2011__rao-ramesh__acting_character",
+      "title": "Chattam",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Prakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chattam-2011",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "badrinath-2011__rao-ramesh__acting_character",
+      "title": "Badrinath",
+      "alternateTitles": [
+        "Badrinadh"
+      ],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "amayakudu-2011__rao-ramesh__acting_character",
+      "title": "Amayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishna's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amayakudu-2011",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "aakasame-haddu-2011__rao-ramesh__acting_character",
+      "title": "Aakasame Haddu",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "College Principal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aakasame-haddu-2011",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "pilla-zamindar-2011__rao-ramesh__acting_character",
+      "title": "Pilla Zamindar",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Military Rajanna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pilla-zamindar-2011",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "solo-2011__rao-ramesh__acting_character",
+      "title": "Solo",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gautham's foster uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "solo-2011",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "friends-book-2011__rao-ramesh__acting_character",
+      "title": "Friends Book",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Police Inspector",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "friends-book-2011",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "gabbar-singh-2012__rao-ramesh__acting_character",
+      "title": "Gabbar Singh",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Minister Pradeep Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gabbar-singh-2012",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "all-the-best-2012__rao-ramesh__acting_character",
+      "title": "All the Best",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Babji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "all-the-best-2012",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "srimannarayana-2012__rao-ramesh__acting_character",
+      "title": "Srimannarayana",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Marthand Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srimannarayana-2012",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "bus-stop-2012__rao-ramesh__acting_character",
+      "title": "Bus Stop",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bus-stop-2012",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "3g-love-2013__rao-ramesh__acting_character",
+      "title": "3G Love",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shanti's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "3g-love-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "shadow-2013__rao-ramesh__acting_character",
+      "title": "Shadow",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sivaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shadow-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "sukumarudu-2013__rao-ramesh__acting_character",
+      "title": "Sukumarudu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "SVR",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sukumarudu-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "iddarammayilatho-2013__rao-ramesh__acting_character",
+      "title": "Iddarammayilatho",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Central Minister",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "iddarammayilatho-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "balupu-2013__rao-ramesh__acting_character",
+      "title": "Balupu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "A. R. Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balupu-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "mallela-theeram-lo-sirimalle-puvvu-2013__rao-ramesh__acting_character",
+      "title": "Mallela Theeram Lo Sirimalle Puvvu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lakshmi's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mallela-theeram-lo-sirimalle-puvvu-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "om-3d-2013__rao-ramesh__acting_character",
+      "title": "Om 3D",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Byrreddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-3d-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "anthaka-mundu-aa-tarvatha-2013__rao-ramesh__acting_character",
+      "title": "Anthaka Mundu Aa Tarvatha",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Anil's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anthaka-mundu-aa-tarvatha-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "prema-oka-maikam-2013__rao-ramesh__acting_character",
+      "title": "Prema Oka Maikam",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vamshi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prema-oka-maikam-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "doosukeltha-2013__rao-ramesh__acting_character",
+      "title": "Doosukeltha",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sarweshwar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "doosukeltha-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "ramayya-vasthavayya-2013__rao-ramesh__acting_character",
+      "title": "Ramayya Vasthavayya",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "CBI Officer Avinash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramayya-vasthavayya-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "kaalicharan-2013__rao-ramesh__acting_character",
+      "title": "Kaalicharan",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kaalicharan-2013",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "kshatriya-2014__rao-ramesh__acting_character",
+      "title": "Kshatriya",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kshatriya-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "legend-2014__rao-ramesh__acting_character",
+      "title": "Legend",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Jaidev's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "legend-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "kotha-janta-2014__rao-ramesh__acting_character",
+      "title": "Kotha Janta",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kotha-janta-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "poga-2014__rao-ramesh__acting_character",
+      "title": "Poga",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "poga-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "amrutham-chandamamalo-2014__rao-ramesh__acting_character",
+      "title": "Amrutham Chandamamalo",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amrutham-chandamamalo-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "oohalu-gusagusalade-2014__rao-ramesh__acting_character",
+      "title": "Oohalu Gusagusalade",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Venky's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oohalu-gusagusalade-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "geethanjali-2014__rao-ramesh__acting_character",
+      "title": "Geethanjali",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramesh Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geethanjali-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "race-gurram-2014__rao-ramesh__acting_character",
+      "title": "Race Gurram",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sekhar Chandra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "race-gurram-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "nee-jathaga-nenundali-2014__rao-ramesh__acting_character",
+      "title": "Nee Jathaga Nenundali",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sravan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nee-jathaga-nenundali-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "karthikeya-2014__rao-ramesh__acting_character",
+      "title": "Karthikeya",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Prudhvi Raj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "karthikeya-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "rabhasa-2014__rao-ramesh__acting_character",
+      "title": "Rabhasa",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raghava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rabhasa-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "aagadu-2014__rao-ramesh__acting_character",
+      "title": "Aagadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Police Commissioner Ramachandra Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aagadu-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "rowdy-fellow-2014__rao-ramesh__acting_character",
+      "title": "Rowdy Fellow",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Asuragana Durga Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rowdy-fellow-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "jump-jilani-2014__rao-ramesh__acting_character",
+      "title": "Jump Jilani",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Jewellery owner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jump-jilani-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "lakshmi-raave-maa-intiki-2014__rao-ramesh__acting_character",
+      "title": "Lakshmi Raave Maa Intiki",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sarvesh Anand Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshmi-raave-maa-intiki-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "saheba-subramanyam-2014__rao-ramesh__acting_character",
+      "title": "Saheba Subramanyam",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Police officer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "saheba-subramanyam-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "govindudu-andarivadele-2014__rao-ramesh__acting_character",
+      "title": "Govindudu Andarivadele",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rajendra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "govindudu-andarivadele-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "mana-kurralle-2014__rao-ramesh__acting_character",
+      "title": "Mana Kurralle",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mana-kurralle-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "mukunda-2014__rao-ramesh__acting_character",
+      "title": "Mukunda",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Municipal Chairman",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mukunda-2014",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "bandipotu-2015__rao-ramesh__acting_character",
+      "title": "Bandipotu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Seshagiri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bandipotu-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "rey-2015__rao-ramesh__acting_character",
+      "title": "Rey",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rey-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "dohchay-2015__rao-ramesh__acting_character",
+      "title": "Dohchay",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chandu's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dohchay-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "pandaga-chesko-2015__rao-ramesh__acting_character",
+      "title": "Pandaga Chesko",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mr. Rai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandaga-chesko-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "cinema-choopistha-mava-2015__rao-ramesh__acting_character",
+      "title": "Cinema Choopistha Mava",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Somnath Chatterjee",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "cinema-choopistha-mava-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "bruce-lee-the-fighter-2015__rao-ramesh__acting_character",
+      "title": "Bruce Lee: The Fighter",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rama Chandra Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bruce-lee-the-fighter-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "mirchi-lanti-kurradu-2015__rao-ramesh__acting_character",
+      "title": "Mirchi Lanti Kurradu",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirchi-lanti-kurradu-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "size-zero-2015__rao-ramesh__acting_character",
+      "title": "Size Zero",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sweety's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "size-zero-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "sher-2015__rao-ramesh__acting_character",
+      "title": "Sher",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raghuram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sher-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "bengal-tiger-2015__rao-ramesh__acting_character",
+      "title": "Bengal Tiger",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Home Minister Nagappa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bengal-tiger-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "tripura-2015__rao-ramesh__acting_character",
+      "title": "Tripura",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Psychology professor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tripura-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "shankaraabharanam-2015__rao-ramesh__acting_character",
+      "title": "Shankaraabharanam",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Badrinath Thakur",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shankaraabharanam-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "where-is-vidya-balan-2015__rao-ramesh__acting_character",
+      "title": "Where Is Vidya Balan",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Harsha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "where-is-vidya-balan-2015",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "abbayitho-ammayi-2016__rao-ramesh__acting_character",
+      "title": "Abbayitho Ammayi",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Prardhana's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "abbayitho-ammayi-2016",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "speedunnodu-2016__rao-ramesh__acting_character",
+      "title": "Speedunnodu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramachandrappa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "speedunnodu-2016",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "sardaar-gabbar-singh-2016__rao-ramesh__acting_character",
+      "title": "Sardaar Gabbar Singh",
+      "alternateTitles": [
+        "Sardar Gabbar Singh"
+      ],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramesh Talwar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sardaar-gabbar-singh-2016",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "brahmotsavam-2016__rao-ramesh__acting_character",
+      "title": "Brahmotsavam",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Peddabbai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brahmotsavam-2016",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "srirastu-subhamastu-2016__rao-ramesh__acting_character",
+      "title": "Srirastu Subhamastu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Jagannatham",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srirastu-subhamastu-2016",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "om-sai-ram-2016__rao-ramesh__acting_character",
+      "title": "Om Sai Ram",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-sai-ram-2016",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "hyper-2016__rao-ramesh__acting_character",
+      "title": "Hyper",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Minister Rajappa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hyper-2016",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "jaguar-2016__rao-ramesh__acting_character",
+      "title": "Jaguar",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Ramachandran",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaguar-2016",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "naanna-nenu-naa-boyfriends-2016__rao-ramesh__acting_character",
+      "title": "Naanna Nenu Naa Boyfriends",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raghava Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naanna-nenu-naa-boyfriends-2016",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "gunturodu-2017__rao-ramesh__acting_character",
+      "title": "Gunturodu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishna Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gunturodu-2017",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "katamarayudu-2017__rao-ramesh__acting_character",
+      "title": "Katamarayudu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Narsappa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "katamarayudu-2017",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "keshava-2017__rao-ramesh__acting_character",
+      "title": "Keshava",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishna Murthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "keshava-2017",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "yuddham-sharanam-2017__rao-ramesh__acting_character",
+      "title": "Yuddham Sharanam",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Murali Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yuddham-sharanam-2017",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "raju-gari-gadhi-2-2017__rao-ramesh__acting_character",
+      "title": "Raju Gari Gadhi 2",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Parandhamaiah",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raju-gari-gadhi-2-2017",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "ego-2018__rao-ramesh__acting_character",
+      "title": "EGO",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Soundarajan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ego-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "agnyaathavaasi-2018__rao-ramesh__acting_character",
+      "title": "Agnyaathavaasi",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "agnyaathavaasi-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "chalte-chalte-2018__rao-ramesh__acting_character",
+      "title": "Chalte Chalte",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Santosh's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chalte-chalte-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "howrah-bridge-2018__rao-ramesh__acting_character",
+      "title": "Howrah Bridge",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rao Ramesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "howrah-bridge-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "hyderabad-love-story-2018__rao-ramesh__acting_character",
+      "title": "Hyderabad Love Story",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gopal Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hyderabad-love-story-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "ammammagarillu-2018__rao-ramesh__acting_character",
+      "title": "Ammammagarillu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "P. K. Babu Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ammammagarillu-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "chal-mohan-ranga-2018__rao-ramesh__acting_character",
+      "title": "Chal Mohan Ranga",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chal-mohan-ranga-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "bharat-ane-nenu-2018__rao-ramesh__acting_character",
+      "title": "Bharat Ane Nenu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Head Constable Ramachandra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bharat-ane-nenu-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "naa-peru-surya-2018__rao-ramesh__acting_character",
+      "title": "Naa Peru Surya",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Surya's godfather",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-peru-surya-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "raju-gadu-2018__rao-ramesh__acting_character",
+      "title": "Raju Gadu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Anji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raju-gadu-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "rx100-2018__rao-ramesh__acting_character",
+      "title": "RX100",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vishwanadham",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rx100-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "saakshyam-2018__rao-ramesh__acting_character",
+      "title": "Saakshyam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Tagore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "saakshyam-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "savyasachi-2018__rao-ramesh__acting_character",
+      "title": "Savyasachi",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Rajan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "savyasachi-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "24-kisses-2018__rao-ramesh__acting_character",
+      "title": "24 Kisses",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Murthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "24-kisses-2018",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "manmadhudu-2-2019__rao-ramesh__acting_character",
+      "title": "Manmadhudu 2",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Attharu Pushparaju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manmadhudu-2-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "operation-gold-fish-2019__rao-ramesh__acting_character",
+      "title": "Operation Gold Fish",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "S.K. Sharma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "operation-gold-fish-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "prashnista-2019__rao-ramesh__acting_character",
+      "title": "Prashnista",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raghupathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prashnista-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "mr-majnu-2019__rao-ramesh__acting_character",
+      "title": "Mr. Majnu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Siva Prasad",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-majnu-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "yatra-2019__rao-ramesh__acting_character",
+      "title": "Yatra",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "K. V. P. Ramachandra Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yatra-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "chitralahari-2019__rao-ramesh__acting_character",
+      "title": "Chitralahari",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lawyer Purushottam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chitralahari-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "jersey-2019__rao-ramesh__acting_character",
+      "title": "Jersey",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lawyer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jersey-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019__rao-ramesh__acting_character",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chandrasekhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "1st-rank-raju-2019__rao-ramesh__acting_character",
+      "title": "1st Rank Raju",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "School Principal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "1st-rank-raju-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "oh-baby-2019__rao-ramesh__acting_character",
+      "title": "Oh! Baby",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nani / Shekar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oh-baby-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "oorantha-anukuntunnaru-2019__rao-ramesh__acting_character",
+      "title": "Oorantha Anukuntunnaru",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shivanaidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oorantha-anukuntunnaru-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "90ml-2019__rao-ramesh__acting_character",
+      "title": "90ML",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kshunaakar Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "90ml-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "prati-roju-pandage-2019__rao-ramesh__acting_character",
+      "title": "Prati Roju Pandage",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Anand Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prati-roju-pandage-2019",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "solo-brathuke-so-better-2020__rao-ramesh__acting_character",
+      "title": "Solo Brathuke So Better",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Virat's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "solo-brathuke-so-better-2020",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "a1-express-2021__rao-ramesh__acting_character",
+      "title": "A1 Express",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sports Minister Rao Ramesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "a1-express-2021",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "sreekaram-2021__rao-ramesh__acting_character",
+      "title": "Sreekaram",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kesavulu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sreekaram-2021",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "narappa-2021__rao-ramesh__acting_character",
+      "title": "Narappa",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lawyer Varadarajulu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "narappa-2021",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "tuck-jagadish-2021__rao-ramesh__acting_character",
+      "title": "Tuck Jagadish",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Devudu Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tuck-jagadish-2021",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "seetimaarr-2021__rao-ramesh__acting_character",
+      "title": "Seetimaarr",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kadiyam Brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetimaarr-2021",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "maha-samudram-2021__rao-ramesh__acting_character",
+      "title": "Maha Samudram",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gooni Babji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mahasamudram-2021",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "akhanda-2021__rao-ramesh__acting_character",
+      "title": "Akhanda",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akhanda-2021",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "bangarraju-2022__rao-ramesh__acting_character",
+      "title": "Bangarraju",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bangarraju-2022",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "khiladi-2022__rao-ramesh__acting_character",
+      "title": "Khiladi",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raja Shekhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khiladi-2022",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "pakka-commercial-2022__rao-ramesh__acting_character",
+      "title": "Pakka Commercial",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vivek",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pakka-commercial-2022",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "swathi-muthyam-2022__rao-ramesh__acting_character",
+      "title": "Swathi Muthyam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bala's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swathi-muthyam-2022",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "leharaayi-2022__rao-ramesh__acting_character",
+      "title": "Leharaayi",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Meghana’s father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "leharaayi-2022",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "hit-the-second-case-2022__rao-ramesh__acting_character",
+      "title": "HIT: The Second Case",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "DGP Nageswara Rao IPS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hit-the-second-case-2022",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "yashoda-2022__rao-ramesh__acting_character",
+      "title": "Yashoda",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Central Minister Giridhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yashoda-2022",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "das-ka-dhamki-2023__rao-ramesh__acting_character",
+      "title": "Das Ka Dhamki",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sanjay's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "das-ka-dhamki-2023",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "ravanasura-2023__rao-ramesh__acting_character",
+      "title": "Ravanasura",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Home minister Mudi Reddy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ravanasura-2023",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "anni-manchi-sakunamule-2023__rao-ramesh__acting_character",
+      "title": "Anni Manchi Sakunamule",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Diwakar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anni-manchi-sakunamule-2023",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "peddha-kapu-1-2023__rao-ramesh__acting_character",
+      "title": "Peddha Kapu 1",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Satya Rangaiah",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "peddha-kapu-1-2023",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "geethanjali-malli-vachindi-2024__rao-ramesh__acting_character",
+      "title": "Geethanjali Malli Vachindi",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ramesh Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geethanjali-malli-vachindi-2024",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "maruthi-nagar-subramanyam-2024__rao-ramesh__acting_character",
+      "title": "Maruthi Nagar Subramanyam",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Subramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maruthi-nagar-subramanyam-2024",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "bachchala-malli-2024__rao-ramesh__acting_character",
+      "title": "Bachchala Malli",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kaveri's father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bachchala-malli-2024",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "naa-saami-ranga-2024__rao-ramesh__acting_character",
+      "title": "Naa Saami Ranga",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Varadaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-saami-ranga-2024",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "mazaka-2025__rao-ramesh__acting_character",
+      "title": "Mazaka",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Venkata Ramana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mazaka-2025",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "hit-the-third-case-2025__rao-ramesh__acting_character",
+      "title": "HIT: The Third Case",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "DGP Nageswara Rao IPS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hit-the-third-case-2025",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "sri-sri-sri-raja-vaaru-2025__rao-ramesh__acting_character",
+      "title": "Sri Sri Sri Raja Vaaru",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishnamurthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sri-sri-sri-raja-vaaru-2025",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "junior-2025__rao-ramesh__acting_character",
+      "title": "Junior",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gopal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "junior-2025",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "andhra-king-taluka-2025__rao-ramesh__acting_character",
+      "title": "Andhra King Taluka",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Simhadri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andhra-king-taluka-2025",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "the-girlfriend-2025__rao-ramesh__acting_character",
+      "title": "The Girlfriend",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bhooma’s father",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "the-girlfriend-2025",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "anaganaga-oka-raju-2026__rao-ramesh__acting_character",
+      "title": "Anaganaga Oka Raju",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pedapalem Bhupathi Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anaganaga-oka-raju-2026",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "s-saraswathi-2026__rao-ramesh__acting_character",
+      "title": "S Saraswathi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chief Justice Uma Maheswar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "s-saraswathi-2026",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "ustaad-bhagat-singh-2026__rao-ramesh__acting_character",
+      "title": "Ustaad Bhagat Singh",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Forest Officer Singaiah",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ustaad-bhagat-singh-2026",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "peddi-2026__rao-ramesh__acting_character",
+      "title": "Peddi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Subhadra Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "peddi-2026",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "aadarsha-kutumbam-house-no-47-2026__rao-ramesh__acting_character",
+      "title": "Aadarsha Kutumbam House No: 47",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "DSP K. Bruhaspathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadarsha-kutumbam-house-no-47-2026",
+      "sourceRefs": [
+        "Rao Ramesh (https://en.wikipedia.org/wiki/Rao_Ramesh)"
+      ]
+    },
+    {
+      "candidateId": "devasthanam-2012__rao-ramesh__acting_character",
+      "title": "Devasthanam",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devasthanam-2012",
+      "sourceRefs": [
+        "Devasthanam (http://www.wikidata.org/entity/Q5266594)"
+      ]
+    },
+    {
+      "candidateId": "priyathama-neevachata-kushalama-2013__rao-ramesh__acting_character",
+      "title": "Priyathama Neevachata Kushalama",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "priyathama-neevachata-kushalama-2013",
+      "sourceRefs": [
+        "Priyathama Neevachata Kushalama (http://www.wikidata.org/entity/Q7246521)"
+      ]
+    },
+    {
+      "candidateId": "butterfly-2022__rao-ramesh__acting_character",
+      "title": "Butterfly",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "butterfly-2022",
+      "sourceRefs": [
+        "Butterfly (http://www.wikidata.org/entity/Q116744971)"
+      ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

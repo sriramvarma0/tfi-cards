@@ -2,53 +2,30 @@
   "cardId": "vennela-kishore",
   "displayName": "Vennela Kishore",
   "category": "character_comedian",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q7920143",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 21,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vennela_Kishore_filmography",
+        "discoveredCount": 237,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 49,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 21,
-    "verifiedMovies": 21,
+    "uniqueCandidates": 244,
+    "verifiedMovies": 242,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "bhale-bhale-magadivoy-2015:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "Bhale Bhale Magadivoy",
-      "alternateTitles": [],
-      "releaseYear": 2015,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "bhale-bhale-magadivoy-2015",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bhale_Bhale_Magadivoy"
-      ]
-    },
-    {
-      "candidateId": "so-satyamurthy-2015:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "S/O Satyamurthy",
-      "alternateTitles": [],
-      "releaseYear": 2015,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "so-satyamurthy-2015",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
-      ]
-    },
     {
       "candidateId": "srimanthudu-2015:vennela-kishore:acting_supporting:vennela-kishore",
       "title": "Srimanthudu",
@@ -64,45 +41,17 @@
       ]
     },
     {
-      "candidateId": "babu-bangaram-2016:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "Babu Bangaram",
+      "candidateId": "bhale-bhale-magadivoy-2015:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Bhale Bhale Magadivoy",
       "alternateTitles": [],
-      "releaseYear": 2016,
+      "releaseYear": 2015,
       "language": "Telugu",
       "creditType": "acting_supporting",
       "roleOrContribution": "Supporting role",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "babu-bangaram-2016",
+      "mappedMovieId": "bhale-bhale-magadivoy-2015",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Babu_Bangaram"
-      ]
-    },
-    {
-      "candidateId": "soggade-chinni-nayana-2016:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "Soggade Chinni Nayana",
-      "alternateTitles": [],
-      "releaseYear": 2016,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "soggade-chinni-nayana-2016",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Soggade_Chinni_Nayana"
-      ]
-    },
-    {
-      "candidateId": "devadas-2018:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "Devadas",
-      "alternateTitles": [],
-      "releaseYear": 2018,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "devadas-2018",
-      "sourceRefs": [
-        "Devadas (2018) cast corroborated via search results"
+        "https://en.wikipedia.org/wiki/Bhale_Bhale_Magadivoy"
       ]
     },
     {
@@ -134,37 +83,11 @@
       ]
     },
     {
-      "candidateId": "gang-leader-2019:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "Gang Leader",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "gang-leader-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Gang_Leader_(2019_film)"
-      ]
-    },
-    {
-      "candidateId": "maharshi-2019:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "Maharshi",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "maharshi-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
-      ]
-    },
-    {
       "candidateId": "ala-vaikunthapurramuloo-2020:vennela-kishore:acting_supporting:vennela-kishore",
       "title": "Ala Vaikunthapurramuloo",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Ala Vaikunthapurramloo"
+      ],
       "releaseYear": 2020,
       "language": "Telugu",
       "creditType": "acting_supporting",
@@ -173,20 +96,6 @@
       "mappedMovieId": "ala-vaikunthapurramuloo-2020",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Ala_Vaikunthapurramuloo"
-      ]
-    },
-    {
-      "candidateId": "bheeshma-2020:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "Bheeshma",
-      "alternateTitles": [],
-      "releaseYear": 2020,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "bheeshma-2020",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bheeshma_(film)"
       ]
     },
     {
@@ -201,6 +110,118 @@
       "mappedMovieId": "sarileru-neekevvaru-2020",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Sarileru_Neekevvaru"
+      ]
+    },
+    {
+      "candidateId": "sita-ramam-2022:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Sita Ramam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sita-ramam-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Sita_Ramam"
+      ]
+    },
+    {
+      "candidateId": "waltair-veerayya-2023:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Waltair Veerayya",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "waltair-veerayya-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+      ]
+    },
+    {
+      "candidateId": "guntur-kaaram-2024:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Guntur Kaaram",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Balasubramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "guntur-kaaram-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+      ]
+    },
+    {
+      "candidateId": "soggade-chinni-nayana-2016:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Soggade Chinni Nayana",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "soggade-chinni-nayana-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Soggade_Chinni_Nayana"
+      ]
+    },
+    {
+      "candidateId": "babu-bangaram-2016:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Babu Bangaram",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "babu-bangaram-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Babu_Bangaram"
+      ]
+    },
+    {
+      "candidateId": "devadas-2018:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Devadas",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devadas-2018",
+      "sourceRefs": [
+        "Devadas (2018) cast corroborated via search results"
+      ]
+    },
+    {
+      "candidateId": "gang-leader-2019:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Gang Leader",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gang-leader-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gang_Leader_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "bheeshma-2020:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Bheeshma",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheeshma-2020",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheeshma_(film)"
       ]
     },
     {
@@ -232,20 +253,6 @@
       ]
     },
     {
-      "candidateId": "sita-ramam-2022:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "Sita Ramam",
-      "alternateTitles": [],
-      "releaseYear": 2022,
-      "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "sita-ramam-2022",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Sita_Ramam"
-      ]
-    },
-    {
       "candidateId": "bholaa-shankar-2023:vennela-kishore:acting_supporting:vennela-kishore",
       "title": "Bholaa Shankar",
       "alternateTitles": [],
@@ -257,6 +264,34 @@
       "mappedMovieId": "bholaa-shankar-2023",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Bholaa_Shankar"
+      ]
+    },
+    {
+      "candidateId": "so-satyamurthy-2015:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "S/O Satyamurthy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "so-satyamurthy-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:vennela-kishore:acting_supporting:vennela-kishore",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_supporting",
+      "roleOrContribution": "Supporting role",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
       ]
     },
     {
@@ -288,33 +323,3130 @@
       ]
     },
     {
-      "candidateId": "waltair-veerayya-2023:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "Waltair Veerayya",
+      "candidateId": "vennela-2005__vennela-kishore__acting_character",
+      "title": "Vennela",
       "alternateTitles": [],
-      "releaseYear": 2023,
+      "releaseYear": 2005,
       "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Supporting role",
+      "creditType": "acting_character",
+      "roleOrContribution": "Khader Basha",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "waltair-veerayya-2023",
+      "mappedMovieId": "vennela-2005",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
       ]
     },
     {
-      "candidateId": "guntur-kaaram-2024:vennela-kishore:acting_supporting:vennela-kishore",
-      "title": "Guntur Kaaram",
+      "candidateId": "indumathi-2009__vennela-kishore__acting_character",
+      "title": "Indumathi",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "indumathi-2009",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "samardhudu-2009__vennela-kishore__acting_character",
+      "title": "Samardhudu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nandhini's brother-in-law",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "samardhudu-2009",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "current-2009__vennela-kishore__acting_character",
+      "title": "Current",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bose",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "current-2009",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bindaas-2010__vennela-kishore__acting_character",
+      "title": "Bindaas",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Muddu Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bindaas-2010",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chalaki-2010__vennela-kishore__acting_character",
+      "title": "Chalaki",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Subba Rao's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chalaki-2010",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "inkosaari-2010__vennela-kishore__acting_character",
+      "title": "Inkosaari",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bala Bokkala",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "inkosaari-2010",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "prasthanam-2010__vennela-kishore__acting_character",
+      "title": "Prasthanam",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Goli",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prasthanam-2010",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sneha-geetham-2010__vennela-kishore__acting_character",
+      "title": "Sneha Geetham",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Box Office Bhushanam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sneha-geetham-2010",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "orange-2010__vennela-kishore__acting_character",
+      "title": "Orange",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ram's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "orange-2010",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yemaindi-ee-vela-2010__vennela-kishore__acting_character",
+      "title": "Yemaindi Ee Vela",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Seenu's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yemaindi-ee-vela-2010",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vaareva-2011__vennela-kishore__acting_character",
+      "title": "Vaareva",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rishi's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vaareva-2011",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "thimmaraju-2011__vennela-kishore__acting_character",
+      "title": "Thimmaraju",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thimmaraju-2011",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aha-naa-pellanta-2011__vennela-kishore__acting_character",
+      "title": "Aha Naa Pellanta",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Love Guru",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aha-naa-pellanta-2011",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seema-tapakai-2011__vennela-kishore__acting_character",
+      "title": "Seema Tapakai",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Peda Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seema-tapakai-2011",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dookudu-2011__vennela-kishore__acting_character",
+      "title": "Dookudu",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "M.S.Sastry",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dookudu-2011",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "madatha-kaja-2011__vennela-kishore__acting_character",
+      "title": "Madatha Kaja",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "madatha-kaja-2011",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "it-s-my-love-story-2011__vennela-kishore__acting_character",
+      "title": "It's My Love Story",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sujath A. R.",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "it-s-my-love-story-2011",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pilla-zamindar-2011__vennela-kishore__acting_character",
+      "title": "Pilla Zamindar",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sarkar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pilla-zamindar-2011",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "priyudu-2011__vennela-kishore__acting_character",
+      "title": "Priyudu",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Karthik's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "priyudu-2011",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shiva-manasulo-shruti-2012__vennela-kishore__acting_character",
+      "title": "Shiva Manasulo Shruti",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shruti's brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shiva-manasulo-shruti-2012",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mr-nookayya-2012__vennela-kishore__acting_character",
+      "title": "Mr. Nookayya",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Charger",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-nookayya-2012",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lovely-2012__vennela-kishore__acting_character",
+      "title": "Lovely",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kittu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lovely-2012",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "racha-2012__vennela-kishore__acting_character",
+      "title": "Racha",
+      "alternateTitles": [
+        "Rachcha"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raj’s friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "racha-2012",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "daruvu-2012__vennela-kishore__acting_character",
+      "title": "Daruvu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Khaja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daruvu-2012",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "julayi-2012__vennela-kishore__acting_character",
+      "title": "Julayi",
+      "alternateTitles": [
+        "Julai"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Cafe customer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "julayi-2012",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vennela-1-2012__vennela-kishore__acting_character",
+      "title": "Vennela 1½",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Khader Basha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vennela-1-2012",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "denikaina-ready-2012__vennela-kishore__acting_character",
+      "title": "Denikaina Ready",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "David",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "denikaina-ready-2012",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jaffa-2013__vennela-kishore__acting_character",
+      "title": "Jaffa",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nikhil",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaffa-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jabardasth-2013__vennela-kishore__acting_character",
+      "title": "Jabardasth",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Software Subramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jabardasth-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chammak-challo-2013__vennela-kishore__acting_character",
+      "title": "Chammak Challo",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Flat resident",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chammak-challo-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "d-o-varma-2013__vennela-kishore__acting_character",
+      "title": "D/O Varma",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rao Gopal Warma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "d-o-varma-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "abbai-class-ammai-mass-2013__vennela-kishore__acting_character",
+      "title": "Abbai Class Ammai Mass",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sri's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "abbai-class-ammai-mass-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhai-2013__vennela-kishore__acting_character",
+      "title": "Bhai",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Home Minister's P.A.",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhai-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sukumarudu-2013__vennela-kishore__acting_character",
+      "title": "Sukumarudu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sukumarudu-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "doosukeltha-2013__vennela-kishore__acting_character",
+      "title": "Doosukeltha",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Piccheshwar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "doosukeltha-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "baadshah-2013__vennela-kishore__acting_character",
+      "title": "Baadshah",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dasu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baadshah-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shadow-2013__vennela-kishore__acting_character",
+      "title": "Shadow",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nana Bhai's henchman",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shadow-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "greeku-veerudu-2013__vennela-kishore__acting_character",
+      "title": "Greeku Veerudu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Subrahmanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "greeku-veerudu-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "athadu-aame-o-scooter-2013__vennela-kishore__acting_character",
+      "title": "Athadu Aame O Scooter",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Govind Raju BA. Pass",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athadu-aame-o-scooter-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tadakha-2013__vennela-kishore__acting_character",
+      "title": "Tadakha",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ganesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tadakha-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "biskett-2013__vennela-kishore__acting_character",
+      "title": "Biskett",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chittilingam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "biskett-2013",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yevadu-2014__vennela-kishore__acting_character",
+      "title": "Yevadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Charan's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yevadu-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pandavulu-pandavulu-thummeda-2014__vennela-kishore__acting_character",
+      "title": "Pandavulu Pandavulu Thummeda",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gopal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandavulu-pandavulu-thummeda-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "malligadu-marriage-bureau-2014__vennela-kishore__acting_character",
+      "title": "Malligadu Marriage Bureau",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bobby",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "malligadu-marriage-bureau-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "boy-meets-girl-tholi-prema-katha-2014__vennela-kishore__acting_character",
+      "title": "Boy Meets Girl: Tholi Prema Katha",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Maha Lakshmi's ex",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "boy-meets-girl-tholi-prema-katha-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "run-raja-run-2014__vennela-kishore__acting_character",
+      "title": "Run Raja Run",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mukundham",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "run-raja-run-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "geethanjali-2014__vennela-kishore__acting_character",
+      "title": "Geethanjali",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "patient of Saitan Raj",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "geethanjali-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "current-theega-2014__vennela-kishore__acting_character",
+      "title": "Current Theega",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raju's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "current-theega-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aagadu-2014__vennela-kishore__acting_character",
+      "title": "Aagadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Prabhakar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aagadu-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "govindudu-andarivadele-2014__vennela-kishore__acting_character",
+      "title": "Govindudu Andarivadele",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bunny",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "govindudu-andarivadele-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "janda-pai-kapiraju-2015__vennela-kishore__acting_character",
+      "title": "Janda Pai Kapiraju",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Suresh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janda-pai-kapiraju-2015",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "alludu-seenu-2014__vennela-kishore__acting_character",
+      "title": "Alludu Seenu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Seenu's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alludu-seenu-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ala-ela-2014__vennela-kishore__acting_character",
+      "title": "Ala Ela",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Karthik's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ala-ela-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "lakshmi-raave-maa-intiki-2014__vennela-kishore__acting_character",
+      "title": "Lakshmi Raave Maa Intiki",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Software Subrahmanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshmi-raave-maa-intiki-2014",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gopala-gopala-2015__vennela-kishore__acting_character",
+      "title": "Gopala Gopala",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rambabu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gopala-gopala-2015",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "temper-2015__vennela-kishore__acting_character",
+      "title": "Temper",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vennela Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "temper-2015",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pandaga-chesko-2015__vennela-kishore__acting_character",
+      "title": "Pandaga Chesko",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Konda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pandaga-chesko-2015",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kiraak-2015__vennela-kishore__acting_character",
+      "title": "Kiraak",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Professor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kiraak-2015",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "superstar-kidnap-2015__vennela-kishore__acting_character",
+      "title": "Superstar Kidnap",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vennela Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "superstar-kidnap-2015",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bale-bale-magadivoy-2015__vennela-kishore__acting_character",
+      "title": "Bale Bale Magadivoy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lucky's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhale-bhale-magadivoy-2015",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bruce-lee-the-fighter-2015__vennela-kishore__acting_character",
+      "title": "Bruce Lee: The Fighter",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Uganda Yugendhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bruce-lee-the-fighter-2015",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dictator-2016__vennela-kishore__acting_character",
+      "title": "Dictator",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kathyayani's brother",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dictator-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "eluka-majaka-2016__vennela-kishore__acting_character",
+      "title": "Eluka Majaka",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Balu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eluka-majaka-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "supreme-2016__vennela-kishore__acting_character",
+      "title": "Supreme",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Constable Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "supreme-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kshanam-2016__vennela-kishore__acting_character",
+      "title": "Kshanam",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Babu Khan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kshanam-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tuntari-2016__vennela-kishore__acting_character",
+      "title": "Tuntari",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raju's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tuntari-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "savitri-2016__vennela-kishore__acting_character",
+      "title": "Savitri",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "NRI",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "savitri-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "eedo-rakam-aado-rakam-2016__vennela-kishore__acting_character",
+      "title": "Eedo Rakam Aado Rakam",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eedo-rakam-aado-rakam-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "brahmotsavam-2016__vennela-kishore__acting_character",
+      "title": "Brahmotsavam",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lakkavarapu \"Lilly\" Lingaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brahmotsavam-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "janatha-garage-2016__vennela-kishore__acting_cameo",
+      "title": "Janatha Garage",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Pyarelal",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janatha-garage-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gentleman-2016__vennela-kishore__acting_character",
+      "title": "Gentleman",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sudarshanam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gentleman-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manamantha-2016__vennela-kishore__acting_character",
+      "title": "Manamantha",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bhushan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manamantha-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "thikka-2016__vennela-kishore__acting_character",
+      "title": "Thikka",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Jayanth",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thikka-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aatadukundam-raa-2016__vennela-kishore__acting_character",
+      "title": "Aatadukundam Raa",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Karthik's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aatadukundam-raa-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "majnu-2016__vennela-kishore__acting_character",
+      "title": "Majnu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sanjay Leela Bhansali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "majnu-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "eedu-gold-ehe-2016__vennela-kishore__acting_character",
+      "title": "Eedu Gold Ehe",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Railway TC",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eedu-gold-ehe-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nandini-nursing-home-2016__vennela-kishore__acting_character",
+      "title": "Nandini Nursing Home",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ganesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nandini-nursing-home-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ism-2016__vennela-kishore__acting_character",
+      "title": "Ism",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sathya's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ism-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ekkadiki-pothavu-chinnavada-2016__vennela-kishore__acting_character",
+      "title": "Ekkadiki Pothavu Chinnavada",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ekkadiki-pothavu-chinnavada-2016",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "luckunnodu-2017__vennela-kishore__acting_character",
+      "title": "Luckunnodu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "C.E.O. of Kony Solutions",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "luckunnodu-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kittu-unnadu-jagratha-2017__vennela-kishore__acting_character",
+      "title": "Kittu Unnadu Jagratha",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Santhanam's right hand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kittu-unnadu-jagratha-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nenu-local-2017__vennela-kishore__acting_character",
+      "title": "Nenu Local",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Salesman",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-local-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "om-namo-venkatesaya-2017__vennela-kishore__acting_character",
+      "title": "Om Namo Venkatesaya",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Govindarajulu's assistant",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-namo-venkatesaya-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "winner-2017__vennela-kishore__acting_character",
+      "title": "Winner",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Padma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "winner-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "keshava-2017__vennela-kishore__acting_character",
+      "title": "Keshava",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ranga",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "keshava-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rarandoi-veduka-chudham-2017__vennela-kishore__acting_character",
+      "title": "Rarandoi Veduka Chudham",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rarandoi-veduka-chudham-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ami-thumi-2017__vennela-kishore__acting_character",
+      "title": "Ami Thumi",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sri Chilipi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ami-thumi-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "duvvada-jagannadham-2017__vennela-kishore__acting_character",
+      "title": "Duvvada Jagannadham",
+      "alternateTitles": [
+        "DJ",
+        "DJ: Duvvada Jagannadham"
+      ],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Akella Vigneshwara Sharma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "duvvada-jagannadham-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jayadev-2017__vennela-kishore__acting_character",
+      "title": "Jayadev",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Jayadev's brother-in-law",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jayadev-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "goutham-nanda-2017__vennela-kishore__acting_character",
+      "title": "Goutham Nanda",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "goutham-nanda-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anando-brahma-2017__vennela-kishore__acting_character",
+      "title": "Anando Brahma",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anando-brahma-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veedevadu-2017__vennela-kishore__acting_character",
+      "title": "Veedevadu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Albert's assistant",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veedevadu-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mahanubhavudu-2017__vennela-kishore__acting_character",
+      "title": "Mahanubhavudu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mahanubhavudu-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raju-gari-gadhi-2-2017__vennela-kishore__acting_character",
+      "title": "Raju Gari Gadhi 2",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raju-gari-gadhi-2-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "balakrishnudu-2017__vennela-kishore__acting_character",
+      "title": "Balakrishnudu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balakrishnudu-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oxygen-2017__vennela-kishore__acting_character",
+      "title": "Oxygen",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Aakash",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oxygen-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hello-2017__vennela-kishore__acting_special_appearance",
+      "title": "Hello",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Bridegroom",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "middle-class-abbayi-2017__vennela-kishore__acting_character",
+      "title": "Middle Class Abbayi",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "middle-class-abbayi-2017",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "agnyaathavaasi-2018__vennela-kishore__acting_character",
+      "title": "Agnyaathavaasi",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bala Subramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "agnyaathavaasi-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chalo-2018__vennela-kishore__acting_character",
+      "title": "Chalo",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Revenge Param",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chalo-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "touch-chesi-chudu-2018__vennela-kishore__acting_character",
+      "title": "Touch Chesi Chudu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "J. Balram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "touch-chesi-chudu-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mla-2018__vennela-kishore__acting_character",
+      "title": "MLA",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sri Chilipi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mla-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naa-peru-surya-2018__vennela-kishore__acting_character",
+      "title": "Naa Peru Surya",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-peru-surya-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jamba-lakidi-pamba-2018__vennela-kishore__acting_character",
+      "title": "Jamba Lakidi Pamba",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lawyer Guvvala Swaroop",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jamba-lakidi-pamba-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "saakshyam-2018__vennela-kishore__acting_character",
+      "title": "Saakshyam",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Viswa's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "saakshyam-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "goodachari-2018__vennela-kishore__acting_character",
+      "title": "Goodachari",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shaam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "goodachari-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chi-la-sow-2018__vennela-kishore__acting_character",
+      "title": "Chi La Sow",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sujith",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chi-la-sow-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "neevevaro-2018__vennela-kishore__acting_character",
+      "title": "Neevevaro",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chekka Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "neevevaro-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sailaja-reddy-alludu-2018__vennela-kishore__acting_character",
+      "title": "Sailaja Reddy Alludu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sailaja-reddy-alludu-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "savyasachi-2018__vennela-kishore__acting_character",
+      "title": "Savyasachi",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kittu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "savyasachi-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "amar-akbar-anthony-2018__vennela-kishore__acting_character",
+      "title": "Amar Akbar Anthony",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Miriyala",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amar-akbar-anthony-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "padi-padi-leche-manasu-2018__vennela-kishore__acting_character",
+      "title": "Padi Padi Leche Manasu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gemini Natarajan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "padi-padi-leche-manasu-2018",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "n-t-r-kathanayakudu-2019__vennela-kishore__acting_character",
+      "title": "N.T.R: Kathanayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rukmanandha Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "n-t-r-kathanayakudu-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "n-t-r-mahanayakudu-2019__vennela-kishore__acting_character",
+      "title": "N.T.R: Mahanayakudu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rukmanandha Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "n-t-r-mahanayakudu-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "crazy-crazy-feeling-2019__vennela-kishore__acting_character",
+      "title": "Crazy Crazy Feeling",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Maheshwar Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "crazy-crazy-feeling-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chitralahari-2019__vennela-kishore__acting_character",
+      "title": "Chitralahari",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chitralahari-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hippi-2019__vennela-kishore__acting_character",
+      "title": "Hippi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Harley Davidson (HD)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hippi-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "abcd-american-born-confused-desi-2019__vennela-kishore__acting_character",
+      "title": "ABCD: American Born Confused Desi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "abcd-american-born-confused-desi-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ninu-veedani-needanu-nene-2019__vennela-kishore__acting_character",
+      "title": "Ninu Veedani Needanu Nene",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Arjun",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninu-veedani-needanu-nene-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "1st-rank-raju-2019__vennela-kishore__acting_character",
+      "title": "1st Rank Raju",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bollywood Bobby",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "1st-rank-raju-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manmadhudu-2-2019__vennela-kishore__acting_character",
+      "title": "Manmadhudu 2",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manmadhudu-2-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "edaina-jaragocchu-2019__vennela-kishore__acting_special_appearance",
+      "title": "Edaina Jaragocchu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Movie director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "edaina-jaragocchu-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kousalya-krishnamurthy-2019__vennela-kishore__acting_character",
+      "title": "Kousalya Krishnamurthy",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Inspector Balram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kousalya-krishnamurthy-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kathanam-2019__vennela-kishore__acting_character",
+      "title": "Kathanam",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Creative Kishore (CK)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kathanam-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "saaho-2019__vennela-kishore__acting_character",
+      "title": "Saaho",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Goswami",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "saaho-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tenali-ramakrishna-ba-bl-2019__vennela-kishore__acting_character",
+      "title": "Tenali Ramakrishna BA. BL",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tenali-ramakrishna-ba-bl-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "arjun-suravaram-2019__vennela-kishore__acting_character",
+      "title": "Arjun Suravaram",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Addala Balaji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arjun-suravaram-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tholu-bommalata-2019__vennela-kishore__acting_character",
+      "title": "Tholu Bommalata",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Santosh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tholu-bommalata-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mathu-vadalara-2019__vennela-kishore__acting_character",
+      "title": "Mathu Vadalara",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mathu-vadalara-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhagyanagara-veedullo-gamattu-2019__vennela-kishore__acting_character",
+      "title": "Bhagyanagara Veedullo Gamattu",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Police Officer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhagyanagara-veedullo-gamattu-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dhrusti-2019__vennela-kishore__acting_character",
+      "title": "Dhrusti",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Adavi Sesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhrusti-2019",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "entha-manchivaadavuraa-2020__vennela-kishore__acting_character",
+      "title": "Entha Manchivaadavuraa",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "entha-manchivaadavuraa-2020",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "disco-raja-2020__vennela-kishore__acting_character",
+      "title": "Disco Raja",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Palguni",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "disco-raja-2020",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jaanu-2020__vennela-kishore__acting_character",
+      "title": "Jaanu",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Murali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaanu-2020",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "solo-brathuke-so-better-2020__vennela-kishore__acting_character",
+      "title": "Solo Brathuke So Better",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Govind Gowda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "solo-brathuke-so-better-2020",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "red-2021__vennela-kishore__acting_character",
+      "title": "Red",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Purushottam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "red-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "alludu-adhurs-2021__vennela-kishore__acting_character",
+      "title": "Alludu Adhurs",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Pandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alludu-adhurs-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bangaru-bullodu-2021__vennela-kishore__acting_character",
+      "title": "Bangaru Bullodu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mahalakshmi's fiancé",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bangaru-bullodu-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kapatadhaari-2021__vennela-kishore__acting_character",
+      "title": "Kapatadhaari",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Gowtham's colleague",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kapatadhaari-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jathi-ratnalu-2021__vennela-kishore__acting_character",
+      "title": "Jathi Ratnalu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chanchalguda Santosh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jathi-ratnalu-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sashi-2021__vennela-kishore__acting_character",
+      "title": "Sashi",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Fathima’s love interest",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sashi-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rang-de-2021__vennela-kishore__acting_character",
+      "title": "Rang De",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Shastri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rang-de-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ichata-vahanamulu-niluparadu-2021__vennela-kishore__acting_character",
+      "title": "Ichata Vahanamulu Niluparadu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sukku",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ichata-vahanamulu-niluparadu-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gully-rowdy-2021__vennela-kishore__acting_character",
+      "title": "Gully Rowdy",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Nemali Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gully-rowdy-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "annabelle-sethupathi-2021__vennela-kishore__acting_character",
+      "title": "Annabelle Sethupathi",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Christian train passenger",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annabelle-sethupathi-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pelli-sandad-2021__vennela-kishore__acting_character",
+      "title": "Pelli SandaD",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chintu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-sandad-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "varudu-kaavalenu-2021__vennela-kishore__acting_character",
+      "title": "Varudu Kaavalenu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varudu-kaavalenu-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manchi-rojulochaie-2021__vennela-kishore__acting_character",
+      "title": "Manchi Rojulochaie",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Doctor Bava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manchi-rojulochaie-2021",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bangarraju-2022__vennela-kishore__acting_character",
+      "title": "Bangarraju",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chinna Bangarraju's uncle",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bangarraju-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hero-2022__vennela-kishore__acting_character",
+      "title": "Hero",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Telemarketing guy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hero-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "khiladi-2022__vennela-kishore__acting_character",
+      "title": "Khiladi",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bobby",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khiladi-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "malli-modalaindi-2022__vennela-kishore__acting_character",
+      "title": "Malli Modalaindi",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "malli-modalaindi-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "son-of-india-2022__vennela-kishore__acting_character",
+      "title": "Son of India",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kishore",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "son-of-india-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aadavallu-meeku-johaarlu-2022__vennela-kishore__acting_character",
+      "title": "Aadavallu Meeku Johaarlu",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Phani",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadavallu-meeku-johaarlu-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "stand-up-rahul-2022__vennela-kishore__acting_character",
+      "title": "Stand Up Rahul",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Steve Jags",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "stand-up-rahul-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "f3-fun-and-frustration-2022__vennela-kishore__acting_character",
+      "title": "F3: Fun and Frustration",
+      "alternateTitles": [
+        "F3"
+      ],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Junior Artist",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "f3-fun-and-frustration-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ashoka-vanamlo-arjuna-kalyanam-2022__vennela-kishore__acting_character",
+      "title": "Ashoka Vanamlo Arjuna Kalyanam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "MLA Rajaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ashoka-vanamlo-arjuna-kalyanam-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "acharya-2022__vennela-kishore__acting_character",
+      "title": "Acharya",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Acharya's disciple",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "acharya-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "gangster-gangaraju-2022__vennela-kishore__acting_character",
+      "title": "Gangster Gangaraju",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bachan Takhur",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gangster-gangaraju-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bimbisara-2022__vennela-kishore__acting_character",
+      "title": "Bimbisara",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Prasadam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bimbisara-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "happy-birthday-2022__vennela-kishore__acting_character",
+      "title": "Happy Birthday",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Union minister Rithwik Sodhi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "happy-birthday-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "first-day-first-show-2022__vennela-kishore__acting_character",
+      "title": "First Day First Show",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Ravi anna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "first-day-first-show-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aa-ammayi-gurinchi-meeku-cheppali-2022__vennela-kishore__acting_character",
+      "title": "Aa Ammayi Gurinchi Meeku Cheppali",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bose",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aa-ammayi-gurinchi-meeku-cheppali-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oke-oka-jeevitham-2022__vennela-kishore__acting_character",
+      "title": "Oke Oka Jeevitham",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oke-oka-jeevitham-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "swathi-muthyam-2022__vennela-kishore__acting_character",
+      "title": "Swathi Muthyam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Bucchi Babu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "swathi-muthyam-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "krishna-vrinda-vihari-2022__vennela-kishore__acting_character",
+      "title": "Krishna Vrinda Vihari",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Satya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishna-vrinda-vihari-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ginna-2022__vennela-kishore__acting_character",
+      "title": "Ginna",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mysore Bujji",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ginna-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "itlu-maredumilli-prajaneekam-2022__vennela-kishore__acting_character",
+      "title": "Itlu Maredumilli Prajaneekam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "English teacher",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "itlu-maredumilli-prajaneekam-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "urvasivo-rakshasivo-2022__vennela-kishore__acting_character",
+      "title": "Urvasivo Rakshasivo",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Satish",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "urvasivo-rakshasivo-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "macherla-niyojakavargam-2022__vennela-kishore__acting_character",
+      "title": "Macherla Niyojakavargam",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Guru",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "macherla-niyojakavargam-2022",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mr-king-2023__vennela-kishore__acting_character",
+      "title": "Mr. King",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Uma Devi’s fiance",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-king-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sathi-gani-rendu-ekaralu-2023__vennela-kishore__acting_character",
+      "title": "Sathi Gani Rendu Ekaralu",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bike Rider",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sathi-gani-rendu-ekaralu-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramabanam-2023__vennela-kishore__acting_character",
+      "title": "Ramabanam",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Savitri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramabanam-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "custody-2023__vennela-kishore__acting_character",
+      "title": "Custody",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Prem",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "custody-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhuvana-vijayam-2023__vennela-kishore__acting_character",
+      "title": "Bhuvana Vijayam",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mute writer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhuvana-vijayam-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anni-manchi-sakunamule-2023__vennela-kishore__acting_character",
+      "title": "Anni Manchi Sakunamule",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Prasad’s son-in-law",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anni-manchi-sakunamule-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "samajavaragamana-2023__vennela-kishore__acting_character",
+      "title": "Samajavaragamana",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kula Shekar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "samajavaragamana-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhola-shankar-2023__vennela-kishore__acting_character",
+      "title": "Bhola Shankar",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Vamshi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bholaa-shankar-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nene-naa-2023__vennela-kishore__acting_character",
+      "title": "Nene Naa",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bobbili Raja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nene-naa-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rules-ranjann-2023__vennela-kishore__acting_character",
+      "title": "Rules Ranjann",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Kamesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rules-ranjann-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "spark-life-2023__vennela-kishore__acting_character",
+      "title": "Spark Life",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Rama Brahmam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "spark-life-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sound-party-2023__vennela-kishore__acting_character",
+      "title": "Sound Party",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sound-party-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "breathe-2023__vennela-kishore__acting_character",
+      "title": "Breathe",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "breathe-2023",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hanu-man-2024__vennela-kishore__acting_character",
+      "title": "Hanu Man",
       "alternateTitles": [],
       "releaseYear": 2024,
       "language": "Telugu",
-      "creditType": "acting_supporting",
-      "roleOrContribution": "Balasubramanyam",
+      "creditType": "acting_character",
+      "roleOrContribution": "Siri Vennela",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "guntur-kaaram-2024",
+      "mappedMovieId": "hanu-man-2024",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ooru-peru-bhairavakona-2024__vennela-kishore__acting_character",
+      "title": "Ooru Peru Bhairavakona",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Doctor Narappa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ooru-peru-bhairavakona-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chaari-111-2024__vennela-kishore__acting_character",
+      "title": "Chaari 111",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Agent Chaari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chaari-111-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhimaa-2024__vennela-kishore__acting_character",
+      "title": "Bhimaa",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sathish",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhimaa-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "the-family-star-2024__vennela-kishore__acting_character",
+      "title": "The Family Star",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Samarth",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "the-family-star-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "baak-2024__vennela-kishore__acting_character",
+      "title": "Baak",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Mason",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baak-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "omg-o-manchi-ghost-2024__vennela-kishore__acting_character",
+      "title": "OMG: O Manchi Ghost",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Aatma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "omg-o-manchi-ghost-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "usha-parinayam-2024__vennela-kishore__acting_character",
+      "title": "Usha Parinayam",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Appadala Anvesh",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "usha-parinayam-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dhoom-dhaam-2024__vennela-kishore__acting_character",
+      "title": "Dhoom Dhaam",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Suhas",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhoom-dhaam-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mathu-vadalara-2-2024__vennela-kishore__acting_character",
+      "title": "Mathu Vadalara 2",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Yuva / Ravi Teja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mathu-vadalara-2-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "srikakulam-sherlock-holmes-2024__vennela-kishore__acting_character",
+      "title": "Srikakulam Sherlock Holmes",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Om / Sherlock Holmes",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srikakulam-sherlock-holmes-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manamey-2024__vennela-kishore__acting_character",
+      "title": "Manamey",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Doctor",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manamey-2024",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "game-changer-2025__vennela-kishore__acting_character",
+      "title": "Game Changer",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Eveteaser",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "game-changer-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramam-raghavam-2025__vennela-kishore__acting_character",
+      "title": "Ramam Raghavam",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Satyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramam-raghavam-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "brahma-anandam-2025__vennela-kishore__acting_character",
+      "title": "Brahma Anandam",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Giri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brahma-anandam-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "14-days-girlfriend-intlo-2025__vennela-kishore__acting_character",
+      "title": "14 Days Girlfriend Intlo",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Creator Kiss",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "14-days-girlfriend-intlo-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "akkada-ammayi-ikkada-abbayi-2025__vennela-kishore__acting_character",
+      "title": "Akkada Ammayi Ikkada Abbayi",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Krishna’s brother-in-law",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akkada-ammayi-ikkada-abbayi-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sarangapani-jathakam-2025__vennela-kishore__acting_character",
+      "title": "Sarangapani Jathakam",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Chandrasekhar \"Chandu\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarangapani-jathakam-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "single-2025__vennela-kishore__acting_character",
+      "title": "Single",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Aravind",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "single-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhairavam-2025__vennela-kishore__acting_character",
+      "title": "Bhairavam",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sundarachari",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhairavam-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hari-hara-veera-mallu-2025__vennela-kishore__acting_character",
+      "title": "Hari Hara Veera Mallu",
+      "alternateTitles": [
+        "Hari Hara Veera Mallu: Part 1 – Sword vs Spirit"
+      ],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hari-hara-veera-mallu-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mithra-mandali-2025__vennela-kishore__acting_character",
+      "title": "Mithra Mandali",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "SI Sagar Chandra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mithra-mandali-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "k-ramp-2025__vennela-kishore__acting_character",
+      "title": "K-Ramp",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Bunty",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "k-ramp-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "santhana-prapthirasthu-2025__vennela-kishore__acting_character",
+      "title": "Santhana Prapthirasthu",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Dr. Bhramaram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "santhana-prapthirasthu-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "premante-2025__vennela-kishore__acting_character",
+      "title": "Premante",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "SI Sampath",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premante-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "champion-2025__vennela-kishore__acting_character",
+      "title": "Champion",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Joseph",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "champion-2025",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhartha-mahasayulaku-wignyapthi-2026__vennela-kishore__acting_character",
+      "title": "Bhartha Mahasayulaku Wignyapthi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Leela",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhartha-mahasayulaku-wignyapthi-2026",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nari-nari-naduma-murari-2026__vennela-kishore__acting_character",
+      "title": "Nari Nari Naduma Murari",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Lawyer Gunashekhar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nari-nari-naduma-murari-2026",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hey-balwanth-2026__vennela-kishore__acting_character",
+      "title": "Hey Balwanth",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Yuvan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hey-balwanth-2026",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raakaasa-2026__vennela-kishore__acting_character",
+      "title": "Raakaasa",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Somu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raakaasa-2026",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bad-boy-karthik-2026__vennela-kishore__acting_character",
+      "title": "Bad Boy Karthik",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Sidappa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bad-boy-karthik-2026",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "jetlee-2026__vennela-kishore__acting_character",
+      "title": "Jetlee",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Satya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jetlee-2026",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "maa-inti-bangaaram-2026__vennela-kishore__acting_cameo",
+      "title": "Maa Inti Bangaaram",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Kiranmayi's husband",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maa-inti-bangaaram-2026",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mahendragiri-vaarahi-2026__vennela-kishore__acting_character",
+      "title": "Mahendragiri Vaarahi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Satyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mahendragiri-vaarahi-2026",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rambha-urvasi-menaka-2026__vennela-kishore__acting_character",
+      "title": "Rambha Urvasi Menaka",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "Indra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rambha-urvasi-menaka-2026",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "comrade-kalyan-2026__vennela-kishore__acting_character",
+      "title": "Comrade Kalyan",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "roleOrContribution": "ACP Pradyuman",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "comrade-kalyan-2026",
+      "sourceRefs": [
+        "Vennela Kishore filmography (https://en.wikipedia.org/wiki/Vennela_Kishore_filmography)"
+      ]
+    },
+    {
+      "candidateId": "d-o-ram-gopal-varma-2013__vennela-kishore__acting_character",
+      "title": "D/O Ram Gopal Varma",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "d-o-ram-gopal-varma-2013",
+      "sourceRefs": [
+        "D/O Ram Gopal Varma (http://www.wikidata.org/entity/Q16247732)"
+      ]
+    },
+    {
+      "candidateId": "chandamama-kathalu-2014__vennela-kishore__acting_character",
+      "title": "Chandamama Kathalu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chandamama-kathalu-2014",
+      "sourceRefs": [
+        "Chandamama Kathalu (http://www.wikidata.org/entity/Q15526601)"
+      ]
+    },
+    {
+      "candidateId": "pushpa-the-rise-2021__vennela-kishore__acting_character",
+      "title": "Pushpa: The Rise",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_character",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pushpa-the-rise-2021",
+      "sourceRefs": [
+        "Pushpa: The Rise (http://www.wikidata.org/entity/Q86751411)"
       ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

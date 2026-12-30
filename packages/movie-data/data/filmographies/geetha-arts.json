@@ -2,68 +2,30 @@
   "cardId": "geetha-arts",
   "displayName": "Geetha Arts",
   "category": "producer",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q5529977",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 12,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geetha_Arts",
+        "discoveredCount": 47,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 41,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 12,
-    "verifiedMovies": 7,
-    "pendingVerification": 5,
+    "uniqueCandidates": 52,
+    "verifiedMovies": 45,
+    "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "gangotri-2003:geetha-arts:presenter:allu-aravind",
-      "title": "Gangotri",
-      "alternateTitles": [],
-      "releaseYear": 2003,
-      "language": "Telugu",
-      "creditType": "presenter",
-      "roleOrContribution": "Presenter (United Producers)",
-      "verificationStatus": "partially_verified",
-      "mappedMovieId": "gangotri-2003",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Gangotri_(film)"
-      ],
-      "notes": "Presenter credit is explicitly non-qualifying for producer cards."
-    },
-    {
-      "candidateId": "andarivaadu-2005:geetha-arts:producer_banner:geetha-arts",
-      "title": "Andarivaadu",
-      "alternateTitles": [],
-      "releaseYear": 2005,
-      "language": "Telugu",
-      "creditType": "producer_banner",
-      "roleOrContribution": "Production house",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "andarivaadu-2005",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Andarivaadu"
-      ]
-    },
-    {
-      "candidateId": "andarivaadu-2005:geetha-arts:producer_individual:allu-aravind",
-      "title": "Andarivaadu",
-      "alternateTitles": [],
-      "releaseYear": 2005,
-      "language": "Telugu",
-      "creditType": "producer_individual",
-      "roleOrContribution": "Producer",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "andarivaadu-2005",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Andarivaadu"
-      ]
-    },
     {
       "candidateId": "jalsa-2008:geetha-arts:producer_banner:geetha-arts",
       "title": "Jalsa",
@@ -107,77 +69,6 @@
       ]
     },
     {
-      "candidateId": "100-percent-love-2011:geetha-arts:producer_banner:geetha-arts",
-      "title": "100% Love",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "producer_banner",
-      "roleOrContribution": "Production house",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "100-percent-love-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
-      ]
-    },
-    {
-      "candidateId": "100-percent-love-2011:geetha-arts:producer_individual:allu-aravind",
-      "title": "100% Love",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "producer_individual",
-      "roleOrContribution": "Producer",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "100-percent-love-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
-      ]
-    },
-    {
-      "candidateId": "badrinath-2011:geetha-arts:producer_banner:geetha-arts",
-      "title": "Badrinath",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "producer_banner",
-      "roleOrContribution": "Production house",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "badrinath-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
-      ]
-    },
-    {
-      "candidateId": "badrinath-2011:geetha-arts:producer_individual:allu-aravind",
-      "title": "Badrinath",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "producer_individual",
-      "roleOrContribution": "Producer",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "badrinath-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
-      ]
-    },
-    {
-      "candidateId": "bhale-bhale-magadivoy-2015:geetha-arts:producer_banner:ga2-pictures",
-      "title": "Bhale Bhale Magadivoy",
-      "alternateTitles": [],
-      "releaseYear": 2015,
-      "language": "Telugu",
-      "creditType": "producer_banner",
-      "roleOrContribution": "Sister banner co-production (Bunny Vasu)",
-      "verificationStatus": "partially_verified",
-      "mappedMovieId": "bhale-bhale-magadivoy-2015",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bhale_Bhale_Magadivoy"
-      ],
-      "notes": "GA2 Pictures is associated with Geetha Arts; not auto-promoted to a confirmed main Geetha Arts banner credit."
-    },
-    {
       "candidateId": "sarrainodu-2016:geetha-arts:producer_banner:geetha-arts",
       "title": "Sarrainodu",
       "alternateTitles": [],
@@ -206,24 +97,11 @@
       ]
     },
     {
-      "candidateId": "geetha-govindam-2018:geetha-arts:producer_individual:allu-aravind",
-      "title": "Geetha Govindam",
-      "alternateTitles": [],
-      "releaseYear": 2018,
-      "language": "Telugu",
-      "creditType": "producer_individual",
-      "roleOrContribution": "Presenter (GA2 Pictures)",
-      "verificationStatus": "partially_verified",
-      "mappedMovieId": "geetha-govindam-2018",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Geetha_Govindam"
-      ],
-      "notes": "Produced by Bunny Vasu under GA2 Pictures and presented by Allu Aravind; kept partially verified pending presenter vs producer policy."
-    },
-    {
       "candidateId": "ala-vaikunthapurramuloo-2020:geetha-arts:producer_banner:geetha-arts",
       "title": "Ala Vaikunthapurramuloo",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Ala Vaikunthapurramloo"
+      ],
       "releaseYear": 2020,
       "language": "Telugu",
       "creditType": "producer_banner",
@@ -237,7 +115,9 @@
     {
       "candidateId": "ala-vaikunthapurramuloo-2020:geetha-arts:producer_individual:allu-aravind",
       "title": "Ala Vaikunthapurramuloo",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Ala Vaikunthapurramloo"
+      ],
       "releaseYear": 2020,
       "language": "Telugu",
       "creditType": "producer_individual",
@@ -249,35 +129,600 @@
       ]
     },
     {
-      "candidateId": "most-eligible-bachelor-2021:geetha-arts:producer_banner:ga2-pictures",
-      "title": "Most Eligible Bachelor",
+      "candidateId": "100-percent-love-2011:geetha-arts:producer_banner:geetha-arts",
+      "title": "100% Love",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "100-percent-love-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "100-percent-love-2011:geetha-arts:producer_individual:allu-aravind",
+      "title": "100% Love",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "100-percent-love-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "andarivaadu-2005:geetha-arts:producer_banner:geetha-arts",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
+      ]
+    },
+    {
+      "candidateId": "andarivaadu-2005:geetha-arts:producer_individual:allu-aravind",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
+      ]
+    },
+    {
+      "candidateId": "badrinath-2011:geetha-arts:producer_banner:geetha-arts",
+      "title": "Badrinath",
+      "alternateTitles": [
+        "Badrinadh"
+      ],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "badrinath-2011:geetha-arts:producer_individual:allu-aravind",
+      "title": "Badrinath",
+      "alternateTitles": [
+        "Badrinadh"
+      ],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "badrinath-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Badrinath_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "bantrothu-bharya-1974__geetha-arts__producer_banner",
+      "title": "Bantrothu Bharya",
+      "alternateTitles": [],
+      "releaseYear": 1974,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bantrothu-bharya-1974",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "devude-digivaste-1975__geetha-arts__producer_banner",
+      "title": "Devude Digivaste",
+      "alternateTitles": [],
+      "releaseYear": 1975,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devude-digivaste-1975",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "maavullo-mahasivudu-1979__geetha-arts__producer_banner",
+      "title": "Maavullo Mahasivudu",
+      "alternateTitles": [],
+      "releaseYear": 1979,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maavullo-mahasivudu-1979",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "yamakinkarudu-1982__geetha-arts__producer_banner",
+      "title": "Yamakinkarudu",
+      "alternateTitles": [],
+      "releaseYear": 1982,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yamakinkarudu-1982",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "hero-1984__geetha-arts__producer_banner",
+      "title": "Hero",
+      "alternateTitles": [],
+      "releaseYear": 1984,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hero-1984",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "vijetha-1985__geetha-arts__producer_banner",
+      "title": "Vijetha",
+      "alternateTitles": [],
+      "releaseYear": 1985,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vijetha-1985",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "aradhana-1987__geetha-arts__producer_banner",
+      "title": "Aradhana",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aradhana-1987",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "pasivadi-pranam-1987__geetha-arts__producer_banner",
+      "title": "Pasivadi Pranam",
+      "alternateTitles": [],
+      "releaseYear": 1987,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pasivadi-pranam-1987",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "attaku-yamudu-ammayiki-mogudu-1989__geetha-arts__producer_banner",
+      "title": "Attaku Yamudu Ammayiki Mogudu",
+      "alternateTitles": [],
+      "releaseYear": 1989,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "athaku-yamudu-ammayiki-mogudu-1989",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "mechanic-alludu-1993__geetha-arts__producer_banner",
+      "title": "Mechanic Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mechanic-alludu-1993",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "akkada-ammayi-ikkada-abbayi-1996__geetha-arts__producer_banner",
+      "title": "Akkada Ammayi Ikkada Abbayi",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "akkada-ammayi-ikkada-abbayi-1996",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "master-1997__geetha-arts__producer_banner",
+      "title": "Master",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "master-1997",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "daddy-2001__geetha-arts__producer_banner",
+      "title": "Daddy",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daddy-2001",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "johnny-2003__geetha-arts__producer_banner",
+      "title": "Johnny",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "johnny-2003",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "happy-2006__geetha-arts__producer_banner",
+      "title": "Happy",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "happy-2006",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "srirastu-subhamastu-2016__geetha-arts__producer_banner",
+      "title": "Srirastu Subhamastu",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "srirastu-subhamastu-2016",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "dhruva-2016__geetha-arts__producer_co_producer",
+      "title": "Dhruva",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "producer_co_producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhruva-2016",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "subhalekha-1982__geetha-arts__producer_banner",
+      "title": "Subhalekha",
+      "alternateTitles": [],
+      "releaseYear": 1982,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "subhalekha-1982",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "rowdy-alludu-1991__geetha-arts__producer_banner",
+      "title": "Rowdy Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rowdy-alludu-1991",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "annayya-2000__geetha-arts__producer_banner",
+      "title": "Annayya",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annayya-2000",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "s-p-parasuram-1994__geetha-arts__producer_banner",
+      "title": "S. P. Parasuram",
+      "alternateTitles": [],
+      "releaseYear": 1994,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "s-p-parasuram-1994",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "pelli-sandadi-1996__geetha-arts__producer_banner",
+      "title": "Pelli Sandadi",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pelli-sandadi-1996",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "paradesi-1998__geetha-arts__producer_banner",
+      "title": "Paradesi",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "paradesi-1998",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "pellam-oorelithe-2003__geetha-arts__producer_banner",
+      "title": "Pellam Oorelithe",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pellam-oorelithe-2003",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "intlo-srimathi-veedhilo-kumari-2004__geetha-arts__producer_banner",
+      "title": "Intlo Srimathi Veedhilo Kumari",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "intlo-srimathi-veedhilo-kumari-2004",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "bunny-2005__geetha-arts__producer_banner",
+      "title": "Bunny",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bunny-2005",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "taxiwaala-2018__geetha-arts__producer_co_producer",
+      "title": "Taxiwaala",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_co_producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "taxiwala-2018",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "prati-roju-pandage-2019__geetha-arts__producer_co_producer",
+      "title": "Prati Roju Pandage",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_co_producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "prati-roju-pandage-2019",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "chaavu-kaburu-challaga-2021__geetha-arts__producer_banner",
+      "title": "Chaavu Kaburu Challaga",
       "alternateTitles": [],
       "releaseYear": 2021,
       "language": "Telugu",
       "creditType": "producer_banner",
-      "roleOrContribution": "Sister banner production (Bunny Vas, Vasu Varma)",
-      "verificationStatus": "partially_verified",
-      "mappedMovieId": "most-eligible-bachelor-2021",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chaavu-kaburu-challaga-2021",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Most_Eligible_Bachelor"
-      ],
-      "notes": "Kept partially_verified pending GA2 Pictures / Geetha Arts banner policy decision."
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
     },
     {
-      "candidateId": "thandel-2025:geetha-arts:presenter:allu-aravind",
-      "title": "Thandel",
+      "candidateId": "pakka-commercial-2022__geetha-arts__producer_co_producer",
+      "title": "Pakka Commercial",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_co_producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pakka-commercial-2022",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "urvasivo-rakshasivo-2022__geetha-arts__producer_co_producer",
+      "title": "Urvasivo Rakshasivo",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_co_producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "urvasivo-rakshasivo-2022",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "18-pages-2022__geetha-arts__producer_co_producer",
+      "title": "18 Pages",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_co_producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "18-pages-2022",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "vinaro-bhagyamu-vishnu-katha-2023__geetha-arts__producer_banner",
+      "title": "Vinaro Bhagyamu Vishnu Katha",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vinaro-bhagyamu-vishnu-katha-2023",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "kotabommali-ps-2023__geetha-arts__producer_banner",
+      "title": "Kotabommali PS",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kotabommali-ps-2023",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "ambajipeta-marriage-band-2024__geetha-arts__producer_banner",
+      "title": "Ambajipeta Marriage Band",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ambajipeta-marriage-band-2024",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "aay-2024__geetha-arts__producer_banner",
+      "title": "Aay",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aay-2024",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "ghani-2022__geetha-arts__producer_banner",
+      "title": "Ghani",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ghani-2022",
+      "sourceRefs": [
+        "Geetha Arts (https://en.wikipedia.org/wiki/Geetha_Arts)"
+      ]
+    },
+    {
+      "candidateId": "taxiwala-2018__geetha-arts__producer_banner",
+      "title": "Taxiwala",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "taxiwala-2018",
+      "sourceRefs": [
+        "Taxiwala (http://www.wikidata.org/entity/Q55642221)"
+      ]
+    },
+    {
+      "candidateId": "single-film-2025__geetha-arts__producer_banner",
+      "title": "Single (film)",
       "alternateTitles": [],
       "releaseYear": 2025,
       "language": "Telugu",
-      "creditType": "presenter",
-      "roleOrContribution": "Presenter (Geetha Arts / Bunny Vasu)",
-      "verificationStatus": "partially_verified",
-      "mappedMovieId": "thandel-2025",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "single-film-2025",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Thandel"
-      ],
-      "notes": "Presenter credit is explicitly non-qualifying for producer cards pending banner policy review."
+        "Single (film) (http://www.wikidata.org/entity/Q134389880)"
+      ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

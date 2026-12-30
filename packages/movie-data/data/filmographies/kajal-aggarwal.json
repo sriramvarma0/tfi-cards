@@ -2,39 +2,30 @@
   "cardId": "kajal-aggarwal",
   "displayName": "Kajal Aggarwal",
   "category": "heroine",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q224962",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 11,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography",
+        "discoveredCount": 36,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 24,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 11,
-    "verifiedMovies": 11,
+    "uniqueCandidates": 36,
+    "verifiedMovies": 36,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "arya-2-2009:kajal-aggarwal:acting_lead:kajal-aggarwal",
-      "title": "Arya 2",
-      "alternateTitles": [],
-      "releaseYear": 2009,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Geetha",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "arya-2-2009",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Arya_2"
-      ]
-    },
     {
       "candidateId": "magadheera-2009:kajal-aggarwal:acting_lead:kajal-aggarwal",
       "title": "Magadheera",
@@ -47,20 +38,6 @@
       "mappedMovieId": "magadheera-2009",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Magadheera"
-      ]
-    },
-    {
-      "candidateId": "mr-perfect-2011:kajal-aggarwal:acting_lead:kajal-aggarwal",
-      "title": "Mr. Perfect",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Priya",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mr-perfect-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mr._Perfect_(film)"
       ]
     },
     {
@@ -78,34 +55,6 @@
       ]
     },
     {
-      "candidateId": "baadshah-2013:kajal-aggarwal:acting_lead:kajal-aggarwal",
-      "title": "Baadshah",
-      "alternateTitles": [],
-      "releaseYear": 2013,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Janaki",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "baadshah-2013",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
-      ]
-    },
-    {
-      "candidateId": "yevadu-2014:kajal-aggarwal:acting_cameo:kajal-aggarwal",
-      "title": "Yevadu",
-      "alternateTitles": [],
-      "releaseYear": 2014,
-      "language": "Telugu",
-      "creditType": "acting_cameo",
-      "roleOrContribution": "Deepthi (cameo)",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "yevadu-2014",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Yevadu"
-      ]
-    },
-    {
       "candidateId": "temper-2015:kajal-aggarwal:acting_lead:kajal-aggarwal",
       "title": "Temper",
       "alternateTitles": [],
@@ -120,17 +69,59 @@
       ]
     },
     {
-      "candidateId": "sardaar-gabbar-singh-2016:kajal-aggarwal:acting_lead:kajal-aggarwal",
-      "title": "Sardaar Gabbar Singh",
+      "candidateId": "bhagavanth-kesari-2023:kajal-aggarwal:acting_lead:kajal-aggarwal",
+      "title": "Bhagavanth Kesari",
       "alternateTitles": [],
-      "releaseYear": 2016,
+      "releaseYear": 2023,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "Arshi",
+      "roleOrContribution": "Dr. Kathyayani",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "sardaar-gabbar-singh-2016",
+      "mappedMovieId": "bhagavanth-kesari-2023",
       "sourceRefs": [
-        "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+        "https://en.wikipedia.org/wiki/Bhagavanth_Kesari"
+      ]
+    },
+    {
+      "candidateId": "arya-2-2009:kajal-aggarwal:acting_lead:kajal-aggarwal",
+      "title": "Arya 2",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Geetha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arya-2-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Arya_2"
+      ]
+    },
+    {
+      "candidateId": "mr-perfect-2011:kajal-aggarwal:acting_lead:kajal-aggarwal",
+      "title": "Mr. Perfect",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Priya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-perfect-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mr._Perfect_(film)"
+      ]
+    },
+    {
+      "candidateId": "yevadu-2014:kajal-aggarwal:acting_cameo:kajal-aggarwal",
+      "title": "Yevadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Deepthi (cameo)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yevadu-2014",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Yevadu"
       ]
     },
     {
@@ -162,19 +153,385 @@
       ]
     },
     {
-      "candidateId": "bhagavanth-kesari-2023:kajal-aggarwal:acting_lead:kajal-aggarwal",
-      "title": "Bhagavanth Kesari",
+      "candidateId": "baadshah-2013:kajal-aggarwal:acting_lead:kajal-aggarwal",
+      "title": "Baadshah",
       "alternateTitles": [],
-      "releaseYear": 2023,
+      "releaseYear": 2013,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "Dr. Kathyayani",
+      "roleOrContribution": "Janaki",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "bhagavanth-kesari-2023",
+      "mappedMovieId": "baadshah-2013",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bhagavanth_Kesari"
+        "https://en.wikipedia.org/wiki/Baadshah_(2013_film)"
+      ]
+    },
+    {
+      "candidateId": "sardaar-gabbar-singh-2016:kajal-aggarwal:acting_lead:kajal-aggarwal",
+      "title": "Sardaar Gabbar Singh",
+      "alternateTitles": [
+        "Sardar Gabbar Singh"
+      ],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Arshi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sardaar-gabbar-singh-2016",
+      "sourceRefs": [
+        "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+      ]
+    },
+    {
+      "candidateId": "lakshmi-kalyanam-2007__kajal-aggarwal__acting_lead",
+      "title": "Lakshmi Kalyanam",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lakshmi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "lakshmi-kalyanam-2007",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chandamama-2007__kajal-aggarwal__acting_lead",
+      "title": "Chandamama",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Maha Lakshmi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chandamama-2007",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pourudu-2008__kajal-aggarwal__acting_lead",
+      "title": "Pourudu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Samyukhta",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pourudu-2008",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aatadista-2008__kajal-aggarwal__acting_lead",
+      "title": "Aatadista",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sunanda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aatadista-2008",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ganesh-2009__kajal-aggarwal__acting_lead",
+      "title": "Ganesh",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Divya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ganesh-2009",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "om-shanti-2010__kajal-aggarwal__acting_lead",
+      "title": "Om Shanti",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Meghana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "om-shanti-2010",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "darling-2010__kajal-aggarwal__acting_lead",
+      "title": "Darling",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nandini",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "darling-2010",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "brindavanam-2010__kajal-aggarwal__acting_lead",
+      "title": "Brindavanam",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhumi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brindavanam-2010",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veera-2011__kajal-aggarwal__acting_lead",
+      "title": "Veera",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chitra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veera-2011",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dhada-2011__kajal-aggarwal__acting_lead",
+      "title": "Dhada",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rhea",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhada-2011",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sarocharu-2012__kajal-aggarwal__acting_lead",
+      "title": "Sarocharu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sandhya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarocharu-2012",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naayak-2013__kajal-aggarwal__acting_lead",
+      "title": "Naayak",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Madhu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naayak-2013",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "govindudu-andarivadele-2014__kajal-aggarwal__acting_lead",
+      "title": "Govindudu Andarivadele",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Satya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "govindudu-andarivadele-2014",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "size-zero-2015__kajal-aggarwal__acting_special_appearance",
+      "title": "Size Zero",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Herself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "size-zero-2015",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "brahmotsavam-2016__kajal-aggarwal__acting_lead",
+      "title": "Brahmotsavam",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kasi Annapurna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "brahmotsavam-2016",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "janatha-garage-2016__kajal-aggarwal__acting_special_appearance",
+      "title": "Janatha Garage",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Herself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "janatha-garage-2016",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "awe-2018__kajal-aggarwal__acting_lead",
+      "title": "Awe",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kali",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "awe-2018",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mla-2018__kajal-aggarwal__acting_lead",
+      "title": "MLA",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Indu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mla-2018",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kavacham-2018__kajal-aggarwal__acting_lead",
+      "title": "Kavacham",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Samyuktha Chaganti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kavacham-2018",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sita-2019__kajal-aggarwal__acting_lead",
+      "title": "Sita",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "V. Sita Maha Lakshmi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sita-2019",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ranarangam-2019__kajal-aggarwal__acting_lead",
+      "title": "Ranarangam",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Geetha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ranarangam-2019",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mosagallu-2021__kajal-aggarwal__acting_lead",
+      "title": "Mosagallu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anu Mukund",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mosagallu-2021",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "satyabhama-2024__kajal-aggarwal__acting_lead",
+      "title": "Satyabhama",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Satyabhama \"Satya\" IPS",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "satyabhama-2024",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kannappa-2025__kajal-aggarwal__acting_special_appearance",
+      "title": "Kannappa",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Goddess Gnana Prasonnambika (Parvati)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kannappa-2025",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dada-2026-2__kajal-aggarwal__acting_lead",
+      "title": "Dada",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suryadevara Nandini Varma",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dada-2026-2",
+      "sourceRefs": [
+        "Kajal Aggarwal filmography (https://en.wikipedia.org/wiki/Kajal_Aggarwal_filmography)"
       ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

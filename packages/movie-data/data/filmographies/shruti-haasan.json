@@ -2,39 +2,30 @@
   "cardId": "shruti-haasan",
   "displayName": "Shruti Haasan",
   "category": "heroine",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q331155",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 10,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shruti_Haasan_filmography",
+        "discoveredCount": 21,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 12,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 10,
-    "verifiedMovies": 10,
+    "uniqueCandidates": 22,
+    "verifiedMovies": 22,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "gabbar-singh-2012:shruti-haasan:acting_lead:shruti-haasan",
-      "title": "Gabbar Singh",
-      "alternateTitles": [],
-      "releaseYear": 2012,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Bhagyalakshmi",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "gabbar-singh-2012",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)"
-      ]
-    },
     {
       "candidateId": "race-gurram-2014:shruti-haasan:acting_lead:shruti-haasan",
       "title": "Race Gurram",
@@ -47,20 +38,6 @@
       "mappedMovieId": "race-gurram-2014",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Race_Gurram"
-      ]
-    },
-    {
-      "candidateId": "yevadu-2014:shruti-haasan:acting_lead:shruti-haasan",
-      "title": "Yevadu",
-      "alternateTitles": [],
-      "releaseYear": 2014,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Manju",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "yevadu-2014",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Yevadu"
       ]
     },
     {
@@ -78,6 +55,48 @@
       ]
     },
     {
+      "candidateId": "krack-2021:shruti-haasan:acting_lead:shruti-haasan",
+      "title": "Krack",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kalyani",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krack-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Krack_(2021_film)"
+      ]
+    },
+    {
+      "candidateId": "waltair-veerayya-2023:shruti-haasan:acting_lead:shruti-haasan",
+      "title": "Waltair Veerayya",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sridevi / Athidhi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "waltair-veerayya-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+      ]
+    },
+    {
+      "candidateId": "veera-simha-reddy-2023:shruti-haasan:acting_lead:shruti-haasan",
+      "title": "Veera Simha Reddy",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Isha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veera-simha-reddy-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Veera_Simha_Reddy"
+      ]
+    },
+    {
       "candidateId": "premam-2016:shruti-haasan:acting_lead:shruti-haasan",
       "title": "Premam",
       "alternateTitles": [],
@@ -92,17 +111,31 @@
       ]
     },
     {
-      "candidateId": "krack-2021:shruti-haasan:acting_lead:shruti-haasan",
-      "title": "Krack",
+      "candidateId": "gabbar-singh-2012:shruti-haasan:acting_lead:shruti-haasan",
+      "title": "Gabbar Singh",
       "alternateTitles": [],
-      "releaseYear": 2021,
+      "releaseYear": 2012,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "Kalyani",
+      "roleOrContribution": "Bhagyalakshmi",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "krack-2021",
+      "mappedMovieId": "gabbar-singh-2012",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Krack_(2021_film)"
+        "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)"
+      ]
+    },
+    {
+      "candidateId": "yevadu-2014:shruti-haasan:acting_lead:shruti-haasan",
+      "title": "Yevadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Manju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yevadu-2014",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Yevadu"
       ]
     },
     {
@@ -122,7 +155,9 @@
     {
       "candidateId": "salaar-part-1-ceasefire-2023:shruti-haasan:acting_lead:shruti-haasan",
       "title": "Salaar: Part 1 – Ceasefire",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Salaar"
+      ],
       "releaseYear": 2023,
       "language": "Telugu",
       "creditType": "acting_lead",
@@ -134,33 +169,172 @@
       ]
     },
     {
-      "candidateId": "veera-simha-reddy-2023:shruti-haasan:acting_lead:shruti-haasan",
-      "title": "Veera Simha Reddy",
+      "candidateId": "anaganaga-o-dheerudu-2011__shruti-haasan__acting_lead",
+      "title": "Anaganaga O Dheerudu",
       "alternateTitles": [],
-      "releaseYear": 2023,
+      "releaseYear": 2011,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "Isha",
+      "roleOrContribution": "Priya",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "veera-simha-reddy-2023",
+      "mappedMovieId": "anaganaga-o-dheerudu-2011",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Veera_Simha_Reddy"
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
       ]
     },
     {
-      "candidateId": "waltair-veerayya-2023:shruti-haasan:acting_lead:shruti-haasan",
-      "title": "Waltair Veerayya",
+      "candidateId": "oh-my-friend-2011__shruti-haasan__acting_lead",
+      "title": "Oh My Friend",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Siri Chandana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oh-my-friend-2011",
+      "sourceRefs": [
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
+      ]
+    },
+    {
+      "candidateId": "balupu-2013__shruti-haasan__acting_lead",
+      "title": "Balupu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Shruti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balupu-2013",
+      "sourceRefs": [
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ramayya-vasthavayya-2013__shruti-haasan__acting_lead",
+      "title": "Ramayya Vasthavayya",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ammulu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramayya-vasthavayya-2013",
+      "sourceRefs": [
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aagadu-2014__shruti-haasan__acting_special_appearance",
+      "title": "Aagadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Dancer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aagadu-2014",
+      "sourceRefs": [
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
+      ]
+    },
+    {
+      "candidateId": "katamarayudu-2017__shruti-haasan__acting_lead",
+      "title": "Katamarayudu",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Avanthika",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "katamarayudu-2017",
+      "sourceRefs": [
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pitta-kathalu-2021__shruti-haasan__acting_lead",
+      "title": "Pitta Kathalu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Divya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pitta-kathalu-2021",
+      "sourceRefs": [
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hi-nanna-2023__shruti-haasan__acting_special_appearance",
+      "title": "Hi Nanna",
       "alternateTitles": [],
       "releaseYear": 2023,
       "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Sridevi / Athidhi",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Model",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "waltair-veerayya-2023",
+      "mappedMovieId": "hi-nanna-2023",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
+      ]
+    },
+    {
+      "candidateId": "silent-screams-2026__shruti-haasan__acting_narration",
+      "title": "Silent Screams",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_narration",
+      "roleOrContribution": "Narrator",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "silent-screams-2026",
+      "sourceRefs": [
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
+      ]
+    },
+    {
+      "candidateId": "peddi-2026__shruti-haasan__acting_special_appearance",
+      "title": "Peddi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Bella Adilakshmi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "peddi-2026",
+      "sourceRefs": [
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aakasamlo-oka-tara-2026__shruti-haasan__acting_lead",
+      "title": "Aakasamlo Oka Tara",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rohini Cariappa",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aakasamlo-oka-tara-2026",
+      "sourceRefs": [
+        "Shruti Haasan filmography (https://en.wikipedia.org/wiki/Shruti_Haasan_filmography)"
+      ]
+    },
+    {
+      "candidateId": "once-upon-a-warrior-2011__shruti-haasan__acting_lead",
+      "title": "Once Upon a Warrior",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "once-upon-a-warrior-2011",
+      "sourceRefs": [
+        "Once Upon a Warrior (http://www.wikidata.org/entity/Q3473876)"
       ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

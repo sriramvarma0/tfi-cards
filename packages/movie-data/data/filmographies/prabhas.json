@@ -2,20 +2,25 @@
   "cardId": "prabhas",
   "displayName": "Prabhas",
   "category": "hero",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q3136554",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 8,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prabhas_filmography",
+        "discoveredCount": 25,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 28,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 8,
-    "verifiedMovies": 8,
+    "uniqueCandidates": 26,
+    "verifiedMovies": 26,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -24,7 +29,9 @@
     {
       "candidateId": "chatrapathi-2005:prabhas:acting_lead:prabhas",
       "title": "Chatrapathi",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Chhatrapati"
+      ],
       "releaseYear": 2005,
       "language": "Telugu",
       "creditType": "acting_lead",
@@ -33,20 +40,6 @@
       "mappedMovieId": "chatrapathi-2005",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Chatrapathi_(2005_film)"
-      ]
-    },
-    {
-      "candidateId": "mr-perfect-2011:prabhas:acting_lead:prabhas",
-      "title": "Mr. Perfect",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Vicky",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mr-perfect-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mr._Perfect_(film)"
       ]
     },
     {
@@ -92,6 +85,34 @@
       ]
     },
     {
+      "candidateId": "kalki-2898-ad-2024:prabhas:acting_lead:prabhas",
+      "title": "Kalki 2898 AD",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhairava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalki-2898-ad-2024",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Kalki_2898_AD"
+      ]
+    },
+    {
+      "candidateId": "mr-perfect-2011:prabhas:acting_lead:prabhas",
+      "title": "Mr. Perfect",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vicky",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-perfect-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mr._Perfect_(film)"
+      ]
+    },
+    {
       "candidateId": "radhe-shyam-2022:prabhas:acting_lead:prabhas",
       "title": "Radhe Shyam",
       "alternateTitles": [],
@@ -108,7 +129,9 @@
     {
       "candidateId": "salaar-part-1-ceasefire-2023:prabhas:acting_lead:prabhas",
       "title": "Salaar: Part 1 – Ceasefire",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "Salaar"
+      ],
       "releaseYear": 2023,
       "language": "Telugu",
       "creditType": "acting_lead",
@@ -120,19 +143,255 @@
       ]
     },
     {
-      "candidateId": "kalki-2898-ad-2024:prabhas:acting_lead:prabhas",
-      "title": "Kalki 2898 AD",
+      "candidateId": "eeswar-2002__prabhas__acting_lead",
+      "title": "Eeswar",
       "alternateTitles": [],
-      "releaseYear": 2024,
+      "releaseYear": 2002,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "Bhairava",
+      "roleOrContribution": "Eeswar",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "kalki-2898-ad-2024",
+      "mappedMovieId": "eeswar-2002",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Kalki_2898_AD"
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "raghavendra-2003__prabhas__acting_lead",
+      "title": "Raghavendra",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "raghavendra-2003",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "varsham-2004__prabhas__acting_lead",
+      "title": "Varsham",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Venkat",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varsham-2004",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adavi-ramudu-2004__prabhas__acting_lead",
+      "title": "Adavi Ramudu",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ramudu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adavi-ramudu-2004",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chakram-2005__prabhas__acting_lead",
+      "title": "Chakram",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chakram",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chakram-2005",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "pournami-2006__prabhas__acting_lead",
+      "title": "Pournami",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sivakeshava Naidu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pournami-2006",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "yogi-2007__prabhas__acting_lead",
+      "title": "Yogi",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Eeswar Prasad / Yogi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yogi-2007",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "munna-2007__prabhas__acting_lead",
+      "title": "Munna",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mahesh Kumar/Munna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "munna-2007",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bujjigadu-2008__prabhas__acting_lead",
+      "title": "Bujjigadu",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bujji / Lingaraju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bujjigadu-2008",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "billa-2009__prabhas__acting_lead",
+      "title": "Billa",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "David Billa and Ranga",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "billa-2009",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ek-niranjan-2009__prabhas__acting_lead",
+      "title": "Ek Niranjan",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chotu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ek-niranjan-2009",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "darling-2010__prabhas__acting_lead",
+      "title": "Darling",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Prabhas / Prabha",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "darling-2010",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "rebel-2012__prabhas__acting_lead",
+      "title": "Rebel",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Rishi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rebel-2012",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "saaho-2019__prabhas__acting_lead",
+      "title": "Saaho",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Siddhanth Nandan Saaho / Ashok Chakravarthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "saaho-2019",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "adipurush-2023__prabhas__acting_lead",
+      "title": "Adipurush",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raghava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adipurush-2023",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "baahubali-the-epic-2025__prabhas__acting_lead",
+      "title": "Baahubali: The Epic",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baahubali-the-epic-2025",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "the-rajasaab-2026__prabhas__acting_lead",
+      "title": "The RajaSaab",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raju \"Rajasaab\"",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "the-rajasaab-2026",
+      "sourceRefs": [
+        "Prabhas filmography (https://en.wikipedia.org/wiki/Prabhas_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mirai-2025-film-2025__prabhas__acting_lead",
+      "title": "Mirai (2025 film)",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mirai-2025-film-2025",
+      "sourceRefs": [
+        "Mirai (2025 film) (http://www.wikidata.org/entity/Q132794955)"
       ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

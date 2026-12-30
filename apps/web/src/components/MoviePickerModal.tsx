@@ -1,5 +1,5 @@
-import { MOVIES } from "@tfi-cards/movie-data/catalog";
-import type { Card, Movie } from "@tfi-cards/shared-types";
+import { MOVIES, type MovieSummary } from "@tfi-cards/movie-data/catalog";
+import type { Card } from "@tfi-cards/shared-types";
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { MoveFeedback } from "../store/useRoomStore";
@@ -14,7 +14,7 @@ interface MoviePickerModalProps {
   onDrawInstead: () => void;
 }
 
-const SORTED_MOVIES: readonly Movie[] = [...MOVIES].sort((a, b) => {
+const SORTED_MOVIES: readonly MovieSummary[] = [...MOVIES].sort((a, b) => {
   if (b.releaseYear !== a.releaseYear) return b.releaseYear - a.releaseYear;
   return a.title.localeCompare(b.title);
 });

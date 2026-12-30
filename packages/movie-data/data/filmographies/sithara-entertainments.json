@@ -2,25 +2,109 @@
   "cardId": "sithara-entertainments",
   "displayName": "Sithara Entertainments",
   "category": "producer",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": null,
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 9,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S._Radha_Krishna",
+        "discoveredCount": 19,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 9,
-    "verifiedMovies": 8,
-    "pendingVerification": 1,
+    "uniqueCandidates": 29,
+    "verifiedMovies": 22,
+    "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
+    {
+      "candidateId": "jersey-2019:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Jersey",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jersey-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "jersey-2019:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Jersey",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jersey-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "bheemla-nayak-2022:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Bheemla Nayak",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheemla-nayak-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheemla_Nayak"
+      ]
+    },
+    {
+      "candidateId": "bheemla-nayak-2022:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Bheemla Nayak",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bheemla-nayak-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bheemla_Nayak"
+      ]
+    },
+    {
+      "candidateId": "daaku-maharaaj-2025:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Daaku Maharaaj",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "roleOrContribution": "Production house",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daaku-maharaaj-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Daaku_Maharaaj"
+      ]
+    },
+    {
+      "candidateId": "daaku-maharaaj-2025:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Daaku Maharaaj",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "producer_individual",
+      "roleOrContribution": "Producer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daaku-maharaaj-2025",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Daaku_Maharaaj"
+      ]
+    },
     {
       "candidateId": "babu-bangaram-2016:sithara-entertainments:producer_banner:sithara-entertainments",
       "title": "Babu Bangaram",
@@ -64,34 +148,6 @@
       ]
     },
     {
-      "candidateId": "jersey-2019:sithara-entertainments:producer_banner:sithara-entertainments",
-      "title": "Jersey",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "producer_banner",
-      "roleOrContribution": "Production house",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "jersey-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
-      ]
-    },
-    {
-      "candidateId": "jersey-2019:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
-      "title": "Jersey",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "producer_individual",
-      "roleOrContribution": "Producer",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "jersey-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Jersey_(2019_film)"
-      ]
-    },
-    {
       "candidateId": "bheeshma-2020:sithara-entertainments:producer_banner:sithara-entertainments",
       "title": "Bheeshma",
       "alternateTitles": [],
@@ -117,77 +173,6 @@
       "mappedMovieId": "bheeshma-2020",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Bheeshma_(film)"
-      ]
-    },
-    {
-      "candidateId": "bheemla-nayak-2022:sithara-entertainments:producer_banner:sithara-entertainments",
-      "title": "Bheemla Nayak",
-      "alternateTitles": [],
-      "releaseYear": 2022,
-      "language": "Telugu",
-      "creditType": "producer_banner",
-      "roleOrContribution": "Production house",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "bheemla-nayak-2022",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bheemla_Nayak"
-      ]
-    },
-    {
-      "candidateId": "bheemla-nayak-2022:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
-      "title": "Bheemla Nayak",
-      "alternateTitles": [],
-      "releaseYear": 2022,
-      "language": "Telugu",
-      "creditType": "producer_individual",
-      "roleOrContribution": "Producer",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "bheemla-nayak-2022",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bheemla_Nayak"
-      ]
-    },
-    {
-      "candidateId": "guntur-kaaram-2024:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
-      "title": "Guntur Kaaram",
-      "alternateTitles": [],
-      "releaseYear": 2024,
-      "language": "Telugu",
-      "creditType": "producer_individual",
-      "roleOrContribution": "Co/executive producer (Haarika & Hassine Creations main banner)",
-      "verificationStatus": "partially_verified",
-      "mappedMovieId": "guntur-kaaram-2024",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Guntur_Kaaram"
-      ],
-      "notes": "Main production banner is Haarika & Hassine Creations; not promoted to confirmed Sithara Entertainments credit."
-    },
-    {
-      "candidateId": "lucky-baskhar-2024:sithara-entertainments:producer_banner:sithara-entertainments",
-      "title": "Lucky Baskhar",
-      "alternateTitles": [],
-      "releaseYear": 2024,
-      "language": "Telugu",
-      "creditType": "producer_banner",
-      "roleOrContribution": "Production house",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "lucky-baskhar-2024",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Lucky_Baskhar"
-      ]
-    },
-    {
-      "candidateId": "lucky-baskhar-2024:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
-      "title": "Lucky Baskhar",
-      "alternateTitles": [],
-      "releaseYear": 2024,
-      "language": "Telugu",
-      "creditType": "producer_individual",
-      "roleOrContribution": "Producer",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "lucky-baskhar-2024",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Lucky_Baskhar"
       ]
     },
     {
@@ -219,33 +204,215 @@
       ]
     },
     {
-      "candidateId": "daaku-maharaaj-2025:sithara-entertainments:producer_banner:sithara-entertainments",
-      "title": "Daaku Maharaaj",
+      "candidateId": "lucky-baskhar-2024:sithara-entertainments:producer_banner:sithara-entertainments",
+      "title": "Lucky Baskhar",
       "alternateTitles": [],
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "language": "Telugu",
       "creditType": "producer_banner",
       "roleOrContribution": "Production house",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "daaku-maharaaj-2025",
+      "mappedMovieId": "lucky-baskhar-2024",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Daaku_Maharaaj"
+        "https://en.wikipedia.org/wiki/Lucky_Baskhar"
       ]
     },
     {
-      "candidateId": "daaku-maharaaj-2025:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
-      "title": "Daaku Maharaaj",
+      "candidateId": "lucky-baskhar-2024:sithara-entertainments:producer_individual:suryadevara-naga-vamsi",
+      "title": "Lucky Baskhar",
       "alternateTitles": [],
-      "releaseYear": 2025,
+      "releaseYear": 2024,
       "language": "Telugu",
       "creditType": "producer_individual",
       "roleOrContribution": "Producer",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "daaku-maharaaj-2025",
+      "mappedMovieId": "lucky-baskhar-2024",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Daaku_Maharaaj"
+        "https://en.wikipedia.org/wiki/Lucky_Baskhar"
+      ]
+    },
+    {
+      "candidateId": "chal-mohan-ranga-2018__sithara-entertainments__producer_banner",
+      "title": "Chal Mohan Ranga",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chal-mohan-ranga-2018",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "shailaja-reddy-alludu-2018__sithara-entertainments__producer_banner",
+      "title": "Shailaja Reddy Alludu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sailaja-reddy-alludu-2018",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "maa-vintha-gaadha-vinuma-2020__sithara-entertainments__producer_banner",
+      "title": "Maa Vintha Gaadha Vinuma",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maa-vintha-gaadha-vinuma-2020",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "rang-de-2021__sithara-entertainments__producer_banner",
+      "title": "Rang De",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rang-de-2021",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "varudu-kaavalenu-2021__sithara-entertainments__producer_banner",
+      "title": "Varudu Kaavalenu",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varudu-kaavalenu-2021",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "dj-tillu-2022__sithara-entertainments__producer_banner",
+      "title": "DJ Tillu",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dj-tillu-2022",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "sir-2023__sithara-entertainments__producer_banner",
+      "title": "Sir",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sir-2023",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "mad-2023__sithara-entertainments__producer_banner",
+      "title": "MAD",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mad-2023",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "aadikeshava-2023__sithara-entertainments__producer_banner",
+      "title": "Aadikeshava",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadikeshava-2023",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "gangs-of-godavari-2024__sithara-entertainments__producer_banner",
+      "title": "Gangs of Godavari",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gangs-of-godavari-2024",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "mechanic-rocky-2024__sithara-entertainments__producer_banner",
+      "title": "Mechanic Rocky",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mechanic-rocky-2024",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "mad-square-2025__sithara-entertainments__producer_banner",
+      "title": "Mad Square",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mad-square-2025",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "kingdom-2025__sithara-entertainments__producer_banner",
+      "title": "Kingdom",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kingdom-2025",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
+      ]
+    },
+    {
+      "candidateId": "mass-jathara-2025__sithara-entertainments__producer_banner",
+      "title": "Mass Jathara",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "producer_banner",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mass-jathara-2025",
+      "sourceRefs": [
+        "Sithara Entertainments (compiled from verified film articles) (https://en.wikipedia.org/wiki/S._Radha_Krishna)"
       ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

@@ -2,20 +2,25 @@
   "cardId": "devi-sri-prasad",
   "displayName": "Devi Sri Prasad",
   "category": "music_director",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q3523638",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 38,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography",
+        "discoveredCount": 230,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 82,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 38,
-    "verifiedMovies": 38,
+    "uniqueCandidates": 101,
+    "verifiedMovies": 100,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
@@ -36,62 +41,6 @@
       ]
     },
     {
-      "candidateId": "mass-2004:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Mass",
-      "alternateTitles": [],
-      "releaseYear": 2004,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mass-2004",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mass_(2004_film)"
-      ]
-    },
-    {
-      "candidateId": "andarivaadu-2005:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Andarivaadu",
-      "alternateTitles": [],
-      "releaseYear": 2005,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "andarivaadu-2005",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Andarivaadu"
-      ]
-    },
-    {
-      "candidateId": "jagadam-2007:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Jagadam",
-      "alternateTitles": [],
-      "releaseYear": 2007,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "jagadam-2007",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Jagadam"
-      ]
-    },
-    {
-      "candidateId": "tulasi-2007:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Tulasi",
-      "alternateTitles": [],
-      "releaseYear": 2007,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "tulasi-2007",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Tulasi_(2007_film)"
-      ]
-    },
-    {
       "candidateId": "jalsa-2008:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
       "title": "Jalsa",
       "alternateTitles": [],
@@ -103,146 +52,6 @@
       "mappedMovieId": "jalsa-2008",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Jalsa"
-      ]
-    },
-    {
-      "candidateId": "king-2008:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "King",
-      "alternateTitles": [],
-      "releaseYear": 2008,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "king-2008",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/King_(2008_film)"
-      ]
-    },
-    {
-      "candidateId": "arya-2-2009:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Arya 2",
-      "alternateTitles": [],
-      "releaseYear": 2009,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "arya-2-2009",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Arya_2"
-      ]
-    },
-    {
-      "candidateId": "adhurs-2010:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Adhurs",
-      "alternateTitles": [],
-      "releaseYear": 2010,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "adhurs-2010",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Adhurs"
-      ]
-    },
-    {
-      "candidateId": "100-percent-love-2011:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "100% Love",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "100-percent-love-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
-      ]
-    },
-    {
-      "candidateId": "mr-perfect-2011:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Mr. Perfect",
-      "alternateTitles": [],
-      "releaseYear": 2011,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "mr-perfect-2011",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Mr._Perfect_(film)"
-      ]
-    },
-    {
-      "candidateId": "damarukam-2012:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Damarukam",
-      "alternateTitles": [],
-      "releaseYear": 2012,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "damarukam-2012",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Damarukam"
-      ]
-    },
-    {
-      "candidateId": "gabbar-singh-2012:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Gabbar Singh",
-      "alternateTitles": [],
-      "releaseYear": 2012,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "gabbar-singh-2012",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)"
-      ]
-    },
-    {
-      "candidateId": "julayi-2012:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Julayi",
-      "alternateTitles": [],
-      "releaseYear": 2012,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "julayi-2012",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Julayi"
-      ]
-    },
-    {
-      "candidateId": "attarintiki-daredi-2013:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Attarintiki Daredi",
-      "alternateTitles": [],
-      "releaseYear": 2013,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "attarintiki-daredi-2013",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
-      ]
-    },
-    {
-      "candidateId": "iddarammayilatho-2013:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Iddarammayilatho",
-      "alternateTitles": [],
-      "releaseYear": 2013,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "iddarammayilatho-2013",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Iddarammayilatho"
       ]
     },
     {
@@ -260,45 +69,31 @@
       ]
     },
     {
-      "candidateId": "1-nenokkadine-2014:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "1: Nenokkadine",
+      "candidateId": "iddarammayilatho-2013:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Iddarammayilatho",
       "alternateTitles": [],
-      "releaseYear": 2014,
+      "releaseYear": 2013,
       "language": "Telugu",
       "creditType": "music_soundtrack",
       "roleOrContribution": "Music director",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "1-nenokkadine-2014",
+      "mappedMovieId": "iddarammayilatho-2013",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/1:_Nenokkadine"
+        "https://en.wikipedia.org/wiki/Iddarammayilatho"
       ]
     },
     {
-      "candidateId": "yevadu-2014:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Yevadu",
+      "candidateId": "attarintiki-daredi-2013:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Attarintiki Daredi",
       "alternateTitles": [],
-      "releaseYear": 2014,
+      "releaseYear": 2013,
       "language": "Telugu",
       "creditType": "music_soundtrack",
       "roleOrContribution": "Music director",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "yevadu-2014",
+      "mappedMovieId": "attarintiki-daredi-2013",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Yevadu"
-      ]
-    },
-    {
-      "candidateId": "so-satyamurthy-2015:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "S/O Satyamurthy",
-      "alternateTitles": [],
-      "releaseYear": 2015,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "so-satyamurthy-2015",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
+        "https://en.wikipedia.org/wiki/Attarintiki_Daredi"
       ]
     },
     {
@@ -330,101 +125,17 @@
       ]
     },
     {
-      "candidateId": "nannaku-prematho-2016:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Nannaku Prematho",
-      "alternateTitles": [],
-      "releaseYear": 2016,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "nannaku-prematho-2016",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Nannaku_Prematho"
-      ]
-    },
-    {
-      "candidateId": "nenu-sailaja-2016:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Nenu Sailaja",
-      "alternateTitles": [],
-      "releaseYear": 2016,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "nenu-sailaja-2016",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Nenu_Sailaja"
-      ]
-    },
-    {
-      "candidateId": "sardaar-gabbar-singh-2016:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Sardaar Gabbar Singh",
-      "alternateTitles": [],
-      "releaseYear": 2016,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "sardaar-gabbar-singh-2016",
-      "sourceRefs": [
-        "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
-      ]
-    },
-    {
-      "candidateId": "duvvada-jagannadham-2017:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Duvvada Jagannadham",
-      "alternateTitles": [],
-      "releaseYear": 2017,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "duvvada-jagannadham-2017",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
-      ]
-    },
-    {
-      "candidateId": "khaidi-no-150-2017:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Khaidi No. 150",
-      "alternateTitles": [],
-      "releaseYear": 2017,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "khaidi-no-150-2017",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Khaidi_No._150"
-      ]
-    },
-    {
-      "candidateId": "nenu-local-2017:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Nenu Local",
-      "alternateTitles": [],
-      "releaseYear": 2017,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "nenu-local-2017",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Nenu_Local"
-      ]
-    },
-    {
-      "candidateId": "bharat-ane-nenu-2018:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Bharat Ane Nenu",
+      "candidateId": "rangasthalam-2018:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Rangasthalam",
       "alternateTitles": [],
       "releaseYear": 2018,
       "language": "Telugu",
       "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
+      "roleOrContribution": "Soundtrack songs",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "bharat-ane-nenu-2018",
+      "mappedMovieId": "rangasthalam-2018",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu"
+        "https://en.wikipedia.org/wiki/Rangasthalam"
       ]
     },
     {
@@ -435,20 +146,6 @@
       "language": "Telugu",
       "creditType": "music_background_score",
       "roleOrContribution": "Background score",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "rangasthalam-2018",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Rangasthalam"
-      ]
-    },
-    {
-      "candidateId": "rangasthalam-2018:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Rangasthalam",
-      "alternateTitles": [],
-      "releaseYear": 2018,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Soundtrack songs",
       "verificationStatus": "confirmed",
       "mappedMovieId": "rangasthalam-2018",
       "sourceRefs": [
@@ -467,20 +164,6 @@
       "mappedMovieId": "f2-fun-and-frustration-2019",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/F2:_Fun_and_Frustration"
-      ]
-    },
-    {
-      "candidateId": "maharshi-2019:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
-      "title": "Maharshi",
-      "alternateTitles": [],
-      "releaseYear": 2019,
-      "language": "Telugu",
-      "creditType": "music_soundtrack",
-      "roleOrContribution": "Music director",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "maharshi-2019",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
       ]
     },
     {
@@ -514,7 +197,9 @@
     {
       "candidateId": "f3-fun-and-frustration-2022:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
       "title": "F3: Fun and Frustration",
-      "alternateTitles": [],
+      "alternateTitles": [
+        "F3"
+      ],
       "releaseYear": 2022,
       "language": "Telugu",
       "creditType": "music_soundtrack",
@@ -554,6 +239,337 @@
       ]
     },
     {
+      "candidateId": "mass-2004:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Mass",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mass-2004",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mass_(2004_film)"
+      ]
+    },
+    {
+      "candidateId": "tulasi-2007:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Tulasi",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tulasi-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Tulasi_(2007_film)"
+      ]
+    },
+    {
+      "candidateId": "king-2008:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "King",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "king-2008",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/King_(2008_film)"
+      ]
+    },
+    {
+      "candidateId": "adhurs-2010:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Adhurs",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "adhurs-2010",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Adhurs"
+      ]
+    },
+    {
+      "candidateId": "nenu-sailaja-2016:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Nenu Sailaja",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-sailaja-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nenu_Sailaja"
+      ]
+    },
+    {
+      "candidateId": "nenu-local-2017:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Nenu Local",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nenu-local-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nenu_Local"
+      ]
+    },
+    {
+      "candidateId": "arya-2-2009:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Arya 2",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "arya-2-2009",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Arya_2"
+      ]
+    },
+    {
+      "candidateId": "mr-perfect-2011:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Mr. Perfect",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-perfect-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Mr._Perfect_(film)"
+      ]
+    },
+    {
+      "candidateId": "gabbar-singh-2012:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Gabbar Singh",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gabbar-singh-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Gabbar_Singh_(film)"
+      ]
+    },
+    {
+      "candidateId": "julayi-2012:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Julayi",
+      "alternateTitles": [
+        "Julai"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "julayi-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Julayi"
+      ]
+    },
+    {
+      "candidateId": "yevadu-2014:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Yevadu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "yevadu-2014",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Yevadu"
+      ]
+    },
+    {
+      "candidateId": "so-satyamurthy-2015:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "S/O Satyamurthy",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "so-satyamurthy-2015",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/S/O_Satyamurthy"
+      ]
+    },
+    {
+      "candidateId": "nannaku-prematho-2016:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Nannaku Prematho",
+      "alternateTitles": [],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nannaku-prematho-2016",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Nannaku_Prematho"
+      ]
+    },
+    {
+      "candidateId": "khaidi-no-150-2017:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Khaidi No. 150",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khaidi-no-150-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Khaidi_No._150"
+      ]
+    },
+    {
+      "candidateId": "bharat-ane-nenu-2018:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Bharat Ane Nenu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bharat-ane-nenu-2018",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Bharat_Ane_Nenu"
+      ]
+    },
+    {
+      "candidateId": "maharshi-2019:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Maharshi",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "maharshi-2019",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Maharshi_(2019_film)"
+      ]
+    },
+    {
+      "candidateId": "jagadam-2007:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Jagadam",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jagadam-2007",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Jagadam"
+      ]
+    },
+    {
+      "candidateId": "100-percent-love-2011:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "100% Love",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "100-percent-love-2011",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/100%25_Love_(2011_film)"
+      ]
+    },
+    {
+      "candidateId": "1-nenokkadine-2014:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "1: Nenokkadine",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "1-nenokkadine-2014",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/1:_Nenokkadine"
+      ]
+    },
+    {
+      "candidateId": "andarivaadu-2005:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Andarivaadu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "andarivaadu-2005",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Andarivaadu"
+      ]
+    },
+    {
+      "candidateId": "damarukam-2012:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Damarukam",
+      "alternateTitles": [
+        "Dhamarukam"
+      ],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "damarukam-2012",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Damarukam"
+      ]
+    },
+    {
+      "candidateId": "sardaar-gabbar-singh-2016:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Sardaar Gabbar Singh",
+      "alternateTitles": [
+        "Sardar Gabbar Singh"
+      ],
+      "releaseYear": 2016,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sardaar-gabbar-singh-2016",
+      "sourceRefs": [
+        "Sardaar Gabbar Singh (2016) cast, producer & music corroborated via search results"
+      ]
+    },
+    {
+      "candidateId": "duvvada-jagannadham-2017:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
+      "title": "Duvvada Jagannadham",
+      "alternateTitles": [
+        "DJ",
+        "DJ: Duvvada Jagannadham"
+      ],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "roleOrContribution": "Music director",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "duvvada-jagannadham-2017",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Duvvada_Jagannadham"
+      ]
+    },
+    {
       "candidateId": "thandel-2025:devi-sri-prasad:music_soundtrack:devi-sri-prasad",
       "title": "Thandel",
       "alternateTitles": [],
@@ -566,7 +582,813 @@
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Thandel"
       ]
+    },
+    {
+      "candidateId": "devi-1999__devi-sri-prasad__music_soundtrack",
+      "title": "Devi",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devi-1999",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "navvuthu-bathakalira-2001__devi-sri-prasad__music_soundtrack",
+      "title": "Navvuthu Bathakalira",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "navvuthu-bathakalira-2001",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "anandam-2001__devi-sri-prasad__music_soundtrack",
+      "title": "Anandam",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anandam-2001",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "priya-nestama-2002__devi-sri-prasad__music_soundtrack",
+      "title": "Priya Nestama",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "priya-nestama-2002",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "kalusukovalani-2002__devi-sri-prasad__music_soundtrack",
+      "title": "Kalusukovalani",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kalusukovalani-2002",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "sontham-2002__devi-sri-prasad__music_soundtrack",
+      "title": "Sontham",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sontham-2002",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "khadgam-2002__devi-sri-prasad__music_soundtrack",
+      "title": "Khadgam",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khadgam-2002",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "thotti-gang-2002__devi-sri-prasad__music_soundtrack",
+      "title": "Thotti Gang",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "thotti-gang-2002",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "manmadhudu-2002__devi-sri-prasad__music_soundtrack",
+      "title": "Manmadhudu",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manmadhudu-2002",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "varsham-2004__devi-sri-prasad__music_soundtrack",
+      "title": "Varsham",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varsham-2004",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "venky-2004__devi-sri-prasad__music_soundtrack",
+      "title": "Venky",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "venky-2004",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "abhi-2004__devi-sri-prasad__music_soundtrack",
+      "title": "Abhi",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "abhi-2004",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "shankar-dada-m-b-b-s-2004__devi-sri-prasad__music_soundtrack",
+      "title": "Shankar Dada M.B.B.S.",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shankar-dada-m-b-b-s-2004",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "naa-alludu-2005__devi-sri-prasad__music_soundtrack",
+      "title": "Naa Alludu",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-alludu-2005",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "nuvvostanante-nenoddantana-2005__devi-sri-prasad__music_soundtrack",
+      "title": "Nuvvostanante Nenoddantana",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nuvvostanante-nenoddantana-2005",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "bunny-2005__devi-sri-prasad__music_soundtrack",
+      "title": "Bunny",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bunny-2005",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "bhadra-2005__devi-sri-prasad__music_soundtrack",
+      "title": "Bhadra",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhadra-2005",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "oka-oorilo-2005__devi-sri-prasad__music_soundtrack",
+      "title": "Oka Oorilo",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oka-oorilo-2005",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "pournami-2006__devi-sri-prasad__music_soundtrack",
+      "title": "Pournami",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "pournami-2006",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "bommarillu-2006__devi-sri-prasad__music_soundtrack",
+      "title": "Bommarillu",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bommarillu-2006",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "rakhi-2006__devi-sri-prasad__music_soundtrack",
+      "title": "Rakhi",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rakhi-2006",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "aata-2007__devi-sri-prasad__music_soundtrack",
+      "title": "Aata",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aata-2007",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "shankar-dada-zindabad-2007__devi-sri-prasad__music_soundtrack",
+      "title": "Shankar Dada Zindabad",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shankar-dada-zindabad-2007",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "ready-2008__devi-sri-prasad__music_soundtrack",
+      "title": "Ready",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ready-2008",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "current-2009__devi-sri-prasad__music_soundtrack",
+      "title": "Current",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "current-2009",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "namo-venkatesa-2010__devi-sri-prasad__music_soundtrack",
+      "title": "Namo Venkatesa",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "namo-venkatesa-2010",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "sye-aata-2010__devi-sri-prasad__music_soundtrack",
+      "title": "Sye Aata",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sye-aata-2010",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "dhada-2011__devi-sri-prasad__music_soundtrack",
+      "title": "Dhada",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhada-2011",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "oosaravelli-2011__devi-sri-prasad__music_soundtrack",
+      "title": "Oosaravelli",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oosaravelli-2011",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "sarocharu-2012__devi-sri-prasad__music_soundtrack",
+      "title": "Sarocharu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarocharu-2012",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "bhai-2013__devi-sri-prasad__music_soundtrack",
+      "title": "Bhai",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhai-2013",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "legend-2014__devi-sri-prasad__music_soundtrack",
+      "title": "Legend",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "legend-2014",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "alludu-seenu-2014__devi-sri-prasad__music_soundtrack",
+      "title": "Alludu Seenu",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alludu-seenu-2014",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "shivam-2015__devi-sri-prasad__music_soundtrack",
+      "title": "Shivam",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shivam-2015",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "kumari-21f-2015__devi-sri-prasad__music_soundtrack",
+      "title": "Kumari 21F",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kumari-21f-2015",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "rarandoi-veduka-chudham-2017__devi-sri-prasad__music_soundtrack",
+      "title": "Rarandoi Veduka Chudham",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rarandoi-veduka-chudham-2017",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "jaya-janaki-nayaka-2017__devi-sri-prasad__music_soundtrack",
+      "title": "Jaya Janaki Nayaka",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jaya-janaki-nayaka-2017",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "jai-lava-kusa-2017__devi-sri-prasad__music_soundtrack",
+      "title": "Jai Lava Kusa",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "jai-lava-kusa-2017",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "vunnadhi-okate-zindagi-2017__devi-sri-prasad__music_soundtrack",
+      "title": "Vunnadhi Okate Zindagi",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vunnadhi-okate-zindagi-2017",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "middle-class-abbayi-2017__devi-sri-prasad__music_soundtrack",
+      "title": "Middle Class Abbayi",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "middle-class-abbayi-2017",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "hello-guru-prema-kosame-2018__devi-sri-prasad__music_soundtrack",
+      "title": "Hello Guru Prema Kosame",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hello-guru-prema-kosame-2018",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "vinaya-vidheya-rama-2019__devi-sri-prasad__music_soundtrack",
+      "title": "Vinaya Vidheya Rama",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vinaya-vidheya-rama-2019",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "chitralahari-2019__devi-sri-prasad__music_soundtrack",
+      "title": "Chitralahari",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chitralahari-2019",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "alludu-adhurs-2021__devi-sri-prasad__music_soundtrack",
+      "title": "Alludu Adhurs",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "alludu-adhurs-2021",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "uppena-2021__devi-sri-prasad__music_soundtrack",
+      "title": "Uppena",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "uppena-2021",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "rang-de-2021__devi-sri-prasad__music_soundtrack",
+      "title": "Rang De",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rang-de-2021",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "rowdy-boys-2022__devi-sri-prasad__music_soundtrack",
+      "title": "Rowdy Boys",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "rowdy-boys-2022",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "good-luck-sakhi-2022__devi-sri-prasad__music_soundtrack",
+      "title": "Good Luck Sakhi",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "good-luck-sakhi-2022",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "khiladi-2022__devi-sri-prasad__music_soundtrack",
+      "title": "Khiladi",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khiladi-2022",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "aadavallu-meeku-johaarlu-2022__devi-sri-prasad__music_soundtrack",
+      "title": "Aadavallu Meeku Johaarlu",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aadavallu-meeku-johaarlu-2022",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "the-warriorr-2022__devi-sri-prasad__music_soundtrack",
+      "title": "The Warriorr",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "the-warrior-2022",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "ranga-ranga-vaibhavanga-2022__devi-sri-prasad__music_soundtrack",
+      "title": "Ranga Ranga Vaibhavanga",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ranga-ranga-vaibhavanga-2022",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "kuberaa-2025__devi-sri-prasad__music_soundtrack",
+      "title": "Kuberaa",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kuberaa-2025",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "junior-2025__devi-sri-prasad__music_soundtrack",
+      "title": "Junior",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "junior-2025",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "ustaad-bhagat-singh-2026__devi-sri-prasad__music_soundtrack",
+      "title": "Ustaad Bhagat Singh",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ustaad-bhagat-singh-2026",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "inidhu-inidhu-kadhal-inidhu-2003__devi-sri-prasad__music_soundtrack",
+      "title": "Inidhu Inidhu Kadhal Inidhu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "inidhu-inidhu-kadhal-inidhu-2003",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "ice-2003__devi-sri-prasad__music_soundtrack",
+      "title": "Ice",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ice-2003",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "sing-geetham-2026__devi-sri-prasad__music_soundtrack",
+      "title": "Sing Geetham",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sing-geetham-2026",
+      "sourceRefs": [
+        "Devi Sri Prasad discography (https://en.wikipedia.org/wiki/Devi_Sri_Prasad_discography)"
+      ]
+    },
+    {
+      "candidateId": "aravind-2-2013__devi-sri-prasad__music_soundtrack",
+      "title": "Aravind 2",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aravind-2-2013",
+      "sourceRefs": [
+        "Aravind 2 (http://www.wikidata.org/entity/Q4784507)"
+      ]
+    },
+    {
+      "candidateId": "gautamiputra-satakarni-2017__devi-sri-prasad__music_soundtrack",
+      "title": "Gautamiputra Satakarni",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "gautamiputra-satakarni-2017",
+      "sourceRefs": [
+        "Gautamiputra Satakarni (http://www.wikidata.org/entity/Q25210973)"
+      ]
+    },
+    {
+      "candidateId": "mca-2017__devi-sri-prasad__music_soundtrack",
+      "title": "MCA",
+      "alternateTitles": [],
+      "releaseYear": 2017,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mca-2017",
+      "sourceRefs": [
+        "MCA (http://www.wikidata.org/entity/Q39071910)"
+      ]
+    },
+    {
+      "candidateId": "venky-mama-2019__devi-sri-prasad__music_soundtrack",
+      "title": "Venky Mama",
+      "alternateTitles": [],
+      "releaseYear": 2019,
+      "language": "Telugu",
+      "creditType": "music_soundtrack",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "venky-mama-2019",
+      "sourceRefs": [
+        "Venky Mama (http://www.wikidata.org/entity/Q60738435)"
+      ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

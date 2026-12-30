@@ -2,39 +2,30 @@
   "cardId": "ravi-teja",
   "displayName": "Ravi Teja",
   "category": "hero",
-  "researchCutoff": "2026-12-30",
+  "researchCutoff": "2026-12-31",
   "filmographyStatus": "partially_verified",
   "wikidataQid": "Q7296669",
   "reconciliation": {
     "sources": [
       {
-        "sourceName": "English Wikipedia film pages (verified subset)",
-        "discoveredCount": 8,
-        "auditedOn": "2026-12-30",
-        "notes": "Initial verified baseline seeded from canonical movies.json/credits.json. Full independent multi-source filmography audit is still pending."
+        "sourceName": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ravi_Teja_filmography",
+        "discoveredCount": 86,
+        "auditedOn": "2026-12-31"
+      },
+      {
+        "sourceName": "Wikidata SPARQL (P364=Telugu)",
+        "discoveredCount": 49,
+        "auditedOn": "2026-12-31"
       }
     ],
-    "uniqueCandidates": 8,
-    "verifiedMovies": 8,
+    "uniqueCandidates": 87,
+    "verifiedMovies": 87,
     "pendingVerification": 0,
     "rejectedEntries": 0,
     "missingAfterReconciliation": null
   },
   "entries": [
-    {
-      "candidateId": "idiot-2002:ravi-teja:acting_lead:ravi-teja",
-      "title": "Idiot",
-      "alternateTitles": [],
-      "releaseYear": 2002,
-      "language": "Telugu",
-      "creditType": "acting_lead",
-      "roleOrContribution": "Chanti",
-      "verificationStatus": "confirmed",
-      "mappedMovieId": "idiot-2002",
-      "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Idiot_(2002_film)"
-      ]
-    },
     {
       "candidateId": "vikramarkudu-2006:ravi-teja:acting_lead:ravi-teja",
       "title": "Vikramarkudu",
@@ -47,6 +38,62 @@
       "mappedMovieId": "vikramarkudu-2006",
       "sourceRefs": [
         "https://en.wikipedia.org/wiki/Vikramarkudu"
+      ]
+    },
+    {
+      "candidateId": "krack-2021:ravi-teja:acting_lead:ravi-teja",
+      "title": "Krack",
+      "alternateTitles": [],
+      "releaseYear": 2021,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "CI Potharaju Veera Shankar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krack-2021",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Krack_(2021_film)"
+      ]
+    },
+    {
+      "candidateId": "dhamaka-2022:ravi-teja:acting_lead:ravi-teja",
+      "title": "Dhamaka",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Swamy Vivekananda Rao / Anand Chakravarthy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dhamaka-2022",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Dhamaka_(2022_film)"
+      ]
+    },
+    {
+      "candidateId": "waltair-veerayya-2023:ravi-teja:acting_lead:ravi-teja",
+      "title": "Waltair Veerayya",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "ACP Vikram Sagar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "waltair-veerayya-2023",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+      ]
+    },
+    {
+      "candidateId": "idiot-2002:ravi-teja:acting_lead:ravi-teja",
+      "title": "Idiot",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chanti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "idiot-2002",
+      "sourceRefs": [
+        "https://en.wikipedia.org/wiki/Idiot_(2002_film)"
       ]
     },
     {
@@ -92,47 +139,1110 @@
       ]
     },
     {
-      "candidateId": "krack-2021:ravi-teja:acting_lead:ravi-teja",
-      "title": "Krack",
+      "candidateId": "karthavyam-1990__ravi-teja__acting_lead",
+      "title": "Karthavyam",
       "alternateTitles": [],
-      "releaseYear": 2021,
+      "releaseYear": 1990,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "CI Potharaju Veera Shankar",
+      "roleOrContribution": "Chakravarthy's friend",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "krack-2021",
+      "mappedMovieId": "karthavyam-1990",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Krack_(2021_film)"
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
       ]
     },
     {
-      "candidateId": "dhamaka-2022:ravi-teja:acting_lead:ravi-teja",
-      "title": "Dhamaka",
+      "candidateId": "abhimanyu-1990__ravi-teja__acting_lead",
+      "title": "Abhimanyu",
+      "alternateTitles": [],
+      "releaseYear": 1990,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Student leader",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "abhimanyu-1990",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chaitanya-1991__ravi-teja__acting_lead",
+      "title": "Chaitanya",
+      "alternateTitles": [],
+      "releaseYear": 1991,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Racer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chaitanya-1991",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "aaj-ka-goonda-raj-1992__ravi-teja__acting_lead",
+      "title": "Aaj Ka Goonda Raj",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "aaj-ka-goonda-raj-1992",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "collector-gari-alludu-1992__ravi-teja__acting_lead",
+      "title": "Collector Gari Alludu",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "College student / MLA's son",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "collector-gari-alludu-1992",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "laati-1992__ravi-teja__acting_lead",
+      "title": "Laati",
+      "alternateTitles": [],
+      "releaseYear": 1992,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Avinash's henchman",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "laati-1992",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "allari-priyudu-1993__ravi-teja__acting_lead",
+      "title": "Allari Priyudu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Raja's friend",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "allari-priyudu-1993",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "varasudu-1993__ravi-teja__acting_lead",
+      "title": "Varasudu",
+      "alternateTitles": [],
+      "releaseYear": 1993,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Student",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "varasudu-1993",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ninne-pelladata-1996__ravi-teja__acting_lead",
+      "title": "Ninne Pelladata",
+      "alternateTitles": [],
+      "releaseYear": 1996,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Mahalakshmi's eve teaser",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ninne-pelladata-1996",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sindhooram-1997__ravi-teja__acting_lead",
+      "title": "Sindhooram",
+      "alternateTitles": [],
+      "releaseYear": 1997,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chanti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sindhooram-1997",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "padutha-theeyaga-1998__ravi-teja__acting_lead",
+      "title": "Padutha Theeyaga",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sai",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "padutha-theeyaga-1998",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "o-panaipothundi-babu-1998__ravi-teja__acting_lead",
+      "title": "O Panaipothundi Babu",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lakshaman, Lakshman",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "o-panaipothundi-babu-1998",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manasichi-choodu-1998__ravi-teja__acting_lead",
+      "title": "Manasichi Choodu",
+      "alternateTitles": [],
+      "releaseYear": 1998,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chanti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manasichi-choodu-1998",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "seetharama-raju-1999__ravi-teja__acting_lead",
+      "title": "Seetharama Raju",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "seetharama-raju-1999",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "preminche-manasu-1999__ravi-teja__acting_lead",
+      "title": "Preminche Manasu",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vasanth Kumar / Ranjanipriya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "preminche-manasu-1999",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "premaku-velayara-1999__ravi-teja__acting_lead",
+      "title": "Premaku Velayara",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "premaku-velayara-1999",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "samudram-1999__ravi-teja__acting_lead",
+      "title": "Samudram",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chepala Nani",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "samudram-1999",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nee-kosam-1999__ravi-teja__acting_lead",
+      "title": "Nee Kosam",
+      "alternateTitles": [],
+      "releaseYear": 1999,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nee-kosam-1999",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "annayya-2000__ravi-teja__acting_lead",
+      "title": "Annayya",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "annayya-2000",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kshemamga-velli-labhamga-randi-2000__ravi-teja__acting_lead",
+      "title": "Kshemamga Velli Labhamga Randi",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Appala Raju",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kshemamga-velli-labhamga-randi-2000",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "manasichanu-2000__ravi-teja__acting_lead",
+      "title": "Manasichanu",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Suryakanth",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "manasichanu-2000",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sakutumba-saparivaara-sametam-2000__ravi-teja__acting_lead",
+      "title": "Sakutumba Saparivaara Sametam",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sakutumba-saparivaara-sametam-2000",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tirumala-tirupati-venkatesa-2000__ravi-teja__acting_lead",
+      "title": "Tirumala Tirupati Venkatesa",
+      "alternateTitles": [],
+      "releaseYear": 2000,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Tirupathi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tirumala-tirupati-venkatesa-2000",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chiranjeevulu-2001__ravi-teja__acting_lead",
+      "title": "Chiranjeevulu",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Charan",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chiranjeevulu-2001",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vande-matharam-2001__ravi-teja__acting_lead",
+      "title": "Vande Matharam",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Citizen rights council member",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vande-matharam-2001",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "budget-padmanabham-2001__ravi-teja__acting_lead",
+      "title": "Budget Padmanabham",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "budget-padmanabham-2001",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ammayi-kosam-2001__ravi-teja__acting_lead",
+      "title": "Ammayi Kosam",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ammayi-kosam-2001",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "itlu-sravani-subramanyam-2001__ravi-teja__acting_lead",
+      "title": "Itlu Sravani Subramanyam",
+      "alternateTitles": [],
+      "releaseYear": 2001,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Subramanyam",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "itlu-sravani-subramanyam-2001",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "avunu-valliddaru-ista-paddaru-2002__ravi-teja__acting_lead",
+      "title": "Avunu Valliddaru Ista Paddaru!",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anil Kumar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "avunu-valliddaru-ista-paddaru-2002",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "khadgam-2002__ravi-teja__acting_lead",
+      "title": "Khadgam",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Koti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khadgam-2002",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anveshana-2002__ravi-teja__acting_lead",
+      "title": "Anveshana",
+      "alternateTitles": [],
+      "releaseYear": 2002,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vamsy",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anveshana-2002",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ee-abbai-chala-manchodu-2003__ravi-teja__acting_lead",
+      "title": "Ee Abbai Chala Manchodu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Vivekananda",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ee-abbai-chala-manchodu-2003",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "amma-nanna-o-tamila-ammayi-2003__ravi-teja__acting_lead",
+      "title": "Amma Nanna O Tamila Ammayi",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amma-nanna-o-tamila-ammayi-2003",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "oka-raju-oka-rani-2003__ravi-teja__acting_lead",
+      "title": "Oka Raju Oka Rani",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "oka-raju-oka-rani-2003",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongodu-2003__ravi-teja__acting_lead",
+      "title": "Dongodu",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Meesala Madhava",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongodu-2003",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veede-2003__ravi-teja__acting_lead",
+      "title": "Veede",
+      "alternateTitles": [],
+      "releaseYear": 2003,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Yedukondalu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veede-2003",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "venky-2004__ravi-teja__acting_lead",
+      "title": "Venky",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Venkateswara \"Venky\" Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "venky-2004",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "naa-autograph-2004__ravi-teja__acting_lead",
+      "title": "Naa Autograph",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "naa-autograph-2004",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "chanti-2004__ravi-teja__acting_lead",
+      "title": "Chanti",
+      "alternateTitles": [],
+      "releaseYear": 2004,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chanti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "chanti-2004",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhadra-2005__ravi-teja__acting_lead",
+      "title": "Bhadra",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bhadra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhadra-2005",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhageeratha-2005__ravi-teja__acting_lead",
+      "title": "Bhageeratha",
+      "alternateTitles": [],
+      "releaseYear": 2005,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhageeratha-2005",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shock-2006__ravi-teja__acting_lead",
+      "title": "Shock",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chandra Shekar",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shock-2006",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "khatarnak-2006__ravi-teja__acting_lead",
+      "title": "Khatarnak",
+      "alternateTitles": [],
+      "releaseYear": 2006,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Dasu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "khatarnak-2006",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dubai-seenu-2007__ravi-teja__acting_lead",
+      "title": "Dubai Seenu",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Srinivas \"Seenu\" Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dubai-seenu-2007",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "shankar-dada-zindabad-2007__ravi-teja__acting_special_appearance",
+      "title": "Shankar Dada Zindabad",
+      "alternateTitles": [],
+      "releaseYear": 2007,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shankar-dada-zindabad-2007",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "krishna-2008__ravi-teja__acting_lead",
+      "title": "Krishna",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Krishna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "krishna-2008",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "baladur-2008__ravi-teja__acting_lead",
+      "title": "Baladur",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Chanti",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "baladur-2008",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "neninthe-2008__ravi-teja__acting_lead",
+      "title": "Neninthe",
+      "alternateTitles": [],
+      "releaseYear": 2008,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "neninthe-2008",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "anjaneyulu-2009__ravi-teja__acting_lead",
+      "title": "Anjaneyulu",
+      "alternateTitles": [],
+      "releaseYear": 2009,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Anjaneyulu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "anjaneyulu-2009",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sambho-siva-sambho-2010__ravi-teja__acting_lead",
+      "title": "Sambho Siva Sambho",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Karna",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "shambo-shiva-shambo-2010",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "don-seenu-2010__ravi-teja__acting_lead",
+      "title": "Don Seenu",
+      "alternateTitles": [],
+      "releaseYear": 2010,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Srinivasa Rao alias Don Seenu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "don-seenu-2010",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongala-mutha-2011__ravi-teja__acting_lead",
+      "title": "Dongala Mutha",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sudheer",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongala-mutha-2011",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "veera-2011__ravi-teja__acting_lead",
+      "title": "Veera",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Veera Venkata Satyanarayana / Deva",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "veera-2011",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "katha-screenplay-darsakatvam-appalaraju-2011__ravi-teja__acting_cameo",
+      "title": "Katha Screenplay Darsakatvam Appalaraju",
+      "alternateTitles": [],
+      "releaseYear": 2011,
+      "language": "Telugu",
+      "creditType": "acting_cameo",
+      "roleOrContribution": "Body double of himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "katha-screenplay-darsakatvam-appalaraju-2011",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nippu-2012__ravi-teja__acting_lead",
+      "title": "Nippu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Surya",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nippu-2012",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "daruvu-2012__ravi-teja__acting_lead",
+      "title": "Daruvu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Bullet Raja, Ravindra",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "daruvu-2012",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "devudu-chesina-manushulu-2012__ravi-teja__acting_lead",
+      "title": "Devudu Chesina Manushulu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi Teja",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "devudu-chesina-manushulu-2012",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "sarocharu-2012__ravi-teja__acting_lead",
+      "title": "Sarocharu",
+      "alternateTitles": [],
+      "releaseYear": 2012,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Karthik",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "sarocharu-2012",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "balupu-2013__ravi-teja__acting_lead",
+      "title": "Balupu",
+      "alternateTitles": [],
+      "releaseYear": 2013,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ravi",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "balupu-2013",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "power-2014__ravi-teja__acting_lead",
+      "title": "Power",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Tirupathi / ACP Baldev Sahay",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "power-2014",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "romeo-2014__ravi-teja__acting_special_appearance",
+      "title": "Romeo",
+      "alternateTitles": [],
+      "releaseYear": 2014,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "romeo-2014",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "kick-2-2015__ravi-teja__acting_lead",
+      "title": "Kick 2",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Kalyan, Robin Hood",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "kick-2-2015",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bengal-tiger-2015__ravi-teja__acting_lead",
+      "title": "Bengal Tiger",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Akash Narayana",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bengal-tiger-2015",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "dongaata-2015__ravi-teja__acting_special_appearance",
+      "title": "Dongaata",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_special_appearance",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "dongaata-2015",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "vajrakaya-2015__ravi-teja__acting_lead",
+      "title": "Vajrakaya",
+      "alternateTitles": [],
+      "releaseYear": 2015,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Himself",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "vajrakaya-2015",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "touch-chesi-chudu-2018__ravi-teja__acting_lead",
+      "title": "Touch Chesi Chudu",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "ACP Karthikeya (Karthik)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "touch-chesi-chudu-2018",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "nela-ticket-2018__ravi-teja__acting_lead",
+      "title": "Nela Ticket",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Nela Ticket",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "nela-ticket-2018",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "amar-akbar-anthony-2018__ravi-teja__acting_lead",
+      "title": "Amar Akbar Anthony",
+      "alternateTitles": [],
+      "releaseYear": 2018,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Amar / Akbar / Anthony",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "amar-akbar-anthony-2018",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "disco-raja-2020__ravi-teja__acting_lead",
+      "title": "Disco Raja",
+      "alternateTitles": [],
+      "releaseYear": 2020,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Disco Raja, Vasu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "disco-raja-2020",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "khiladi-2022__ravi-teja__acting_lead",
+      "title": "Khiladi",
       "alternateTitles": [],
       "releaseYear": 2022,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "Swamy Vivekananda Rao / Anand Chakravarthy",
+      "roleOrContribution": "Mohan Gandhi / Khiladi",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "dhamaka-2022",
+      "mappedMovieId": "khiladi-2022",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Dhamaka_(2022_film)"
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
       ]
     },
     {
-      "candidateId": "waltair-veerayya-2023:ravi-teja:acting_lead:ravi-teja",
-      "title": "Waltair Veerayya",
+      "candidateId": "ramarao-on-duty-2022__ravi-teja__acting_lead",
+      "title": "Ramarao on Duty",
+      "alternateTitles": [],
+      "releaseYear": 2022,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "B. Ramarao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "ramarao-on-duty-2022",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "ravanasura-2023__ravi-teja__acting_lead",
+      "title": "Ravanasura",
       "alternateTitles": [],
       "releaseYear": 2023,
       "language": "Telugu",
       "creditType": "acting_lead",
-      "roleOrContribution": "ACP Vikram Sagar",
+      "roleOrContribution": "Adv. Ravindra",
       "verificationStatus": "confirmed",
-      "mappedMovieId": "waltair-veerayya-2023",
+      "mappedMovieId": "ravanasura-2023",
       "sourceRefs": [
-        "https://en.wikipedia.org/wiki/Waltair_Veerayya"
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "tiger-nageswara-rao-2023__ravi-teja__acting_lead",
+      "title": "Tiger Nageswara Rao",
+      "alternateTitles": [],
+      "releaseYear": 2023,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Tiger Nageswara Rao",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "tiger-nageswara-rao-2023",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "eagle-2024__ravi-teja__acting_lead",
+      "title": "Eagle",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Sahadev Varma (Eagle)",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "eagle-2024",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mr-bachchan-2024__ravi-teja__acting_lead",
+      "title": "Mr. Bachchan",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Indukuri Anand",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mr-bachchan-2024",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "mass-jathara-2025__ravi-teja__acting_lead",
+      "title": "Mass Jathara",
+      "alternateTitles": [],
+      "releaseYear": 2025,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Lakshman Bheri",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "mass-jathara-2025",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "bhartha-mahasayulaku-wignyapthi-2026__ravi-teja__acting_lead",
+      "title": "Bhartha Mahasayulaku Wignyapthi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Ram Sathyanarayana / Elvis",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "bhartha-mahasayulaku-wignyapthi-2026",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "irumudi-2026__ravi-teja__acting_lead",
+      "title": "Irumudi",
+      "alternateTitles": [],
+      "releaseYear": 2026,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "roleOrContribution": "Trinadh Rama Kasu",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "irumudi-2026",
+      "sourceRefs": [
+        "Ravi Teja filmography (https://en.wikipedia.org/wiki/Ravi_Teja_filmography)"
+      ]
+    },
+    {
+      "candidateId": "hanu-man-2024__ravi-teja__acting_lead",
+      "title": "Hanu Man",
+      "alternateTitles": [],
+      "releaseYear": 2024,
+      "language": "Telugu",
+      "creditType": "acting_lead",
+      "verificationStatus": "confirmed",
+      "mappedMovieId": "hanu-man-2024",
+      "sourceRefs": [
+        "Hanu Man (http://www.wikidata.org/entity/Q108940313)"
       ]
     }
   ],
-  "notes": "Status is partially_verified: full historical Telugu filmography discovery and multi-source reconciliation have not yet been completed."
+  "notes": "Rebuilt from union of English Wikipedia filmography tables, Wikidata SPARQL Telugu films, and curated overrides."
 }

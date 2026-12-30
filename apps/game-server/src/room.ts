@@ -16,7 +16,7 @@ import {
   MOVIES,
   RELATIONSHIP_INDEX,
   indexByMovieId,
-} from "@tfi-cards/movie-data";
+} from "@tfi-cards/movie-data/server";
 import {
   ClientMessageSchema,
   NicknameSchema,

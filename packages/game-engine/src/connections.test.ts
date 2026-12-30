@@ -54,7 +54,8 @@ describe("game-engine connection validation", () => {
       "ram-charan", // duplicate in candidate hand should dedupe
     ];
     const legal = getLegalMoves(RELATIONSHIP_INDEX, "ss-rajamouli", hand);
-    expect(legal).toEqual(["ram-charan", "mm-keeravani"]);
+    // Student No: 1 (2001) genuinely connects S. S. Rajamouli and Vyjayanthi Movies.
+    expect(legal).toEqual(["ram-charan", "vyjayanthi-movies", "mm-keeravani"]);
   });
 
   it("applies configured movie-era evaluation weights without dropping older films", () => {

@@ -418,6 +418,20 @@ const index = buildAndValidate();
 const outputPath = resolve(dataDir, "relationship-index.json");
 const serialized = `${JSON.stringify(index, null, 2)}\n`;
 
+// Also maintain ultra-compact runtime movie catalog (no provenance URLs) for browser & Worker.
+const allMovies = readJson("movies.json");
+const moviesLite = allMovies.map((m) => ({
+  movieId: m.movieId,
+  title: m.title,
+  releaseYear: m.releaseYear,
+  language: m.language,
+  ...(m.alternateTitles && m.alternateTitles.length > 0
+    ? { alternateTitles: m.alternateTitles }
+    : {}),
+}));
+const moviesLitePath = resolve(dataDir, "movies-lite.json");
+const moviesLiteSerialized = `${JSON.stringify(moviesLite)}\n`;
+
 if (checkOnly) {
   const existing = readFileSync(outputPath, "utf8");
   if (existing !== serialized) {
@@ -426,11 +440,21 @@ if (checkOnly) {
     );
     process.exit(1);
   }
+  const existingLite = existsSync(moviesLitePath)
+    ? readFileSync(moviesLitePath, "utf8")
+    : "";
+  if (existingLite !== moviesLiteSerialized) {
+    console.error(
+      "movies-lite.json is out of date. Run `npm run data:generate --workspace=@tfi-cards/movie-data`."
+    );
+    process.exit(1);
+  }
   console.log("Dataset and relationship index are valid and up to date.");
 } else {
   writeFileSync(outputPath, serialized, "utf8");
+  writeFileSync(moviesLitePath, moviesLiteSerialized, "utf8");
   console.log(
-    `Generated relationship-index.json: ${index.stats.totalCards} cards, ${index.stats.totalMovies} movies, ${index.stats.confirmedCredits} confirmed credits (${index.stats.partiallyVerifiedCredits} partial, ${index.stats.unresolvedCredits} unresolved), ${index.stats.totalUndirectedCardPairs} unique card pairs.`
+    `Generated relationship-index.json & movies-lite.json: ${index.stats.totalCards} cards, ${index.stats.totalMovies} movies, ${index.stats.confirmedCredits} confirmed credits (${index.stats.partiallyVerifiedCredits} partial, ${index.stats.unresolvedCredits} unresolved), ${index.stats.totalUndirectedCardPairs} unique card pairs.`
   );
   if (index.stats.cardsWithNoConnections.length > 0) {
     console.warn(

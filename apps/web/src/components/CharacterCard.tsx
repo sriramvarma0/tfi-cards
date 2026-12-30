@@ -177,7 +177,7 @@ export function CharacterCard({
     interactive && !disabled
       ? "cursor-pointer hover:-translate-y-2.5 hover:shadow-[0_16px_30px_rgba(74,7,15,0.28)] active:translate-y-0"
       : "",
-    disabled ? "opacity-75 cursor-not-allowed" : "",
+    disabled ? "cursor-default" : "",
   ]
     .filter(Boolean)
     .join(" ");

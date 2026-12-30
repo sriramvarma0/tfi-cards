@@ -573,20 +573,26 @@ export function RoomPage() {
                 const count = game.handCounts[opp.id] ?? 0;
                 const isTheirTurn = game.turnPlayerId === opp.id;
                 return (
-                  <div key={opp.id} className="flex flex-col items-center text-center">
-                    <div className="mb-0.5 flex flex-wrap items-baseline justify-center gap-x-1 leading-tight sm:mb-1.5 sm:gap-x-1.5">
+                  <div
+                    key={opp.id}
+                    className={`flex flex-col items-center rounded-xl px-1 pt-0.5 text-center transition-all duration-200 ${isTheirTurn
+                      ? "bg-[#6E0D19]/8 ring-2 ring-[#8B111E]/65 shadow-[0_0_14px_rgba(139,17,30,0.18)]"
+                      : "opacity-85"
+                      }`}
+                  >
+                    <div className="mb-0.5 flex flex-wrap items-center justify-center gap-x-1 leading-tight sm:mb-1 sm:gap-x-1.5">
                       <span
-                        className={`text-[11px] font-extrabold sm:text-base ${isTheirTurn ? "text-[#9E1422]" : "text-[#4A070F]"
+                        className={`inline-flex items-center gap-1 rounded-full px-1.5 py-[1px] text-[10px] font-extrabold transition-colors sm:px-2 sm:text-sm ${isTheirTurn
+                          ? "bg-[#6E0D19] text-[#FFF7D6] shadow-xs"
+                          : "text-[#4A070F]"
                           }`}
                       >
-                        {opp.nickname}
                         {isTheirTurn && (
-                          <span className="ml-1 text-[10px] font-bold text-[#9E1422] sm:text-[11px]">
-                            · turn
-                          </span>
+                          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#FFE46B]" />
                         )}
+                        {opp.nickname}
                       </span>
-                      <span className="text-[10px] font-semibold text-[#7A0E1B]/80 sm:text-[11px]">
+                      <span className="text-[10px] font-semibold text-[#7A0E1B]/85 sm:text-[11px]">
                         {count}
                       </span>
                     </div>
@@ -682,7 +688,7 @@ export function RoomPage() {
                       type="button"
                       onClick={drawCard}
                       disabled={!isMyTurn}
-                      className={`group relative rounded-[13px] transition-transform active:scale-95 disabled:cursor-not-allowed disabled:opacity-85 sm:rounded-[15px] lg:rounded-[16px] ${
+                      className={`group relative rounded-[13px] transition-transform active:scale-95 disabled:cursor-default sm:rounded-[15px] lg:rounded-[16px] ${
                         isMyTurn ? "ring-2 ring-[#8B111E]/70" : ""
                       }`}
                       data-testid="draw-pile-button"
@@ -729,19 +735,24 @@ export function RoomPage() {
             {/* Player Hand (Fan OR Inline Grid) with Nameplate + View Toggle in one slim row above */}
             <section className="relative -mx-3 shrink-0 sm:mx-0">
               <div className="relative mb-0.5 flex items-center justify-center px-16 sm:px-20">
-                <div className="flex min-w-0 items-baseline justify-center gap-1.5 text-center">
+                <div className="flex min-w-0 items-center justify-center gap-1.5 text-center">
                   <span
-                    className={`truncate text-xs font-extrabold tracking-wide uppercase sm:text-sm ${isMyTurn ? "text-[#9E1422]" : "text-[#4A070F]"
+                    className={`inline-flex max-w-full items-center gap-1.5 truncate rounded-full px-2 py-[2px] text-[11px] font-extrabold tracking-wide uppercase transition-all sm:px-2.5 sm:text-xs ${isMyTurn
+                      ? "bg-[#6E0D19] text-[#FFF7D6] shadow-[0_2px_10px_rgba(110,13,25,0.28)]"
+                      : "text-[#4A070F]"
                       }`}
                   >
-                    {me?.nickname ?? storedNickname} (you)
                     {isMyTurn && (
-                      <span className="ml-1.5 text-[11px] font-bold lowercase text-[#9E1422] sm:text-xs">
+                      <span className="h-1.5 w-1.5 shrink-0 animate-pulse rounded-full bg-[#FFE46B]" />
+                    )}
+                    <span className="truncate">{me?.nickname ?? storedNickname} (you)</span>
+                    {isMyTurn && (
+                      <span className="shrink-0 text-[10px] font-bold text-[#FFE46B]">
                         · your turn
                       </span>
                     )}
                   </span>
-                  <span className="shrink-0 text-[11px] font-semibold text-[#7A0E1B]/80 sm:text-xs">
+                  <span className="shrink-0 text-[10px] font-semibold text-[#7A0E1B]/85 sm:text-xs">
                     {handCards.length} {handCards.length === 1 ? "card" : "cards"}
                   </span>
                 </div>

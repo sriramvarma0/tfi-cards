@@ -13,3 +13,11 @@ createRoot(rootElement).render(
     <App />
   </StrictMode>
 );
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch(() => {
+      // Service worker registration is optional for PWA install prompts.
+    });
+  });
+}

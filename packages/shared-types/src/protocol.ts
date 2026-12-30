@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { GamePublicStateSchema } from "./game";
 import { PlayerSummarySchema, RoomSnapshotSchema } from "./room";
 
 /**
@@ -16,6 +17,34 @@ export const ClientMessageSchema = z.discriminatedUnion("type", [
   z
     .object({
       type: z.literal("leave"),
+    })
+    .strict(),
+  z
+    .object({
+      type: z.literal("start_game"),
+    })
+    .strict(),
+  z
+    .object({
+      type: z.literal("add_bot"),
+    })
+    .strict(),
+  z
+    .object({
+      type: z.literal("remove_bot"),
+      botId: z.string().min(1),
+    })
+    .strict(),
+  z
+    .object({
+      type: z.literal("play_card"),
+      cardId: z.string().min(1),
+      movieId: z.string().min(1),
+    })
+    .strict(),
+  z
+    .object({
+      type: z.literal("draw_card"),
     })
     .strict(),
 ]);
@@ -37,6 +66,27 @@ export const ServerMessageSchema = z.discriminatedUnion("type", [
     .object({
       type: z.literal("room_state"),
       room: RoomSnapshotSchema,
+    })
+    .strict(),
+  z
+    .object({
+      type: z.literal("game_state"),
+      game: GamePublicStateSchema.nullable(),
+    })
+    .strict(),
+  z
+    .object({
+      type: z.literal("hand_state"),
+      hand: z.array(z.string().min(1)),
+    })
+    .strict(),
+  z
+    .object({
+      type: z.literal("move_rejected"),
+      cardId: z.string().min(1),
+      movieId: z.string().min(1),
+      code: z.string().min(1),
+      message: z.string().min(1),
     })
     .strict(),
   z

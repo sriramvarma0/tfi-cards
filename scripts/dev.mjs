@@ -57,7 +57,7 @@ function killTree(child) {
 
 console.log("Starting TFI Cards local development environment...");
 console.log(`  Game Homepage : http://localhost:${WEB_PORT}/`);
-console.log(`  Dev Dashboard : http://localhost:${WEB_PORT}/dev`);
+console.log(`  Dev Dashboard : http://localhost:${WEB_PORT}/dev01`);
 console.log(`  Game Server   : http://localhost:${SERVER_PORT}/api/health`);
 console.log(`  WS Echo Test  : ws://localhost:${SERVER_PORT}/ws/echo`);
 console.log("Press Ctrl+C to stop both services.\n");

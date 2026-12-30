@@ -8,7 +8,7 @@ export function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<GameHomePage />} />
-        <Route path="/dev" element={<HomePage />} />
+        <Route path="/dev01" element={<HomePage />} />
         <Route path="/room/:code" element={<RoomPage />} />
         <Route path="*" element={<GameHomePage />} />
       </Routes>

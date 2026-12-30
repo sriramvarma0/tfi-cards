@@ -1,5 +1,22 @@
 import { DurableObject } from "cloudflare:workers";
-import { DEFAULT_MAX_PLAYERS, ROOM_LIFECYCLE } from "@tfi-cards/game-engine";
+import {
+  DEFAULT_MAX_PLAYERS,
+  MIN_PLAYERS_TO_START,
+  ROOM_LIFECYCLE,
+  applyDrawCard,
+  applyPlayCard,
+  chooseBotMove,
+  createNewGame,
+  removePlayerFromGame,
+  toPublicGameState,
+  type ServerGameState,
+} from "@tfi-cards/game-engine";
+import {
+  CLASSIC_52_CARDS,
+  MOVIES,
+  RELATIONSHIP_INDEX,
+  indexByMovieId,
+} from "@tfi-cards/movie-data";
 import {
   ClientMessageSchema,
   NicknameSchema,
@@ -14,14 +31,35 @@ import {
 import type { Env } from "./env";
 
 const ROOM_META_KEY = "meta";
+const ROOM_GAME_KEY = "game";
 const MAX_MESSAGE_BYTES = 4096;
 const ALARM_REFRESH_INTERVAL_MS = 10_000;
+const BOT_THINK_DELAY_MS = 650;
+const MAX_BOT_CHAIN = 8;
+
+const DECK_CARD_IDS = CLASSIC_52_CARDS.map((card) => card.cardId);
+const MOVIES_BY_ID = indexByMovieId(MOVIES);
+const BOT_NAME_POOL = [
+  "SSR Bot",
+  "Mega Bot",
+  "Rebel Bot",
+  "Icon Bot",
+  "DSP Bot",
+  "Brahmanandam Bot",
+] as const;
+
+interface BotEntry {
+  id: string;
+  nickname: string;
+  joinedAt: number;
+}
 
 interface RoomMeta {
   code: RoomCode;
   status: RoomStatus;
   maxPlayers: number;
   hostPlayerId: string | null;
+  bots?: BotEntry[];
   createdAt: number;
   lastActivityAt: number;
   expiresAt: number;
@@ -39,7 +77,7 @@ interface InitPayload {
 }
 
 /**
- * Authoritative room state manager backed by a SQLite Durable Object.
+ * Authoritative room and game state manager backed by a SQLite Durable Object.
  * Uses the WebSocket Hibernation API so idle rooms incur minimal compute.
  */
 export class GameRoom extends DurableObject<Env> {
@@ -145,6 +183,33 @@ export class GameRoom extends DurableObject<Env> {
         this.safeClose(ws, 1000, "Left room");
         break;
       }
+      case "add_bot": {
+        await this.handleAddBot(ws, attachment, meta, now);
+        break;
+      }
+      case "remove_bot": {
+        await this.handleRemoveBot(ws, attachment, meta, parsed.data.botId, now);
+        break;
+      }
+      case "start_game": {
+        await this.handleStartGame(ws, attachment, meta, now);
+        break;
+      }
+      case "play_card": {
+        await this.handlePlayCard(
+          ws,
+          attachment,
+          meta,
+          parsed.data.cardId,
+          parsed.data.movieId,
+          now
+        );
+        break;
+      }
+      case "draw_card": {
+        await this.handleDrawCard(ws, attachment, meta, now);
+        break;
+      }
     }
   }
 
@@ -177,12 +242,10 @@ export class GameRoom extends DurableObject<Env> {
 
     const now = Date.now();
     if (now < meta.expiresAt) {
-      // Stale alarm; re-arm for the latest expiration timestamp.
       await this.ctx.storage.setAlarm(meta.expiresAt);
       return;
     }
 
-    // Room expired due to inactivity or completed-game grace period elapsed.
     for (const socket of this.ctx.getWebSockets()) {
       this.send(socket, {
         type: "error",
@@ -193,6 +256,354 @@ export class GameRoom extends DurableObject<Env> {
     }
 
     await this.ctx.storage.deleteAll();
+  }
+
+  private async handleAddBot(
+    ws: WebSocket,
+    attachment: SocketAttachment,
+    meta: RoomMeta,
+    now: number
+  ): Promise<void> {
+    if (meta.hostPlayerId !== attachment.playerId) {
+      this.send(ws, {
+        type: "error",
+        code: "HOST_ONLY",
+        message: "Only the room host can add bots.",
+      });
+      return;
+    }
+
+    if (meta.status === "in_progress") {
+      this.send(ws, {
+        type: "error",
+        code: "GAME_IN_PROGRESS",
+        message: "Cannot add bots while a round is in progress.",
+      });
+      return;
+    }
+
+    const players = this.collectPlayers(meta);
+    if (players.length >= meta.maxPlayers) {
+      this.send(ws, {
+        type: "error",
+        code: "ROOM_FULL",
+        message: `Room is full (maximum ${meta.maxPlayers} players).`,
+      });
+      return;
+    }
+
+    const usedNames = new Set(players.map((p) => p.nickname.toLowerCase()));
+    const nickname =
+      BOT_NAME_POOL.find((name) => !usedNames.has(name.toLowerCase())) ??
+      `Bot ${players.length + 1}`;
+
+    const bot: BotEntry = {
+      id: `bot_${crypto.randomUUID().slice(0, 8)}`,
+      nickname,
+      joinedAt: now,
+    };
+
+    meta.bots = [...(meta.bots ?? []), bot];
+    meta.lastActivityAt = now;
+    meta.expiresAt = now + ROOM_LIFECYCLE.INACTIVITY_TIMEOUT_MS;
+    await this.ctx.storage.put(ROOM_META_KEY, meta);
+    await this.ctx.storage.setAlarm(meta.expiresAt);
+
+    const botSummary: PlayerSummary = {
+      id: bot.id,
+      nickname: bot.nickname,
+      isHost: false,
+      isBot: true,
+      joinedAt: bot.joinedAt,
+    };
+
+    this.broadcast({
+      type: "player_event",
+      event: "joined",
+      player: botSummary,
+      timestamp: now,
+    });
+    this.broadcast({ type: "room_state", room: this.buildSnapshot(meta) });
+  }
+
+  private async handleRemoveBot(
+    ws: WebSocket,
+    attachment: SocketAttachment,
+    meta: RoomMeta,
+    botId: string,
+    now: number
+  ): Promise<void> {
+    if (meta.hostPlayerId !== attachment.playerId) {
+      this.send(ws, {
+        type: "error",
+        code: "HOST_ONLY",
+        message: "Only the room host can remove bots.",
+      });
+      return;
+    }
+
+    if (meta.status === "in_progress") {
+      this.send(ws, {
+        type: "error",
+        code: "GAME_IN_PROGRESS",
+        message: "Cannot remove bots while a round is in progress.",
+      });
+      return;
+    }
+
+    const bots = meta.bots ?? [];
+    const target = bots.find((b) => b.id === botId);
+    if (!target) return;
+
+    meta.bots = bots.filter((b) => b.id !== botId);
+    meta.lastActivityAt = now;
+    await this.ctx.storage.put(ROOM_META_KEY, meta);
+
+    this.broadcast({
+      type: "player_event",
+      event: "left",
+      player: {
+        id: target.id,
+        nickname: target.nickname,
+        isHost: false,
+        isBot: true,
+        joinedAt: target.joinedAt,
+      },
+      timestamp: now,
+    });
+    this.broadcast({ type: "room_state", room: this.buildSnapshot(meta) });
+  }
+
+  private async handleStartGame(
+    ws: WebSocket,
+    attachment: SocketAttachment,
+    meta: RoomMeta,
+    now: number
+  ): Promise<void> {
+    if (meta.hostPlayerId !== attachment.playerId) {
+      this.send(ws, {
+        type: "error",
+        code: "HOST_ONLY",
+        message: "Only the room host can start the game.",
+      });
+      return;
+    }
+
+    if (meta.status === "in_progress") {
+      this.send(ws, {
+        type: "error",
+        code: "GAME_IN_PROGRESS",
+        message: "A round is already in progress.",
+      });
+      return;
+    }
+
+    const players = this.collectPlayers(meta);
+    if (players.length < MIN_PLAYERS_TO_START) {
+      this.send(ws, {
+        type: "error",
+        code: "NOT_ENOUGH_PLAYERS",
+        message: `At least ${MIN_PLAYERS_TO_START} players (or add a bot) are needed to start.`,
+      });
+      return;
+    }
+
+    const previousGame = await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY);
+    const roundNumber = previousGame ? previousGame.roundNumber + 1 : 1;
+
+    const game = createNewGame({
+      players: players.map((p) => ({ id: p.id, nickname: p.nickname })),
+      deckCardIds: DECK_CARD_IDS,
+      roundNumber,
+      now,
+    });
+
+    meta.status = "in_progress";
+    meta.lastActivityAt = now;
+    meta.expiresAt = now + ROOM_LIFECYCLE.INACTIVITY_TIMEOUT_MS;
+
+    await this.ctx.storage.put(ROOM_META_KEY, meta);
+    await this.ctx.storage.put(ROOM_GAME_KEY, game);
+    await this.ctx.storage.setAlarm(meta.expiresAt);
+
+    this.broadcast({ type: "room_state", room: this.buildSnapshot(meta) });
+    this.broadcast({ type: "game_state", game: toPublicGameState(game) });
+    this.sendAllPrivateHands(game);
+
+    await this.runBotTurnsIfNeeded(meta, game);
+  }
+
+  private async handlePlayCard(
+    ws: WebSocket,
+    attachment: SocketAttachment,
+    meta: RoomMeta,
+    cardId: string,
+    movieId: string,
+    now: number
+  ): Promise<void> {
+    const game = await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY);
+    if (!game || meta.status !== "in_progress") {
+      this.send(ws, {
+        type: "move_rejected",
+        cardId,
+        movieId,
+        code: "GAME_NOT_ACTIVE",
+        message: "No active round right now.",
+      });
+      return;
+    }
+
+    const result = applyPlayCard(
+      game,
+      attachment.playerId,
+      cardId,
+      movieId,
+      RELATIONSHIP_INDEX,
+      MOVIES_BY_ID,
+      now
+    );
+
+    if (!result.ok) {
+      this.send(ws, {
+        type: "move_rejected",
+        cardId,
+        movieId,
+        code: result.code,
+        message: result.message,
+      });
+      return;
+    }
+
+    const nextGame = result.state;
+    await this.persistGameTransition(meta, nextGame, now);
+
+    this.send(ws, {
+      type: "hand_state",
+      hand: nextGame.hands[attachment.playerId] ?? [],
+    });
+    this.broadcast({ type: "game_state", game: toPublicGameState(nextGame) });
+
+    if (nextGame.phase === "completed") {
+      this.broadcast({ type: "room_state", room: this.buildSnapshot(meta) });
+      return;
+    }
+
+    await this.runBotTurnsIfNeeded(meta, nextGame);
+  }
+
+  private async handleDrawCard(
+    ws: WebSocket,
+    attachment: SocketAttachment,
+    meta: RoomMeta,
+    now: number
+  ): Promise<void> {
+    const game = await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY);
+    if (!game || meta.status !== "in_progress") {
+      this.send(ws, {
+        type: "error",
+        code: "GAME_NOT_ACTIVE",
+        message: "No active round right now.",
+      });
+      return;
+    }
+
+    const result = applyDrawCard(game, attachment.playerId, now);
+    if (!result.ok) {
+      this.send(ws, {
+        type: "error",
+        code: result.code,
+        message: result.message,
+      });
+      return;
+    }
+
+    const nextGame = result.state;
+    await this.persistGameTransition(meta, nextGame, now);
+
+    this.send(ws, {
+      type: "hand_state",
+      hand: nextGame.hands[attachment.playerId] ?? [],
+    });
+    this.broadcast({ type: "game_state", game: toPublicGameState(nextGame) });
+
+    await this.runBotTurnsIfNeeded(meta, nextGame);
+  }
+
+  private async runBotTurnsIfNeeded(
+    meta: RoomMeta,
+    initialGame: ServerGameState
+  ): Promise<void> {
+    let currentGame = initialGame;
+    const botIds = new Set((meta.bots ?? []).map((b) => b.id));
+    if (botIds.size === 0) return;
+
+    for (let step = 0; step < MAX_BOT_CHAIN; step++) {
+      if (currentGame.phase !== "playing") break;
+      const turnPlayerId = currentGame.turnOrder[currentGame.turnIndex];
+      if (!turnPlayerId || !botIds.has(turnPlayerId)) break;
+
+      await new Promise((resolve) => setTimeout(resolve, BOT_THINK_DELAY_MS));
+
+      // Re-check persisted state in case a human left during the brief pause.
+      const freshMeta = await this.getActiveMeta();
+      const freshGame = await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY);
+      if (!freshMeta || !freshGame || freshGame.phase !== "playing") break;
+      if (freshGame.turnOrder[freshGame.turnIndex] !== turnPlayerId) break;
+
+      const now = Date.now();
+      const choice = chooseBotMove(freshGame, turnPlayerId, RELATIONSHIP_INDEX);
+      const result = choice
+        ? applyPlayCard(
+            freshGame,
+            turnPlayerId,
+            choice.cardId,
+            choice.movieId,
+            RELATIONSHIP_INDEX,
+            MOVIES_BY_ID,
+            now
+          )
+        : applyDrawCard(freshGame, turnPlayerId, now);
+
+      if (!result.ok) break;
+
+      currentGame = result.state;
+      await this.persistGameTransition(freshMeta, currentGame, now);
+      this.broadcast({ type: "game_state", game: toPublicGameState(currentGame) });
+
+      if (currentGame.phase === "completed") {
+        this.broadcast({ type: "room_state", room: this.buildSnapshot(freshMeta) });
+        break;
+      }
+    }
+  }
+
+  private async persistGameTransition(
+    meta: RoomMeta,
+    nextGame: ServerGameState,
+    now: number
+  ): Promise<void> {
+    meta.lastActivityAt = now;
+    if (nextGame.phase === "completed") {
+      meta.status = "completed";
+      meta.expiresAt = now + ROOM_LIFECYCLE.COMPLETED_GAME_CLEANUP_MS;
+    } else {
+      meta.status = "in_progress";
+      meta.expiresAt = now + ROOM_LIFECYCLE.INACTIVITY_TIMEOUT_MS;
+    }
+
+    await this.ctx.storage.put(ROOM_META_KEY, meta);
+    await this.ctx.storage.put(ROOM_GAME_KEY, nextGame);
+    await this.ctx.storage.setAlarm(meta.expiresAt);
+  }
+
+  private sendAllPrivateHands(game: ServerGameState): void {
+    for (const socket of this.ctx.getWebSockets()) {
+      const attachment = this.getAttachment(socket);
+      if (!attachment) continue;
+      const hand = game.hands[attachment.playerId];
+      if (!hand) continue;
+      this.send(socket, { type: "hand_state", hand });
+    }
   }
 
   private async handleInit(request: Request): Promise<Response> {
@@ -214,6 +625,7 @@ export class GameRoom extends DurableObject<Env> {
       status: "waiting",
       maxPlayers,
       hostPlayerId: null,
+      bots: [],
       createdAt: now,
       lastActivityAt: now,
       expiresAt,
@@ -287,6 +699,14 @@ export class GameRoom extends DurableObject<Env> {
       );
     }
 
+    if (meta.status === "in_progress") {
+      return rejectWithSocketError(
+        "GAME_IN_PROGRESS",
+        "A round is already in progress. Join after it finishes.",
+        4008
+      );
+    }
+
     const nicknameResult = NicknameSchema.safeParse(
       url.searchParams.get("nickname") ?? ""
     );
@@ -324,7 +744,8 @@ export class GameRoom extends DurableObject<Env> {
       joinedAt: now,
     };
 
-    if (!meta.hostPlayerId || currentPlayers.length === 0) {
+    const currentHumans = this.collectHumanPlayers(meta);
+    if (!meta.hostPlayerId || currentHumans.length === 0) {
       meta.hostPlayerId = playerId;
     }
 
@@ -350,6 +771,14 @@ export class GameRoom extends DurableObject<Env> {
       playerId,
       room: snapshot,
     });
+
+    const existingGame = await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY);
+    if (existingGame) {
+      this.send(server, {
+        type: "game_state",
+        game: toPublicGameState(existingGame),
+      });
+    }
 
     this.broadcast(
       {
@@ -398,15 +827,31 @@ export class GameRoom extends DurableObject<Env> {
     const attachment = this.getAttachment(closingSocket);
     if (!attachment) return;
 
-    const remainingPlayers = this.collectPlayers(meta, attachment.playerId);
+    const remainingHumans = this.collectHumanPlayers(meta, attachment.playerId);
     const wasHost = meta.hostPlayerId === attachment.playerId;
 
-    if (remainingPlayers.length === 0) {
+    if (remainingHumans.length === 0) {
       meta.hostPlayerId = null;
+      meta.status = "waiting";
       meta.expiresAt = Date.now() + ROOM_LIFECYCLE.EMPTY_ROOM_TIMEOUT_MS;
+      await this.ctx.storage.delete(ROOM_GAME_KEY);
     } else if (wasHost) {
-      meta.hostPlayerId = remainingPlayers[0]!.id;
+      meta.hostPlayerId = remainingHumans[0]!.id;
       meta.expiresAt = Date.now() + ROOM_LIFECYCLE.INACTIVITY_TIMEOUT_MS;
+    }
+
+    let nextGame: ServerGameState | null = null;
+    if (remainingHumans.length > 0 && meta.status === "in_progress") {
+      const existingGame = await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY);
+      if (existingGame && existingGame.phase === "playing") {
+        nextGame = removePlayerFromGame(existingGame, attachment.playerId);
+        if (!nextGame) {
+          meta.status = "waiting";
+          await this.ctx.storage.delete(ROOM_GAME_KEY);
+        } else {
+          await this.ctx.storage.put(ROOM_GAME_KEY, nextGame);
+        }
+      }
     }
 
     meta.lastActivityAt = Date.now();
@@ -431,9 +876,24 @@ export class GameRoom extends DurableObject<Env> {
       attachment.playerId
     );
     this.broadcast({ type: "room_state", room: snapshot }, attachment.playerId);
+
+    if (remainingHumans.length > 0) {
+      if (nextGame) {
+        this.broadcast(
+          { type: "game_state", game: toPublicGameState(nextGame) },
+          attachment.playerId
+        );
+        await this.runBotTurnsIfNeeded(meta, nextGame);
+      } else if (meta.status === "waiting") {
+        this.broadcast(
+          { type: "game_state", game: null },
+          attachment.playerId
+        );
+      }
+    }
   }
 
-  private collectPlayers(
+  private collectHumanPlayers(
     meta: RoomMeta,
     excludePlayerId?: string
   ): PlayerSummary[] {
@@ -454,6 +914,23 @@ export class GameRoom extends DurableObject<Env> {
 
     players.sort((a, b) => a.joinedAt - b.joinedAt);
     return players;
+  }
+
+  private collectPlayers(
+    meta: RoomMeta,
+    excludePlayerId?: string
+  ): PlayerSummary[] {
+    const humans = this.collectHumanPlayers(meta, excludePlayerId);
+    const bots: PlayerSummary[] = (meta.bots ?? []).map((bot) => ({
+      id: bot.id,
+      nickname: bot.nickname,
+      isHost: false,
+      isBot: true,
+      joinedAt: bot.joinedAt,
+    }));
+    const all = [...humans, ...bots];
+    all.sort((a, b) => a.joinedAt - b.joinedAt);
+    return all;
   }
 
   private buildSnapshot(

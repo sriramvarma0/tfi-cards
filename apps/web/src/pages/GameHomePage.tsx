@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { MandalaCardShowcase } from "../components/MandalaCard";
+import { MobileInstallButton } from "../components/MobileInstallButton";
 import { createRoom, fetchRoomInfo } from "../lib/api";
 import { useRoomStore } from "../store/useRoomStore";
 
@@ -93,11 +94,11 @@ export function GameHomePage() {
       className="min-h-screen text-[#4A070F]"
       style={{
         background:
-          "radial-gradient(circle at 75% 42%, #FFE56B 0%, #F5BC1A 45%, #E39F05 100%)",
+          "radial-gradient(circle at 75% 42%, #FFFDF4 0%, #FFF7D4 48%, #F8E9AE 100%)",
       }}
     >
-      {/* Top navigation bar — flipped colors (deep red text on rich yellow bar) */}
-      <header className="sticky top-0 z-30 border-b border-[#6E0D19]/20 bg-[#F2B50E]/90 backdrop-blur-sm">
+      {/* Top navigation bar — clean light yellow with crisp deep-red text */}
+      <header className="sticky top-0 z-30 border-b border-[#6E0D19]/12 bg-[#FFFBEF]/88 backdrop-blur-sm">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3.5 sm:px-8">
           <Link
             to="/"
@@ -107,23 +108,18 @@ export function GameHomePage() {
             TFI Cards
           </Link>
 
-          <nav className="flex items-center gap-4 text-xs font-bold tracking-wide text-[#5C0A14] sm:gap-6 sm:text-sm">
+          <nav className="flex items-center gap-2.5 text-xs font-bold tracking-wide text-[#5C0A14] sm:gap-6 sm:text-sm">
             <a href="#how-to-play" className="hidden transition hover:text-[#9E1422] sm:inline">
               How to Play
             </a>
             <a href="#cards" className="hidden transition hover:text-[#9E1422] sm:inline">
               Cards
             </a>
-            <Link
-              to="/dev"
-              className="transition hover:text-[#9E1422] underline-offset-4 hover:underline"
-            >
-              Dev Dashboard
-            </Link>
+            <MobileInstallButton />
             <button
               type="button"
               onClick={() => scrollToPlay(false)}
-              className="rounded-md bg-[#6E0D19] px-3.5 py-1.5 text-xs font-extrabold tracking-wider text-[#FFE46B] uppercase shadow-sm transition hover:bg-[#8B111E]"
+              className="rounded-md bg-[#6E0D19] px-3.5 py-1.5 text-xs font-extrabold tracking-wider text-[#FFF7D6] uppercase shadow-sm transition hover:bg-[#8B111E]"
             >
               Play Free
             </button>
@@ -132,29 +128,36 @@ export function GameHomePage() {
       </header>
 
       {/* Main Hero — mirrors reference layout with inverted yellow background & red fonts */}
-      <main className="mx-auto max-w-6xl px-5 sm:px-8">
-        <section className="grid min-h-[calc(100vh-64px)] items-center gap-10 py-10 lg:grid-cols-12 lg:gap-6 lg:py-12">
-          {/* Left column: bold title, copy, dual CTAs, checklist, stats */}
+      <main className="mx-auto max-w-6xl overflow-x-clip px-5 sm:px-8">
+        <section className="grid items-center gap-8 py-7 lg:min-h-[calc(100vh-64px)] lg:grid-cols-12 lg:gap-6 lg:py-12">
+          {/* Left column: bold title (+ compact animated card stack on mobile right side), copy, CTAs, stats */}
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35 }}
             className="lg:col-span-6"
           >
-            <h1 className="leading-[0.86] uppercase">
-              <span
-                className="block text-6xl font-black tracking-wide text-[#9E1422] sm:text-7xl lg:text-8xl"
-                style={{ fontFamily: "'Anton', Impact, sans-serif" }}
-              >
-                TFI
-              </span>{" "}
-              <span
-                className="block text-7xl font-extrabold italic tracking-tight text-[#4A070F] sm:text-8xl lg:text-[106px]"
-                style={{ fontFamily: "'Barlow Condensed', Impact, sans-serif" }}
-              >
-                Cards
-              </span>
-            </h1>
+            <div className="flex items-center justify-start gap-3 sm:gap-6">
+              <h1 className="shrink-0 leading-[0.86] uppercase">
+                <span
+                  className="block text-6xl font-black tracking-wide text-[#9E1422] sm:text-7xl lg:text-8xl"
+                  style={{ fontFamily: "'Anton', Impact, sans-serif" }}
+                >
+                  TFI
+                </span>{" "}
+                <span
+                  className="block text-7xl font-extrabold italic tracking-tight text-[#4A070F] sm:text-8xl lg:text-[106px]"
+                  style={{ fontFamily: "'Barlow Condensed', Impact, sans-serif" }}
+                >
+                  Cards
+                </span>
+              </h1>
+
+              {/* Compact animated mandala card stack centered beside TFI CARDS on mobile */}
+              <div className="flex flex-1 items-center justify-center lg:hidden">
+                <MandalaCardShowcase compact />
+              </div>
+            </div>
 
             <p className="mt-5 max-w-lg text-base font-medium leading-relaxed text-[#520911] sm:text-lg">
               {CLASSIC_52_CARDS.length} cards of Telugu cinema. Heroes, heroines,
@@ -167,14 +170,14 @@ export function GameHomePage() {
               <button
                 type="button"
                 onClick={() => scrollToPlay(false)}
-                className="rounded-lg bg-gradient-to-b from-[#8B111E] to-[#5E0A14] px-7 py-3.5 text-sm font-extrabold tracking-widest text-[#FFE46B] uppercase shadow-[0_8px_22px_rgba(74,7,15,0.35)] transition hover:from-[#9E1422] hover:to-[#6E0D19]"
+                className="rounded-lg bg-gradient-to-b from-[#8B111E] to-[#5E0A14] px-7 py-3.5 text-sm font-extrabold tracking-widest text-[#FFF7D6] uppercase shadow-[0_8px_22px_rgba(74,7,15,0.25)] transition hover:from-[#9E1422] hover:to-[#6E0D19]"
               >
                 ▶ Play Free Online
               </button>
               <button
                 type="button"
                 onClick={() => scrollToPlay(true)}
-                className="rounded-lg border-2 border-[#6E0D19] bg-[#FDE047]/35 px-6 py-3.5 text-sm font-extrabold tracking-widest text-[#4A070F] uppercase transition hover:bg-[#6E0D19]/10"
+                className="rounded-lg border-2 border-[#6E0D19] bg-[#FFFDF4]/80 px-6 py-3.5 text-sm font-extrabold tracking-widest text-[#4A070F] uppercase transition hover:bg-[#6E0D19]/8"
               >
                 Join With Code
               </button>
@@ -224,12 +227,9 @@ export function GameHomePage() {
             </div>
           </motion.div>
 
-          {/* Right column: fanned yellow cards with red bulbs + center yellow mandala card */}
-          <div className="lg:col-span-6">
-            <MandalaCardShowcase
-              movieCount={MOVIES.length}
-              maxPlayers={DEFAULT_MAX_PLAYERS}
-            />
+          {/* Right column (desktop): full-size animated fanned star cards + mandala deck */}
+          <div className="hidden lg:col-span-6 lg:block">
+            <MandalaCardShowcase />
           </div>
         </section>
 
@@ -237,7 +237,7 @@ export function GameHomePage() {
         <section
           id="play-online"
           ref={playSectionRef}
-          className="my-8 rounded-2xl border-2 border-[#6E0D19]/30 bg-[#FFF3B8]/70 p-6 shadow-[0_14px_38px_rgba(74,7,15,0.16)] sm:p-8"
+          className="my-8 rounded-2xl border border-[#6E0D19]/20 bg-[#FFFDF4]/88 p-6 shadow-[0_12px_32px_rgba(74,7,15,0.08)] sm:p-8"
         >
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h2
@@ -247,7 +247,7 @@ export function GameHomePage() {
               Play Online
             </h2>
             <p className="text-xs font-semibold text-[#7A0E1B]">
-              Rooms use temporary nicknames &amp; 6-character codes · Card gameplay coming next
+              Share your 6-character code with friends — or add a Cinema Bot to play solo!
             </p>
           </div>
 
@@ -272,7 +272,7 @@ export function GameHomePage() {
                 type="button"
                 onClick={() => void handleCreateRoom()}
                 disabled={busyAction !== null}
-                className="w-full rounded-lg bg-[#6E0D19] px-4 py-2.5 text-sm font-extrabold tracking-widest text-[#FFE46B] uppercase transition hover:bg-[#8B111E] disabled:opacity-50"
+                className="w-full rounded-lg bg-[#6E0D19] px-4 py-2.5 text-sm font-extrabold tracking-widest text-[#FFF7D6] uppercase transition hover:bg-[#8B111E] disabled:opacity-50"
               >
                 {busyAction === "create" ? "Creating room..." : "Create Room"}
               </button>
@@ -343,7 +343,7 @@ export function GameHomePage() {
             ].map((item) => (
               <div
                 key={item.step}
-                className="rounded-xl border border-[#6E0D19]/25 bg-[#FFF3B8]/50 p-5"
+                className="rounded-xl border border-[#6E0D19]/15 bg-[#FFFDF4]/80 p-5 shadow-[0_4px_14px_rgba(74,7,15,0.04)]"
               >
                 <span className="text-xs font-extrabold tracking-widest text-[#9E1422]">
                   STEP {item.step}
@@ -367,7 +367,7 @@ export function GameHomePage() {
             {CATEGORY_LABELS.map(({ key, label }) => (
               <span
                 key={key}
-                className="rounded-full border border-[#6E0D19]/35 bg-[#6E0D19] px-3.5 py-1.5 text-xs font-bold tracking-wide text-[#FFE46B]"
+                className="rounded-full border border-[#6E0D19]/25 bg-[#6E0D19] px-3.5 py-1.5 text-xs font-bold tracking-wide text-[#FFF7D6]"
               >
                 {CLASSIC_52_CATEGORY_QUOTAS[key]} {label}
               </span>
@@ -376,12 +376,9 @@ export function GameHomePage() {
         </section>
       </main>
 
-      <footer className="border-t border-[#6E0D19]/20 bg-[#E09B04]/60">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-5 text-xs font-semibold text-[#5C0A14] sm:px-8">
+      <footer className="border-t border-[#6E0D19]/12 bg-[#F6E8AE]/50">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-3 px-5 py-5 text-xs font-semibold text-[#5C0A14] sm:px-8">
           <span>TFI Cards — Telugu cinema multiplayer card game</span>
-          <Link to="/dev" className="underline underline-offset-4 hover:text-[#4A070F]">
-            Dev Dashboard
-          </Link>
         </div>
       </footer>
     </div>

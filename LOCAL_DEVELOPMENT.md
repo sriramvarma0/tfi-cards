@@ -49,7 +49,7 @@ Press **`Ctrl+C`** in the terminal. `scripts/dev.mjs` cleans up both child proce
 | Service / Route | URL |
 | --- | --- |
 | Game Homepage | `http://localhost:5173/` |
-| Dev Verification Dashboard | `http://localhost:5173/dev` |
+| Dev Verification Dashboard | `http://localhost:5173/dev01` |
 | Room Lobby (direct deep-link works) | `http://localhost:5173/room/<CODE>` |
 | Worker Health Check | `http://127.0.0.1:8787/api/health` |
 | Stateless WebSocket Echo Test | `ws://127.0.0.1:8787/ws/echo` |
@@ -57,7 +57,7 @@ Press **`Ctrl+C`** in the terminal. `scripts/dev.mjs` cleans up both child proce
 ## 4. Test Multiplayer Locally (Two Browser Tabs)
 
 1. Start both services with `npm.cmd run dev`.
-2. Open `http://localhost:5173/dev` and confirm:
+2. Open `http://localhost:5173/dev01` and confirm:
    - **Server Health Check** shows `Online · tfi-cards-game-server (development)`.
    - Click **Test WS** → confirms `Connected · Pong received in X ms`.
 3. Open `http://localhost:5173/` in **Tab A**:
@@ -68,7 +68,7 @@ Press **`Ctrl+C`** in the terminal. `scripts/dev.mjs` cleans up both child proce
 5. Verify in both tabs:
    - Both players appear live in the player list.
    - Click **Ping Room** → displays round-trip latency (`Server pong`).
-   - Refresh `/room/<CODE>`, `/dev`, and `/` directly → no 404s.
+   - Refresh `/room/<CODE>`, `/dev01`, and `/` directly → no 404s.
    - Close Tab A (Host) → confirm Tab B is reassigned **Host** automatically.
 
 > **Current status:** Room creation, joining, live participant sync, host reassignment, ping/pong, and alarm-based cleanup are live locally. Full turn-based card gameplay is not yet implemented.

@@ -1,0 +1,366 @@
+{
+  "chiranjeevi": {
+    "localPath": "/cards/chiranjeevi.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiranjeevi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Chiranjeevi_at_ANR_Awards_2024_%28cropped%29.jpg/500px-Chiranjeevi_at_ANR_Awards_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 27167
+  },
+  "nagarjuna": {
+    "localPath": "/cards/nagarjuna.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nagarjuna_(actor)",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Nagarjuna_Akkineni_at_ANR_Awards.jpg/500px-Nagarjuna_Akkineni_at_ANR_Awards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 43020
+  },
+  "pawan-kalyan": {
+    "localPath": "/cards/pawan-kalyan.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_portrait_of_Pawan_Kalyan_(2024).jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/The_portrait_of_Pawan_Kalyan_%282024%29.jpg/500px-The_portrait_of_Pawan_Kalyan_%282024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 55220
+  },
+  "mahesh-babu": {
+    "localPath": "/cards/mahesh-babu.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mahesh_Babu",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Mahesh_Babu_in_Spyder_%28cropped%29.jpg/500px-Mahesh_Babu_in_Spyder_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 98755
+  },
+  "prabhas": {
+    "localPath": "/cards/prabhas.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prabhas",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Prabhas_by_Gage_Skidmore.jpg/500px-Prabhas_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 75964
+  },
+  "allu-arjun": {
+    "localPath": "/cards/allu-arjun.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Allu_Arjun",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/AA_New_%28cropped%29.jpg/500px-AA_New_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 74265
+  },
+  "jr-ntr": {
+    "localPath": "/cards/jr-ntr.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/N._T._Rama_Rao_Jr.",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/NTR_Jr._%282026%29.jpg/500px-NTR_Jr._%282026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 64576
+  },
+  "ram-charan": {
+    "localPath": "/cards/ram-charan.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ram_Charan",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ram_Charan_at_Game_Changer_trailer_launch.jpg/500px-Ram_Charan_at_Game_Changer_trailer_launch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 70943
+  },
+  "nandamuri-balakrishna": {
+    "localPath": "/cards/nandamuri-balakrishna.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nandamuri_Balakrishna",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Padma_Bhushan_Award_to_Shri_Nandamuri_Balakrishna_at_the_Rashtrapati_Bhavan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 60238
+  },
+  "venkatesh": {
+    "localPath": "/cards/venkatesh.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Venkatesh_(actor)",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Venkatesh_Daggubati_at_ANR_Awards.jpg/500px-Venkatesh_Daggubati_at_ANR_Awards.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 74136
+  },
+  "ravi-teja": {
+    "localPath": "/cards/ravi-teja.png",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ravi_Teja",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ravi_Teja_in_Dhamaka_promotions_2022_%28cropped%29.png/500px-Ravi_Teja_in_Dhamaka_promotions_2022_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 335708
+  },
+  "nani": {
+    "localPath": "/cards/nani.png",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nani_(actor)",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nani_at_an_interview_for_film_companion_%28cropped%29.png/500px-Nani_at_an_interview_for_film_companion_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 289837
+  },
+  "rana-daggubati": {
+    "localPath": "/cards/rana-daggubati.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rana_Daggubati",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Rana_Daggubati_by_Gage_Skidmore.jpg/500px-Rana_Daggubati_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 66874
+  },
+  "naga-chaitanya": {
+    "localPath": "/cards/naga-chaitanya.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naga_Chaitanya",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Naga_Chaitanya_%28cropped%29.jpg/500px-Naga_Chaitanya_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 65533
+  },
+  "samantha-ruth-prabhu": {
+    "localPath": "/cards/samantha-ruth-prabhu.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Samantha_Ruth_Prabhu",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Samantha_at_Kushi_Musical_concert_%282%29_%28cropped%29.jpg/500px-Samantha_at_Kushi_Musical_concert_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 77723
+  },
+  "rashmika-mandanna": {
+    "localPath": "/cards/rashmika-mandanna.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rashmika_Mandanna",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Rashmika-Mandanna_at_the_music_launch_of_Chhaava_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 71999
+  },
+  "nayanthara": {
+    "localPath": "/cards/nayanthara.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nayanthara",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Nayanthara_in_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 25261
+  },
+  "anushka-shetty": {
+    "localPath": "/cards/anushka-shetty.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anushka_Shetty",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Anushka_Shetty_first_look_Baahubali_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 27672
+  },
+  "kajal-aggarwal": {
+    "localPath": "/cards/kajal-aggarwal.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kajal_Aggarwal",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Kajal_Aggarwal_at_Bhagavanth_Kesari_Trailer_Launch_%281%29.jpg/500px-Kajal_Aggarwal_at_Bhagavanth_Kesari_Trailer_Launch_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 109857
+  },
+  "tamannaah-bhatia": {
+    "localPath": "/cards/tamannaah-bhatia.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tamannaah_Bhatia",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Tamannaah_Bhatia_at_a_song_launch_from_the_film_Vedaa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 50078
+  },
+  "pooja-hegde": {
+    "localPath": "/cards/pooja-hegde.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pooja_Hegde",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Retro_audio_launch_-_Pooja_Hegde.jpg/500px-Retro_audio_launch_-_Pooja_Hegde.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 55621
+  },
+  "sreeleela": {
+    "localPath": "/cards/sreeleela.png",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sreeleela",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sreeleela_in_2026.png/500px-Sreeleela_in_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 512498
+  },
+  "shruti-haasan": {
+    "localPath": "/cards/shruti-haasan.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shruti_Haasan",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Shruti_Haasan_at_the_special_screening_of_the_short_film_Devi_%2832%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 47059
+  },
+  "keerthy-suresh": {
+    "localPath": "/cards/keerthy-suresh.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Keerthy_Suresh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Keerthy_Suresh_at_Bhola_Shankar_pre_release_event_%28cropped%29.jpg/500px-Keerthy_Suresh_at_Bhola_Shankar_pre_release_event_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 62864
+  },
+  "rao-ramesh": {
+    "localPath": "/cards/rao-ramesh.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rao_Ramesh",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rao_Ramesh_at_Mukunda_success_meet.jpg/500px-Rao_Ramesh_at_Mukunda_success_meet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 26060
+  },
+  "vennela-kishore": {
+    "localPath": "/cards/vennela-kishore.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vennela_Kishore",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Vennela_Kishore.jpg/500px-Vennela_Kishore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 72417
+  },
+  "brahmaji": {
+    "localPath": "/cards/brahmaji.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brahmaji",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Brahmaji_Indian_actor.jpg/500px-Brahmaji_Indian_actor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 46252
+  },
+  "sunil": {
+    "localPath": "/cards/sunil.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sunil_(actor)",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sunil_Telugu_Film_Actor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 57921
+  },
+  "brahmanandam": {
+    "localPath": "/cards/brahmanandam.png",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brahmanandam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Brahmanandam_at_ANR_Awards.png/500px-Brahmanandam_at_ANR_Awards.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 420263
+  },
+  "subbaraju": {
+    "localPath": "/cards/subbaraju.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Subbaraju",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Subbarajuactor.jpg/500px-Subbarajuactor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 74992
+  },
+  "ali": {
+    "localPath": "/cards/ali.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ali_(actor)",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ali_Telugu_actor.jpg/500px-Ali_Telugu_actor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 41811
+  },
+  "rajendra-prasad": {
+    "localPath": "/cards/rajendra-prasad.png",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rajendra_Prasad_(actor)",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Rajendra_Prasad.png/500px-Rajendra_Prasad.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 282698
+  },
+  "jagapathi-babu": {
+    "localPath": "/cards/jagapathi-babu.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jagapathi_Babu",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Jagapathi_Babu_at_62nd_Filmfare_awards_south.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 39722
+  },
+  "samuthirakani": {
+    "localPath": "/cards/samuthirakani.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/P._Samuthirakani",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Samuthirakani_at_Sandamarudham_Audio_Launch.jpg/500px-Samuthirakani_at_Sandamarudham_Audio_Launch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 87283
+  },
+  "mukesh-rishi": {
+    "localPath": "/cards/mukesh-rishi.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mukesh_Rishi",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Mukesh_Rishi.jpg/500px-Mukesh_Rishi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 80521
+  },
+  "prakash-raj": {
+    "localPath": "/cards/prakash-raj.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prakash_Raj",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Prakash_Raj_at_KLF_18_kozhikode_%28cropped%29.jpg/500px-Prakash_Raj_at_KLF_18_kozhikode_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 46042
+  },
+  "ss-rajamouli": {
+    "localPath": "/cards/ss-rajamouli.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/S._S._Rajamouli",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/SS_Rajamouli%2C_2021.jpg/500px-SS_Rajamouli%2C_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 75761
+  },
+  "sukumar": {
+    "localPath": "/cards/sukumar.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sukumar",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Sukku-one.jpg/500px-Sukku-one.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 52152
+  },
+  "trivikram-srinivas": {
+    "localPath": "/cards/trivikram-srinivas.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Trivikram_Srinivas",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Trivikram-srinivas-director.jpg/500px-Trivikram-srinivas-director.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 54087
+  },
+  "puri-jagannadh": {
+    "localPath": "/cards/puri-jagannadh.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puri_Jagannadh",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Puri_Jagannadh_at_Ek_Niranjan_audio_release_event_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 29472
+  },
+  "koratala-siva": {
+    "localPath": "/cards/koratala-siva.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Koratala_Siva",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Koratala_Siva_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 32125
+  },
+  "anil-ravipudi": {
+    "localPath": "/cards/anil-ravipudi.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anil_Ravipudi",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Anil_Ravipudi_at_71st_National_Film_Awards_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 59567
+  },
+  "sri-venkateswara-creations": {
+    "localPath": "/cards/sri-venkateswara-creations.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADil_Raju_(cropped).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Dil_Raju_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 74270
+  },
+  "sithara-entertainments": {
+    "localPath": "/cards/sithara-entertainments.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/S._Radha_Krishna",
+    "imageUrl": "https://in.bmscdn.com/iedb/artist/images/website/poster/large/s-naga-vamsi-2011566-12-08-2021-07-01-46.jpg",
+    "sourceName": "BookMyShow Artist Profile",
+    "bytes": 9700
+  },
+  "geetha-arts": {
+    "localPath": "/cards/geetha-arts.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAllu_Aravind.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Allu_Aravind.jpg/500px-Allu_Aravind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 122672
+  },
+  "mythri-movie-makers": {
+    "localPath": "/cards/mythri-movie-makers.png",
+    "sourceUrl": "https://en.wikipedia.org/wiki/File:Mythri_Movie_Makers.svg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8c/Mythri_Movie_Makers.svg/500px-Mythri_Movie_Makers.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceName": "Wikipedia (Fair-use banner logo)",
+    "bytes": 22447
+  },
+  "vyjayanthi-movies": {
+    "localPath": "/cards/vyjayanthi-movies.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/C._Aswini_Dutt",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Chalasani_Aswani_Dutt_by_Gage_Skidmore.jpg/500px-Chalasani_Aswani_Dutt_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 76249
+  },
+  "mm-keeravani": {
+    "localPath": "/cards/mm-keeravani.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/M._M._Keeravani_at_Inji_Iduppazhagi_Audio_Launch_%28cropped%29.jpg/500px-M._M._Keeravani_at_Inji_Iduppazhagi_Audio_Launch_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 109110
+  },
+  "devi-sri-prasad": {
+    "localPath": "/cards/devi-sri-prasad.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Devi_sri_prasad.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 40142
+  },
+  "s-thaman": {
+    "localPath": "/cards/s-thaman.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thaman_S",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/S._Thaman_at_Damaal_Dumeel_Audio_Launch.jpg/500px-S._Thaman_at_Damaal_Dumeel_Audio_Launch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 56520
+  },
+  "anirudh-ravichander": {
+    "localPath": "/cards/anirudh-ravichander.jpg",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anirudh_Ravichander",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Anirudh_Ravichander_at_Audi_Ritz_Style_Awards_2017_%28cropped%29.jpg/500px-Anirudh_Ravichander_at_Audi_Ritz_Style_Awards_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 39805
+  },
+  "gopi-sundar": {
+    "localPath": "/cards/gopi-sundar.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKavya_Ajit_Band_Big_G.jpg",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kavya_Ajit_Band_Big_G.jpg/500px-Kavya_Ajit_Band_Big_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceName": "Wikimedia Commons",
+    "bytes": 40977
+  }
+}

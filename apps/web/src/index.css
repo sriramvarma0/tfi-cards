@@ -16,3 +16,16 @@ body {
     "Segoe UI",
     sans-serif;
 }
+
+/* Responsive curved card-fan positioning (mobile first -> desktop wider spread) */
+.player-fan-slot {
+  transform: translateX(var(--fan-x-sm, 0px)) translateY(var(--fan-y, 0px))
+    rotate(var(--fan-rot, 0deg)) scale(var(--fan-scale, 1));
+}
+
+@media (min-width: 640px) {
+  .player-fan-slot {
+    transform: translateX(var(--fan-x-md, 0px)) translateY(var(--fan-y, 0px))
+      rotate(var(--fan-rot, 0deg)) scale(var(--fan-scale, 1));
+  }
+}

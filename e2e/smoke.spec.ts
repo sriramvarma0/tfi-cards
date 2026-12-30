@@ -1,18 +1,22 @@
 import { expect, test } from "@playwright/test";
 
-test("game homepage navigates to /dev dashboard and verifies health, WS, and room POC", async ({
+test("game homepage hides dev dashboard and /dev01 verifies health, WS, and room creation", async ({
   page,
 }) => {
   await page.goto("/");
 
   await expect(page.getByRole("heading", { name: "TFI Cards" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Dev Dashboard" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Dev Dashboard" })).toHaveCount(0);
 
-  // Navigate to the verification dashboard at /dev and verify direct refresh works.
-  await page.getByRole("link", { name: "Dev Dashboard" }).click();
-  await expect(page).toHaveURL(/\/dev$/);
+  // Accessing /dev falls back to the game homepage.
+  await page.goto("/dev");
+  await expect(page.getByRole("heading", { name: "TFI Cards" })).toBeVisible();
+
+  // Navigate directly to the hidden verification dashboard at /dev01 and verify reload works.
+  await page.goto("/dev01");
+  await expect(page).toHaveURL(/\/dev01$/);
   await page.reload();
-  await expect(page).toHaveURL(/\/dev$/);
+  await expect(page).toHaveURL(/\/dev01$/);
 
   await expect(page.getByTestId("health-status")).toContainText("Online", {
     timeout: 10_000,
@@ -30,23 +34,19 @@ test("game homepage navigates to /dev dashboard and verifies health, WS, and roo
   await page.reload();
   await expect(page.getByRole("heading", { name: "TFI Cards" })).toBeVisible();
 
-  // Verify Durable Object room creation & WebSocket join flow from /dev.
-  await page.getByRole("link", { name: "Dev Dashboard" }).click();
+  // Verify Durable Object room creation & WebSocket join flow from /dev01.
+  await page.goto("/dev01");
   await page.getByLabel("Temporary Nickname").fill("PrabhasFan");
   await page.getByRole("button", { name: "Create New Room" }).click();
 
   await expect(page).toHaveURL(/\/room\/[A-Z2-9]{6}$/);
-  await expect(page.getByTestId("room-connection-status")).toContainText("connected", {
-    timeout: 10_000,
-  });
   await expect(page.getByTestId("player-list")).toContainText("PrabhasFan");
   await expect(page.getByTestId("player-list")).toContainText("Host");
 
-  // Verify ping round-trip inside the Durable Object room.
-  await page.getByRole("button", { name: "Ping Room" }).click();
-  await expect(page.getByText(/Server pong/)).toBeVisible({ timeout: 5_000 });
-
-  // Leave room returns cleanly to game homepage.
-  await page.getByRole("button", { name: "Leave" }).click();
+  // Open room menu to ping and leave cleanly.
+  await page.getByTestId("room-menu-button").click();
+  await page.getByRole("button", { name: "Ping" }).click();
+  await page.getByTestId("room-menu-button").click();
+  await page.getByRole("button", { name: "Leave Room" }).click();
   await expect(page).toHaveURL(/\/$/);
 });

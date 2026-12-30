@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@tfi-cards/game-engine": "*",
+    "@tfi-cards/movie-data": "*",
     "@tfi-cards/shared-types": "*"
   },
   "devDependencies": {

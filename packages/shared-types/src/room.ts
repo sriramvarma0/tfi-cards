@@ -44,6 +44,7 @@ export const PlayerSummarySchema = z.object({
   id: z.string().min(1),
   nickname: NicknameSchema,
   isHost: z.boolean(),
+  isBot: z.boolean().optional(),
   joinedAt: z.number().int().nonnegative(),
 });
 

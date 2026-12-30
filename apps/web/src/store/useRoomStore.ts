@@ -5,6 +5,14 @@ import {
 } from "@tfi-cards/shared-types";
 import { create } from "zustand";
 import { buildWebSocketUrl } from "../lib/api";
+import {
+  clearLastRoom,
+  clearSeatSessionId,
+  getOrCreateSeatSessionId,
+  loadSavedNickname,
+  saveLastRoom,
+  saveNickname,
+} from "../lib/storage";
 
 export type ConnectionStatus = "idle" | "connecting" | "connected" | "closed" | "error";
 
@@ -44,6 +52,7 @@ interface RoomStoreState {
   startGame: () => void;
   playCard: (cardId: string, movieId: string) => void;
   drawCard: () => void;
+  disconnectSocket: () => void;
   leaveRoom: () => void;
 }
 
@@ -64,8 +73,21 @@ function sendJson(socket: WebSocket | null, payload: Record<string, unknown>): v
   socket.send(JSON.stringify(payload));
 }
 
+function detachAndClose(socket: WebSocket | null, code = 1000, reason = "Closing"): void {
+  if (!socket) return;
+  socket.onopen = null;
+  socket.onmessage = null;
+  socket.onerror = null;
+  socket.onclose = null;
+  try {
+    socket.close(code, reason);
+  } catch {
+    // Ignore already-closed sockets.
+  }
+}
+
 export const useRoomStore = create<RoomStoreState>((set, get) => ({
-  nickname: "",
+  nickname: loadSavedNickname(),
   playerId: null,
   room: null,
   game: null,
@@ -77,30 +99,27 @@ export const useRoomStore = create<RoomStoreState>((set, get) => ({
   events: [],
   socket: null,
 
-  setNickname: (nickname) => set({ nickname }),
+  setNickname: (nickname) => {
+    saveNickname(nickname);
+    set({ nickname });
+  },
   clearError: () => set({ error: null }),
   clearMoveFeedback: () => set({ moveFeedback: null }),
 
   connectToRoom: (code, nickname) => {
-    const existing = get().socket;
-    if (existing) {
-      existing.onopen = null;
-      existing.onmessage = null;
-      existing.onerror = null;
-      existing.onclose = null;
-      try {
-        existing.close(1000, "Switching connection");
-      } catch {
-        // Ignore already-closed sockets.
-      }
-    }
+    const trimmed = nickname.trim();
+    saveNickname(trimmed);
+    detachAndClose(get().socket, 1000, "Switching connection");
 
+    const sessionId = getOrCreateSeatSessionId(code, trimmed);
+    saveLastRoom(code, trimmed, sessionId);
     const wsUrl = buildWebSocketUrl(`/ws/rooms/${encodeURIComponent(code)}`, {
-      nickname: nickname.trim(),
+      nickname: trimmed,
+      sessionId,
     });
 
     set({
-      nickname: nickname.trim(),
+      nickname: trimmed,
       playerId: null,
       room: null,
       game: null,
@@ -142,6 +161,7 @@ export const useRoomStore = create<RoomStoreState>((set, get) => ({
       const message = parsed.data;
       switch (message.type) {
         case "welcome": {
+          saveLastRoom(message.room.code, trimmed, sessionId);
           set((state) => ({
             playerId: message.playerId,
             room: message.room,
@@ -149,7 +169,7 @@ export const useRoomStore = create<RoomStoreState>((set, get) => ({
             error: null,
             events: appendEvent(
               state.events,
-              `Connected to room ${message.room.code} as ${nickname.trim()}.`,
+              `Connected to room ${message.room.code} as ${trimmed}.`,
               Date.now()
             ),
           }));
@@ -213,8 +233,11 @@ export const useRoomStore = create<RoomStoreState>((set, get) => ({
           break;
         }
         case "error": {
-          // Gameplay-level rejections should not lock the user into an error screen
-          // if the socket stays open and connected.
+          if (message.code === "ROOM_EXPIRED" || message.code === "ROOM_NOT_FOUND") {
+            clearLastRoom();
+            clearSeatSessionId(code);
+          }
+
           const isFatalSocketError =
             stateIsConnecting(get().connectionStatus) ||
             message.code === "ROOM_EXPIRED" ||
@@ -277,21 +300,38 @@ export const useRoomStore = create<RoomStoreState>((set, get) => ({
     sendJson(get().socket, { type: "draw_card" });
   },
 
+  // Disconnects without sending `leave` so the server holds the player's seat on refresh/unmount.
+  disconnectSocket: () => {
+    detachAndClose(get().socket, 1000, "Disconnected");
+    set({
+      socket: null,
+      playerId: null,
+      room: null,
+      game: null,
+      hand: [],
+      moveFeedback: null,
+      connectionStatus: "idle",
+      error: null,
+      lastRttMs: null,
+      events: [],
+    });
+  },
+
+  // Explicit user-initiated exit — frees the seat immediately and forgets the saved room.
   leaveRoom: () => {
+    const activeCode = get().room?.code;
     const socket = get().socket;
     if (socket && socket.readyState === WebSocket.OPEN) {
       try {
         socket.send(JSON.stringify({ type: "leave" }));
-        socket.close(1000, "Left room");
       } catch {
-        // Ignore close errors.
+        // Ignore send errors.
       }
-    } else if (socket) {
-      try {
-        socket.close(1000, "Left room");
-      } catch {
-        // Ignore close errors.
-      }
+    }
+    detachAndClose(socket, 1000, "Left room");
+    clearLastRoom();
+    if (activeCode) {
+      clearSeatSessionId(activeCode);
     }
 
     set({

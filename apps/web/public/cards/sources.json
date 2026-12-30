@@ -70,14 +70,14 @@
     "bytes": 74136
   },
   "ravi-teja": {
-    "localPath": "/cards/ravi-teja.png",
+    "localPath": "/cards/ravi-teja.jpg",
     "sourceUrl": "https://en.wikipedia.org/wiki/Ravi_Teja",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ravi_Teja_in_Dhamaka_promotions_2022_%28cropped%29.png/500px-Ravi_Teja_in_Dhamaka_promotions_2022_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "sourceName": "Wikimedia Commons",
     "bytes": 335708
   },
   "nani": {
-    "localPath": "/cards/nani.png",
+    "localPath": "/cards/nani.jpg",
     "sourceUrl": "https://en.wikipedia.org/wiki/Nani_(actor)",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nani_at_an_interview_for_film_companion_%28cropped%29.png/500px-Nani_at_an_interview_for_film_companion_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "sourceName": "Wikimedia Commons",
@@ -147,7 +147,7 @@
     "bytes": 55621
   },
   "sreeleela": {
-    "localPath": "/cards/sreeleela.png",
+    "localPath": "/cards/sreeleela.jpg",
     "sourceUrl": "https://en.wikipedia.org/wiki/Sreeleela",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sreeleela_in_2026.png/500px-Sreeleela_in_2026.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "sourceName": "Wikimedia Commons",
@@ -196,7 +196,7 @@
     "bytes": 57921
   },
   "brahmanandam": {
-    "localPath": "/cards/brahmanandam.png",
+    "localPath": "/cards/brahmanandam.jpg",
     "sourceUrl": "https://en.wikipedia.org/wiki/Brahmanandam",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Brahmanandam_at_ANR_Awards.png/500px-Brahmanandam_at_ANR_Awards.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "sourceName": "Wikimedia Commons",
@@ -217,7 +217,7 @@
     "bytes": 41811
   },
   "rajendra-prasad": {
-    "localPath": "/cards/rajendra-prasad.png",
+    "localPath": "/cards/rajendra-prasad.jpg",
     "sourceUrl": "https://en.wikipedia.org/wiki/Rajendra_Prasad_(actor)",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Rajendra_Prasad.png/500px-Rajendra_Prasad.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "sourceName": "Wikimedia Commons",

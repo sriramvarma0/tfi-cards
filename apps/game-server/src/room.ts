@@ -54,12 +54,20 @@ interface BotEntry {
   joinedAt: number;
 }
 
+interface DisconnectedSeat {
+  playerId: string;
+  nickname: string;
+  joinedAt: number;
+  disconnectedAt: number;
+}
+
 interface RoomMeta {
   code: RoomCode;
   status: RoomStatus;
   maxPlayers: number;
   hostPlayerId: string | null;
   bots?: BotEntry[];
+  disconnectedSeats?: Record<string, DisconnectedSeat>;
   createdAt: number;
   lastActivityAt: number;
   expiresAt: number;
@@ -69,7 +77,11 @@ interface SocketAttachment {
   playerId: string;
   nickname: string;
   joinedAt: number;
+  sessionId?: string;
+  socketInstanceId?: string;
 }
+
+const SESSION_ID_REGEX = /^[a-zA-Z0-9_-]{8,80}$/;
 
 interface InitPayload {
   code: RoomCode;
@@ -179,7 +191,7 @@ export class GameRoom extends DurableObject<Env> {
         break;
       }
       case "leave": {
-        await this.removePlayerSocket(ws, meta);
+        await this.removePlayerSocket(ws, meta, true);
         this.safeClose(ws, 1000, "Left room");
         break;
       }
@@ -419,6 +431,7 @@ export class GameRoom extends DurableObject<Env> {
     });
 
     meta.status = "in_progress";
+    meta.disconnectedSeats = {};
     meta.lastActivityAt = now;
     meta.expiresAt = now + ROOM_LIFECYCLE.INACTIVITY_TIMEOUT_MS;
 
@@ -699,6 +712,91 @@ export class GameRoom extends DurableObject<Env> {
       );
     }
 
+    const rawSessionId = url.searchParams.get("sessionId");
+    const sessionId =
+      rawSessionId && SESSION_ID_REGEX.test(rawSessionId) ? rawSessionId : undefined;
+
+    // 1. Check for a matching session on ANY live socket (handles F5 refresh race where
+    //    the new socket opens before the old dead socket finishes closing) or a held seat.
+    let staleSocketToClose: WebSocket | null = null;
+    let matchedSeat: { playerId: string; nickname: string; joinedAt: number } | null = null;
+
+    if (sessionId) {
+      for (const existingSocket of this.ctx.getWebSockets()) {
+        const existingAtt = this.getAttachment(existingSocket);
+        if (existingAtt?.sessionId === sessionId) {
+          staleSocketToClose = existingSocket;
+          matchedSeat = {
+            playerId: existingAtt.playerId,
+            nickname: existingAtt.nickname,
+            joinedAt: existingAtt.joinedAt,
+          };
+          break;
+        }
+      }
+      if (!matchedSeat && meta.disconnectedSeats?.[sessionId]) {
+        const held = meta.disconnectedSeats[sessionId];
+        matchedSeat = {
+          playerId: held.playerId,
+          nickname: held.nickname,
+          joinedAt: held.joinedAt,
+        };
+      }
+    }
+
+    if (matchedSeat && sessionId) {
+      const now = Date.now();
+      const restoredAttachment: SocketAttachment = {
+        playerId: matchedSeat.playerId,
+        nickname: matchedSeat.nickname,
+        joinedAt: matchedSeat.joinedAt,
+        sessionId,
+        socketInstanceId: crypto.randomUUID(),
+      };
+
+      const nextDisconnected = { ...(meta.disconnectedSeats ?? {}) };
+      delete nextDisconnected[sessionId];
+      meta.disconnectedSeats = nextDisconnected;
+      if (!meta.hostPlayerId) {
+        meta.hostPlayerId = matchedSeat.playerId;
+      }
+      meta.lastActivityAt = now;
+      meta.expiresAt = now + ROOM_LIFECYCLE.INACTIVITY_TIMEOUT_MS;
+
+      this.ctx.acceptWebSocket(server, [matchedSeat.playerId]);
+      server.serializeAttachment(restoredAttachment);
+
+      // Safely retire the stale socket after registering the new one so its close event is ignored.
+      if (staleSocketToClose) {
+        this.safeClose(staleSocketToClose, 1000, "Replaced by reconnect");
+      }
+
+      await this.ctx.storage.put(ROOM_META_KEY, meta);
+      await this.ctx.storage.setAlarm(meta.expiresAt);
+
+      const snapshot = this.buildSnapshot(meta);
+      this.send(server, {
+        type: "welcome",
+        playerId: matchedSeat.playerId,
+        room: snapshot,
+      });
+
+      const existingGame = await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY);
+      if (existingGame) {
+        this.send(server, {
+          type: "game_state",
+          game: toPublicGameState(existingGame),
+        });
+        const myHand = existingGame.hands[matchedSeat.playerId];
+        if (myHand) {
+          this.send(server, { type: "hand_state", hand: myHand });
+        }
+      }
+
+      this.broadcast({ type: "room_state", room: snapshot }, matchedSeat.playerId);
+      return new Response(null, { status: 101, webSocket: client });
+    }
+
     if (meta.status === "in_progress") {
       return rejectWithSocketError(
         "GAME_IN_PROGRESS",
@@ -742,6 +840,8 @@ export class GameRoom extends DurableObject<Env> {
       playerId,
       nickname: nicknameResult.data,
       joinedAt: now,
+      ...(sessionId ? { sessionId } : {}),
+      socketInstanceId: crypto.randomUUID(),
     };
 
     const currentHumans = this.collectHumanPlayers(meta);
@@ -822,22 +922,70 @@ export class GameRoom extends DurableObject<Env> {
 
   private async removePlayerSocket(
     closingSocket: WebSocket,
-    meta: RoomMeta
+    meta: RoomMeta,
+    isExplicitLeave = false
   ): Promise<void> {
     const attachment = this.getAttachment(closingSocket);
     if (!attachment) return;
 
+    const now = Date.now();
+
+    // Ignore close events from a stale socket that has already been superseded by a reconnect.
+    if (!isExplicitLeave) {
+      for (const otherSocket of this.ctx.getWebSockets()) {
+        if (otherSocket === closingSocket) continue;
+        const otherAtt = this.getAttachment(otherSocket);
+        if (
+          otherAtt &&
+          otherAtt.playerId === attachment.playerId &&
+          otherAtt.socketInstanceId !== attachment.socketInstanceId
+        ) {
+          return;
+        }
+      }
+    }
+
+    // Hold the player's seat & private hand when their connection drops unexpectedly
+    // mid-game (e.g. page refresh, mobile backgrounding, brief signal loss).
+    if (
+      !isExplicitLeave &&
+      meta.status === "in_progress" &&
+      attachment.sessionId
+    ) {
+      meta.disconnectedSeats = {
+        ...(meta.disconnectedSeats ?? {}),
+        [attachment.sessionId]: {
+          playerId: attachment.playerId,
+          nickname: attachment.nickname,
+          joinedAt: attachment.joinedAt,
+          disconnectedAt: now,
+        },
+      };
+      meta.lastActivityAt = now;
+      meta.expiresAt = now + ROOM_LIFECYCLE.EMPTY_ROOM_TIMEOUT_MS;
+      await this.ctx.storage.put(ROOM_META_KEY, meta);
+      await this.ctx.storage.setAlarm(meta.expiresAt);
+      return;
+    }
+
     const remainingHumans = this.collectHumanPlayers(meta, attachment.playerId);
     const wasHost = meta.hostPlayerId === attachment.playerId;
+
+    if (attachment.sessionId && meta.disconnectedSeats?.[attachment.sessionId]) {
+      const nextDisconnected = { ...meta.disconnectedSeats };
+      delete nextDisconnected[attachment.sessionId];
+      meta.disconnectedSeats = nextDisconnected;
+    }
 
     if (remainingHumans.length === 0) {
       meta.hostPlayerId = null;
       meta.status = "waiting";
-      meta.expiresAt = Date.now() + ROOM_LIFECYCLE.EMPTY_ROOM_TIMEOUT_MS;
+      meta.disconnectedSeats = {};
+      meta.expiresAt = now + ROOM_LIFECYCLE.EMPTY_ROOM_TIMEOUT_MS;
       await this.ctx.storage.delete(ROOM_GAME_KEY);
     } else if (wasHost) {
       meta.hostPlayerId = remainingHumans[0]!.id;
-      meta.expiresAt = Date.now() + ROOM_LIFECYCLE.INACTIVITY_TIMEOUT_MS;
+      meta.expiresAt = now + ROOM_LIFECYCLE.INACTIVITY_TIMEOUT_MS;
     }
 
     let nextGame: ServerGameState | null = null;
@@ -847,6 +995,7 @@ export class GameRoom extends DurableObject<Env> {
         nextGame = removePlayerFromGame(existingGame, attachment.playerId);
         if (!nextGame) {
           meta.status = "waiting";
+          meta.disconnectedSeats = {};
           await this.ctx.storage.delete(ROOM_GAME_KEY);
         } else {
           await this.ctx.storage.put(ROOM_GAME_KEY, nextGame);
@@ -854,7 +1003,7 @@ export class GameRoom extends DurableObject<Env> {
       }
     }
 
-    meta.lastActivityAt = Date.now();
+    meta.lastActivityAt = now;
     await this.ctx.storage.put(ROOM_META_KEY, meta);
     await this.ctx.storage.setAlarm(meta.expiresAt);
 
@@ -898,18 +1047,35 @@ export class GameRoom extends DurableObject<Env> {
     excludePlayerId?: string
   ): PlayerSummary[] {
     const players: PlayerSummary[] = [];
+    const seenIds = new Set<string>();
 
     for (const socket of this.ctx.getWebSockets()) {
       const attachment = this.getAttachment(socket);
       if (!attachment) continue;
       if (excludePlayerId && attachment.playerId === excludePlayerId) continue;
 
+      seenIds.add(attachment.playerId);
       players.push({
         id: attachment.playerId,
         nickname: attachment.nickname,
         isHost: attachment.playerId === meta.hostPlayerId,
         joinedAt: attachment.joinedAt,
       });
+    }
+
+    // Include temporarily disconnected seats held during an active round
+    if (meta.status === "in_progress" && meta.disconnectedSeats) {
+      for (const seat of Object.values(meta.disconnectedSeats)) {
+        if (seenIds.has(seat.playerId)) continue;
+        if (excludePlayerId && seat.playerId === excludePlayerId) continue;
+        seenIds.add(seat.playerId);
+        players.push({
+          id: seat.playerId,
+          nickname: seat.nickname,
+          isHost: seat.playerId === meta.hostPlayerId,
+          joinedAt: seat.joinedAt,
+        });
+      }
     }
 
     players.sort((a, b) => a.joinedAt - b.joinedAt);

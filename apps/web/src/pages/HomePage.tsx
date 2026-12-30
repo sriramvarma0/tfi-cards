@@ -1,5 +1,5 @@
 import { normalizeRoomCode, parseRoomCode } from "@tfi-cards/game-engine";
-import { CLASSIC_52_CARDS, MOVIES } from "@tfi-cards/movie-data";
+import { CLASSIC_52_CARDS, MOVIES } from "@tfi-cards/movie-data/catalog";
 import { EchoPongSchema, NicknameSchema, type HealthResponse } from "@tfi-cards/shared-types";
 import { motion } from "framer-motion";
 import { useCallback, useEffect, useRef, useState } from "react";

@@ -1,5 +1,5 @@
 import type { Card, CardCategory } from "@tfi-cards/shared-types";
-import { useEffect, useState } from "react";
+import { memo, useEffect, useState } from "react";
 import { getCardPhoto } from "../lib/cardPhotos";
 
 const CATEGORY_SHORT_LABELS: Readonly<Record<CardCategory, string>> = {
@@ -146,7 +146,7 @@ interface CharacterCardProps {
  * with 4-sided glowing crimson marquee bulbs, dark stage window, and bold italic
  * Shrikhand nameplate at the bottom.
  */
-export function CharacterCard({
+export const CharacterCard = memo(function CharacterCard({
   card,
   size = "md",
   selected = false,
@@ -169,7 +169,7 @@ export function CharacterCard({
   }, [photo?.src]);
 
   const classes = [
-    "relative flex shrink-0 flex-col overflow-hidden bg-gradient-to-b from-[#FFFBEF] via-[#F9E89E] to-[#EED26E] text-left transition-all duration-200 select-none",
+    "relative flex shrink-0 flex-col overflow-hidden bg-gradient-to-b from-[#FFFBEF] via-[#F9E89E] to-[#EED26E] text-left transition-transform duration-150 ease-out select-none",
     cfg.card,
     selected
       ? "ring-[3px] ring-[#8B111E] -translate-y-3 shadow-[0_18px_36px_rgba(74,7,15,0.34)]"
@@ -322,4 +322,4 @@ export function CharacterCard({
       {content}
     </div>
   );
-}
+});

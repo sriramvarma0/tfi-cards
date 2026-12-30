@@ -1,4 +1,4 @@
-import { MOVIES } from "@tfi-cards/movie-data";
+import { MOVIES } from "@tfi-cards/movie-data/catalog";
 import type { Card, Movie } from "@tfi-cards/shared-types";
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -66,14 +66,14 @@ export function MoviePickerModal({
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#2E050A]/60 p-4 backdrop-blur-xs"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#2E050A]/65 p-4"
           onClick={onClose}
         >
           <motion.div
             initial={{ opacity: 0, scale: 0.94, y: 16 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 12 }}
-            transition={{ duration: 0.2 }}
+            transition={{ duration: 0.14, ease: "easeOut" }}
             className="flex max-h-[90vh] w-full max-w-xl flex-col overflow-hidden rounded-2xl border-2 border-[#6E0D19]/30 bg-gradient-to-b from-[#FFFDF4] to-[#FAF0C2] text-[#4A070F] shadow-[0_28px_70px_rgba(46,5,10,0.45)]"
             onClick={(event) => event.stopPropagation()}
           >

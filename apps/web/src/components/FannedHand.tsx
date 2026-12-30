@@ -132,7 +132,7 @@ export function PlayerCardFan({
               <div
                 key={card.cardId}
                 data-fan-card="true"
-                className="player-fan-slot absolute bottom-0 origin-bottom transition-transform duration-200 ease-out"
+                className="player-fan-slot absolute bottom-0 origin-bottom transition-transform duration-150 ease-out"
                 style={{
                   // Responsive horizontal spread via CSS custom properties
                   ["--fan-x-sm" as string]: `${xMobile}px`,

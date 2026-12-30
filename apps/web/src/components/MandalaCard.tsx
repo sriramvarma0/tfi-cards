@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { memo } from "react";
 import { getCardPhoto } from "../lib/cardPhotos";
 
 interface FanCardDef {
@@ -300,11 +301,41 @@ function RedMandalaFlower() {
 }
 
 /**
+ * Ultra-lightweight lotus halo for tiny opponent cards (`xs`/`sm`) — 14 SVG nodes
+ * instead of 220+, keeping mobile rendering crisp and fast even with 35+ cards.
+ */
+function MiniMandalaFlower() {
+  const petals = [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330];
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      className="h-full w-full text-[#8B1A1E]"
+      fill="none"
+      stroke="currentColor"
+      aria-hidden="true"
+    >
+      {petals.map((deg) => (
+        <path
+          key={deg}
+          d="M50 8 C56 20, 56 28, 50 32 C44 28, 44 20, 50 8 Z"
+          strokeWidth="1.8"
+          fill="currentColor"
+          fillOpacity="0.16"
+          opacity="0.72"
+          transform={`rotate(${deg} 50 50)`}
+        />
+      ))}
+      <circle cx="50" cy="50" r="24" strokeWidth="2" opacity="0.65" />
+    </svg>
+  );
+}
+
+/**
  * Clean matte yellow card back matching the exact reference card design:
  * no heavy outer border, no inner frame rectangle, no corner pills,
  * ornate multi-layer red lotus mandala, and bold slab-serif TFI Cards wordmark.
  */
-export function MandalaCardBack({
+export const MandalaCardBack = memo(function MandalaCardBack({
   size = "lg",
 }: {
   size?: "xs" | "sm" | "pile" | "table" | "md" | "lg";
@@ -371,9 +402,9 @@ export function MandalaCardBack({
         }}
       />
 
-      {/* Centered ornate red mandala flower */}
+      {/* Centered ornate red mandala flower (lightweight SVG on tiny xs/sm cards) */}
       <div className={`pointer-events-none relative ${sizeStyles.flower}`}>
-        <RedMandalaFlower />
+        {size === "xs" || size === "sm" ? <MiniMandalaFlower /> : <RedMandalaFlower />}
       </div>
 
       {/* Clear circular medallion behind wordmark for clean legibility */}
@@ -404,7 +435,7 @@ export function MandalaCardBack({
       </div>
     </div>
   );
-}
+});
 
 function HeroDeckCard() {
   return <MandalaCardBack size="lg" />;

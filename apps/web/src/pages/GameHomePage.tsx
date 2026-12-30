@@ -1,12 +1,13 @@
 import { DEFAULT_MAX_PLAYERS, normalizeRoomCode, parseRoomCode } from "@tfi-cards/game-engine";
-import { CLASSIC_52_CARDS, MOVIES } from "@tfi-cards/movie-data";
+import { CLASSIC_52_CARDS, MOVIES } from "@tfi-cards/movie-data/catalog";
 import { CLASSIC_52_CATEGORY_QUOTAS, NicknameSchema } from "@tfi-cards/shared-types";
 import { motion } from "framer-motion";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { MandalaCardShowcase } from "../components/MandalaCard";
 import { MobileInstallButton } from "../components/MobileInstallButton";
 import { createRoom, fetchRoomInfo } from "../lib/api";
+import { clearLastRoom, loadLastRoom, type SavedRoomSession } from "../lib/storage";
 import { useRoomStore } from "../store/useRoomStore";
 
 const CATEGORY_LABELS = [
@@ -31,6 +32,24 @@ export function GameHomePage() {
   const [joinCode, setJoinCode] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [busyAction, setBusyAction] = useState<"create" | "join" | null>(null);
+  const [activeSavedRoom, setActiveSavedRoom] = useState<SavedRoomSession | null>(null);
+
+  // Check if this browser has a remembered active room to offer one-tap Rejoin.
+  useEffect(() => {
+    const saved = loadLastRoom();
+    if (!saved) return;
+    let cancelled = false;
+    fetchRoomInfo(saved.code)
+      .then(() => {
+        if (!cancelled) setActiveSavedRoom(saved);
+      })
+      .catch(() => {
+        clearLastRoom();
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const scrollToPlay = (focusJoin = false) => {
     playSectionRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -188,6 +207,30 @@ export function GameHomePage() {
               <li>✓ Free multiplayer rooms — no accounts or sign-up</li>
               <li>✓ {MOVIES.length} verified Telugu movies powering connections</li>
             </ul>
+
+            {activeSavedRoom && (
+              <div className="mt-5 flex max-w-md items-center justify-between gap-3 rounded-xl border border-[#6E0D19]/30 bg-[#FFFDF4]/90 px-4 py-2.5 shadow-sm">
+                <div className="min-w-0">
+                  <p className="text-[10px] font-bold tracking-widest text-[#9E1422] uppercase">
+                    Welcome back, {activeSavedRoom.nickname}
+                  </p>
+                  <p className="truncate text-xs font-semibold text-[#4A070F]">
+                    Room <span className="font-mono font-extrabold">{activeSavedRoom.code}</span> is still open
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setStoredNickname(activeSavedRoom.nickname);
+                    navigate(`/room/${activeSavedRoom.code}`);
+                  }}
+                  className="shrink-0 rounded-lg bg-[#6E0D19] px-3.5 py-1.5 text-xs font-extrabold tracking-wider text-[#FFF7D6] uppercase transition hover:bg-[#8B111E]"
+                  data-testid="rejoin-room-button"
+                >
+                  Rejoin →
+                </button>
+              </div>
+            )}
 
             {/* Stats row matching screenshot divider layout */}
             <div className="mt-8 grid max-w-md grid-cols-3 border-t border-[#6E0D19]/25 pt-5 text-center sm:text-left">

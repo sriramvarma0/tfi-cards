@@ -9,15 +9,6 @@ body {
   min-height: 100%;
   margin: 0;
   background-color: #f6e6a8;
-  background-image: radial-gradient(
-    circle at 50% 28%,
-    #fffdf4 0%,
-    #fff7d4 54%,
-    #f5e2a0 100%
-  );
-  background-attachment: fixed;
-  background-repeat: no-repeat;
-  background-size: cover;
   font-family:
     Inter,
     ui-sans-serif,
@@ -28,10 +19,28 @@ body {
     sans-serif;
 }
 
+/* Dedicated GPU-composited background layer (avoids mobile repaint jank from background-attachment: fixed) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: #f6e6a8;
+  background-image: radial-gradient(
+    circle at 50% 28%,
+    #fffdf4 0%,
+    #fff7d4 54%,
+    #f5e2a0 100%
+  );
+  transform: translateZ(0);
+}
+
 /* Responsive curved card-fan positioning (mobile first -> desktop wider spread) */
 .player-fan-slot {
   transform: translateX(var(--fan-x-sm, 0px)) translateY(var(--fan-y, 0px))
     rotate(var(--fan-rot, 0deg)) scale(var(--fan-scale, 1));
+  will-change: transform;
 }
 
 @media (min-width: 640px) {

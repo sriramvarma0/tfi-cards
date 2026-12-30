@@ -2,7 +2,7 @@ import {
   MIN_PLAYERS_TO_START,
   parseRoomCode,
 } from "@tfi-cards/game-engine";
-import { CLASSIC_52_CARDS, indexByCardId } from "@tfi-cards/movie-data";
+import { CLASSIC_52_CARDS, indexByCardId } from "@tfi-cards/movie-data/catalog";
 import { NicknameSchema, type GameMove } from "@tfi-cards/shared-types";
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useMemo, useState } from "react";
@@ -11,6 +11,7 @@ import { CharacterCard } from "../components/CharacterCard";
 import { OpponentCardFan, PlayerCardFan } from "../components/FannedHand";
 import { MandalaCardBack } from "../components/MandalaCard";
 import { MoviePickerModal } from "../components/MoviePickerModal";
+import { loadSavedHandView, saveHandView, type HandViewMode } from "../lib/storage";
 import { useRoomStore } from "../store/useRoomStore";
 
 const CARDS_BY_ID = indexByCardId(CLASSIC_52_CARDS);
@@ -69,6 +70,7 @@ export function RoomPage() {
   const drawCard = useRoomStore((s) => s.drawCard);
   const clearMoveFeedback = useRoomStore((s) => s.clearMoveFeedback);
   const clearError = useRoomStore((s) => s.clearError);
+  const disconnectSocket = useRoomStore((s) => s.disconnectSocket);
   const leaveRoom = useRoomStore((s) => s.leaveRoom);
 
   const [nicknameInput, setNicknameInput] = useState(storedNickname);
@@ -76,7 +78,7 @@ export function RoomPage() {
   const [copied, setCopied] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [chainOpen, setChainOpen] = useState(false);
-  const [handView, setHandView] = useState<"fan" | "grid">("fan");
+  const [handView, setHandView] = useState<HandViewMode>(loadSavedHandView);
   const [peekedCardId, setPeekedCardId] = useState<string | null>(null);
   const [modalCardId, setModalCardId] = useState<string | null>(null);
 
@@ -84,9 +86,10 @@ export function RoomPage() {
     if (!validCode || !storedNickname) return;
     connectToRoom(validCode, storedNickname);
     return () => {
-      leaveRoom();
+      // Close socket without sending `leave` so refreshing holds the player's seat.
+      disconnectSocket();
     };
-  }, [validCode, storedNickname, connectToRoom, leaveRoom]);
+  }, [validCode, storedNickname, connectToRoom, disconnectSocket]);
 
   // Reset lifted/modal card automatically once a played card leaves hand or round ends.
   useEffect(() => {
@@ -205,7 +208,7 @@ export function RoomPage() {
         }`}
     >
       {/* Ultra-slim Sticky Top Header with bold TFI Cards wordmark */}
-      <header className="sticky top-0 z-40 border-b border-[#6E0D19]/12 bg-[#FFFBEF]/92 backdrop-blur-sm">
+      <header className="sticky top-0 z-40 border-b border-[#6E0D19]/12 bg-[#FFFBEF]/98">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-3 py-1 sm:px-6 sm:py-1.5">
           <Link
             to="/"
@@ -575,7 +578,7 @@ export function RoomPage() {
                 return (
                   <div
                     key={opp.id}
-                    className={`flex flex-col items-center rounded-xl px-1 pt-0.5 text-center transition-all duration-200 ${isTheirTurn
+                    className={`flex flex-col items-center rounded-xl px-1 pt-0.5 text-center transition-colors duration-150 ${isTheirTurn
                       ? "bg-[#6E0D19]/8 ring-2 ring-[#8B111E]/65 shadow-[0_0_14px_rgba(139,17,30,0.18)]"
                       : "opacity-85"
                       }`}
@@ -664,9 +667,9 @@ export function RoomPage() {
 
                   {/* Newly Played Card (tilted gently like Screenshot 3) */}
                   <motion.div
-                    initial={{ scale: 0.88, rotate: 14, opacity: 0.6 }}
+                    initial={{ scale: 0.92, rotate: 11, opacity: 0.75 }}
                     animate={{ scale: 1, rotate: 7, opacity: 1 }}
-                    transition={{ type: "spring", stiffness: 260, damping: 20 }}
+                    transition={{ duration: 0.16, ease: "easeOut" }}
                     className="flex flex-col items-center gap-2"
                   >
                     <div className="sm:hidden">
@@ -717,9 +720,9 @@ export function RoomPage() {
                   {activeCard && (
                     <motion.div
                       key={activeCard.cardId}
-                      initial={{ scale: 0.9, rotate: -4, opacity: 0.7 }}
+                      initial={{ scale: 0.94, rotate: -3, opacity: 0.8 }}
                       animate={{ scale: 1, rotate: 0, opacity: 1 }}
-                      transition={{ type: "spring", stiffness: 280, damping: 22 }}
+                      transition={{ duration: 0.16, ease: "easeOut" }}
                       className="flex flex-col items-center gap-1.5 sm:gap-2"
                     >
                       <CharacterCard card={activeCard} size="table" testId="active-card" />
@@ -737,7 +740,7 @@ export function RoomPage() {
               <div className="relative mb-0.5 flex items-center justify-center px-16 sm:px-20">
                 <div className="flex min-w-0 items-center justify-center gap-1.5 text-center">
                   <span
-                    className={`inline-flex max-w-full items-center gap-1.5 truncate rounded-full px-2 py-[2px] text-[11px] font-extrabold tracking-wide uppercase transition-all sm:px-2.5 sm:text-xs ${isMyTurn
+                    className={`inline-flex max-w-full items-center gap-1.5 truncate rounded-full px-2 py-[2px] text-[11px] font-extrabold tracking-wide uppercase transition-colors duration-150 sm:px-2.5 sm:text-xs ${isMyTurn
                       ? "bg-[#6E0D19] text-[#FFF7D6] shadow-[0_2px_10px_rgba(110,13,25,0.28)]"
                       : "text-[#4A070F]"
                       }`}
@@ -761,7 +764,11 @@ export function RoomPage() {
                   type="button"
                   onClick={() => {
                     setPeekedCardId(null);
-                    setHandView((v) => (v === "fan" ? "grid" : "fan"));
+                    setHandView((v) => {
+                      const next: HandViewMode = v === "fan" ? "grid" : "fan";
+                      saveHandView(next);
+                      return next;
+                    });
                   }}
                   className="absolute right-4 inline-flex shrink-0 items-center gap-1 rounded-md border border-[#6E0D19]/30 bg-[#FFFDF4]/90 px-2 py-0.5 text-[10px] font-extrabold tracking-wider text-[#6E0D19] uppercase shadow-xs transition hover:bg-[#6E0D19] hover:text-[#FFF7D6] active:scale-95 sm:right-2"
                   aria-label={handView === "fan" ? "Switch to grid view" : "Switch to fan view"}
@@ -846,7 +853,7 @@ export function RoomPage() {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
-                  className="fixed inset-0 z-50 flex items-end justify-center bg-[#2E050A]/45 p-3 backdrop-blur-xs"
+                  className="fixed inset-0 z-50 flex items-end justify-center bg-[#2E050A]/55 p-3"
                   onClick={() => setChainOpen(false)}
                 >
                   <motion.section

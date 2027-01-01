@@ -3,7 +3,7 @@ import { CLASSIC_52_CARDS, MOVIES } from "@tfi-cards/movie-data/catalog";
 import { CLASSIC_52_CATEGORY_QUOTAS, NicknameSchema } from "@tfi-cards/shared-types";
 import { motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { MandalaCardShowcase } from "../components/MandalaCard";
 import { MobileInstallButton } from "../components/MobileInstallButton";
 import { createRoom, fetchRoomInfo } from "../lib/api";
@@ -22,17 +22,34 @@ const CATEGORY_LABELS = [
 
 export function GameHomePage() {
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const storedNickname = useRoomStore((s) => s.nickname);
   const setStoredNickname = useRoomStore((s) => s.setNickname);
 
   const playSectionRef = useRef<HTMLElement | null>(null);
+  const nicknameInputRef = useRef<HTMLInputElement | null>(null);
   const joinInputRef = useRef<HTMLInputElement | null>(null);
 
+  const invitedCode = parseRoomCode(
+    searchParams.get("room") ?? searchParams.get("code") ?? ""
+  );
+
   const [nickname, setNickname] = useState(storedNickname);
-  const [joinCode, setJoinCode] = useState("");
+  const [joinCode, setJoinCode] = useState(invitedCode ?? "");
   const [error, setError] = useState<string | null>(null);
   const [busyAction, setBusyAction] = useState<"create" | "join" | null>(null);
   const [activeSavedRoom, setActiveSavedRoom] = useState<SavedRoomSession | null>(null);
+
+  // Auto-fill and scroll to Play Online when opened with ?room=CODE or ?code=CODE.
+  useEffect(() => {
+    if (!invitedCode) return;
+    setJoinCode(invitedCode);
+    const timer = window.setTimeout(() => {
+      playSectionRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+      nicknameInputRef.current?.focus();
+    }, 200);
+    return () => window.clearTimeout(timer);
+  }, [invitedCode]);
 
   // Check if this browser has a remembered active room to offer one-tap Rejoin.
   useEffect(() => {
@@ -303,6 +320,7 @@ export function GameHomePage() {
                 Temporary Nickname
               </label>
               <input
+                ref={nicknameInputRef}
                 id="game-nickname-input"
                 type="text"
                 maxLength={20}

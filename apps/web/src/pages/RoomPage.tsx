@@ -79,6 +79,7 @@ export function RoomPage() {
   const [nicknameInput, setNicknameInput] = useState(storedNickname);
   const [nicknameError, setNicknameError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
+  const [copiedLink, setCopiedLink] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [chainOpen, setChainOpen] = useState(false);
   const [handView, setHandView] = useState<HandViewMode>(loadSavedHandView);
@@ -162,12 +163,33 @@ export function RoomPage() {
     navigate("/");
   };
 
+  const inviteUrl = validCode
+    ? `${typeof window !== "undefined" ? window.location.origin : ""}/room/${validCode}`
+    : "";
+
+  const whatsappInviteUrl = validCode
+    ? `https://wa.me/?text=${encodeURIComponent(
+        `Join my TFI Cards room! 🎬\nRoom Code: ${validCode}\nTap to join: ${inviteUrl}`
+      )}`
+    : "#";
+
   const handleCopyCode = async () => {
     if (!validCode) return;
     try {
       await navigator.clipboard.writeText(validCode);
       setCopied(true);
       setTimeout(() => setCopied(false), 1500);
+    } catch {
+      // Clipboard API may be unavailable in some contexts.
+    }
+  };
+
+  const handleCopyInviteLink = async () => {
+    if (!inviteUrl) return;
+    try {
+      await navigator.clipboard.writeText(inviteUrl);
+      setCopiedLink(true);
+      setTimeout(() => setCopiedLink(false), 1500);
     } catch {
       // Clipboard API may be unavailable in some contexts.
     }
@@ -311,6 +333,22 @@ export function RoomPage() {
                 </button>
                 <button
                   type="button"
+                  onClick={() => void handleCopyInviteLink()}
+                  className="rounded-lg border border-[#6E0D19]/25 bg-white px-3 py-2 text-[#6E0D19] hover:bg-[#6E0D19]/8"
+                >
+                  {copiedLink ? "Link Copied!" : "Copy Invite Link"}
+                </button>
+                <a
+                  href={whatsappInviteUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMenuOpen(false)}
+                  className="flex items-center justify-center gap-1.5 rounded-lg bg-[#1F9D55] px-3 py-2 text-center text-white hover:bg-[#198246]"
+                >
+                  WhatsApp Invite
+                </a>
+                <button
+                  type="button"
                   onClick={() => {
                     sendPing();
                     setMenuOpen(false);
@@ -381,29 +419,36 @@ export function RoomPage() {
           </span>
         </div>
 
-        {/* Direct deep-link nickname prompt */}
+        {/* Direct deep-link nickname prompt (Room ID auto-filled from URL) */}
         {!storedNickname && (
           <form
             onSubmit={handleJoinWithNickname}
             className="mx-auto my-6 w-full max-w-lg space-y-3 rounded-2xl border border-[#6E0D19]/20 bg-[#FFFDF4]/90 p-6 shadow-md"
           >
+            <p className="text-[11px] font-bold tracking-[0.18em] text-[#9E1422] uppercase">
+              You&apos;re Invited
+            </p>
             <h2
               className="text-2xl font-extrabold text-[#4A070F] uppercase"
               style={{ fontFamily: "'Barlow Condensed', Impact, sans-serif" }}
             >
-              Join Room {validCode}
+              Join Room{" "}
+              <span className="font-mono tracking-wider text-[#6E0D19]">{validCode}</span>
             </h2>
             <p className="text-sm font-medium text-[#5C0A14]">
-              Pick a temporary nickname to take a seat at the table.
+              Room code <strong className="font-mono">{validCode}</strong> is already filled in.
+              Pick a temporary nickname to take your seat.
             </p>
             <div className="flex flex-wrap gap-2">
               <input
                 type="text"
                 maxLength={20}
+                autoFocus
                 value={nicknameInput}
                 onChange={(event) => setNicknameInput(event.target.value)}
                 placeholder="e.g. MegaFan"
                 className="flex-1 rounded-lg border-2 border-[#6E0D19]/30 bg-white px-3.5 py-2.5 text-sm font-medium text-[#4A070F] focus:border-[#6E0D19] focus:outline-none"
+                data-testid="invite-nickname-input"
               />
               <button
                 type="submit"
@@ -531,6 +576,35 @@ export function RoomPage() {
                   </li>
                 )}
               </ul>
+
+              {/* Invite Friends Bar — WhatsApp Share + Copy Direct Link */}
+              <div className="flex flex-wrap items-center gap-2.5 rounded-xl border border-[#6E0D19]/15 bg-[#FFF8DC]/70 p-3">
+                <a
+                  href={whatsappInviteUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg bg-[#1F9D55] px-4 py-2.5 text-xs font-extrabold tracking-wider text-white uppercase shadow-sm transition hover:bg-[#198246] sm:flex-none sm:text-sm"
+                  data-testid="whatsapp-invite-button"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="h-4 w-4 shrink-0"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41z" />
+                  </svg>
+                  <span>Invite on WhatsApp</span>
+                </a>
+                <button
+                  type="button"
+                  onClick={() => void handleCopyInviteLink()}
+                  className="inline-flex items-center justify-center rounded-lg border-2 border-[#6E0D19]/30 bg-white px-3.5 py-2 text-xs font-extrabold tracking-wider text-[#6E0D19] uppercase transition hover:bg-[#6E0D19]/8 sm:text-sm"
+                  data-testid="copy-invite-link-button"
+                >
+                  {copiedLink ? "Link Copied!" : "Copy Link"}
+                </button>
+              </div>
 
               <div className="flex flex-wrap items-center gap-3 border-t border-[#6E0D19]/15 pt-4">
                 {isHost ? (

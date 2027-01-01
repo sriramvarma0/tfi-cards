@@ -57,11 +57,14 @@ export function RoomPage() {
   const game = useRoomStore((s) => s.game);
   const hand = useRoomStore((s) => s.hand);
   const moveFeedback = useRoomStore((s) => s.moveFeedback);
+  const pendingMove = useRoomStore((s) => s.pendingMove);
   const connectionStatus = useRoomStore((s) => s.connectionStatus);
+  const reconnecting = useRoomStore((s) => s.reconnecting);
   const error = useRoomStore((s) => s.error);
   const lastRttMs = useRoomStore((s) => s.lastRttMs);
   const events = useRoomStore((s) => s.events);
   const connectToRoom = useRoomStore((s) => s.connectToRoom);
+  const reconnectNow = useRoomStore((s) => s.reconnectNow);
   const sendPing = useRoomStore((s) => s.sendPing);
   const addBot = useRoomStore((s) => s.addBot);
   const removeBot = useRoomStore((s) => s.removeBot);
@@ -387,19 +390,38 @@ export function RoomPage() {
           </form>
         )}
 
-        {error && (
+        {(error || (storedNickname && (connectionStatus === "closed" || reconnecting))) && (
           <div
-            className="mb-3 flex items-center justify-between gap-3 rounded-xl border border-[#8B111E] bg-[#8B111E]/10 px-3.5 py-2.5 text-xs font-semibold text-[#6E0D19] sm:text-sm"
+            className={`mb-2 flex items-center justify-between gap-2 rounded-xl border px-3 py-2 text-xs font-semibold sm:mb-3 sm:px-3.5 sm:py-2.5 sm:text-sm ${
+              connectionStatus === "closed" || reconnecting
+                ? "border-amber-700/40 bg-amber-100/90 text-amber-950"
+                : "border-[#8B111E] bg-[#8B111E]/10 text-[#6E0D19]"
+            }`}
             role="alert"
           >
-            <span>{error}</span>
-            <button
-              type="button"
-              onClick={clearError}
-              className="shrink-0 font-extrabold underline"
-            >
-              Dismiss
-            </button>
+            <span className="min-w-0">
+              {error ?? (reconnecting ? "Reconnecting to game server..." : "Connection lost.")}
+            </span>
+            <div className="flex shrink-0 items-center gap-2">
+              {connectionStatus !== "connected" && (
+                <button
+                  type="button"
+                  onClick={reconnectNow}
+                  className="rounded-md bg-[#6E0D19] px-2.5 py-1 text-[11px] font-extrabold text-[#FFF7D6] uppercase"
+                >
+                  Reconnect
+                </button>
+              )}
+              {error && (
+                <button
+                  type="button"
+                  onClick={clearError}
+                  className="font-extrabold underline"
+                >
+                  Dismiss
+                </button>
+              )}
+            </div>
           </div>
         )}
 
@@ -813,19 +835,21 @@ export function RoomPage() {
                 <PlayerCardFan
                   cards={handCards}
                   isMyTurn={isMyTurn}
+                  modalOpen={Boolean(modalCardId)}
                   peekedCardId={peekedCardId}
                   onPeekCard={(cardId) => setPeekedCardId(cardId)}
                   onPlayCardSelect={(cardId) => {
                     clearMoveFeedback();
+                    setPeekedCardId(null);
                     setModalCardId(cardId);
                   }}
                 />
               ) : (
                 <div
-                  className="mx-3 h-[178px] overflow-y-auto rounded-xl border border-[#6E0D19]/15 bg-[#FFFDF4]/55 p-2 shadow-inner sm:mx-0 sm:h-[224px] sm:p-3"
+                  className="h-[190px] overflow-y-auto px-1.5 pt-2 pb-2 sm:h-[254px] sm:px-0 sm:pt-3 sm:pb-3"
                   data-testid="hand-grid-view"
                 >
-                  <div className="grid grid-cols-4 place-items-center gap-2 sm:grid-cols-6 sm:gap-2.5 lg:grid-cols-7">
+                  <div className="flex flex-wrap content-start justify-center gap-1.5 sm:gap-2.5">
                     {handCards.map((card) => (
                       <CharacterCard
                         key={card.cardId}
@@ -852,7 +876,7 @@ export function RoomPage() {
                 <motion.div
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
+                  exit={{ opacity: 0, pointerEvents: "none" }}
                   className="fixed inset-0 z-50 flex items-end justify-center bg-[#2E050A]/55 p-3"
                   onClick={() => setChainOpen(false)}
                 >
@@ -979,6 +1003,10 @@ export function RoomPage() {
         activeCard={activeCard}
         selectedCard={modalCard}
         feedback={moveFeedback}
+        pendingMove={pendingMove}
+        connectionStatus={connectionStatus}
+        error={error}
+        onReconnect={reconnectNow}
         onClose={() => {
           setModalCardId(null);
           clearMoveFeedback();

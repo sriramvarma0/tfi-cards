@@ -59,6 +59,7 @@ export function OpponentCardFan({ count }: OpponentCardFanProps) {
 interface PlayerCardFanProps {
   cards: readonly Card[];
   isMyTurn: boolean;
+  modalOpen?: boolean;
   peekedCardId: string | null;
   onPeekCard: (cardId: string | null) => void;
   onPlayCardSelect: (cardId: string) => void;
@@ -74,6 +75,7 @@ interface PlayerCardFanProps {
 export function PlayerCardFan({
   cards,
   isMyTurn,
+  modalOpen = false,
   peekedCardId,
   onPeekCard,
   onPlayCardSelect,
@@ -81,7 +83,7 @@ export function PlayerCardFan({
   const fanRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
-    if (!peekedCardId) return;
+    if (!peekedCardId || modalOpen) return;
     const handleOutsidePointerDown = (event: PointerEvent) => {
       const target = event.target as Element | null;
       if (!target?.closest("[data-fan-card]")) {
@@ -90,7 +92,7 @@ export function PlayerCardFan({
     };
     document.addEventListener("pointerdown", handleOutsidePointerDown);
     return () => document.removeEventListener("pointerdown", handleOutsidePointerDown);
-  }, [peekedCardId, onPeekCard]);
+  }, [peekedCardId, modalOpen, onPeekCard]);
 
   const count = cards.length;
   if (count === 0) {

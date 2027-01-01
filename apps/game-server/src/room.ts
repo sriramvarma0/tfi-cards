@@ -179,49 +179,58 @@ export class GameRoom extends DurableObject<Env> {
     }
 
     const now = Date.now();
-    await this.touchActivity(meta, now);
+    try {
+      await this.touchActivity(meta, now);
 
-    switch (parsed.data.type) {
-      case "ping": {
-        this.send(ws, {
-          type: "pong",
-          clientTime: parsed.data.clientTime,
-          serverTime: now,
-        });
-        break;
+      switch (parsed.data.type) {
+        case "ping": {
+          this.send(ws, {
+            type: "pong",
+            clientTime: parsed.data.clientTime,
+            serverTime: now,
+          });
+          break;
+        }
+        case "leave": {
+          await this.removePlayerSocket(ws, meta, true);
+          this.safeClose(ws, 1000, "Left room");
+          break;
+        }
+        case "add_bot": {
+          await this.handleAddBot(ws, attachment, meta, now);
+          break;
+        }
+        case "remove_bot": {
+          await this.handleRemoveBot(ws, attachment, meta, parsed.data.botId, now);
+          break;
+        }
+        case "start_game": {
+          await this.handleStartGame(ws, attachment, meta, now);
+          break;
+        }
+        case "play_card": {
+          await this.handlePlayCard(
+            ws,
+            attachment,
+            meta,
+            parsed.data.cardId,
+            parsed.data.movieId,
+            now
+          );
+          break;
+        }
+        case "draw_card": {
+          await this.handleDrawCard(ws, attachment, meta, now);
+          break;
+        }
       }
-      case "leave": {
-        await this.removePlayerSocket(ws, meta, true);
-        this.safeClose(ws, 1000, "Left room");
-        break;
-      }
-      case "add_bot": {
-        await this.handleAddBot(ws, attachment, meta, now);
-        break;
-      }
-      case "remove_bot": {
-        await this.handleRemoveBot(ws, attachment, meta, parsed.data.botId, now);
-        break;
-      }
-      case "start_game": {
-        await this.handleStartGame(ws, attachment, meta, now);
-        break;
-      }
-      case "play_card": {
-        await this.handlePlayCard(
-          ws,
-          attachment,
-          meta,
-          parsed.data.cardId,
-          parsed.data.movieId,
-          now
-        );
-        break;
-      }
-      case "draw_card": {
-        await this.handleDrawCard(ws, attachment, meta, now);
-        break;
-      }
+    } catch (error) {
+      console.error("Unhandled WebSocket message error", error);
+      this.send(ws, {
+        type: "error",
+        code: "INTERNAL_ERROR",
+        message: "Server hit a temporary error handling that action. Please try again.",
+      });
     }
   }
 
@@ -577,7 +586,15 @@ export class GameRoom extends DurableObject<Env> {
           )
         : applyDrawCard(freshGame, turnPlayerId, now);
 
-      if (!result.ok) break;
+      if (!result.ok) {
+        console.error("Bot move failed unexpectedly", {
+          turnPlayerId,
+          choice,
+          code: result.code,
+          message: result.message,
+        });
+        break;
+      }
 
       currentGame = result.state;
       await this.persistGameTransition(freshMeta, currentGame, now);

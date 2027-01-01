@@ -28,7 +28,7 @@ export function OpponentCardFan({ count }: OpponentCardFanProps) {
 
   return (
     <div
-      className="relative mx-auto flex h-[74px] items-end justify-center sm:h-[82px]"
+      className="relative mx-auto flex h-[74px] items-end justify-center sm:h-[66px]"
       style={{ width: `${containerWidth}px` }}
       aria-label={`${count} cards`}
     >
@@ -42,7 +42,7 @@ export function OpponentCardFan({ count }: OpponentCardFanProps) {
         return (
           <div
             key={i}
-            className="absolute bottom-4 origin-bottom sm:bottom-5"
+            className="absolute bottom-4 origin-bottom sm:bottom-2"
             style={{
               transform: `translateX(${translateX}px) translateY(${translateY}px) rotate(${angle}deg)`,
               zIndex: i + 1,
@@ -104,30 +104,35 @@ export function PlayerCardFan({
   }
 
   const mid = (count - 1) / 2;
-  const maxAngle = count === 1 ? 0 : Math.min(26, count * 3.8);
-  // Keep tight overlap on mobile phones so ~7-11 cards fit gracefully in one curved fan
+  const maxAngleMobile = count === 1 ? 0 : Math.min(26, count * 3.8);
+  const maxAngleDesktop = count === 1 ? 0 : Math.min(14, count * 2.1);
+  // Keep tight overlap on mobile phones so ~7-11 cards fit gracefully; spread generously on tablet & PC
   const mobileSpread = count <= 3 ? 58 : count <= 6 ? 40 : count <= 9 ? 29 : 23;
-  const desktopSpread = count <= 4 ? 86 : count <= 7 ? 62 : 48;
+  const tabletSpread = count <= 5 ? 92 : count <= 7 ? 74 : count <= 10 ? 54 : 42;
+  const desktopSpread = count <= 5 ? 128 : count <= 7 ? 104 : count <= 10 ? 78 : 60;
 
   return (
     <div className="relative flex flex-col items-center">
-      {/* Curved fan arena — no floating button obstructing nameplate; steady zero-shift height */}
+      {/* Curved fan arena — no floating button obstructing nameplate; full card height visible on PC & tablet */}
       <div
-        className="relative flex w-full justify-center overflow-x-clip overflow-y-visible pt-4 pb-1 sm:pt-6 sm:pb-3"
+        className="relative flex w-full justify-center overflow-x-clip overflow-y-visible pt-4 pb-1 sm:pt-2 sm:pb-0.5"
         data-testid="player-hand"
       >
         <div
           ref={fanRef}
-          className="relative flex h-[170px] items-end justify-center sm:h-[218px]"
+          className="relative flex h-[170px] items-end justify-center sm:h-[208px]"
           style={{ width: "100%" }}
         >
           {cards.map((card, i) => {
             const offset = i - mid;
             const normalized = mid === 0 ? 0 : offset / mid;
             const isPeeked = peekedCardId === card.cardId;
-            const angle = isPeeked ? 0 : normalized * maxAngle;
-            const archDrop = Math.abs(normalized) * Math.abs(normalized) * 18;
+            const angleMobile = isPeeked ? 0 : normalized * maxAngleMobile;
+            const angleDesktop = isPeeked ? 0 : normalized * maxAngleDesktop;
+            const archDropMobile = Math.abs(normalized) * Math.abs(normalized) * 18;
+            const archDropDesktop = Math.abs(normalized) * Math.abs(normalized) * 10;
             const xMobile = offset * mobileSpread;
+            const xTablet = offset * tabletSpread;
             const xDesktop = offset * desktopSpread;
 
             return (
@@ -136,12 +141,14 @@ export function PlayerCardFan({
                 data-fan-card="true"
                 className="player-fan-slot absolute bottom-0 origin-bottom transition-transform duration-150 ease-out"
                 style={{
-                  // Responsive horizontal spread via CSS custom properties
                   ["--fan-x-sm" as string]: `${xMobile}px`,
-                  ["--fan-x-md" as string]: `${xDesktop}px`,
-                  ["--fan-y" as string]: isPeeked ? "-30px" : `${archDrop}px`,
-                  ["--fan-rot" as string]: `${angle}deg`,
-                  ["--fan-scale" as string]: isPeeked ? "1.1" : "1",
+                  ["--fan-x-md" as string]: `${xTablet}px`,
+                  ["--fan-x-lg" as string]: `${xDesktop}px`,
+                  ["--fan-y-sm" as string]: isPeeked ? "-30px" : `${archDropMobile}px`,
+                  ["--fan-y-md" as string]: isPeeked ? "-22px" : `${archDropDesktop}px`,
+                  ["--fan-rot-sm" as string]: `${angleMobile}deg`,
+                  ["--fan-rot-md" as string]: `${angleDesktop}deg`,
+                  ["--fan-scale" as string]: isPeeked ? "1.08" : "1",
                   zIndex: isPeeked ? 40 : i + 1,
                 }}
               >

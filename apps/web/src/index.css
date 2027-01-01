@@ -36,29 +36,37 @@ body::before {
   transform: translateZ(0);
 }
 
-/* Responsive curved card-fan positioning (mobile first -> desktop wider spread) */
+/* Responsive curved card-fan positioning (mobile first -> tablet/desktop wider spread) */
 .player-fan-slot {
-  transform: translateX(var(--fan-x-sm, 0px)) translateY(var(--fan-y, 0px))
-    rotate(var(--fan-rot, 0deg)) scale(var(--fan-scale, 1));
+  transform: translateX(var(--fan-x-sm, 0px)) translateY(var(--fan-y-sm, 0px))
+    rotate(var(--fan-rot-sm, 0deg)) scale(var(--fan-scale, 1));
   will-change: transform;
 }
 
 @media (min-width: 640px) {
   .player-fan-slot {
-    transform: translateX(var(--fan-x-md, 0px)) translateY(var(--fan-y, 0px))
-      rotate(var(--fan-rot, 0deg)) scale(var(--fan-scale, 1));
+    transform: translateX(var(--fan-x-md, 0px)) translateY(var(--fan-y-md, 0px))
+      rotate(var(--fan-rot-md, 0deg)) scale(var(--fan-scale, 1));
   }
 }
 
-/* Gently scale down the active table slightly on shorter viewports so no scroll is ever needed */
-@media (max-height: 700px) {
+@media (min-width: 1024px) {
+  .player-fan-slot {
+    transform: translateX(var(--fan-x-lg, var(--fan-x-md, 0px)))
+      translateY(var(--fan-y-md, 0px)) rotate(var(--fan-rot-md, 0deg))
+      scale(var(--fan-scale, 1));
+  }
+}
+
+/* Gently scale down the active table on shorter MOBILE viewports only (keeps PC/tablet crisp & unscaled) */
+@media (max-width: 639px) and (max-height: 700px) {
   .game-table-fit {
     transform-origin: top center;
     transform: scale(0.92);
   }
 }
 
-@media (max-height: 610px) {
+@media (max-width: 639px) and (max-height: 610px) {
   .game-table-fit {
     transform-origin: top center;
     transform: scale(0.84);

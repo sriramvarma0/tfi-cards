@@ -367,11 +367,11 @@ export const MandalaCardBack = memo(function MandalaCardBack({
           }
       : size === "table"
         ? {
-            card: "h-[186px] w-[126px] rounded-[13px] shadow-[0_12px_26px_rgba(74,7,15,0.20),0_4px_8px_rgba(74,7,15,0.14)] sm:h-[238px] sm:w-[162px] sm:rounded-[15px] lg:h-[268px] lg:w-[184px] lg:rounded-[16px]",
-            flower: "h-[128px] w-[128px] sm:h-[166px] sm:w-[166px] lg:h-[188px] lg:w-[188px]",
-            medallion: "h-[56px] w-[56px] sm:h-[74px] sm:w-[74px] lg:h-[84px] lg:w-[84px]",
-            tfi: "text-[22px] sm:text-[28px] lg:text-[32px]",
-            cards: "text-[16px] sm:text-[21px] lg:text-[24px]",
+            card: "h-[186px] w-[126px] rounded-[13px] shadow-[0_12px_26px_rgba(74,7,15,0.20),0_4px_8px_rgba(74,7,15,0.14)] sm:h-[204px] sm:w-[138px] sm:rounded-[14px] lg:h-[214px] lg:w-[146px] lg:rounded-[14px] [@media(min-width:1024px)_and_(min-height:840px)]:h-[258px] [@media(min-width:1024px)_and_(min-height:840px)]:w-[176px] [@media(min-width:1024px)_and_(min-height:840px)]:rounded-[16px]",
+            flower: "h-[128px] w-[128px] sm:h-[140px] sm:w-[140px] lg:h-[148px] lg:w-[148px] [@media(min-width:1024px)_and_(min-height:840px)]:h-[180px] [@media(min-width:1024px)_and_(min-height:840px)]:w-[180px]",
+            medallion: "h-[56px] w-[56px] sm:h-[62px] sm:w-[62px] lg:h-[66px] lg:w-[66px] [@media(min-width:1024px)_and_(min-height:840px)]:h-[80px] [@media(min-width:1024px)_and_(min-height:840px)]:w-[80px]",
+            tfi: "text-[22px] sm:text-[24px] lg:text-[25px] [@media(min-width:1024px)_and_(min-height:840px)]:text-[31px]",
+            cards: "text-[16px] sm:text-[18px] lg:text-[19px] [@media(min-width:1024px)_and_(min-height:840px)]:text-[23px]",
           }
       : size === "md"
         ? {

@@ -207,12 +207,12 @@ export function RoomPage() {
 
   return (
     <div
-      className={`flex flex-col overflow-x-clip text-[#4A070F] ${isPlaying ? "h-dvh overflow-hidden" : "min-h-dvh"
+      className={`flex flex-col overflow-x-clip text-[#4A070F] ${isPlaying ? "h-dvh overflow-hidden sm:min-h-dvh [@media(min-width:640px)_and_(max-height:619px)]:h-auto [@media(min-width:640px)_and_(max-height:619px)]:overflow-y-auto" : "min-h-dvh"
         }`}
     >
-      {/* Ultra-slim Sticky Top Header with bold TFI Cards wordmark */}
+      {/* Ultra-slim Sticky Top Header with bold TFI Cards wordmark (+ inline Room & Round on tablet/PC) */}
       <header className="sticky top-0 z-40 border-b border-[#6E0D19]/12 bg-[#FFFBEF]/98">
-        <div className="mx-auto flex max-w-5xl items-center justify-between px-3 py-1 sm:px-6 sm:py-1.5">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-3 py-1 sm:px-6 sm:py-1.5">
           <Link
             to="/"
             className="text-2xl leading-none font-black italic tracking-tight text-[#6E0D19] uppercase sm:text-3xl"
@@ -220,6 +220,34 @@ export function RoomPage() {
           >
             TFI Cards
           </Link>
+
+          {/* Compact inline Room Code & Round pill on tablet/PC to save vertical space */}
+          <div className="hidden items-center gap-3 md:flex">
+            <button
+              type="button"
+              onClick={() => void handleCopyCode()}
+              className="flex items-baseline gap-2 rounded-full border border-[#6E0D19]/18 bg-[#FFF8DC]/80 px-3.5 py-0.5 text-left transition hover:bg-[#6E0D19]/8"
+              title="Click to copy room code"
+            >
+              <span className="text-[10px] font-bold tracking-[0.18em] text-[#7A0E1B] uppercase">
+                Room
+              </span>
+              <span
+                className="text-lg leading-tight font-black tracking-wider text-[#6E0D19]"
+                style={{ fontFamily: "'Anton', Impact, sans-serif" }}
+              >
+                {validCode}
+              </span>
+              {copied && (
+                <span className="text-[10px] font-bold text-emerald-700 uppercase">
+                  Copied
+                </span>
+              )}
+            </button>
+            <span className="rounded-full bg-[#6E0D19]/8 px-3 py-1 text-[11px] font-bold tracking-[0.16em] text-[#7A0E1B] uppercase">
+              {game ? `Round ${game.roundNumber}` : "Lobby"}
+            </span>
+          </div>
 
           <div className="flex items-center gap-2">
             <span
@@ -318,13 +346,13 @@ export function RoomPage() {
       </header>
 
       <main
-        className={`mx-auto flex w-full max-w-5xl flex-1 flex-col px-3 pt-1 sm:px-6 sm:pt-3 ${isPlaying
-          ? "min-h-0 overflow-hidden pb-[max(0.5rem,env(safe-area-inset-bottom))]"
+        className={`mx-auto flex w-full max-w-6xl flex-1 flex-col px-3 pt-1 sm:px-6 sm:pt-1.5 ${isPlaying
+          ? "min-h-0 overflow-hidden pb-[max(0.5rem,env(safe-area-inset-bottom))] sm:pb-2"
           : "pb-6 sm:pb-8"
           }`}
       >
-        {/* Compact Room Code & Round Strip */}
-        <div className="mb-1 flex items-center justify-between gap-2 px-0.5 sm:mb-2.5 sm:items-baseline">
+        {/* Compact Room Code & Round Strip (mobile only; shown inline in header on tablet/PC) */}
+        <div className="mb-1 flex items-center justify-between gap-2 px-0.5 md:hidden">
           <button
             type="button"
             onClick={() => void handleCopyCode()}
@@ -584,12 +612,12 @@ export function RoomPage() {
           </div>
         )}
 
-        {/* STATE 2: ACTIVE GAME TABLE — Locked to viewport height (no vertical scroll) */}
+        {/* STATE 2: ACTIVE GAME TABLE — Fits cleanly inside mobile, tablet & PC viewports */}
         {game && game.phase === "playing" && (
-          <div className="game-table-fit flex min-h-0 flex-1 flex-col justify-between gap-1 sm:gap-2">
-            {/* Opponents Row with Fanned Mini Card-Back Stacks */}
+          <div className="game-table-fit flex min-h-0 flex-1 flex-col justify-between gap-1">
+            {/* Opponents Row — compact grid on mobile, balanced single centered row on tablet/PC */}
             <section
-              className="relative z-0 mb-1 grid gap-1.5 sm:mb-2 sm:gap-3 sm:pt-1"
+              className="relative z-0 mb-1 grid gap-1.5 sm:mb-0 sm:flex sm:flex-wrap sm:items-start sm:justify-center sm:gap-5 lg:gap-7"
               style={{
                 gridTemplateColumns: `repeat(${Math.max(1, Math.min(opponents.length, 3))}, minmax(0, 1fr))`,
               }}
@@ -600,14 +628,14 @@ export function RoomPage() {
                 return (
                   <div
                     key={opp.id}
-                    className={`flex flex-col items-center rounded-xl px-1 pt-0.5 text-center transition-colors duration-150 ${isTheirTurn
+                    className={`flex flex-col items-center rounded-xl px-1 pt-0.5 text-center transition-colors duration-150 sm:px-2.5 ${isTheirTurn
                       ? "bg-[#6E0D19]/8 ring-2 ring-[#8B111E]/65 shadow-[0_0_14px_rgba(139,17,30,0.18)]"
                       : "opacity-85"
                       }`}
                   >
-                    <div className="mb-0.5 flex flex-wrap items-center justify-center gap-x-1 leading-tight sm:mb-1 sm:gap-x-1.5">
+                    <div className="mb-0.5 flex flex-wrap items-center justify-center gap-x-1 leading-tight sm:gap-x-1.5">
                       <span
-                        className={`inline-flex items-center gap-1 rounded-full px-1.5 py-[1px] text-[10px] font-extrabold transition-colors sm:px-2 sm:text-sm ${isTheirTurn
+                        className={`inline-flex items-center gap-1 rounded-full px-1.5 py-[1px] text-[10px] font-extrabold transition-colors sm:px-2 sm:text-xs ${isTheirTurn
                           ? "bg-[#6E0D19] text-[#FFF7D6] shadow-xs"
                           : "text-[#4A070F]"
                           }`}
@@ -627,10 +655,10 @@ export function RoomPage() {
               })}
             </section>
 
-            {/* Center Rounded Table Arena (turn banner at top + Pile & Face Up / 3-card spotlight) */}
-            <section className="relative z-10 rounded-2xl border border-[#6E0D19]/18 bg-[#FFFDF4]/82 px-3 py-2.5 shadow-[inset_0_1px_12px_rgba(74,7,15,0.04)] sm:px-6 sm:py-5">
+            {/* Center Rounded Table Arena (compact balanced card table width on tablet/PC) */}
+            <section className="relative z-10 rounded-2xl border border-[#6E0D19]/18 bg-[#FFFDF4]/82 px-3 py-2.5 shadow-[inset_0_1px_12px_rgba(74,7,15,0.04)] sm:mx-auto sm:w-full sm:max-w-xl sm:px-6 sm:py-3 lg:max-w-2xl lg:py-3.5">
               {/* Centered Turn Prompt / Movie Callout inside top of table */}
-              <div className="mb-2.5 px-1 text-center sm:mb-4" data-testid="turn-banner">
+              <div className="mb-2.5 px-1 text-center sm:mb-2" data-testid="turn-banner">
                 {isMyTurn ? (
                   <p className="mx-auto max-w-md text-xs leading-snug font-medium text-[#5C0A14] sm:text-sm">
                     <strong className="font-extrabold text-[#6E0D19]">Your turn.</strong> Pick a
@@ -846,24 +874,40 @@ export function RoomPage() {
                 />
               ) : (
                 <div
-                  className="h-[190px] overflow-y-auto px-1.5 pt-2 pb-2 sm:h-[254px] sm:px-0 sm:pt-3 sm:pb-3"
+                  className="h-[190px] overflow-y-auto px-1.5 pt-2 pb-2 sm:h-[222px] sm:px-0 sm:pt-2 sm:pb-2"
                   data-testid="hand-grid-view"
                 >
-                  <div className="flex flex-wrap content-start justify-center gap-1.5 sm:gap-2.5">
+                  <div className="flex flex-wrap content-start justify-center gap-1.5 sm:gap-2.5 lg:gap-3">
                     {handCards.map((card) => (
-                      <CharacterCard
-                        key={card.cardId}
-                        card={card}
-                        size="xs"
-                        interactive={isMyTurn}
-                        disabled={!isMyTurn}
-                        onClick={() => {
-                          if (!isMyTurn) return;
-                          clearMoveFeedback();
-                          setModalCardId(card.cardId);
-                        }}
-                        testId={`hand-card-${card.cardId}`}
-                      />
+                      <div key={card.cardId} className="shrink-0">
+                        <div className="lg:hidden">
+                          <CharacterCard
+                            card={card}
+                            size="xs"
+                            interactive={isMyTurn}
+                            disabled={!isMyTurn}
+                            onClick={() => {
+                              if (!isMyTurn) return;
+                              clearMoveFeedback();
+                              setModalCardId(card.cardId);
+                            }}
+                            testId={`hand-card-${card.cardId}`}
+                          />
+                        </div>
+                        <div className="hidden lg:block">
+                          <CharacterCard
+                            card={card}
+                            size="sm"
+                            interactive={isMyTurn}
+                            disabled={!isMyTurn}
+                            onClick={() => {
+                              if (!isMyTurn) return;
+                              clearMoveFeedback();
+                              setModalCardId(card.cardId);
+                            }}
+                          />
+                        </div>
+                      </div>
                     ))}
                   </div>
                 </div>

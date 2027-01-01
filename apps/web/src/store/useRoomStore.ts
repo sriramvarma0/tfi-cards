@@ -48,6 +48,7 @@ interface RoomStoreState {
   connectionStatus: ConnectionStatus;
   reconnecting: boolean;
   error: string | null;
+  errorCode: string | null;
   lastRttMs: number | null;
   events: RoomEventLog[];
   socket: WebSocket | null;
@@ -239,6 +240,7 @@ export const useRoomStore = create<RoomStoreState>((set, get) => {
         connectionStatus: "connecting",
         reconnecting: false,
         error: null,
+        errorCode: null,
         lastRttMs: null,
         events: [],
         socket: null,
@@ -284,6 +286,7 @@ export const useRoomStore = create<RoomStoreState>((set, get) => {
             connectionStatus: "connected",
             reconnecting: false,
             error: null,
+            errorCode: null,
             events: appendEvent(
               state.events,
               isReconnect
@@ -365,12 +368,13 @@ export const useRoomStore = create<RoomStoreState>((set, get) => {
             clearHeartbeatTimer();
             set({
               error: message.message,
+              errorCode: message.code,
               pendingMove: null,
               connectionStatus: "error",
               reconnecting: false,
             });
           } else {
-            set({ error: message.message, pendingMove: null });
+            set({ error: message.message, errorCode: message.code, pendingMove: null });
           }
           break;
         }
@@ -394,21 +398,28 @@ export const useRoomStore = create<RoomStoreState>((set, get) => {
       clearHeartbeatTimer();
       clearPendingMoveTimer();
 
-      const shouldRetry = !manualDisconnect && !fatalConnectionError && !receivedServerError;
+      const replacedByOtherTab = event.reason === "Replaced by reconnect";
+      const shouldRetry =
+        !manualDisconnect &&
+        !fatalConnectionError &&
+        !receivedServerError &&
+        !replacedByOtherTab;
       set((state) => ({
         socket: null,
         pendingMove: null,
+        reconnecting: shouldRetry,
         connectionStatus:
           receivedServerError || state.connectionStatus === "error"
             ? "error"
             : "closed",
-        error:
-          state.error ??
-          (event.code !== 1000 && event.reason
-            ? event.reason
-            : shouldRetry
-              ? "Connection lost. Reconnecting automatically..."
-              : null),
+        error: replacedByOtherTab
+          ? "You opened this room in another tab or window."
+          : state.error ??
+            (event.code !== 1000 && event.reason
+              ? event.reason
+              : shouldRetry
+                ? "Connection lost. Reconnecting automatically..."
+                : null),
       }));
 
       if (shouldRetry) {
@@ -456,6 +467,7 @@ export const useRoomStore = create<RoomStoreState>((set, get) => {
     connectionStatus: "idle",
     reconnecting: false,
     error: null,
+    errorCode: null,
     lastRttMs: null,
     events: [],
     socket: null,
@@ -464,7 +476,7 @@ export const useRoomStore = create<RoomStoreState>((set, get) => {
       saveNickname(nickname);
       set({ nickname });
     },
-    clearError: () => set({ error: null }),
+    clearError: () => set({ error: null, errorCode: null }),
     clearMoveFeedback: () => set({ moveFeedback: null }),
 
     connectToRoom: (code, nickname) => {
@@ -551,6 +563,7 @@ export const useRoomStore = create<RoomStoreState>((set, get) => {
         connectionStatus: "idle",
         reconnecting: false,
         error: null,
+        errorCode: null,
         lastRttMs: null,
         events: [],
       });
@@ -591,6 +604,7 @@ export const useRoomStore = create<RoomStoreState>((set, get) => {
         connectionStatus: "idle",
         reconnecting: false,
         error: null,
+        errorCode: null,
         lastRttMs: null,
         events: [],
       });

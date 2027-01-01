@@ -9,6 +9,8 @@ import { getLegalMoves, getSharedMovies, validateConnectionMove } from "./connec
 
 const MAX_RECENT_MOVES = 16;
 
+export const TURN_DURATION_MS = 50_000;
+
 export type RandomIntFn = (maxExclusive: number) => number;
 
 export function cryptoRandomInt(maxExclusive: number): number {
@@ -50,6 +52,7 @@ export interface ServerGameState {
   discardPile: string[];
   turnOrder: string[];
   turnIndex: number;
+  turnExpiresAt?: number | null;
   hands: Record<string, string[]>;
   playerNames: Record<string, string>;
   lastMove: GameMove | null;
@@ -116,6 +119,7 @@ export function createNewGame(params: CreateGameParams): ServerGameState {
     discardPile: [],
     turnOrder,
     turnIndex: 0,
+    turnExpiresAt: now + TURN_DURATION_MS,
     hands,
     playerNames,
     lastMove: null,
@@ -228,6 +232,7 @@ export function applyPlayCard(
     discardPile: nextDiscard,
     hands: nextHands,
     turnIndex: nextTurnIndex,
+    turnExpiresAt: didWin ? null : now + TURN_DURATION_MS,
     lastMove: move,
     recentMoves: appendMove(state.recentMoves, move),
     winnerId: didWin ? playerId : null,
@@ -306,6 +311,7 @@ export function applyDrawCard(
       [playerId]: nextHand,
     },
     turnIndex: (state.turnIndex + 1) % state.turnOrder.length,
+    turnExpiresAt: now + TURN_DURATION_MS,
     lastMove: move,
     recentMoves: appendMove(state.recentMoves, move),
     totalMoves: nextMoveNumber,
@@ -340,16 +346,19 @@ export function removePlayerFromGame(
   const nextDrawPile = shuffleDeck([...state.drawPile, ...returnedCards], randomInt);
 
   let nextTurnIndex = state.turnIndex;
+  let nextTurnExpiresAt = state.turnExpiresAt ?? null;
   if (seatIndex < state.turnIndex) {
     nextTurnIndex -= 1;
   } else if (seatIndex === state.turnIndex) {
     nextTurnIndex = state.turnIndex % remainingOrder.length;
+    nextTurnExpiresAt = Date.now() + TURN_DURATION_MS;
   }
 
   return {
     ...state,
     turnOrder: remainingOrder,
     turnIndex: nextTurnIndex,
+    turnExpiresAt: nextTurnExpiresAt,
     hands: nextHands,
     playerNames: nextPlayerNames,
     drawPile: nextDrawPile,
@@ -394,6 +403,8 @@ export function toPublicGameState(state: ServerGameState): GamePublicState {
     discardPileCount: state.discardPile.length,
     turnPlayerId:
       state.phase === "playing" ? (state.turnOrder[state.turnIndex] ?? null) : null,
+    turnExpiresAt:
+      state.phase === "playing" ? (state.turnExpiresAt ?? null) : null,
     turnOrder: state.turnOrder,
     handCounts,
     lastMove: state.lastMove,

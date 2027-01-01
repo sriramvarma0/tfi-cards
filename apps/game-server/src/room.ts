@@ -34,6 +34,7 @@ const ROOM_META_KEY = "meta";
 const ROOM_GAME_KEY = "game";
 const MAX_MESSAGE_BYTES = 4096;
 const ALARM_REFRESH_INTERVAL_MS = 10_000;
+const WAITING_SEAT_HOLD_MS = 2 * 60 * 1000;
 const BOT_THINK_DELAY_MS = 650;
 const MAX_BOT_CHAIN = 8;
 
@@ -82,6 +83,10 @@ interface SocketAttachment {
 }
 
 const SESSION_ID_REGEX = /^[a-zA-Z0-9_-]{8,80}$/;
+
+function normalizeNicknameKey(name: string): string {
+  return name.trim().replace(/\s+/g, " ").toLowerCase();
+}
 
 interface InitPayload {
   code: RoomCode;
@@ -262,21 +267,47 @@ export class GameRoom extends DurableObject<Env> {
     }
 
     const now = Date.now();
-    if (now < meta.expiresAt) {
-      await this.ctx.storage.setAlarm(meta.expiresAt);
+    if (now >= meta.expiresAt) {
+      for (const socket of this.ctx.getWebSockets()) {
+        this.send(socket, {
+          type: "error",
+          code: "ROOM_EXPIRED",
+          message: "Room closed due to inactivity.",
+        });
+        this.safeClose(socket, 1000, "Room expired");
+      }
+
+      await this.ctx.storage.deleteAll();
       return;
     }
 
-    for (const socket of this.ctx.getWebSockets()) {
-      this.send(socket, {
-        type: "error",
-        code: "ROOM_EXPIRED",
-        message: "Room closed due to inactivity.",
-      });
-      this.safeClose(socket, 1000, "Room expired");
+    // Enforce the 50-second turn timer authoritatively on the server.
+    if (meta.status === "in_progress") {
+      const game = await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY);
+      if (game && game.phase === "playing" && game.turnExpiresAt && now >= game.turnExpiresAt) {
+        const turnPlayerId = game.turnOrder[game.turnIndex];
+        if (turnPlayerId) {
+          const result = applyDrawCard(game, turnPlayerId, now);
+          if (result.ok) {
+            const nextGame = result.state;
+            await this.persistGameTransition(meta, nextGame, now);
+            for (const socket of this.ctx.getWebSockets(turnPlayerId)) {
+              this.send(socket, {
+                type: "hand_state",
+                hand: nextGame.hands[turnPlayerId] ?? [],
+              });
+            }
+            this.broadcast({ type: "game_state", game: toPublicGameState(nextGame) });
+            await this.runBotTurnsIfNeeded(meta, nextGame);
+            return;
+          }
+        }
+      }
+      await this.scheduleNextAlarm(meta, game ?? null);
+      return;
     }
 
-    await this.ctx.storage.deleteAll();
+    await this.ctx.storage.setAlarm(meta.expiresAt);
   }
 
   private async handleAddBot(
@@ -313,9 +344,9 @@ export class GameRoom extends DurableObject<Env> {
       return;
     }
 
-    const usedNames = new Set(players.map((p) => p.nickname.toLowerCase()));
+    const usedNames = new Set(players.map((p) => normalizeNicknameKey(p.nickname)));
     const nickname =
-      BOT_NAME_POOL.find((name) => !usedNames.has(name.toLowerCase())) ??
+      BOT_NAME_POOL.find((name) => !usedNames.has(normalizeNicknameKey(name))) ??
       `Bot ${players.length + 1}`;
 
     const bot: BotEntry = {
@@ -446,7 +477,7 @@ export class GameRoom extends DurableObject<Env> {
 
     await this.ctx.storage.put(ROOM_META_KEY, meta);
     await this.ctx.storage.put(ROOM_GAME_KEY, game);
-    await this.ctx.storage.setAlarm(meta.expiresAt);
+    await this.scheduleNextAlarm(meta, game);
 
     this.broadcast({ type: "room_state", room: this.buildSnapshot(meta) });
     this.broadcast({ type: "game_state", game: toPublicGameState(game) });
@@ -623,7 +654,22 @@ export class GameRoom extends DurableObject<Env> {
 
     await this.ctx.storage.put(ROOM_META_KEY, meta);
     await this.ctx.storage.put(ROOM_GAME_KEY, nextGame);
-    await this.ctx.storage.setAlarm(meta.expiresAt);
+    await this.scheduleNextAlarm(meta, nextGame);
+  }
+
+  private async scheduleNextAlarm(
+    meta: RoomMeta,
+    game: ServerGameState | null
+  ): Promise<void> {
+    const turnAt =
+      meta.status === "in_progress" &&
+      game &&
+      game.phase === "playing" &&
+      typeof game.turnExpiresAt === "number"
+        ? game.turnExpiresAt
+        : null;
+    const nextAlarm = turnAt !== null ? Math.min(meta.expiresAt, turnAt) : meta.expiresAt;
+    await this.ctx.storage.setAlarm(nextAlarm);
   }
 
   private sendAllPrivateHands(game: ServerGameState): void {
@@ -753,11 +799,15 @@ export class GameRoom extends DurableObject<Env> {
       }
       if (!matchedSeat && meta.disconnectedSeats?.[sessionId]) {
         const held = meta.disconnectedSeats[sessionId];
-        matchedSeat = {
-          playerId: held.playerId,
-          nickname: held.nickname,
-          joinedAt: held.joinedAt,
-        };
+        const isExpiredWaitingSeat =
+          meta.status === "waiting" && Date.now() - held.disconnectedAt > WAITING_SEAT_HOLD_MS;
+        if (!isExpiredWaitingSeat) {
+          matchedSeat = {
+            playerId: held.playerId,
+            nickname: held.nickname,
+            joinedAt: held.joinedAt,
+          };
+        }
       }
     }
 
@@ -788,8 +838,9 @@ export class GameRoom extends DurableObject<Env> {
         this.safeClose(staleSocketToClose, 1000, "Replaced by reconnect");
       }
 
+      const existingGame = await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY);
       await this.ctx.storage.put(ROOM_META_KEY, meta);
-      await this.ctx.storage.setAlarm(meta.expiresAt);
+      await this.scheduleNextAlarm(meta, existingGame ?? null);
 
       const snapshot = this.buildSnapshot(meta);
       this.send(server, {
@@ -798,7 +849,6 @@ export class GameRoom extends DurableObject<Env> {
         room: snapshot,
       });
 
-      const existingGame = await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY);
       if (existingGame) {
         this.send(server, {
           type: "game_state",
@@ -840,13 +890,13 @@ export class GameRoom extends DurableObject<Env> {
       );
     }
 
-    const nicknameLower = nicknameResult.data.toLowerCase();
+    const nicknameKey = normalizeNicknameKey(nicknameResult.data);
     if (
-      currentPlayers.some((p) => p.nickname.toLowerCase() === nicknameLower)
+      currentPlayers.some((p) => normalizeNicknameKey(p.nickname) === nicknameKey)
     ) {
       return rejectWithSocketError(
         "NICKNAME_TAKEN",
-        "That nickname is already taken in this room.",
+        "That nickname is already taken in this room. Please choose a different name.",
         4009
       );
     }
@@ -934,7 +984,11 @@ export class GameRoom extends DurableObject<Env> {
         : ROOM_LIFECYCLE.INACTIVITY_TIMEOUT_MS);
 
     await this.ctx.storage.put(ROOM_META_KEY, meta);
-    await this.ctx.storage.setAlarm(meta.expiresAt);
+    const activeGame =
+      meta.status === "in_progress"
+        ? ((await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY)) ?? null)
+        : null;
+    await this.scheduleNextAlarm(meta, activeGame);
   }
 
   private async removePlayerSocket(
@@ -963,11 +1017,13 @@ export class GameRoom extends DurableObject<Env> {
     }
 
     // Hold the player's seat & private hand when their connection drops unexpectedly
-    // mid-game (e.g. page refresh, mobile backgrounding, brief signal loss).
+    // mid-game (e.g. page refresh, mobile backgrounding, brief signal loss), AND
+    // briefly hold waiting-lobby seats so switching to WhatsApp to share the link
+    // doesn't drop the host or allow a duplicate player with the same nickname.
     if (
       !isExplicitLeave &&
-      meta.status === "in_progress" &&
-      attachment.sessionId
+      attachment.sessionId &&
+      (meta.status === "in_progress" || meta.status === "waiting")
     ) {
       meta.disconnectedSeats = {
         ...(meta.disconnectedSeats ?? {}),
@@ -981,7 +1037,11 @@ export class GameRoom extends DurableObject<Env> {
       meta.lastActivityAt = now;
       meta.expiresAt = now + ROOM_LIFECYCLE.EMPTY_ROOM_TIMEOUT_MS;
       await this.ctx.storage.put(ROOM_META_KEY, meta);
-      await this.ctx.storage.setAlarm(meta.expiresAt);
+      const heldGame =
+        meta.status === "in_progress"
+          ? ((await this.ctx.storage.get<ServerGameState>(ROOM_GAME_KEY)) ?? null)
+          : null;
+      await this.scheduleNextAlarm(meta, heldGame);
       return;
     }
 
@@ -1080,9 +1140,15 @@ export class GameRoom extends DurableObject<Env> {
       });
     }
 
-    // Include temporarily disconnected seats held during an active round
-    if (meta.status === "in_progress" && meta.disconnectedSeats) {
+    // Include temporarily disconnected seats held during an active round or
+    // briefly in the waiting lobby (e.g. switching to WhatsApp to share the invite).
+    if (meta.disconnectedSeats) {
+      const now = Date.now();
       for (const seat of Object.values(meta.disconnectedSeats)) {
+        if (meta.status === "waiting" && now - seat.disconnectedAt > WAITING_SEAT_HOLD_MS) {
+          continue;
+        }
+        if (meta.status === "completed") continue;
         if (seenIds.has(seat.playerId)) continue;
         if (excludePlayerId && seat.playerId === excludePlayerId) continue;
         seenIds.add(seat.playerId);

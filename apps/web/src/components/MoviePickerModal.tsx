@@ -22,10 +22,57 @@ interface MoviePickerModalProps {
   onDrawInstead: () => void;
 }
 
-const SORTED_MOVIES: readonly MovieSummary[] = [...MOVIES].sort((a, b) => {
-  if (b.releaseYear !== a.releaseYear) return b.releaseYear - a.releaseYear;
-  return a.title.localeCompare(b.title);
-});
+function toPhoneticSearchKey(raw: string): string {
+  return raw
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "")
+    .replace(/aa/g, "a")
+    .replace(/ee/g, "i")
+    .replace(/oo/g, "u")
+    .replace(/uu/g, "u")
+    .replace(/chh/g, "c")
+    .replace(/ph/g, "f")
+    .replace(/bh/g, "b")
+    .replace(/dh/g, "d")
+    .replace(/th/g, "t")
+    .replace(/kh/g, "k")
+    .replace(/gh/g, "g")
+    .replace(/ch/g, "c")
+    .replace(/sh/g, "s")
+    .replace(/jh/g, "j")
+    .replace(/w/g, "v")
+    .replace(/y/g, "i")
+    .replace(/z/g, "s")
+    .replace(/(.)\1+/g, "$1");
+}
+
+interface SearchableMovie {
+  movie: MovieSummary;
+  lowerTitle: string;
+  yearStr: string;
+  lowerAlts: string[];
+  phoneticKeys: string[];
+}
+
+const SORTED_MOVIES: readonly SearchableMovie[] = [...MOVIES]
+  .sort((a, b) => {
+    if (b.releaseYear !== a.releaseYear) return b.releaseYear - a.releaseYear;
+    return a.title.localeCompare(b.title);
+  })
+  .map((movie) => {
+    const alts = movie.alternateTitles ?? [];
+    return {
+      movie,
+      lowerTitle: movie.title.toLowerCase(),
+      yearStr: String(movie.releaseYear),
+      lowerAlts: alts.map((alt) => alt.toLowerCase()),
+      phoneticKeys: [movie.title, ...alts]
+        .map(toPhoneticSearchKey)
+        .filter((k) => k.length > 0),
+    };
+  });
 
 export function MoviePickerModal({
   activeCard,
@@ -60,15 +107,31 @@ export function MoviePickerModal({
 
   const filteredMovies = useMemo(() => {
     const trimmed = query.trim().toLowerCase();
-    if (!trimmed) return SORTED_MOVIES.slice(0, 30);
+    if (!trimmed) return SORTED_MOVIES.slice(0, 30).map((entry) => entry.movie);
 
-    return SORTED_MOVIES.filter((movie) => {
-      if (movie.title.toLowerCase().includes(trimmed)) return true;
-      if (String(movie.releaseYear).includes(trimmed)) return true;
-      return (movie.alternateTitles ?? []).some((alt) =>
-        alt.toLowerCase().includes(trimmed)
-      );
-    }).slice(0, 40);
+    const phoneticQuery = toPhoneticSearchKey(trimmed);
+    const exactPrefix: MovieSummary[] = [];
+    const exactMatch: MovieSummary[] = [];
+    const phoneticMatch: MovieSummary[] = [];
+
+    for (const entry of SORTED_MOVIES) {
+      if (entry.lowerTitle.startsWith(trimmed)) {
+        exactPrefix.push(entry.movie);
+      } else if (
+        entry.lowerTitle.includes(trimmed) ||
+        entry.yearStr.includes(trimmed) ||
+        entry.lowerAlts.some((alt) => alt.includes(trimmed))
+      ) {
+        exactMatch.push(entry.movie);
+      } else if (
+        phoneticQuery.length >= 3 &&
+        entry.phoneticKeys.some((key) => key.includes(phoneticQuery))
+      ) {
+        phoneticMatch.push(entry.movie);
+      }
+    }
+
+    return [...exactPrefix, ...exactMatch, ...phoneticMatch].slice(0, 40);
   }, [query]);
 
   const submitMovie = (cardId: string, movieId: string) => {

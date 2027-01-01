@@ -1,16 +1,28 @@
 import {
   MIN_PLAYERS_TO_START,
+  TURN_DURATION_MS,
   parseRoomCode,
 } from "@tfi-cards/game-engine";
 import { CLASSIC_52_CARDS, indexByCardId } from "@tfi-cards/movie-data/catalog";
 import { NicknameSchema, type GameMove } from "@tfi-cards/shared-types";
 import { AnimatePresence, motion } from "framer-motion";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { CharacterCard } from "../components/CharacterCard";
 import { OpponentCardFan, PlayerCardFan } from "../components/FannedHand";
 import { MandalaCardBack } from "../components/MandalaCard";
 import { MoviePickerModal } from "../components/MoviePickerModal";
+import {
+  loadSoundMuted,
+  playCardDrawSound,
+  playCardSlapSound,
+  playCountdownTickSound,
+  playErrorSound,
+  playWinSound,
+  playYourTurnSound,
+  saveSoundMuted,
+  unlockAudio,
+} from "../lib/sound";
 import { loadSavedHandView, saveHandView, type HandViewMode } from "../lib/storage";
 import { useRoomStore } from "../store/useRoomStore";
 
@@ -61,6 +73,7 @@ export function RoomPage() {
   const connectionStatus = useRoomStore((s) => s.connectionStatus);
   const reconnecting = useRoomStore((s) => s.reconnecting);
   const error = useRoomStore((s) => s.error);
+  const errorCode = useRoomStore((s) => s.errorCode);
   const lastRttMs = useRoomStore((s) => s.lastRttMs);
   const events = useRoomStore((s) => s.events);
   const connectToRoom = useRoomStore((s) => s.connectToRoom);
@@ -85,6 +98,31 @@ export function RoomPage() {
   const [handView, setHandView] = useState<HandViewMode>(loadSavedHandView);
   const [peekedCardId, setPeekedCardId] = useState<string | null>(null);
   const [modalCardId, setModalCardId] = useState<string | null>(null);
+  const [soundMuted, setSoundMuted] = useState(loadSoundMuted);
+  const [nowMs, setNowMs] = useState(() => Date.now());
+  const prevTurnKeyRef = useRef<string | null>(null);
+  const prevMoveNumberRef = useRef<number | null>(null);
+  const prevPhaseRef = useRef<string | null>(null);
+  const lastFeedbackTsRef = useRef<number | null>(null);
+  const lastTickSecRef = useRef<string | null>(null);
+
+  // Unlock Web Audio on the first interaction inside the room (for iOS Safari / Chrome autoplay rules).
+  useEffect(() => {
+    const unlock = () => unlockAudio();
+    window.addEventListener("pointerdown", unlock, { once: true, passive: true });
+    window.addEventListener("keydown", unlock, { once: true });
+    return () => {
+      window.removeEventListener("pointerdown", unlock);
+      window.removeEventListener("keydown", unlock);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!game || game.phase !== "playing" || !game.turnExpiresAt) return;
+    setNowMs(Date.now());
+    const id = window.setInterval(() => setNowMs(Date.now()), 250);
+    return () => window.clearInterval(id);
+  }, [game?.phase, game?.turnExpiresAt, game?.totalMoves]);
 
   useEffect(() => {
     if (!validCode || !storedNickname) return;
@@ -95,16 +133,19 @@ export function RoomPage() {
     };
   }, [validCode, storedNickname, connectToRoom, disconnectSocket]);
 
-  // Reset lifted/modal card automatically once a played card leaves hand or round ends.
+  // Reset lifted/modal card automatically once a played card leaves hand, turn expires, or round ends.
   useEffect(() => {
-    if (modalCardId && (!game || game.phase !== "playing" || !hand.includes(modalCardId))) {
+    if (
+      modalCardId &&
+      (!game || game.phase !== "playing" || game.turnPlayerId !== playerId || !hand.includes(modalCardId))
+    ) {
       setModalCardId(null);
       clearMoveFeedback();
     }
     if (peekedCardId && (!game || game.phase !== "playing" || !hand.includes(peekedCardId))) {
       setPeekedCardId(null);
     }
-  }, [game, hand, modalCardId, peekedCardId, clearMoveFeedback]);
+  }, [game, hand, playerId, modalCardId, peekedCardId, clearMoveFeedback]);
 
   const me = useMemo(
     () => room?.players.find((p) => p.id === playerId) ?? null,
@@ -133,7 +174,84 @@ export function RoomPage() {
     isHost && room && room.players.length >= MIN_PLAYERS_TO_START && game?.phase !== "playing"
   );
 
-  // Show the 3-card play spotlight briefly when last move was a play during another player's turn
+  const turnRemainingMs =
+    game && game.phase === "playing" && game.turnExpiresAt
+      ? Math.max(0, Math.min(TURN_DURATION_MS, game.turnExpiresAt - nowMs))
+      : null;
+  const turnRemainingSec =
+    turnRemainingMs !== null ? Math.ceil(turnRemainingMs / 1000) : null;
+  const turnProgress =
+    turnRemainingMs !== null ? turnRemainingMs / TURN_DURATION_MS : 1;
+  const isTurnUrgent = turnRemainingSec !== null && turnRemainingSec <= 10;
+  const isTurnWarning =
+    turnRemainingSec !== null && turnRemainingSec > 10 && turnRemainingSec <= 20;
+
+  // Turn-start chime, card slap/draw sounds, and win fanfare.
+  useEffect(() => {
+    if (!game) {
+      prevTurnKeyRef.current = null;
+      prevMoveNumberRef.current = null;
+      prevPhaseRef.current = null;
+      lastTickSecRef.current = null;
+      return;
+    }
+
+    const moveNum = game.totalMoves;
+    if (
+      prevMoveNumberRef.current !== null &&
+      moveNum > prevMoveNumberRef.current &&
+      game.lastMove?.playerId === playerId
+    ) {
+      if (game.lastMove.action === "play") {
+        playCardSlapSound(soundMuted);
+      } else if (game.lastMove.action === "draw") {
+        playCardDrawSound(soundMuted);
+      }
+    }
+    prevMoveNumberRef.current = moveNum;
+
+    if (game.phase === "playing") {
+      const turnKey = `${game.roundNumber}:${game.turnPlayerId ?? ""}:${game.totalMoves}`;
+      if (isMyTurn && prevTurnKeyRef.current !== turnKey) {
+        playYourTurnSound(soundMuted);
+      }
+      prevTurnKeyRef.current = turnKey;
+    } else if (
+      game.phase === "completed" &&
+      prevPhaseRef.current === "playing" &&
+      game.winnerId === playerId
+    ) {
+      playWinSound(soundMuted);
+    }
+    prevPhaseRef.current = game.phase;
+  }, [game, isMyTurn, playerId, soundMuted]);
+
+  // Final 5-second countdown ticks (once per second, only on your turn).
+  useEffect(() => {
+    if (
+      !game ||
+      game.phase !== "playing" ||
+      !isMyTurn ||
+      turnRemainingSec === null ||
+      turnRemainingSec > 5 ||
+      turnRemainingSec < 1
+    ) {
+      return;
+    }
+    const tickKey = `${game.totalMoves}:${turnRemainingSec}`;
+    if (lastTickSecRef.current === tickKey) return;
+    lastTickSecRef.current = tickKey;
+    playCountdownTickSound(turnRemainingSec, soundMuted);
+  }, [game, isMyTurn, turnRemainingSec, soundMuted]);
+
+  // Gentle error sound on rejected movie guess.
+  useEffect(() => {
+    if (!moveFeedback) return;
+    if (lastFeedbackTsRef.current === moveFeedback.timestamp) return;
+    lastFeedbackTsRef.current = moveFeedback.timestamp;
+    playErrorSound(soundMuted);
+  }, [moveFeedback, soundMuted]);
+
   const lastPlayMove = game?.lastMove?.action === "play" ? game.lastMove : null;
   const lastFromCard = lastPlayMove?.fromCardId
     ? (CARDS_BY_ID.get(lastPlayMove.fromCardId) ?? null)
@@ -141,7 +259,7 @@ export function RoomPage() {
   const lastToCard = lastPlayMove?.toCardId
     ? (CARDS_BY_ID.get(lastPlayMove.toCardId) ?? null)
     : null;
-  const showThreeCardSpotlight = Boolean(
+  const showLastPlayCallout = Boolean(
     game && game.phase === "playing" && !isMyTurn && lastPlayMove && lastFromCard && lastToCard
   );
 
@@ -167,10 +285,34 @@ export function RoomPage() {
     ? `${typeof window !== "undefined" ? window.location.origin : ""}/room/${validCode}`
     : "";
 
+  const inviterName = (me?.nickname ?? storedNickname ?? "").trim();
+
+  const plainInviteMessage = validCode
+    ? [
+        inviterName
+          ? `🎬 Play TFI Cards with ${inviterName}! 🃏`
+          : "🎬 Come play TFI Cards! 🃏",
+        "Match Telugu cinema stars through real movies — free, no sign-up.",
+        "",
+        `🔑 Room Code: ${validCode}`,
+        `👉 Tap to join: ${inviteUrl}`,
+      ].join("\n")
+    : "";
+
+  const whatsappInviteMessage = validCode
+    ? [
+        inviterName
+          ? `🎬 Play *TFI Cards* with ${inviterName}! 🃏`
+          : "🎬 Come play *TFI Cards*! 🃏",
+        "Match Telugu cinema stars through real movies — free, no sign-up.",
+        "",
+        `🔑 Room Code: *${validCode}*`,
+        `👉 Tap to join: ${inviteUrl}`,
+      ].join("\n")
+    : "";
+
   const whatsappInviteUrl = validCode
-    ? `https://wa.me/?text=${encodeURIComponent(
-        `Join my TFI Cards room! 🎬\nRoom Code: ${validCode}\nTap to join: ${inviteUrl}`
-      )}`
+    ? `https://wa.me/?text=${encodeURIComponent(whatsappInviteMessage)}`
     : "#";
 
   const handleCopyCode = async () => {
@@ -185,9 +327,9 @@ export function RoomPage() {
   };
 
   const handleCopyInviteLink = async () => {
-    if (!inviteUrl) return;
+    if (!plainInviteMessage) return;
     try {
-      await navigator.clipboard.writeText(inviteUrl);
+      await navigator.clipboard.writeText(plainInviteMessage);
       setCopiedLink(true);
       setTimeout(() => setCopiedLink(false), 1500);
     } catch {
@@ -326,6 +468,22 @@ export function RoomPage() {
               <div className="mx-auto grid max-w-5xl grid-cols-2 gap-2 px-4 py-3 text-xs font-bold sm:flex sm:flex-wrap sm:items-center sm:justify-end sm:px-6">
                 <button
                   type="button"
+                  onClick={() => {
+                    unlockAudio();
+                    setSoundMuted((prev) => {
+                      const next = !prev;
+                      saveSoundMuted(next);
+                      if (!next) playYourTurnSound(false);
+                      return next;
+                    });
+                  }}
+                  className="rounded-lg border border-[#6E0D19]/25 bg-white px-3 py-2 text-[#6E0D19] hover:bg-[#6E0D19]/8"
+                  data-testid="toggle-sound-button"
+                >
+                  {soundMuted ? "Sound: Off" : "Sound: On"}
+                </button>
+                <button
+                  type="button"
                   onClick={() => void handleCopyCode()}
                   className="rounded-lg border border-[#6E0D19]/25 bg-white px-3 py-2 text-[#6E0D19] hover:bg-[#6E0D19]/8"
                 >
@@ -336,7 +494,7 @@ export function RoomPage() {
                   onClick={() => void handleCopyInviteLink()}
                   className="rounded-lg border border-[#6E0D19]/25 bg-white px-3 py-2 text-[#6E0D19] hover:bg-[#6E0D19]/8"
                 >
-                  {copiedLink ? "Link Copied!" : "Copy Invite Link"}
+                  {copiedLink ? "Invite Copied!" : "Copy Invite"}
                 </button>
                 <a
                   href={whatsappInviteUrl}
@@ -419,14 +577,14 @@ export function RoomPage() {
           </span>
         </div>
 
-        {/* Direct deep-link nickname prompt (Room ID auto-filled from URL) */}
-        {!storedNickname && (
+        {/* Direct deep-link nickname prompt (Room ID auto-filled from URL, also shown on NICKNAME_TAKEN) */}
+        {(!storedNickname || errorCode === "NICKNAME_TAKEN") && (
           <form
             onSubmit={handleJoinWithNickname}
             className="mx-auto my-6 w-full max-w-lg space-y-3 rounded-2xl border border-[#6E0D19]/20 bg-[#FFFDF4]/90 p-6 shadow-md"
           >
             <p className="text-[11px] font-bold tracking-[0.18em] text-[#9E1422] uppercase">
-              You&apos;re Invited
+              {errorCode === "NICKNAME_TAKEN" ? "Name Already In Room" : "You're Invited"}
             </p>
             <h2
               className="text-2xl font-extrabold text-[#4A070F] uppercase"
@@ -436,8 +594,17 @@ export function RoomPage() {
               <span className="font-mono tracking-wider text-[#6E0D19]">{validCode}</span>
             </h2>
             <p className="text-sm font-medium text-[#5C0A14]">
-              Room code <strong className="font-mono">{validCode}</strong> is already filled in.
-              Pick a temporary nickname to take your seat.
+              {errorCode === "NICKNAME_TAKEN" ? (
+                <>
+                  Someone in room <strong className="font-mono">{validCode}</strong> is already
+                  using that name. Enter a different nickname to join.
+                </>
+              ) : (
+                <>
+                  Room code <strong className="font-mono">{validCode}</strong> is already filled
+                  in. Pick a temporary nickname to take your seat.
+                </>
+              )}
             </p>
             <div className="flex flex-wrap gap-2">
               <input
@@ -499,7 +666,7 @@ export function RoomPage() {
         )}
 
         {/* STATE 1: WAITING LOBBY */}
-        {!game && storedNickname && (
+        {!game && storedNickname && errorCode !== "NICKNAME_TAKEN" && (
           <div className="mt-2 grid gap-5 lg:grid-cols-12">
             <section className="space-y-4 rounded-2xl border border-[#6E0D19]/20 bg-[#FFFDF4]/88 p-5 shadow-[0_14px_34px_rgba(74,7,15,0.08)] sm:p-6 lg:col-span-7">
               <div className="flex flex-wrap items-center justify-between gap-3">
@@ -602,7 +769,7 @@ export function RoomPage() {
                   className="inline-flex items-center justify-center rounded-lg border-2 border-[#6E0D19]/30 bg-white px-3.5 py-2 text-xs font-extrabold tracking-wider text-[#6E0D19] uppercase transition hover:bg-[#6E0D19]/8 sm:text-sm"
                   data-testid="copy-invite-link-button"
                 >
-                  {copiedLink ? "Link Copied!" : "Copy Link"}
+                  {copiedLink ? "Invite Copied!" : "Copy Invite"}
                 </button>
               </div>
 
@@ -688,7 +855,7 @@ export function RoomPage() {
 
         {/* STATE 2: ACTIVE GAME TABLE — Fits cleanly inside mobile, tablet & PC viewports */}
         {game && game.phase === "playing" && (
-          <div className="game-table-fit flex min-h-0 flex-1 flex-col justify-between gap-1">
+          <div className="game-table-fit flex min-h-0 flex-1 flex-col justify-between gap-2">
             {/* Opponents Row — compact grid on mobile, balanced single centered row on tablet/PC */}
             <section
               className="relative z-0 mb-1 grid gap-1.5 sm:mb-0 sm:flex sm:flex-wrap sm:items-start sm:justify-center sm:gap-5 lg:gap-7"
@@ -730,28 +897,122 @@ export function RoomPage() {
             </section>
 
             {/* Center Rounded Table Arena (compact balanced card table width on tablet/PC) */}
-            <section className="relative z-10 rounded-2xl border border-[#6E0D19]/18 bg-[#FFFDF4]/82 px-3 py-2.5 shadow-[inset_0_1px_12px_rgba(74,7,15,0.04)] sm:mx-auto sm:w-full sm:max-w-xl sm:px-6 sm:py-3 lg:max-w-2xl lg:py-3.5">
-              {/* Centered Turn Prompt / Movie Callout inside top of table */}
-              <div className="mb-2.5 px-1 text-center sm:mb-2" data-testid="turn-banner">
+            <section className="relative z-10 rounded-2xl border border-[#6E0D19]/18 bg-[#FFFDF4]/82 px-3 py-2 shadow-[inset_0_1px_12px_rgba(74,7,15,0.04)] sm:mx-auto sm:w-full sm:max-w-xl sm:px-6 sm:py-3 lg:max-w-2xl lg:py-3.5">
+              {/* Thin 50-second turn timer bar along the top edge of the table */}
+              {turnRemainingMs !== null && (
+                <div className="pointer-events-none absolute inset-x-0 top-0 h-[3px] overflow-hidden rounded-t-2xl bg-[#6E0D19]/10">
+                  <div
+                    className={`h-full origin-left transition-transform duration-200 ease-linear ${
+                      isTurnUrgent
+                        ? "bg-rose-600"
+                        : isTurnWarning
+                          ? "bg-amber-500"
+                          : "bg-[#6E0D19]"
+                    }`}
+                    style={{ transform: `scaleX(${turnProgress})` }}
+                  />
+                </div>
+              )}
+
+              {/* Highlighted Turn User Name + 50s Countdown Timer inside top of table */}
+              <div className="mb-1.5 flex flex-col items-center gap-0.5 px-1 text-center sm:mb-2 sm:gap-1" data-testid="turn-banner">
+                <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
+                  <span
+                    className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-extrabold tracking-wide shadow-xs sm:px-3 sm:text-xs ${
+                      isMyTurn
+                        ? "bg-[#6E0D19] text-[#FFF7D6] ring-2 ring-[#FFE46B]/70"
+                        : "bg-[#8B111E]/14 text-[#4A070F] ring-1 ring-[#6E0D19]/35"
+                    }`}
+                    data-testid="table-turn-player"
+                  >
+                    <span
+                      className={`h-1.5 w-1.5 shrink-0 animate-pulse rounded-full ${
+                        isMyTurn ? "bg-[#FFE46B]" : "bg-[#8B111E]"
+                      }`}
+                    />
+                    {isMyTurn
+                      ? `YOUR TURN · ${me?.nickname ?? storedNickname}`
+                      : `${currentTurnPlayer?.nickname ?? "Opponent"}'s Turn`}
+                  </span>
+
+                  {turnRemainingSec !== null && (
+                    <span
+                      className={`relative inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full shadow-xs sm:h-9 sm:w-9 ${
+                        isTurnUrgent
+                          ? "animate-pulse bg-rose-50"
+                          : isTurnWarning
+                            ? "bg-amber-50"
+                            : "bg-[#FFF8DC]"
+                      }`}
+                      data-testid="turn-timer"
+                      aria-label={`${turnRemainingSec} seconds remaining`}
+                    >
+                      <svg
+                        viewBox="0 0 36 36"
+                        className="absolute inset-0 h-full w-full -rotate-90"
+                        aria-hidden="true"
+                      >
+                        <circle
+                          cx="18"
+                          cy="18"
+                          r="15"
+                          fill="none"
+                          stroke="#6E0D19"
+                          strokeOpacity="0.16"
+                          strokeWidth="3.2"
+                        />
+                        <circle
+                          cx="18"
+                          cy="18"
+                          r="15"
+                          fill="none"
+                          stroke={
+                            isTurnUrgent
+                              ? "#E11D48"
+                              : isTurnWarning
+                                ? "#D97706"
+                                : "#6E0D19"
+                          }
+                          strokeWidth="3.2"
+                          strokeLinecap="round"
+                          strokeDasharray={94.25}
+                          strokeDashoffset={94.25 * (1 - turnProgress)}
+                          className="transition-[stroke-dashoffset,stroke] duration-200 ease-linear"
+                        />
+                      </svg>
+                      <span
+                        className={`relative font-mono text-[11px] leading-none font-black tabular-nums sm:text-xs ${
+                          isTurnUrgent
+                            ? "text-rose-600"
+                            : isTurnWarning
+                              ? "text-amber-700"
+                              : "text-[#6E0D19]"
+                        }`}
+                      >
+                        {turnRemainingSec}
+                      </span>
+                    </span>
+                  )}
+                </div>
+
                 {isMyTurn ? (
-                  <p className="mx-auto max-w-md text-xs leading-snug font-medium text-[#5C0A14] sm:text-sm">
-                    <strong className="font-extrabold text-[#6E0D19]">Your turn.</strong> Pick a
-                    card that shares a film with{" "}
+                  <p className="mx-auto max-w-md text-[11px] leading-snug font-medium text-[#5C0A14] sm:text-xs">
+                    Match{" "}
                     <strong className="font-extrabold text-[#4A070F]">
                       {activeCard?.displayName}
-                    </strong>
-                    , or draw from the pile.
+                    </strong>{" "}
+                    or draw from the pile.
                   </p>
-                ) : showThreeCardSpotlight && lastPlayMove && lastFromCard && lastToCard ? (
+                ) : showLastPlayCallout && lastPlayMove && lastFromCard && lastToCard ? (
                   <div className="space-y-0.5">
                     <p className="text-[11px] font-medium text-[#5C0A14] sm:text-xs">
                       <strong className="text-[#4A070F]">{lastPlayMove.playerNickname}</strong>{" "}
-                      linked{" "}
-                      <strong className="text-[#6E0D19]">{lastToCard.displayName}</strong> and{" "}
-                      <strong className="text-[#6E0D19]">{lastFromCard.displayName}</strong> in
+                      played{" "}
+                      <strong className="text-[#6E0D19]">{lastToCard.displayName}</strong> on{" "}
+                      <strong className="text-[#6E0D19]">{lastFromCard.displayName}</strong>
                     </p>
                     <p
-                      className="text-lg font-black tracking-wide text-[#6E0D19] uppercase sm:text-2xl"
+                      className="text-base font-black tracking-wide text-[#6E0D19] uppercase sm:text-xl"
                       style={{ fontFamily: "'Anton', Impact, sans-serif" }}
                     >
                       &ldquo;{lastPlayMove.movieTitle}&rdquo;{" "}
@@ -760,107 +1021,81 @@ export function RoomPage() {
                       </span>
                     </p>
                   </div>
-                ) : (
-                  <p className="text-xs font-semibold text-[#7A0E1B] sm:text-sm">
-                    {currentTurnPlayer?.nickname ?? "Opponent"}&apos;s turn...
-                  </p>
-                )}
+                ) : null}
               </div>
-              {showThreeCardSpotlight && lastFromCard && lastToCard && lastPlayMove ? (
-                <div className="flex items-start justify-center gap-3 sm:gap-7">
-                  {/* Compact Pile */}
-                  <div className="flex flex-col items-center gap-2 pt-3">
-                    <MandalaCardBack size="sm" />
-                    <span className="text-center text-[10px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase">
-                      Pile · {game.drawPileCount}
-                    </span>
-                  </div>
 
-                  {/* Previous Face-Up Card */}
-                  <div className="flex flex-col items-center gap-2">
-                    <div className="sm:hidden">
-                      <CharacterCard card={lastFromCard} size="sm" />
+              {/* Strictly two piles on the table: Draw Pile & Face-Up Pile */}
+              <div className="flex items-start justify-center gap-5 sm:gap-10 lg:gap-12">
+                {/* Draw Pile — exact same responsive size as Face Up card */}
+                <div className="flex flex-col items-center gap-1.5 sm:gap-2">
+                  <button
+                    type="button"
+                    onClick={drawCard}
+                    disabled={!isMyTurn}
+                    className={`group relative rounded-[13px] transition-transform active:scale-95 disabled:cursor-default sm:rounded-[14px] ${
+                      isMyTurn ? "ring-2 ring-[#8B111E]/70" : ""
+                    }`}
+                    data-testid="draw-pile-button"
+                    title={isMyTurn ? "Tap to draw 1 card" : "Wait for your turn"}
+                  >
+                    <div className="pointer-events-none absolute inset-0 translate-x-1 translate-y-1 rounded-[13px] bg-[#E8CC68] ring-1 ring-[#6E0D19]/15 sm:rounded-[14px]" />
+                    <div className="relative">
+                      <MandalaCardBack size="table" />
                     </div>
-                    <div className="hidden sm:block">
-                      <CharacterCard card={lastFromCard} size="md" />
+
+                    {isMyTurn && (
+                      <div className="pointer-events-none absolute inset-x-2 bottom-[6px] z-20 rounded border border-[#6E0D19]/65 bg-transparent px-1 py-[2px] text-center text-[7px] leading-[1.1] font-extrabold tracking-[0.06em] text-[#6E0D19] uppercase sm:inset-x-3 sm:bottom-[8px] sm:py-[3px] sm:text-[8.5px] lg:bottom-[9px]">
+                        No match?
+                        <br />
+                        Draw a card
+                      </div>
+                    )}
+                  </button>
+
+                  <span className="text-[10px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase sm:text-[11px]">
+                    Pile · {game.drawPileCount}
+                  </span>
+                </div>
+
+                {/* Active Face-Up Pile — new cards slap directly onto the top */}
+                {activeCard && (
+                  <div className="flex flex-col items-center gap-1.5 sm:gap-2">
+                    <div className="relative">
+                      {game.discardPileCount > 0 && (
+                        <>
+                          {game.discardPileCount > 1 && (
+                            <div className="pointer-events-none absolute inset-0 translate-x-1.5 translate-y-1.5 rotate-2 rounded-[13px] bg-[#DEC05A] ring-1 ring-[#6E0D19]/15 sm:rounded-[14px]" />
+                          )}
+                          <div className="pointer-events-none absolute inset-0 -translate-x-0.5 translate-y-1 -rotate-1 rounded-[13px] bg-[#E8CC68] ring-1 ring-[#6E0D19]/18 sm:rounded-[14px]" />
+                        </>
+                      )}
+                      <motion.div
+                        key={`${activeCard.cardId}-${game.totalMoves}`}
+                        initial={{ scale: 1.12, y: -14, rotate: -6, opacity: 0.72 }}
+                        animate={{ scale: 1, y: 0, rotate: 0, opacity: 1 }}
+                        transition={{ duration: 0.18, ease: "easeOut" }}
+                        className="relative"
+                      >
+                        <CharacterCard card={activeCard} size="table" testId="active-card" />
+                      </motion.div>
                     </div>
-                    <span className="text-[10px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase">
+                    <span className="text-[10px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase sm:text-[11px]">
                       Face Up
                     </span>
                   </div>
-
-                  {/* Newly Played Card (tilted gently like Screenshot 3) */}
-                  <motion.div
-                    initial={{ scale: 0.92, rotate: 11, opacity: 0.75 }}
-                    animate={{ scale: 1, rotate: 7, opacity: 1 }}
-                    transition={{ duration: 0.16, ease: "easeOut" }}
-                    className="flex flex-col items-center gap-2"
-                  >
-                    <div className="sm:hidden">
-                      <CharacterCard card={lastToCard} size="sm" testId="active-card" />
-                    </div>
-                    <div className="hidden sm:block">
-                      <CharacterCard card={lastToCard} size="md" />
-                    </div>
-                    <span className="max-w-[116px] truncate text-center text-[10px] font-extrabold tracking-[0.16em] text-[#6E0D19] uppercase">
-                      {lastPlayMove.playerNickname} played
-                    </span>
-                  </motion.div>
-                </div>
-              ) : (
-                <div className="flex items-start justify-center gap-5 sm:gap-10 lg:gap-12">
-                  {/* Draw Pile — exact same responsive size as Face Up card */}
-                  <div className="flex flex-col items-center gap-1.5 sm:gap-2">
-                    <button
-                      type="button"
-                      onClick={drawCard}
-                      disabled={!isMyTurn}
-                      className={`group relative rounded-[13px] transition-transform active:scale-95 disabled:cursor-default sm:rounded-[15px] lg:rounded-[16px] ${
-                        isMyTurn ? "ring-2 ring-[#8B111E]/70" : ""
-                      }`}
-                      data-testid="draw-pile-button"
-                      title={isMyTurn ? "Tap to draw 1 card" : "Wait for your turn"}
-                    >
-                      <div className="pointer-events-none absolute inset-0 translate-x-1 translate-y-1 rounded-[13px] bg-[#E8CC68] ring-1 ring-[#6E0D19]/15 sm:rounded-[15px] lg:rounded-[16px]" />
-                      <div className="relative">
-                        <MandalaCardBack size="table" />
-                      </div>
-
-                      {isMyTurn && (
-                        <div className="pointer-events-none absolute inset-x-2 bottom-[6px] z-20 rounded border border-[#6E0D19]/65 bg-transparent px-1 py-[2px] text-center text-[7px] leading-[1.1] font-extrabold tracking-[0.06em] text-[#6E0D19] uppercase sm:inset-x-3 sm:bottom-[8px] sm:py-[3px] sm:text-[8.5px] lg:bottom-[9px]">
-                          No match?
-                          <br />
-                          Draw a card
-                        </div>
-                      )}
-                    </button>
-
-                    <span className="text-[10px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase sm:text-[11px]">
-                      Pile · {game.drawPileCount}
-                    </span>
-                  </div>
-
-                  {/* Active Face-Up Card — exact same responsive size as Draw Pile */}
-                  {activeCard && (
-                    <motion.div
-                      key={activeCard.cardId}
-                      initial={{ scale: 0.94, rotate: -3, opacity: 0.8 }}
-                      animate={{ scale: 1, rotate: 0, opacity: 1 }}
-                      transition={{ duration: 0.16, ease: "easeOut" }}
-                      className="flex flex-col items-center gap-1.5 sm:gap-2"
-                    >
-                      <CharacterCard card={activeCard} size="table" testId="active-card" />
-                      <span className="text-[10px] font-bold tracking-[0.2em] text-[#7A0E1B] uppercase sm:text-[11px]">
-                        Face Up
-                      </span>
-                    </motion.div>
-                  )}
-                </div>
-              )}
+                )}
+              </div>
             </section>
 
             {/* Player Hand (Fan OR Inline Grid) with Nameplate + View Toggle in one slim row above */}
-            <section className="relative -mx-3 shrink-0 sm:mx-0">
+            <section
+              className={`relative mt-1.5 shrink-0 rounded-2xl pt-1 pb-1 transition-colors duration-200 sm:mx-0 ${
+                isMyTurn
+                  ? "bg-gradient-to-t from-[#6E0D19]/10 via-[#6E0D19]/5 to-transparent ring-2 ring-[#8B111E]/55 shadow-[0_0_20px_rgba(139,17,30,0.18)]"
+                  : ""
+              }`}
+              data-testid="player-hand-section"
+            >
               <div className="relative mb-0.5 flex items-center justify-center px-16 sm:px-20">
                 <div className="flex min-w-0 items-center justify-center gap-1.5 text-center">
                   <span
@@ -894,7 +1129,11 @@ export function RoomPage() {
                       return next;
                     });
                   }}
-                  className="absolute right-4 inline-flex shrink-0 items-center gap-1 rounded-md border border-[#6E0D19]/30 bg-[#FFFDF4]/90 px-2 py-0.5 text-[10px] font-extrabold tracking-wider text-[#6E0D19] uppercase shadow-xs transition hover:bg-[#6E0D19] hover:text-[#FFF7D6] active:scale-95 sm:right-2"
+                  className={`absolute right-1.5 inline-flex shrink-0 items-center gap-1 rounded-md border px-2 py-0.5 text-[10px] font-extrabold tracking-wider uppercase shadow-xs transition active:scale-95 sm:right-2 ${
+                    isMyTurn
+                      ? "border-[#6E0D19]/60 bg-[#6E0D19] text-[#FFF7D6] ring-1 ring-[#FFE46B]/60 hover:bg-[#8B111E]"
+                      : "border-[#6E0D19]/30 bg-[#FFFDF4]/90 text-[#6E0D19] hover:bg-[#6E0D19] hover:text-[#FFF7D6]"
+                  }`}
                   aria-label={handView === "fan" ? "Switch to grid view" : "Switch to fan view"}
                   title={handView === "fan" ? "Grid view" : "Fan view"}
                   data-testid="toggle-hand-view"

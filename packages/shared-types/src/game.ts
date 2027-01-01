@@ -39,6 +39,7 @@ export const GamePublicStateSchema = z
     drawPileCount: z.number().int().nonnegative(),
     discardPileCount: z.number().int().nonnegative(),
     turnPlayerId: z.string().nullable(),
+    turnExpiresAt: z.number().int().nonnegative().nullable().optional(),
     turnOrder: z.array(z.string().min(1)),
     handCounts: z.record(z.string(), z.number().int().nonnegative()),
     lastMove: GameMoveSchema.nullable(),

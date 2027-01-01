@@ -1,49 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="TFI Cards">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFDF2"/>
-      <stop offset="52%" stop-color="#FBEBA8"/>
-      <stop offset="100%" stop-color="#F0D26A"/>
-    </linearGradient>
-    <radialGradient id="medallion" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8B111E"/>
-      <stop offset="100%" stop-color="#560710"/>
+    <radialGradient id="bg" cx="50%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#FFFDF2" />
+      <stop offset="65%" stop-color="#FCEFB8" />
+      <stop offset="100%" stop-color="#F2DD96" />
     </radialGradient>
+    <linearGradient id="crimsonCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B111E" />
+      <stop offset="100%" stop-color="#600913" />
+    </linearGradient>
+    <linearGradient id="goldCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEF" />
+      <stop offset="65%" stop-color="#FAEBA8" />
+      <stop offset="100%" stop-color="#F2D778" />
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#4A070F" flood-opacity="0.28" />
+    </filter>
   </defs>
 
-  <!-- Soft outer rounded square badge -->
-  <rect width="512" height="512" rx="108" fill="url(#cardBg)"/>
-  <rect x="24" y="24" width="464" height="464" rx="86" fill="none" stroke="#6E0D19" stroke-width="18"/>
+  <rect width="128" height="128" rx="26" fill="url(#bg)" />
 
-  <!-- Subtle 12-petal crimson lotus crown -->
-  <g transform="translate(256 256)" fill="#8B111E" opacity="0.9">
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(30)"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(60)"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(90)"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(120)"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(150)"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(180)"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(210)"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(240)"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(270)"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(300)"/>
-    <path d="M0 -208 C24 -168, 28 -140, 0 -116 C-28 -140, -24 -168, 0 -208 Z" transform="rotate(330)"/>
+  <!-- Left crimson fanned card -->
+  <g transform="rotate(-17 64 78)" filter="url(#shadow)">
+    <rect x="24" y="29" width="52" height="74" rx="8" fill="url(#crimsonCard)" />
+    <rect x="28" y="33" width="44" height="66" rx="5" fill="none" stroke="#F4D77B" stroke-width="1.6" />
   </g>
 
-  <!-- Crisp inner gold ring + deep crimson medallion -->
-  <circle cx="256" cy="256" r="144" fill="#FFF8DC" stroke="#6E0D19" stroke-width="10"/>
-  <circle cx="256" cy="256" r="128" fill="url(#medallion)"/>
+  <!-- Right crimson fanned card -->
+  <g transform="rotate(17 64 78)" filter="url(#shadow)">
+    <rect x="52" y="29" width="52" height="74" rx="8" fill="url(#crimsonCard)" />
+    <rect x="56" y="33" width="44" height="66" rx="5" fill="none" stroke="#F4D77B" stroke-width="1.6" />
+  </g>
 
-  <!-- Bold, super-legible TFI monogram for tiny 16px browser tabs and app icons -->
-  <text
-    x="256"
-    y="294"
-    text-anchor="middle"
-    fill="#FFF8DC"
-    font-family="Impact, 'Arial Black', sans-serif"
-    font-size="136"
-    font-weight="900"
-    letter-spacing="2"
-  >TFI</text>
+  <!-- Center buttercream marquee card -->
+  <g filter="url(#shadow)">
+    <rect x="37" y="22" width="54" height="82" rx="9" fill="url(#goldCard)" />
+    <rect x="41" y="26" width="46" height="74" rx="6" fill="none" stroke="#7A0E1B" stroke-width="3.6" />
+    <rect x="43.5" y="28.5" width="41" height="69" rx="4.2" fill="none" stroke="#F7D979" stroke-width="1.2" stroke-dasharray="1.6 4.8" stroke-linecap="round" />
+    <text x="64" y="61" text-anchor="middle" fill="#6E0D19" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="900" letter-spacing="0.5">TFI</text>
+    <text x="64" y="76" text-anchor="middle" fill="#6E0D19" font-family="Georgia, 'Times New Roman', serif" font-size="10.5" font-weight="900" letter-spacing="0.6">CARDS</text>
+  </g>
 </svg>

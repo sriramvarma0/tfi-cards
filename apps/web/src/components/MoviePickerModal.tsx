@@ -2,20 +2,13 @@ import { MOVIES, type MovieSummary } from "@tfi-cards/movie-data/catalog";
 import type { Card } from "@tfi-cards/shared-types";
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useMemo, useRef, useState } from "react";
-import type {
-  ConnectionStatus,
-  MoveFeedback,
-  PendingMove,
-} from "../store/useRoomStore";
+import type { ConnectionStatus } from "../store/useRoomStore";
 import { CharacterCard } from "./CharacterCard";
 
 interface MoviePickerModalProps {
   activeCard: Card | null;
   selectedCard: Card | null;
-  feedback: MoveFeedback | null;
-  pendingMove: PendingMove | null;
   connectionStatus: ConnectionStatus;
-  error: string | null;
   onReconnect: () => void;
   onClose: () => void;
   onPlayMove: (cardId: string, movieId: string) => void;
@@ -51,6 +44,8 @@ function toPhoneticSearchKey(raw: string): string {
 interface SearchableMovie {
   movie: MovieSummary;
   lowerTitle: string;
+  compactTitle: string;
+  words: string[];
   yearStr: string;
   lowerAlts: string[];
   phoneticKeys: string[];
@@ -63,9 +58,12 @@ const SORTED_MOVIES: readonly SearchableMovie[] = [...MOVIES]
   })
   .map((movie) => {
     const alts = movie.alternateTitles ?? [];
+    const lowerTitle = movie.title.toLowerCase();
     return {
       movie,
-      lowerTitle: movie.title.toLowerCase(),
+      lowerTitle,
+      compactTitle: lowerTitle.replace(/[^a-z0-9]/g, ""),
+      words: lowerTitle.split(/[^a-z0-9]+/).filter(Boolean),
       yearStr: String(movie.releaseYear),
       lowerAlts: alts.map((alt) => alt.toLowerCase()),
       phoneticKeys: [movie.title, ...alts]
@@ -77,21 +75,22 @@ const SORTED_MOVIES: readonly SearchableMovie[] = [...MOVIES]
 export function MoviePickerModal({
   activeCard,
   selectedCard,
-  feedback,
-  pendingMove,
   connectionStatus,
-  error,
   onReconnect,
   onClose,
   onPlayMove,
   onDrawInstead,
 }: MoviePickerModalProps) {
   const [query, setQuery] = useState("");
+  const [pickedMovie, setPickedMovie] = useState<MovieSummary | null>(null);
+  const [dropdownOpen, setDropdownOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement | null>(null);
 
   useEffect(() => {
     if (!selectedCard) return;
     setQuery("");
+    setPickedMovie(null);
+    setDropdownOpen(false);
     const timer = window.setTimeout(() => inputRef.current?.focus(), 60);
     return () => window.clearTimeout(timer);
   }, [selectedCard?.cardId]);
@@ -105,49 +104,89 @@ export function MoviePickerModal({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [selectedCard, onClose]);
 
-  const filteredMovies = useMemo(() => {
+  // Never show suggestions until the user types at least 1 character.
+  const suggestions = useMemo(() => {
     const trimmed = query.trim().toLowerCase();
-    if (!trimmed) return SORTED_MOVIES.slice(0, 30).map((entry) => entry.movie);
+    if (!trimmed) return [];
 
+    const compactQuery = trimmed.replace(/[^a-z0-9]/g, "");
     const phoneticQuery = toPhoneticSearchKey(trimmed);
-    const exactPrefix: MovieSummary[] = [];
-    const exactMatch: MovieSummary[] = [];
+
+    const exactTitle: MovieSummary[] = [];
+    const prefixTitle: MovieSummary[] = [];
+    const wordPrefix: MovieSummary[] = [];
+    const substringMatch: MovieSummary[] = [];
+    const altOrYearMatch: MovieSummary[] = [];
     const phoneticMatch: MovieSummary[] = [];
 
     for (const entry of SORTED_MOVIES) {
-      if (entry.lowerTitle.startsWith(trimmed)) {
-        exactPrefix.push(entry.movie);
+      if (entry.lowerTitle === trimmed) {
+        exactTitle.push(entry.movie);
+      } else if (entry.lowerTitle.startsWith(trimmed)) {
+        prefixTitle.push(entry.movie);
+      } else if (entry.words.some((w) => w.startsWith(trimmed))) {
+        wordPrefix.push(entry.movie);
       } else if (
         entry.lowerTitle.includes(trimmed) ||
+        (compactQuery.length >= 2 && entry.compactTitle.includes(compactQuery))
+      ) {
+        substringMatch.push(entry.movie);
+      } else if (
         entry.yearStr.includes(trimmed) ||
         entry.lowerAlts.some((alt) => alt.includes(trimmed))
       ) {
-        exactMatch.push(entry.movie);
+        altOrYearMatch.push(entry.movie);
       } else if (
-        phoneticQuery.length >= 3 &&
+        phoneticQuery.length >= 2 &&
         entry.phoneticKeys.some((key) => key.includes(phoneticQuery))
       ) {
         phoneticMatch.push(entry.movie);
       }
     }
 
-    return [...exactPrefix, ...exactMatch, ...phoneticMatch].slice(0, 40);
+    return [
+      ...exactTitle,
+      ...prefixTitle,
+      ...wordPrefix,
+      ...substringMatch,
+      ...altOrYearMatch,
+      ...phoneticMatch,
+    ].slice(0, 60);
   }, [query]);
 
-  const submitMovie = (cardId: string, movieId: string) => {
+  const isDisconnected = connectionStatus !== "connected";
+
+  const handleSelectSuggestion = (movie: MovieSummary) => {
+    if (!selectedCard || isDisconnected) return;
+    setPickedMovie(movie);
+    setQuery(movie.title);
+    setDropdownOpen(false);
     inputRef.current?.blur();
-    onPlayMove(cardId, movieId);
+    onPlayMove(selectedCard.cardId, movie.movieId);
   };
 
-  const activeFeedback =
-    selectedCard && feedback && feedback.cardId === selectedCard.cardId
-      ? feedback
-      : null;
-  const activePending =
-    selectedCard && pendingMove && pendingMove.cardId === selectedCard.cardId
-      ? pendingMove
-      : null;
-  const isDisconnected = connectionStatus !== "connected";
+  const handleSubmit = (event?: React.FormEvent) => {
+    event?.preventDefault();
+    if (!selectedCard || isDisconnected) return;
+    const trimmed = query.trim();
+    if (!trimmed) return;
+
+    const targetMovieId = pickedMovie
+      ? pickedMovie.movieId
+      : (() => {
+          const exact = suggestions.find(
+            (m) => m.title.toLowerCase() === trimmed.toLowerCase()
+          );
+          return exact ? exact.movieId : `unlisted:${trimmed.slice(0, 80)}`;
+        })();
+
+    inputRef.current?.blur();
+    setDropdownOpen(false);
+    onPlayMove(selectedCard.cardId, targetMovieId);
+  };
+
+  const showDropdown = dropdownOpen && query.trim().length > 0;
+  const canSubmit = query.trim().length > 0 && !isDisconnected;
 
   return (
     <AnimatePresence>
@@ -180,7 +219,7 @@ export function MoviePickerModal({
                   Name the Connecting Movie
                 </h2>
                 <p className="text-xs font-medium text-[#7A0E1B]">
-                  Pick a Telugu film that links these two cards
+                  Wrong guess draws 1 extra card and ends your turn
                 </p>
               </div>
               <button
@@ -213,89 +252,106 @@ export function MoviePickerModal({
               </div>
             </div>
 
-            {/* Search bar */}
-            <div className="px-5 pt-3">
-              <input
-                ref={inputRef}
-                type="text"
-                value={query}
-                onChange={(event) => setQuery(event.target.value)}
-                onKeyDown={(event) => {
-                  if (event.key === "Enter" && filteredMovies.length === 1) {
-                    event.preventDefault();
-                    submitMovie(selectedCard.cardId, filteredMovies[0]!.movieId);
-                  }
-                }}
-                placeholder={`Search ${MOVIES.length} Telugu movies by title or year (e.g. RRR, 2022)...`}
-                className="w-full rounded-lg border-2 border-[#6E0D19]/30 bg-white px-3.5 py-2.5 text-sm font-medium text-[#4A070F] placeholder-[#6E0D19]/45 focus:border-[#6E0D19] focus:outline-none"
-                data-testid="movie-search-input"
-              />
-            </div>
+            {/* Google-search-style movie input + dropdown (hidden until user types) */}
+            <form onSubmit={handleSubmit} className="flex flex-col px-5 pt-4 pb-3">
+              <div className="relative">
+                <div className="flex items-center gap-2">
+                  <div className="relative flex-1">
+                    <svg
+                      viewBox="0 0 20 20"
+                      className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[#6E0D19]/55"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2.2"
+                      strokeLinecap="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="9" cy="9" r="6" />
+                      <path d="M13.5 13.5L17 17" />
+                    </svg>
+                    <input
+                      ref={inputRef}
+                      type="text"
+                      value={query}
+                      autoComplete="off"
+                      onChange={(event) => {
+                        const val = event.target.value;
+                        setQuery(val);
+                        setPickedMovie(null);
+                        setDropdownOpen(val.trim().length > 0);
+                      }}
+                      onFocus={() => {
+                        if (query.trim().length > 0 && !pickedMovie) {
+                          setDropdownOpen(true);
+                        }
+                      }}
+                      placeholder="Type a Telugu movie name..."
+                      className="w-full rounded-xl border-2 border-[#6E0D19]/30 bg-white py-2.5 pr-9 pl-9 text-sm font-medium text-[#4A070F] placeholder-[#6E0D19]/45 focus:border-[#6E0D19] focus:outline-none"
+                      data-testid="movie-search-input"
+                    />
+                    {query && (
+                      <button
+                        type="button"
+                        aria-label="Clear search"
+                        onClick={() => {
+                          setQuery("");
+                          setPickedMovie(null);
+                          setDropdownOpen(false);
+                          inputRef.current?.focus();
+                        }}
+                        className="absolute top-1/2 right-2.5 flex h-5 w-5 -translate-y-1/2 items-center justify-center rounded-full bg-[#6E0D19]/10 text-xs font-bold text-[#6E0D19] hover:bg-[#6E0D19]/20"
+                      >
+                        ×
+                      </button>
+                    )}
+                  </div>
 
-            {/* Movie list */}
-            <div className="mt-2.5 flex-1 overflow-y-auto px-5 pb-2">
-              {filteredMovies.length === 0 ? (
-                <p className="py-8 text-center text-sm font-medium text-[#7A0E1B]/80">
-                  No verified movie matched &ldquo;{query}&rdquo;.
-                </p>
-              ) : (
-                <ul className="space-y-1.5" data-testid="movie-options-list">
-                  {filteredMovies.map((movie) => {
-                    const isChecking = activePending?.movieId === movie.movieId;
-                    return (
-                      <li key={movie.movieId}>
-                        <button
-                          type="button"
-                          onClick={() => submitMovie(selectedCard.cardId, movie.movieId)}
-                          className={`group flex w-full items-center justify-between gap-3 rounded-lg border px-3.5 py-2.5 text-left transition active:scale-[0.99] ${
-                            isChecking
-                              ? "border-[#6E0D19] bg-[#6E0D19] text-[#FFF7D6]"
-                              : "border-[#6E0D19]/15 bg-[#FFFDF8] hover:border-[#6E0D19] hover:bg-[#6E0D19] hover:text-[#FFF7D6]"
-                          }`}
-                        >
-                          <div className="min-w-0">
-                            <p
-                              className={`truncate text-sm font-bold ${
-                                isChecking
-                                  ? "text-[#FFF7D6]"
-                                  : "text-[#4A070F] group-hover:text-[#FFF7D6]"
-                              }`}
-                            >
-                              {movie.title}
-                            </p>
-                            <p
-                              className={`text-[11px] font-semibold ${
-                                isChecking
-                                  ? "text-[#FFF7D6]/85"
-                                  : "text-[#7A0E1B] group-hover:text-[#FFF7D6]/85"
-                              }`}
-                            >
-                              {movie.releaseYear} · {movie.language}
-                            </p>
-                          </div>
-                          <span
-                            className={`shrink-0 rounded-md px-2.5 py-1 text-[11px] font-extrabold tracking-wide uppercase ${
-                              isChecking
-                                ? "bg-[#FFF7D6] text-[#6E0D19]"
-                                : "bg-[#6E0D19]/10 text-[#6E0D19] group-hover:bg-[#FFF7D6] group-hover:text-[#6E0D19]"
-                            }`}
-                          >
-                            {isChecking ? "Checking..." : "Play"}
-                          </span>
-                        </button>
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
-            </div>
+                  <button
+                    type="submit"
+                    disabled={!canSubmit}
+                    className="shrink-0 rounded-xl bg-gradient-to-b from-[#8B111E] to-[#5E0A14] px-5 py-2.5 text-sm font-extrabold tracking-widest text-[#FFF7D6] uppercase shadow-sm transition hover:from-[#9E1422] hover:to-[#6E0D19] disabled:opacity-45"
+                    data-testid="play-movie-button"
+                  >
+                    Play
+                  </button>
+                </div>
 
-            {/* Pinned feedback area below the list so rows never shift under your finger */}
-            <div className="border-t border-[#6E0D19]/12 bg-[#FAF0C2]/80 px-5 py-2">
-              {isDisconnected ? (
+                {/* Live suggestion dropdown — strictly hidden until user types */}
+                {showDropdown && (
+                  <div className="mt-2 max-h-56 overflow-y-auto rounded-xl border border-[#6E0D19]/20 bg-white shadow-[0_12px_28px_rgba(74,7,15,0.16)]">
+                    {suggestions.length === 0 ? (
+                      <p className="px-4 py-3 text-xs font-medium text-[#7A0E1B]/80">
+                        No movie suggestions for &ldquo;{query.trim()}&rdquo;. You can still tap{" "}
+                        <strong>Play</strong> to submit it.
+                      </p>
+                    ) : (
+                      <ul className="divide-y divide-[#6E0D19]/8" data-testid="movie-options-list">
+                        {suggestions.map((movie) => (
+                          <li key={movie.movieId}>
+                            <button
+                              type="button"
+                              onClick={() => handleSelectSuggestion(movie)}
+                              className="flex w-full items-center justify-between gap-3 px-3.5 py-2.5 text-left transition hover:bg-[#FFF5CC]"
+                            >
+                              <span className="truncate text-sm font-semibold text-[#4A070F]">
+                                {movie.title}
+                              </span>
+                              <span className="shrink-0 text-[11px] font-semibold text-[#7A0E1B]/80">
+                                {movie.releaseYear}
+                              </span>
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                )}
+              </div>
+
+              {isDisconnected && (
                 <div
                   role="alert"
-                  className="flex items-center justify-between gap-2 rounded-lg border border-amber-700/40 bg-amber-100/90 px-3 py-1.5 text-xs font-semibold text-amber-950"
+                  className="mt-3 flex items-center justify-between gap-2 rounded-lg border border-amber-700/40 bg-amber-100/90 px-3 py-1.5 text-xs font-semibold text-amber-950"
                 >
                   <span>Connection lost. Reconnecting...</span>
                   <button
@@ -306,30 +362,8 @@ export function MoviePickerModal({
                     Reconnect
                   </button>
                 </div>
-              ) : activePending ? (
-                <p className="py-1 text-center text-xs font-bold text-[#6E0D19]">
-                  Checking move with server...
-                </p>
-              ) : activeFeedback ? (
-                <div
-                  role="alert"
-                  className="rounded-lg border border-[#8B111E] bg-[#8B111E]/10 px-3 py-1.5 text-xs font-semibold text-[#6E0D19]"
-                >
-                  {activeFeedback.message}
-                </div>
-              ) : error ? (
-                <div
-                  role="alert"
-                  className="rounded-lg border border-[#8B111E] bg-[#8B111E]/10 px-3 py-1.5 text-xs font-semibold text-[#6E0D19]"
-                >
-                  {error}
-                </div>
-              ) : (
-                <p className="py-1 text-center text-[11px] font-medium text-[#7A0E1B]/80">
-                  Tap any movie above to play your card.
-                </p>
               )}
-            </div>
+            </form>
 
             {/* Footer fallback */}
             <div className="flex items-center justify-between border-t border-[#6E0D19]/12 bg-[#F8ECC0]/60 px-5 py-2.5">

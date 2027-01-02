@@ -29,6 +29,18 @@ import { useRoomStore } from "../store/useRoomStore";
 const CARDS_BY_ID = indexByCardId(CLASSIC_52_CARDS);
 
 function MoveDescription({ move }: { move: GameMove }) {
+  if (move.wrongGuess) {
+    return (
+      <span>
+        <strong className="text-[#4A070F]">{move.playerNickname}</strong> guessed{" "}
+        <strong className="text-[#8B111E]">
+          {move.movieTitle ?? "an invalid movie"}
+          {move.movieYear ? ` (${move.movieYear})` : ""}
+        </strong>{" "}
+        — wrong match, drew 1 extra card.
+      </span>
+    );
+  }
   if (move.action === "play" && move.fromCardId && move.toCardId) {
     const fromCard = CARDS_BY_ID.get(move.fromCardId);
     const toCard = CARDS_BY_ID.get(move.toCardId);
@@ -69,7 +81,6 @@ export function RoomPage() {
   const game = useRoomStore((s) => s.game);
   const hand = useRoomStore((s) => s.hand);
   const moveFeedback = useRoomStore((s) => s.moveFeedback);
-  const pendingMove = useRoomStore((s) => s.pendingMove);
   const connectionStatus = useRoomStore((s) => s.connectionStatus);
   const reconnecting = useRoomStore((s) => s.reconnecting);
   const error = useRoomStore((s) => s.error);
@@ -204,6 +215,8 @@ export function RoomPage() {
     ) {
       if (game.lastMove.action === "play") {
         playCardSlapSound(soundMuted);
+      } else if (game.lastMove.wrongGuess) {
+        playErrorSound(soundMuted);
       } else if (game.lastMove.action === "draw") {
         playCardDrawSound(soundMuted);
       }
@@ -252,6 +265,7 @@ export function RoomPage() {
     playErrorSound(soundMuted);
   }, [moveFeedback, soundMuted]);
 
+  const lastWrongGuess = game?.lastMove?.wrongGuess ? game.lastMove : null;
   const lastPlayMove = game?.lastMove?.action === "play" ? game.lastMove : null;
   const lastFromCard = lastPlayMove?.fromCardId
     ? (CARDS_BY_ID.get(lastPlayMove.fromCardId) ?? null)
@@ -1003,6 +1017,15 @@ export function RoomPage() {
                     </strong>{" "}
                     or draw from the pile.
                   </p>
+                ) : lastWrongGuess ? (
+                  <p className="mx-auto max-w-md text-[11px] leading-snug font-semibold text-[#8B111E] sm:text-xs">
+                    <strong className="text-[#4A070F]">{lastWrongGuess.playerNickname}</strong>{" "}
+                    guessed{" "}
+                    <strong>
+                      &ldquo;{lastWrongGuess.movieTitle ?? "unknown movie"}&rdquo;
+                    </strong>{" "}
+                    — wrong match! Drew 1 extra card.
+                  </p>
                 ) : showLastPlayCallout && lastPlayMove && lastFromCard && lastToCard ? (
                   <div className="space-y-0.5">
                     <p className="text-[11px] font-medium text-[#5C0A14] sm:text-xs">
@@ -1359,16 +1382,17 @@ export function RoomPage() {
       <MoviePickerModal
         activeCard={activeCard}
         selectedCard={modalCard}
-        feedback={moveFeedback}
-        pendingMove={pendingMove}
         connectionStatus={connectionStatus}
-        error={error}
         onReconnect={reconnectNow}
         onClose={() => {
           setModalCardId(null);
           clearMoveFeedback();
         }}
-        onPlayMove={(cardId, movieId) => playCard(cardId, movieId)}
+        onPlayMove={(cardId, movieId) => {
+          setModalCardId(null);
+          clearMoveFeedback();
+          playCard(cardId, movieId);
+        }}
         onDrawInstead={drawCard}
       />
     </div>

@@ -21,6 +21,7 @@ export const GameMoveSchema = z
     movieId: z.string().min(1).nullable(),
     movieTitle: z.string().min(1).nullable(),
     movieYear: z.number().int().nullable(),
+    wrongGuess: z.boolean().optional(),
     timestamp: z.number().int().nonnegative(),
   })
   .strict();

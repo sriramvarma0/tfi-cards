@@ -517,6 +517,59 @@ export class GameRoom extends DurableObject<Env> {
     );
 
     if (!result.ok) {
+      // Wrong movie guesses or unconnected cards draw 1 penalty card and pass the turn
+      // (without letting the player retry freely on the play form).
+      if (
+        result.code === "WRONG_MOVIE" ||
+        result.code === "NO_CONNECTION" ||
+        result.code === "UNKNOWN_MOVIE"
+      ) {
+        const penalty = applyDrawCard(game, attachment.playerId, now);
+        if (!penalty.ok) {
+          this.send(ws, {
+            type: "move_rejected",
+            cardId,
+            movieId,
+            code: penalty.code,
+            message: penalty.message,
+          });
+          return;
+        }
+
+        const attemptedMovie = MOVIES_BY_ID.get(movieId);
+        const attemptedTitle = attemptedMovie
+          ? attemptedMovie.title
+          : movieId.startsWith("unlisted:")
+            ? movieId.slice("unlisted:".length).trim().slice(0, 80) || null
+            : null;
+        const penaltyMove = {
+          ...penalty.move,
+          fromCardId: game.activeCardId,
+          toCardId: cardId,
+          movieId: attemptedMovie?.movieId ?? null,
+          movieTitle: attemptedTitle,
+          movieYear: attemptedMovie?.releaseYear ?? null,
+          wrongGuess: true,
+        };
+        const nextGame: ServerGameState = {
+          ...penalty.state,
+          lastMove: penaltyMove,
+          recentMoves: [
+            penaltyMove,
+            ...penalty.state.recentMoves.slice(1),
+          ],
+        };
+
+        await this.persistGameTransition(meta, nextGame, now);
+        this.send(ws, {
+          type: "hand_state",
+          hand: nextGame.hands[attachment.playerId] ?? [],
+        });
+        this.broadcast({ type: "game_state", game: toPublicGameState(nextGame) });
+        await this.runBotTurnsIfNeeded(meta, nextGame);
+        return;
+      }
+
       this.send(ws, {
         type: "move_rejected",
         cardId,
